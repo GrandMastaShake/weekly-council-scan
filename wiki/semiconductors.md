@@ -145,7 +145,7 @@ Last week the market sold because three things it couldn't price arrived togethe
 
 **Act IV — The Half Day (Fri).** After Thanksgiving: **SMH +4.2% on 7.7M shares**, memory leading, China stocks up the most in two years on a Beijing pledge. NVDA +0.8%, held back by the Shanghai Blackwell reports and next week's testimony.
 
-**The Bottom Line.** **A third of last week's loss came back on one decision**: the sector was down 17.8% on three questions, answered one, and recovered 10%. The other two (the reported SEC probe, export enforcement) go to Capitol Hill next week. **Huang testifies Dec 1 and 3, Marvell reports Dec 1, payrolls Dec 4.**
+**The Bottom Line.** **Nearly half of last week's loss came back on one decision**: the fund lost $86.69 on three questions, got an answer to one, and recovered $40.00 of it (+10.0%). The other two (the reported SEC probe, export enforcement) go to Capitol Hill next week. **Huang testifies Dec 1 and 3, Marvell reports Dec 1, payrolls Dec 4.**
 
 ---
 
