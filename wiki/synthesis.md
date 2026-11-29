@@ -34,7 +34,7 @@
 
 **Breadth by the Grid's own count.** Up on the week: **12 of 12**. **Above the 50-day: 7 of 12** (XLF, XLB, XLV, XLU, XLP, XLRE, XLY), from 3. **Above the 200-day: 7 of 12** (XLF, XLB, XLE, XLV, XLP, XLRE, XLY), from 4. Retaken: XLY's 200-day Monday, XLRE's Tuesday, XLB's Wednesday. Canary's index count agrees in direction: **63.5%** of S&P members over the 50-day, from 42.7%, and new lows zero on Friday. Market-wide only **37.6%**.
 
-**The re-entry ledger.** Marky left last week long three funds at reduced size. He leaves this one long eleven positions in ten funds:
+**The re-entry ledger.** Marky left last week long three funds at reduced size. He leaves this one long in nine of twelve funds:
 - **XLY** re-long at **$116.93** (Mon, first close over the 200-day); +$3.04.
 - **XLI** starter third at **$162.47** (Mon, close over $161.74 on volume); stop a close under $155.81.
 - **SMH** long half at **$460.18** (Mon, close over $447.48 on volume). Two days later it was $422.46. **-4.4%**: "I didn't write an exit, and I should have." Out under **$418.41**.
@@ -47,7 +47,7 @@
 
 **Correlations.** Ten of twelve rose again, now on the way up: XLK **0.946**, XLC **0.817** (+0.150), XLU **0.591** (+0.246). Only XLP (0.168) and XLE (0.113) are low. **What broke:** credit from equities (HY wider on a 5.6% rally), Treasuries from equities (TLT -0.22%, the bond rally was kept), and Bitcoin (+1.82%) and copper (+0.73%) from both.
 
-**Levels that matter now.** XLK **$148.09 / $160.69**; SMH **$418.41 / $469.35**; XLI **$155.81 / $167.44**; XLB **$50.91**; XLE **$59.38 / $63.01**; XLV **$181.30 / $177.69**; XLU **$43.91 / $42.09**; XLP **$91.10 / $87.03**; XLRE **$43.09**; XLY **$115.03 / $123.75**; XLC **$107.95 / $104.85**; XLF **$57.21 / $55.86**. Four of the ten long funds sit within 1% of their stop.
+**Levels that matter now.** XLK **$148.09 / $160.69**; SMH **$418.41 / $469.35**; XLI **$155.81 / $167.44**; XLB **$50.91**; XLE **$59.38 / $63.01**; XLV **$181.30 / $177.69**; XLU **$43.91 / $42.09**; XLP **$91.10 / $87.03**; XLRE **$43.09**; XLY **$115.03 / $123.75**; XLC **$107.95 / $104.85**; XLF **$57.21 / $55.86**. The tightest: XLV 1.6% over $181.30, XLP 1.7% over $91.10, XLB and XLRE 2.4% over their 200-days.
 
 ---
 
@@ -75,14 +75,14 @@
 ## 4. CONSENSUS SYNTHESIS
 
 **Where all three agree.**
-1. **The bounce is real on the tape and unconfirmed by credit.** Marky's rules re-entered seven funds; Cecil and Canary point at a 25 bp HY widening through a 5.6% rally. Nobody calls the all-clear, and every re-entry carries a stop at or near its 200-day.
+1. **The bounce is real on the tape and unconfirmed by credit.** Marky's rules bought back eight positions; Cecil and Canary point at a 25 bp HY widening through a 5.6% rally. Nobody calls the all-clear, and every re-entry carries a stop at or near its 200-day.
 2. **NVIDIA got one answer of three.** Tech's Cecil does not start it, semis' Ophelia "stops cutting chips" but does not add before Thursday's hearing, semis' Marky adds nothing into Thursday. Three tests, one date: **Dec 3**.
 3. **Peaks are sold, troughs are paid.** ADI and Deere, HPE and Dick's, GEV and Lockheed. The desks write it four ways and mean the same thing: the market is paying for an earnings path that bends up, not for a high one.
 4. **The 10-year under 5% is now a usable signal.** Last week three desks got it and declined it as fear money. This week it held through a rally, and real estate, the calendar and semis all act on it, each in its own size.
 5. **Bills first.** 3M at **4.153%** with a hike priced. Cash stays high on the calendar's note.
 
 **Where they disagree.**
-- **Size.** Marky's sector rules added back seven positions; Canary's Marky "takes the freeze off but does not add size" until a VIX close under 20 or SPY over $733; discretionary's Marky "doesn't add until VIX is under 20"; the calendar adds equity exposure only on a VIX close under 22. Same Monday, three thresholds.
+- **Size.** Marky's sector rules added back eight positions; Canary's Marky "takes the freeze off but does not add size" until a VIX close under 20 or SPY over $733; discretionary's Marky "doesn't add until VIX is under 20"; the calendar adds equity exposure only on a VIX close under 22. Same Monday, three thresholds.
 - **The curve for banks.** Financials' Ophelia stays neutral because 2s10s "went the wrong way, to +25bp" on Treasury par. On facts.json's +33 her +30 gate is crossed; on the same-day Wednesday basis (+24) it is not.
 - **AI demand.** Semis: Dell beat and raised, "AI demand remains firm," OpenAI–TensorWave 457MW. Industrials: "AI power boom reality check," GEV targets cut again. Utilities: CEG "not healed." Comm services and financials: who funds it (Alphabet CDS, SpaceX's $44B GPU financing, JPMorgan's $450B of AI bonds next year).
 - **The shelters.** Staples and utilities made new highs; utilities' own wild card and staples' 30% scenario both warn that a risk-on month pulls money out of them.
@@ -185,7 +185,7 @@ facts.json wins on every row; the sector pages' numbers are recorded here, not r
 
 ### B. Same factor, opposite reads
 
-1. **Equities vs credit on the same week.** Seven sector pages opened price-trigger issues on moves over 5%, and Marky re-entered seven funds. Canary: "credit widened through a 5.6% equity rally, the opposite of what a durable bottom does," HIGH CAUTION. Financials' Ophelia stays neutral "because the widening I feared did not show up in HYG" — Canary shows it did show up in OAS. **Bull and bear on one factor: risk appetite.**
+1. **Equities vs credit on the same week.** Seven sector pages opened price-trigger issues on moves over 5%, and Marky's rules bought back eight positions. Canary: "credit widened through a 5.6% equity rally, the opposite of what a durable bottom does," HIGH CAUTION. Financials' Ophelia stays neutral "because the widening I feared did not show up in HYG" — Canary shows it did show up in OAS. **Bull and bear on one factor: risk appetite.**
 2. **The front end: rising or drifting lower?** Financials: "the 2-year rose because the Fed is still coming," 2s10s "moving away from Ophelia's +30bp line." Canary: "the 2-year is drifting lower against a priced hike," 10Y–2Y "+33." The calendar reads the bond market as "pricing a hike that ends a cycle." Same curve, opposite direction, and a gate that flips on which basis you take.
 3. **AI demand.** Semis: "demand headlines still good; financing of that demand is the worry." Industrials: "AI Power Boom Reality Check" and target cuts. Utilities: the merchant pair "did not heal." Real estate: no leasing news; EQIX and DLR lagged. Earnings: the market is "fining AI-hardware earnings in the same week it bought NVDA back."
 4. **Half-session signals.** Marky took XLP's second half and XLE's half on Friday's half-day closes; XLF's Marky refuses a half-session close for an add; XLK's Marky does not count Friday's 7.0M print; XLV's Marky says the 5.3M print "tells me nothing." Same rulebook, two treatments of one session.
@@ -221,7 +221,7 @@ facts.json wins on every row; the sector pages' numbers are recorded here, not r
 - **Fri Dec 4 — November payrolls** (cons **90K**, UR 4.1%, AHE +0.3%): under 150K raises the NFP flag (the base case); **< 50K or UR ≥ 4.3%** is a hard-data growth scare and the 10-year under 4.75%; **> 150K with AHE ≥ +0.4%** pushes 50 bp odds over 25% and the 10-year over 5.00%. UMich prelim (cons 52.6; 1-year expectations ≥ 4.0% = re-acceleration).
 - **After it:** FOMC **Dec 8–9** with **Broadcom and Adobe** the same evening, November CPI **Dec 10** (core has run hot three months straight; one more makes a flag), Costco Dec 10, Oracle Dec 14, Micron and Nike Dec 17, the China truce Jan 10, Virginia's NEE–Dominion decision by Jan 11.
 
-**The posture into Monday.** Bills first at 4.15%; a third of the duration add on, the rest after Friday; ten funds long at reduced or full size on stops that sit at or just under their 200-days, three flat by cents; no new size until credit confirms, a VIX close under 22, or SPY back over $733.34. Ophelia's sign-off is the summary: *"The Fed hikes on the ninth either way. Payrolls decide whether it's the last one."*
+**The posture into Monday.** Bills first at 4.15%; a third of the duration add on, the rest after Friday; nine funds long at reduced or full size on stops that sit at or just under their 200-days, three flat by cents; no new size until credit confirms, a VIX close under 22, or SPY back over $733.34. Ophelia's sign-off is the summary: *"The Fed hikes on the ninth either way. Payrolls decide whether it's the last one."*
 
 ---
 
