@@ -561,3 +561,4 @@
 2026-11-28T18:48:51-05:00 SEMICONDUCTORS + ECONOMIC CALENDAR WIKI UPDATE END SUCCESS — semiconductors.md (c3e9d46, fix 9f2f0fa), economic-calendar.md (2d5349b); issue #240
 2026-11-28T19:16:00-05:00 EARNINGS SURVEILLANCE UPDATE START
 2026-11-28T19:58:00-05:00 EARNINGS SURVEILLANCE UPDATE END OK (wiki/earnings-surveillance.md a2007fb; alert issue #241: DKS, DLTR, NTNX, SYM, LI; tracked DE missed -4.0%, +4.44%)
+2026-11-28T19:46:54-05:00 CANARY WATCH UPDATE START -- week ended Fri 2026-11-27 (Thanksgiving closed, Friday half session); feed landed (market_state as_of 2026-11-27).
