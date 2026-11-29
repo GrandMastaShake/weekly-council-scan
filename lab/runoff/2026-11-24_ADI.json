@@ -1,0 +1,51 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "ADI",
+  "day": "2026-11-24",
+  "direction": "down",
+  "move_vs_spy": -0.1689,
+  "volume_x": 2.38,
+  "sector": "Information Technology",
+  "sub_industry": "Semiconductors",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-11-29T10:40:42-05:00",
+ "links": [
+  {
+   "ticker": "VSH",
+   "type": "competitor",
+   "degree": 1,
+   "chain": [
+    "Analog Devices falls 17% as investors judge the industrial and auto chip upturn has peaked; a maker of discretes for the same end markets shares that cycle"
+   ],
+   "expected": -1,
+   "exposure_source": "Vishay Intertechnology 10-K FY2025, Item 1: discrete semiconductors and passive components for industrial and automotive markets"
+  },
+  {
+   "ticker": "ACLS",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "Analog Devices falls 17% as investors judge the industrial and auto chip upturn has peaked",
+    "analog and power chipmakers hold back fab spending",
+    "ion implant tool orders, which lean on power and mature-node fabs, slow"
+   ],
+   "expected": -1,
+   "exposure_source": "Axcelis Technologies 10-K FY2025, Item 1: ion implantation systems, with power and mature-process devices a large share of demand"
+  },
+  {
+   "ticker": "COHU",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "Analog Devices falls 17% as investors judge the industrial and auto chip upturn has peaked",
+    "analog and auto chipmakers add less test capacity",
+    "test handler and tester orders fall"
+   ],
+   "expected": -1,
+   "exposure_source": "Cohu 10-K FY2025, Item 1: semiconductor test and handling equipment, with automotive and industrial a major end market"
+  }
+ ]
+}

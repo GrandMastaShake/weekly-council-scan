@@ -1,0 +1,40 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "HPE",
+  "day": "2026-11-23",
+  "direction": "up",
+  "move_vs_spy": 0.1267,
+  "volume_x": 3.06,
+  "sector": "Information Technology",
+  "sub_industry": "Technology Hardware, Storage & Peripherals",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-11-29T10:40:42-05:00",
+ "links": [
+  {
+   "ticker": "SANM",
+   "type": "supplier",
+   "degree": 2,
+   "chain": [
+    "HPE rallies on demand for its AI servers and networking gear",
+    "contract manufacturers that assemble enterprise servers and network systems get more build work"
+   ],
+   "expected": 1,
+   "exposure_source": "Sanmina 10-K FY2025, Item 1: contract manufacturing of computing, storage and networking systems for OEMs"
+  },
+  {
+   "ticker": "AAOI",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "HPE rallies on demand for its AI servers and networking gear",
+    "customers build out more AI data center networks",
+    "those networks need more high-speed optical transceivers"
+   ],
+   "expected": 1,
+   "exposure_source": "Applied Optoelectronics 10-K FY2025, Item 1: optical transceivers sold to data center operators"
+  }
+ ]
+}

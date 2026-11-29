@@ -1,0 +1,48 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-11-27",
+  "slug": "strong-economy-hot-core-fed-hike",
+  "headline": "The Economy Looked Better; Prices Didn't: growth revised up to 4.3%, consumer confidence 103.3, jobless claims 189K. Core inflation rose to 3.3% over the year; a Fed hike on Dec 9 is about 95% expected.",
+  "source": "README Market Brief 2026-11-28"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-11-29T10:40:42-05:00",
+ "links": [
+  {
+   "ticker": "IBKR",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "hot core inflation makes a Dec 9 Fed hike near certain",
+    "short-term rates rise, so brokers earn more on client cash and margin loans"
+   ],
+   "expected": 1,
+   "exposure_source": "Interactive Brokers 10-K FY2025, Item 7: net interest income on client cash and margin loans is a major share of revenue"
+  },
+  {
+   "ticker": "UPST",
+   "type": "cost",
+   "degree": 2,
+   "chain": [
+    "hot core inflation makes a Dec 9 Fed hike near certain",
+    "the banks and credit funds that buy its personal loans demand higher yields, so loan volume on the platform falls"
+   ],
+   "expected": -1,
+   "exposure_source": "Upstart Holdings 10-K FY2025, Item 1: AI lending marketplace funded by bank, credit union and capital-market partners"
+  },
+  {
+   "ticker": "LGIH",
+   "type": "demand",
+   "degree": 4,
+   "chain": [
+    "hot core inflation makes a Dec 9 Fed hike near certain",
+    "mortgage rates stay near 7%",
+    "first-time buyers who need low monthly payments are priced out",
+    "entry-level homebuilders close fewer sales"
+   ],
+   "expected": -1,
+   "exposure_source": "LGI Homes 10-K FY2025, Item 1: builds entry-level homes for first-time buyers"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-11-27",
+  "slug": "nvidia-rehires-huang-credit-watch",
+  "headline": "NVIDIA Rehired Its CEO: board reinstated Jensen Huang Monday; NVDA +31.5% that day, +19.9% on the week. S&P put its credit rating on watch Wednesday over how the board handled it. Huang testifies to Congress Dec 1 and Dec 3.",
+  "source": "README Market Brief 2026-11-28"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-11-29T10:40:42-05:00",
+ "links": [
+  {
+   "ticker": "AMKR",
+   "type": "supplier",
+   "degree": 2,
+   "chain": [
+    "NVIDIA's founder returns, keeping its accelerator roadmap and volume plans on schedule",
+    "more advanced packaging and test work is needed for each generation of AI chips"
+   ],
+   "expected": 1,
+   "exposure_source": "Amkor Technology 10-K FY2025, Item 1: outsourced semiconductor packaging and test, including advanced packaging for computing and AI devices"
+  },
+  {
+   "ticker": "CRDO",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "NVIDIA's founder returns, keeping its accelerator roadmap and volume plans on schedule",
+    "hyperscalers keep building large GPU clusters",
+    "each cluster needs high-speed connections between servers and switches"
+   ],
+   "expected": 1,
+   "exposure_source": "Credo Technology 10-K FY2025, Item 1: active electrical cables and SerDes connectivity chips for data center networks"
+  },
+  {
+   "ticker": "MOD",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "NVIDIA's founder returns, keeping its accelerator roadmap and volume plans on schedule",
+    "hyperscalers keep ordering dense, high-power GPU racks",
+    "those racks need liquid cooling and chillers in the data hall"
+   ],
+   "expected": 1,
+   "exposure_source": "Modine Manufacturing 10-K FY2025, Item 1: Climate Solutions segment sells data center cooling systems"
+  },
+  {
+   "ticker": "ACMR",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "Huang testifies to Congress on the open export-rule questions",
+    "the hearings raise the odds of tighter US chip rules toward China",
+    "equipment makers selling mostly to Chinese fabs face more restriction"
+   ],
+   "expected": -1,
+   "exposure_source": "ACM Research 10-K FY2025, Item 1: wafer cleaning and processing tools sold mainly to chipmakers in mainland China"
+  }
+ ]
+}

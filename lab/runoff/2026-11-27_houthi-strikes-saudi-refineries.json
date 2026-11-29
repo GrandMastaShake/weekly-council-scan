@@ -1,0 +1,48 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-11-27",
+  "slug": "houthi-strikes-saudi-refineries",
+  "headline": "Saudi Refineries Hit: Houthi strikes on three Saudi sites; one export terminal paused. Global oil +3.1% to $95.44; U.S. oil flat at $83.08. OPEC+ meets Sunday.",
+  "source": "README Market Brief 2026-11-28"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-11-29T10:40:42-05:00",
+ "links": [
+  {
+   "ticker": "PBF",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "Houthi strikes knock out three Saudi refineries and pause an export terminal",
+    "global fuel supply tightens while US crude stays cheap against Brent",
+    "US refiners earn a wider margin on the fuel they export"
+   ],
+   "expected": 1,
+   "exposure_source": "PBF Energy 10-K FY2025, Item 1: independent refiner with East Coast, Gulf Coast, Mid-Continent and West Coast refineries"
+  },
+  {
+   "ticker": "STNG",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "Houthi strikes knock out three Saudi refineries and pause an export terminal",
+    "Asian and European buyers source diesel and jet fuel from farther away, so product tankers sail longer routes"
+   ],
+   "expected": 1,
+   "exposure_source": "Scorpio Tankers Form 20-F FY2025, Item 4: owns and operates a fleet of product tankers"
+  },
+  {
+   "ticker": "JBLU",
+   "type": "cost",
+   "degree": 3,
+   "chain": [
+    "Houthi strikes knock out three Saudi refineries and pause an export terminal",
+    "global jet fuel prices rise with Brent",
+    "an airline with thin margins pays more for its largest variable cost"
+   ],
+   "expected": -1,
+   "exposure_source": "JetBlue Airways 10-K FY2025, Items 1 and 7: aircraft fuel is one of its largest operating expenses and is mostly unhedged"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-11-27",
+  "slug": "junk-spreads-widen-in-rally",
+  "headline": "Lenders Didn't Join the Party: stocks +5.6%, but junk-bond spreads widened 25 points to 377; the riskiest bonds hit their worst level since early October.",
+  "source": "README Market Brief 2026-11-28"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-11-29T10:40:42-05:00",
+ "links": [
+  {
+   "ticker": "JEF",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "junk-bond spreads widen while stocks rally",
+    "fewer leveraged borrowers issue new bonds and loans, so underwriting fees shrink"
+   ],
+   "expected": -1,
+   "exposure_source": "Jefferies Financial Group 10-K FY2025, Item 1: investment banking including leveraged finance and debt underwriting"
+  },
+  {
+   "ticker": "PJT",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "junk-bond spreads widen while stocks rally",
+    "weak borrowers cannot refinance maturing debt at a price they can carry",
+    "more companies hire advisers to restructure their debt"
+   ],
+   "expected": 1,
+   "exposure_source": "PJT Partners 10-K FY2025, Item 1: Restructuring and Special Situations advisory group"
+  },
+  {
+   "ticker": "FCN",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "junk-bond spreads widen while stocks rally",
+    "weak borrowers cannot refinance maturing debt at a price they can carry",
+    "lenders and distressed companies hire turnaround and restructuring consultants"
+   ],
+   "expected": 1,
+   "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Corporate Finance and Restructuring segment"
+  }
+ ]
+}
