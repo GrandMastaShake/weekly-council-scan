@@ -1,7 +1,7 @@
 {
   "schema": "macro-facts/v1",
-  "generated": "2026-11-21",
-  "generated_by": "Saturday Research Crew -- Canary Watch (single-agent run 2026-11-21 ~19:50 ET; week ending Fri 2026-11-20 closes; wti/gold from data/market_state.json as_of 2026-11-20)",
+  "generated": "2026-11-28",
+  "generated_by": "Saturday Research Crew -- Canary Watch (single-agent run 2026-11-28 ~19:47 ET; week ending Fri 2026-11-27 closes, Thanksgiving closed, Friday half session; wti/gold from data/market_state.json as_of 2026-11-27)",
   "notes": "Canonical macro fact table. Wikis and reports CITE these values; they never restate their own macro numbers. Fields marked stale=true are last-known external-feed values -- treat as directional only. Canary Watch regenerates this file every Saturday from the same fetch that writes wiki/canary-watch.md.",
   "policy": {
     "fed_funds_range": {
@@ -15,45 +15,45 @@
       "source": "FOMC 2026-09-16 (12-0 vote, +25bp, first hike since Jul 2023; SEP dots: 16 of 18 see another 2026 hike); Sep minutes (released Oct 7): most participants see another hike likely by year-end"
     },
     "next_macro_gate": {
-      "value": "Holiday week: 2Y auction Mon Nov 23; Consumer Confidence and the 5Y auction Tue Nov 24; October PCE, Q3 GDP second estimate, durable goods, claims, the 7Y auction and the Beige Book all Wed Nov 25; Thanksgiving Nov 26 (markets closed), early close Nov 27; ISM Manufacturing Dec 1; November payrolls Dec 4; FOMC decision Dec 9 (held 3.75-4.00 on Oct 28; December hike odds ~95-96% after the October minutes); November CPI Dec 10",
-      "as_of": "2026-11-21",
-      "source": "wiki/economic-calendar.md (updated 2026-11-21)"
+      "value": "Payrolls week: Chicago PMI and Dallas Fed Mon Nov 30 (OPEC+ ministerial Sun Nov 29); ISM Manufacturing, JOLTS and Bowman testimony Tue Dec 1; ADP Wed Dec 2; ISM Services, claims and Huang's Senate Banking testimony Thu Dec 3; November payrolls Fri Dec 4 (consensus 90K); FOMC Dec 8-9 (held 3.75-4.00 on Oct 28; December hike odds ~95% per CME FedWatch Nov 18, later reports near 99%); November CPI Dec 10",
+      "as_of": "2026-11-28",
+      "source": "wiki/economic-calendar.md (updated 2026-11-28)"
     }
   },
   "rates": {
     "ust_3m": {
-      "value": 4.122,
-      "as_of": "2026-11-20",
+      "value": 4.153,
+      "as_of": "2026-11-27",
       "source": "yahoo:^IRX",
       "tolerance_pct": 3
     },
     "ust_2y": {
-      "value": 4.76,
-      "as_of": "2026-11-19",
+      "value": 4.61,
+      "as_of": "2026-11-25",
       "source": "fred:DGS2",
       "tolerance_pct": 4
     },
     "ust_5y": {
-      "value": 4.701,
-      "as_of": "2026-11-20",
+      "value": 4.746,
+      "as_of": "2026-11-27",
       "source": "yahoo:^FVX",
       "tolerance_pct": 2
     },
     "ust_10y": {
-      "value": 4.912,
-      "as_of": "2026-11-20",
+      "value": 4.936,
+      "as_of": "2026-11-27",
       "source": "yahoo:^TNX",
       "tolerance_pct": 2
     },
     "curve_10y_2y_bps": {
-      "value": 15,
+      "value": 33,
       "computed_from": [
         "ust_10y",
         "ust_2y"
       ]
     },
     "curve_10y_3m_bps": {
-      "value": 79,
+      "value": 78,
       "computed_from": [
         "ust_10y",
         "ust_3m"
@@ -62,156 +62,156 @@
   },
   "volatility": {
     "vix": {
-      "value": 35.89,
-      "as_of": "2026-11-20",
+      "value": 23.81,
+      "as_of": "2026-11-27",
       "source": "yahoo:^VIX",
       "tolerance_pct": 5
     }
   },
   "cross_asset": {
     "spy": {
-      "value": 689.81,
-      "as_of": "2026-11-20",
+      "value": 728.32,
+      "as_of": "2026-11-27",
       "source": "yahoo:SPY",
       "tolerance_pct": 1.5
     },
     "dxy": {
-      "value": 103.81,
-      "as_of": "2026-11-20",
+      "value": 104.01,
+      "as_of": "2026-11-27",
       "source": "yahoo:DX-Y.NYB",
       "tolerance_pct": 1
     },
     "eurusd": {
-      "value": 1.097,
-      "as_of": "2026-11-20",
+      "value": 1.0972,
+      "as_of": "2026-11-27",
       "source": "yahoo:EURUSD=X",
       "tolerance_pct": 1
     },
     "usdjpy": {
-      "value": 159.707,
-      "as_of": "2026-11-20",
+      "value": 159.281,
+      "as_of": "2026-11-27",
       "source": "yahoo:JPY=X",
       "tolerance_pct": 1
     },
     "wti": {
-      "value": 83.98,
-      "as_of": "2026-11-20",
-      "source": "yahoo:CLZ26.NYM",
+      "value": 83.08,
+      "as_of": "2026-11-27",
+      "source": "yahoo:CLF27.NYM",
       "tolerance_pct": 3
     },
     "gold": {
-      "value": 3512.3,
-      "as_of": "2026-11-20",
-      "source": "yahoo:GCX26.CMX",
+      "value": 3639.6,
+      "as_of": "2026-11-27",
+      "source": "yahoo:GCZ26.CMX",
       "tolerance_pct": 2
     },
     "copper": {
-      "value": 5.477,
-      "as_of": "2026-11-20",
+      "value": 5.517,
+      "as_of": "2026-11-27",
       "source": "yahoo:HG=F",
       "tolerance_pct": 2
     },
     "btc": {
-      "value": 58799,
-      "as_of": "2026-11-20",
+      "value": 59866,
+      "as_of": "2026-11-27",
       "source": "yahoo:BTC-USD",
       "tolerance_pct": 5
     },
     "hyg": {
-      "value": 76.33,
-      "as_of": "2026-11-20",
+      "value": 76.61,
+      "as_of": "2026-11-27",
       "source": "yahoo:HYG",
       "tolerance_pct": 1.5
     },
     "lqd": {
-      "value": 103.69,
-      "as_of": "2026-11-20",
+      "value": 104.0,
+      "as_of": "2026-11-27",
       "source": "yahoo:LQD",
       "tolerance_pct": 1.5
     }
   },
   "sector_etf": {
     "XLK": {
-      "close": 149.01,
-      "wow_pct": -12.49,
-      "as_of": "2026-11-20",
+      "close": 160.15,
+      "wow_pct": 7.48,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLK",
       "tolerance_pct": 2
     },
     "XLE": {
-      "close": 60.51,
-      "wow_pct": -6.85,
-      "as_of": "2026-11-20",
+      "close": 61.67,
+      "wow_pct": 1.92,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLE",
       "tolerance_pct": 2
     },
     "XLF": {
-      "close": 54.57,
-      "wow_pct": -7.0,
-      "as_of": "2026-11-20",
+      "close": 57.16,
+      "wow_pct": 4.75,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLF",
       "tolerance_pct": 2
     },
     "XLV": {
-      "close": 177.24,
-      "wow_pct": -6.15,
-      "as_of": "2026-11-20",
+      "close": 184.2,
+      "wow_pct": 3.93,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLV",
       "tolerance_pct": 2
     },
     "XLY": {
-      "close": 112.46,
-      "wow_pct": -6.27,
-      "as_of": "2026-11-20",
+      "close": 119.97,
+      "wow_pct": 6.68,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLY",
       "tolerance_pct": 2
     },
     "XLP": {
-      "close": 90.46,
-      "wow_pct": -2.05,
-      "as_of": "2026-11-20",
+      "close": 92.68,
+      "wow_pct": 2.45,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLP",
       "tolerance_pct": 2
     },
     "XLI": {
-      "close": 156.37,
-      "wow_pct": -7.35,
-      "as_of": "2026-11-20",
+      "close": 165.56,
+      "wow_pct": 5.88,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLI",
       "tolerance_pct": 2
     },
     "XLB": {
-      "close": 48.34,
-      "wow_pct": -7.45,
-      "as_of": "2026-11-20",
+      "close": 52.15,
+      "wow_pct": 7.88,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLB",
       "tolerance_pct": 2
     },
     "XLU": {
-      "close": 42.69,
-      "wow_pct": -3.07,
-      "as_of": "2026-11-20",
+      "close": 43.73,
+      "wow_pct": 2.44,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLU",
       "tolerance_pct": 2
     },
     "XLRE": {
-      "close": 42.46,
-      "wow_pct": -4.3,
-      "as_of": "2026-11-20",
+      "close": 44.14,
+      "wow_pct": 3.96,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLRE",
       "tolerance_pct": 2
     },
     "XLC": {
-      "close": 100.03,
-      "wow_pct": -7.97,
-      "as_of": "2026-11-20",
+      "close": 107.48,
+      "wow_pct": 7.45,
+      "as_of": "2026-11-27",
       "source": "yahoo:XLC",
       "tolerance_pct": 2
     },
     "SMH": {
-      "close": 400.06,
-      "wow_pct": -17.81,
-      "as_of": "2026-11-20",
+      "close": 440.06,
+      "wow_pct": 10.0,
+      "as_of": "2026-11-27",
       "source": "yahoo:SMH",
       "tolerance_pct": 2
     }
