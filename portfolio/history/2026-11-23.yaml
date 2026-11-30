@@ -1,5 +1,5 @@
 week: '2026-11-23'
-status: open
+status: closed
 positions:
 - ticker: EIX
   weight: 0.255
@@ -13,11 +13,13 @@ positions:
   stop_loss: 59.8
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 63.529998779296875
+  exit_date: '2026-11-27'
+  exit_reason: week_end
+  pnl_pct: 0.92
+  entry_price_adjusted: 62.95000076293945
+  return_basis: total_return_same_snapshot
 - ticker: TGT
   weight: 0.231
   sponsor: Marky
@@ -30,11 +32,13 @@ positions:
   stop_loss: 156.75
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 171.97000122070312
+  exit_date: '2026-11-27'
+  exit_reason: week_end
+  pnl_pct: 4.22
+  entry_price_adjusted: 165.0
+  return_basis: total_return_same_snapshot
 - ticker: ORLY
   weight: 0.17
   sponsor: Marky
@@ -47,11 +51,13 @@ positions:
   stop_loss: 87.95
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 96.27999877929688
+  exit_date: '2026-11-27'
+  exit_reason: week_end
+  pnl_pct: 3.97
+  entry_price_adjusted: 92.5999984741211
+  return_basis: total_return_same_snapshot
 - ticker: PG
   weight: 0.081
   sponsor: Marky
@@ -64,11 +70,13 @@ positions:
   stop_loss: 159.14
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 172.86000061035156
+  exit_date: '2026-11-27'
+  exit_reason: week_end
+  pnl_pct: 3.19
+  entry_price_adjusted: 167.52000427246094
+  return_basis: total_return_same_snapshot
 - ticker: SHW
   weight: 0.063
   sponsor: Ophelia
@@ -81,11 +89,13 @@ positions:
   stop_loss: 327.94
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 363.239990234375
+  exit_date: '2026-11-27'
+  exit_reason: week_end
+  pnl_pct: 5.23
+  entry_price_adjusted: 345.20001220703125
+  return_basis: total_return_same_snapshot
 spy_entry: 724.3300170898438
 spy_entry_source: open
 vix_at_entry: 35.89
@@ -96,3 +106,12 @@ fed_stance: Tightening. The FOMC held 3.75-4.00% on 2026-10-28 after the +25bp h
   Section 3; wiki/economic-calendar.md Regime Risk Flags). Next decision Dec 9.
 total_weight: 0.8
 cash_weight: 0.19999999999999996
+spy_entry_adjusted: 724.3300170898438
+spy_return_basis: total_return_same_snapshot
+stops_fired: []
+weighted_return: 2.47
+spy_return: 0.55
+alpha: 1.92
+spy_exit: 728.3200073242188
+close_date: '2026-11-27'
+hit_rate: 1.0
