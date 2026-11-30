@@ -183,7 +183,7 @@ Company dates are Yahoo Finance calendar dates pulled Nov 27, not company-confir
 
 ## SOURCES & REFERENCES
 
-- yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET; VMRK in a separate pull): daily bars through the Fri Nov 27 close for XLRE, ^TNX, ^TYX, ^IRX and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 20 daily-bar close; 20D/50D/200D by day, Wilder RSI(14), 52-week and two-year closing highs and lows; mean targets, yields, market caps, AUM; XLRE top-10 weights via funds_data; earnings-calendar dates. CSVs in C:/Users/alexa/Documents/council-scan-workspace/gridb-2026-11-27/: quotes_XLRE.csv, quotes_VMRK.csv, quotes_MAC.csv, top10_XLRE.csv, bars_*.csv
+- yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET; VMRK in a separate pull): daily bars through the Fri Nov 27 close for XLRE, ^TNX, ^TYX, ^IRX and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 20 daily-bar close; 20D/50D/200D by day, Wilder RSI(14), 52-week and two-year closing highs and lows; mean targets, yields, market caps, AUM; XLRE top-10 weights via funds_data; earnings-calendar dates. CSVs in the job's local working folder: quotes_XLRE.csv, quotes_VMRK.csv, quotes_MAC.csv, top10_XLRE.csv, bars_*.csv
 - Freddie Mac PMMS Nov 25 (7.21%; 15-year 6.54%) via TipRanks, RateZip and wrenews; Freddie Mac's page not read directly this week
 - Conference Board November confidence: StockAnalysis, Advisor Perspectives, PR Newswire (Nov 24)
 - Finviz headlines: CRE Daily (Prologis / Fluidstack sale, Nov 27; Simon eviction suit, Nov 27), Bisnow (Simon, Nov 25)

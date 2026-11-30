@@ -204,7 +204,7 @@ AMZN, TSLA, HD, MCD, TJX, SBUX, LOW, BKNG, MAR, HLT, ROST, DASH, GM, F, CMCSA an
 
 ## SOURCES & REFERENCES
 
-- yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET): daily bars through the Fri Nov 27 close for XLY and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 20 daily-bar close; 20D/50D/200D, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, yields, market caps, AUM; XLY top-10 weights via funds_data (unchanged since Nov 6); earnings-calendar dates and consensus EPS. CSVs in C:/Users/alexa/Documents/council-scan-workspace/gridb-2026-11-27/: quotes_XLY.csv, quotes_MAC.csv, top10_XLY.csv, bars_*.csv
+- yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET): daily bars through the Fri Nov 27 close for XLY and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 20 daily-bar close; 20D/50D/200D, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, yields, market caps, AUM; XLY top-10 weights via funds_data (unchanged since Nov 6); earnings-calendar dates and consensus EPS. CSVs in the job's local working folder: quotes_XLY.csv, quotes_MAC.csv, top10_XLY.csv, bars_*.csv
 - Conference Board November confidence: StockAnalysis, Advisor Perspectives (Nov 24), PR Newswire release (Nov 24), The Hill
 - Freddie Mac PMMS Nov 25: TipRanks, RateZip (Nov 26), wrenews; Freddie Mac's own page not read this week
 - Finviz news headlines (pulled Nov 27): Tesla (IBD, Stocktwits, Proactive, MarketWatch), Amazon (MarketWatch, Investing.com Adobe headline), DoorDash (InvestorsHub), AEO (Earnings Whispers), market wraps (Reuters, Bloomberg, CNBC)
