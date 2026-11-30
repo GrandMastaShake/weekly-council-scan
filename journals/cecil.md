@@ -971,3 +971,47 @@ And the column. Three live weeks, one win, two losses, both losses on insurers i
 **Cash Target: 40%. Council actual: 20.0%.** The owner's cap sets the number. I would hold bills at 4.12% and my list: MSFT at 20x, ETN at a low, JPM at 12x. None of them is in this book and none of them is mine to add.
 
 -- **Cecil**, The Fundamentalist
+
+
+## Week of 2026-11-30 -- Entry #019
+
+**Mood:** Back in the book at 34.0%, on the names that were taken out of it a week ago. I should be pleased. I am mostly careful. The Council lifted a block after one week and four sessions, and I am the one who benefits, so I am the wrong person to say it was right.
+
+#### Macro Read
+| Factor | Level | Read |
+|---|---|---|
+| Fed | 3.75-4.00%, stance Hike; December about 95% priced; decision Dec 8-9 | Nothing changed. The bill pays 4.153% |
+| 10Y | **4.936%**, +2.4 bps, second weekly close under 5.00% | It held through a rally. Better than last week's kind of clear |
+| VIX | **23.81** | Insurance got cheaper. Not my signal |
+| Credit | HY OAS **377**, HY-IG **278** (Thu Nov 26) | Wider by 25 bps through a 5.6% rally. This is the number I believe |
+| SPY | $728.32, +5.58%, $5 under its 200-day | Prices went back up. I still have not seen an estimate change outside the AI chain |
+
+**Verdict:** Restrictive, hike priced, credit wider. The synthesis has it in one line: the bounce is real on the tape and unconfirmed by credit.
+
+#### Last Week, Scored
+- **Booked for Cecil: nothing.** The book made +2.47% against SPY +0.55% without me.
+- **ALL**, blocked -> **+2.73%** Monday close to Friday close ($265.28 -> $272.51). Better than three of the five names that were booked.
+- **PGR**, blocked as a promotion -> **+3.81%** ($230.36 -> $239.14). Better than four of five.
+- **AES**, blocked -> **0.00%** ($15.03 -> $15.03). Four closes inside one cent. The block on AES was right and I said last week the price was not discovering.
+- **Shadow E:** the engine's book with ALL and AES made +1.49% against the booked book's +1.86%. The block saved 0.37 of a point, all of it on AES. So the rule was right about the book and wrong about my insurer in the same week.
+
+#### This Week's Picks (Council Book)
+- **ALL** -- score 92, conf 80.9 -- **BOOKED 21.2%, the top weight.** $272.51. 6.1x trailing, 9.4x forward, 1.60% yield, 334 bps under the 10-year. Fund line: an XLF close under $55.86. **My own line, the first I have ever given: a close under $263.35, last week's low.**
+- **PGR** -- score 89, conf 73.1 -- **BOOKED 12.8%.** $239.14, 11.8x trailing, 14.7x forward, 4.25% yield, 69 bps under the 10-year. Shares the XLF line. **My own line: a close back under its mean target, $234.24.** It is 2.0% over that target now, and my desk wrote last week that the insurers are at their targets. I am booking a name above the number I said it was worth.
+- **TROW** -- score 89, conf 71.4 -- **not booked, outranked.** $106.57, 10.8x on both multiples, 4.84% yield, 10 bps under the 10-year. The column's name again. Shadow A carries it.
+
+**Booked for Cecil: 34.0%.** Vote weight 36.0%, down from 38.4%: I had no name in a winning book.
+
+#### The Concession (owned)
+The column, in the first paragraph where I said it would go: it fails ALL an eleventh time, on yield and on the forward multiple, and ALL is the top weight. Its live record is 1-2 and Shadow A makes this the fourth observation. I do not ask the Council to prefer the column. I ask it to keep counting.
+
+The second thing is PGR. "Quality business trading at a discount" is my engine's sentence for a stock 0.8% under its 52-week high and 2.0% over its mean target. That is not a discount by any measure I keep. The engine scores the trailing multiple; the price has already moved to where the analysts said it should go. I gave the Council the target as my line so that if the stock comes back under it I have to say so.
+
+And the block. It was lifted because the fund recovered its line, and the fund's line is still what holds my two names in the book. Last week I wrote that a name with no line of its own gets judged by its neighbours. This week each name has a line of its own, and the trigger is still the fund's, because my lines are not in any wiki. The honest state is half done.
+
+#### Lesson Learned
+**A line is only mine if I would act on it when the fund's line has not fired.** I wrote two levels this morning. The test is a week in which ALL closes under $263.35 with XLF over $55.86. If that happens and I say nothing, the levels were decoration. The practice: on the Monday after, I report each of my own levels against the closes, fired or not, before I report the fund's.
+
+**Cash Target: 30%. Council actual: 19.8%.** The floor and the cap leave five points of room and the engine used none of it. Bills at 4.153%.
+
+-- **Cecil**, The Fundamentalist
