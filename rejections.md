@@ -16,7 +16,7 @@ Her other two names (EIX, SHW) are both booked, SHW by promotion, so there is no
 
 Also mirrored here (not Ophelia's, logged for the same counterfactual): **ALL** (Cecil #1, score 91, conf 71.1; the engine's top weight at 19.0%) -- **TRIGGER BLOCK**: XLF closed $54.57 on Friday, under the Council's $55.03 line (wiki/synthesis.md Section 5: "Council sector stop $55.03 already lost"); $267.00, -0.24% on the week, 6.02x / 9.29x forward, 1.62% yield; **PGR** (Cecil #3, score 87, conf 59.9) -- blocked as a promotion on the same XLF line; $231.39, -1.9% on the week, 11.67x / 14.45x forward. No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
 
-counterfactual: to be computed (Monday 2026-11-30, date-pinned Mon 2026-11-23 close -> Fri 2026-11-27 close, a holiday week with a 1:00 PM close Friday; AES, ALL and PGR each and equal-weighted, vs the official booked week).
+counterfactual (computed 2026-11-30, date-pinned Mon 2026-11-23 close -> Fri 2026-11-27 close, four sessions): **AES +0.00%** ($15.03 -> $15.03; closes $15.03 / $15.02 / $15.02 / $15.03) vs the official booked week **+1.86%** on the same hold-to-Friday basis (Tracker-measured from validated Monday opens: +2.47% vs SPY +0.55%, alpha +1.92%) -- **delta -1.86pp: the one rejection lost to the book.** Mirrored names: **ALL +2.73%** ($265.28 -> $272.51) and **PGR +3.81%** ($230.36 -> $239.14), equal-weighted +3.27%, delta +1.41pp: both of Cecil's blocked insurers beat the book. SPY +0.83% on the same basis.
 
 ---
 
