@@ -1,0 +1,193 @@
+{
+ "week": "2026-11-30",
+ "recorded_at": "2026-11-30T08:50:28-05:00",
+ "model": "claude-fable-5-2",
+ "desks": {
+  "Cecil": [
+   {
+    "rank": 1,
+    "ticker": "ALL",
+    "p": 53,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "PGR",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "TROW",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 4,
+    "ticker": "TRV",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "XOM",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "CB",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "HIG",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "EIX",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "MO",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "KMB",
+    "p": 49,
+    "engine": false
+   }
+  ],
+  "Marky": [
+   {
+    "rank": 1,
+    "ticker": "ORLY",
+    "p": 54,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "TGT",
+    "p": 53,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "AAPL",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 4,
+    "ticker": "DUK",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "AZO",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "PG",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "V",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "MA",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "WMT",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "COST",
+    "p": 50,
+    "engine": false
+   }
+  ],
+  "Ophelia": [
+   {
+    "rank": 1,
+    "ticker": "DUK",
+    "p": 53,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "SO",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 3,
+    "ticker": "WEC",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "CMS",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 5,
+    "ticker": "PG",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "KO",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "EIX",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 8,
+    "ticker": "O",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "WMT",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "ED",
+    "p": 49,
+    "engine": false
+   }
+  ]
+ }
+}
