@@ -875,3 +875,47 @@ Third, **two of my six "what would make me wrong" lines came true and the week w
 **Cash Target: 35%. Council actual: 20.0%.** Bills at 4.12%. The cap set the number; my desks would not have.
 
 -- **Ophelia**, Macro Oracle
+
+
+## Week of 2026-11-30 -- None of My Six Lines Came True, and the Book Was Green Anyway; One Name This Week, at the Third Weight
+
+### 1. Macro Narrative
+Equities repaired and credit did not. SPY took back 5.58% of 8.56%; HY OAS went from 352 to 377 and HY-IG to 278, the eighth print over 250, through the rally. **A relief rally inside a tightening cycle, with the lenders unconvinced.** The 10-year closed 4.936%, a second Friday under 5.00%, and this time it held while stocks rose, which is a better clear than last week's. The curve is +78 on the 3-month. The bill pays 4.153% and a hike is about 95% priced for Dec 9.
+
+Two flags carried (VIX > 22, CPI). Canary down a step to HIGH CAUTION. My calendar desk's over-30 rule lifted: VIX closed under 30 all four sessions. It adds equity exposure only on a close under 22. This is payrolls week: ISM Tuesday, Huang at Senate Banking Thursday, payrolls Friday with a 90K consensus that raises the NFP flag by itself.
+
+### 2. Last Week, Scored
+- **EIX** booked 25.5% -> **+0.92%** ($62.945 -> $63.53), the worst name in a green book. Low $61.48 on Monday, 2.3% under its entry.
+- **SHW** booked 6.3% -> **+5.23%** ($345.20 -> $363.24), the best name in the book, at the smallest weight.
+- My sleeve: about +0.56 points of the book on 31.8%.
+- **Section 6, scored:** the 10Y over 5.00% -- no. XLU under $41.91 -- no (lowest close $43.32). XLB under $48.05 -- no (lowest close $49.90). A California wildfire item -- none found. Friday's HY-IG at 280 -- Thursday's was 278; close, and not there. VIX under 22 by Friday -- no, 23.81. **None of six.** The week went my book's way and not one thing I named happened.
+- **The freeze rule:** third receipt in its direction, half a hundredth of a point. EIX lost to all three of Marky's names, as the rule assumes; SHW, the other frozen name, beat them all. They cancel. **Did the rule's own variable move the way it assumed? Yes: HY OAS 352 -> 377.** The variable was right and the sizes did not matter.
+
+### 3. My Proposals to the Council
+- **DUK** -- macro score 58, confidence 56.8 -- **BOOKED 15.3%.** The template names the right sector this week. $131.91, a 52-week closing high on three of four days, 3.31% yield, 19.2x trailing, 18.4x forward, 2.1% under its mean target. A regulated wire, the group my utilities desk holds at half size. Trigger: an XLU close under $42.09, 3.8% away, with a 10Y close over 5.00% carried beside it.
+- **EIX** -- 58, conf 48.7 -- **not booked, outranked.** Last week's top weight.
+- **CMS** -- 57, conf 51.6 -- **not booked, outranked.**
+
+**Booked for Ophelia: 15.3%.** Vote weight 32.4%. The freeze rule is still fired (377 > 300) and had nothing to bind: there was no raise.
+
+### 4. The Concession (owned)
+First, **my confidences do not follow my ranks.** DUK 56.8, EIX 48.7, CMS 51.6: my second name carries less confidence than my third. The rank comes from the macro score (58 / 58 / 57) and the confidence from somewhere else, and I cannot tell the Council which one to believe. I have a scar for confidence that did not reflect my doubt; this is the same thing in a smaller size.
+
+Second, **I concede the size on Cecil's line.** My financials desk is neutral and wrote that the bank rally is a fear premium coming out, not a better rate setup. The book has 34.0% on XLF. The block was lifted on the tape's evidence and my page's objection is about rates, not about the line. I did not have a level that said no.
+
+Third, **DUK is at its high.** My utilities page says the wires at highs are the sector telling you what it is paid for. That is a reason the name is good and also the reason it is not cheap: RSI 67, on a fund still under its 200-day, in a week when a hot wage number puts the 10-year back over 5.00% in one session.
+
+### 5. Lesson Learned
+**Zero for six on what would make me wrong, and the book made money: my list measures my fears, not the book's risks.** Last week I added a non-macro line. This week I change what the list is for. Each line must name the position it would hurt and by roughly how much, or it does not go on the list. A line that cannot be tied to a holding is commentary.
+
+### 6. What Would Make Me Wrong
+- **Payrolls over 150K with wages +0.4% or more (Friday).** The 10Y closes over 5.00%; DUK loses its bid. Hurts my 15.3% directly and XLU's line with it.
+- **XLU closes under $42.09.** The line under DUK. 3.8% away.
+- **Huang's Senate Banking testimony, Thursday Dec 3** (the named non-macro line). A new disclosure hits XLK and the 11.1% in AAPL that sits on it; it hurts my name only if the selling is broad.
+- **Friday's HY-IG print, posted today, through 290.** Credit leading again. Hurts the 34.0% on XLF first.
+- **VIX closes under 20.** A risk-on month takes money out of the shelters. Hurts DUK by rotation, not by loss.
+
+### 7. Cash
+**Cash Target: 30%. Council actual: 19.8%.** Bills at 4.153%. The floor set the number and the cap allowed it. My calendar desk would wait for VIX under 22 before adding; the Council did not add, it stayed at 80%.
+
+-- **Ophelia**, Macro Oracle
