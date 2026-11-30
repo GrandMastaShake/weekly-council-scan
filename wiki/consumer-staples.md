@@ -191,7 +191,7 @@ WMT, TGT, MNST and the rest of the top ten are past their prints; PG next report
 
 ## SOURCES & REFERENCES
 
-- **Price/momentum data:** Yahoo Finance daily bars via yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET), Fri 2026-11-20 → Fri 2026-11-27 closes (auto_adjust=True); RSI(14), 20D/50D/200D by day, 52-week closing highs and lows; forward P/E, yields, mean targets, market caps, AUM; COST dividends (special $30.00, Nov 24); XLP top-10 weights via funds_data; earnings-calendar dates and consensus EPS. CSVs in C:/Users/alexa/Documents/council-scan-workspace/gridb-2026-11-27/: quotes_XLP.csv, quotes_MAC.csv, top10_XLP.csv, bars_*.csv
+- **Price/momentum data:** Yahoo Finance daily bars via yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET), Fri 2026-11-20 → Fri 2026-11-27 closes (auto_adjust=True); RSI(14), 20D/50D/200D by day, 52-week closing highs and lows; forward P/E, yields, mean targets, market caps, AUM; COST dividends (special $30.00, Nov 24); XLP top-10 weights via funds_data; earnings-calendar dates and consensus EPS. CSVs in the job's local working folder: quotes_XLP.csv, quotes_MAC.csv, top10_XLP.csv, bars_*.csv
 - **Altria / Imperial:** Finviz headlines: WSJ (Nov 26), Proactive (Nov 27), Bloomberg (Nov 27), Investing.com (Nov 26), International Business Times (Nov 26), NY Post (Nov 26), Stocktwits/Stifel (Nov 27). Not read first-hand
 - **Sugar:** Kalkine ("Is Sugar's Rally a Problem for Coca-Cola and Hershey?"); Saxo commodities weekly (Nov 27); CMB News (Nov 25–26)
 - **Walmart / tariffs / staples Monday:** IBD (Nov 25), Proactive/BofA (Nov 20), MarketWatch (Nov 23); Finviz headlines
