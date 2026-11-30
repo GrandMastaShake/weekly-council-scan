@@ -205,7 +205,7 @@ Company dates are Yahoo Finance calendar dates pulled Nov 27 (not company-confir
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~23:45 ET): XLC, thirteen large caps (incl. SKYD, APP, CHTR) and five small caps, daily bars through the Fri 11/27 close (auto-adjusted; last bar verified as Nov 27); weekly changes vs settled Fri 11/20 closes (TMUS restated); 20D/50D/200D MAs, Wilder RSI(14); forward P/E, yields, mean targets, market caps; XLC top-10 via funds_data; Yahoo calendar dates and consensus EPS. WBD and EA ignored. CSVs in council-scan-workspace/2026-11-27-gridc
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~23:45 ET): XLC, thirteen large caps (incl. SKYD, APP, CHTR) and five small caps, daily bars through the Fri 11/27 close (auto-adjusted; last bar verified as Nov 27); weekly changes vs settled Fri 11/20 closes (TMUS restated); 20D/50D/200D MAs, Wilder RSI(14); forward P/E, yields, mean targets, market caps; XLC top-10 via funds_data; Yahoo calendar dates and consensus EPS. WBD and EA ignored. CSVs in the job's local working folder
 - GuruFocus / Yahoo UK, Unusual Whales, MarketBeat (Nov 25, 2026): Charter's Wednesday move without company news; tenders completed; month's gain. TIKR (Nov 10): the tender offer
 - Benzinga, JournalArta (Nov 25–28, 2026): Alphabet's Wednesday drop; CDS and capex commentary (aggregator sources; treated as unconfirmed)
 - Sensor Tower via Stocktwits; Fox 5 DC; Business Today (Nov 19, 2026): GTA VI third-party sales estimates (not company figures)

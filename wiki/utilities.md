@@ -205,7 +205,7 @@ Company dates are Yahoo Finance calendar dates pulled Nov 27; not company-confir
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~23:15 ET): XLU, 18 large caps, 5 small caps plus HZN, daily bars through the Fri Nov 27 close (auto-adjusted; last bar verified as Nov 27); weekly changes vs settled Fri Nov 20 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLU top-10 via funds_data; Yahoo calendar dates; ^TNX, ^TYX, ^FVX, ^IRX, ^VIX, SPY; NG=F and DX-Y.NYB are Friday-evening reads. CSVs in council-scan-workspace/2026-11-27-gridc
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~23:15 ET): XLU, 18 large caps, 5 small caps plus HZN, daily bars through the Fri Nov 27 close (auto-adjusted; last bar verified as Nov 27); weekly changes vs settled Fri Nov 20 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLU top-10 via funds_data; Yahoo calendar dates; ^TNX, ^TYX, ^FVX, ^IRX, ^VIX, SPY; NG=F and DX-Y.NYB are Friday-evening reads. CSVs in the job's local working folder
 - Insurance Journal, Claims Journal (Oct 28, 2026): Eaton inverse condemnation ruling (no later ruling found)
 - ABC30 (Nov 18, 2026): PG&E layoffs. Finviz/PG&E release (Nov 9, 2026): 1,500-mile undergrounding milestone and the proposed CPUC undergrounding decision
 - 12 On Your Side (Nov 19, 2026): NEE–D testimony expected to run into the following week; Utility Dive: staff position; VPM: Jan 11 deadline
