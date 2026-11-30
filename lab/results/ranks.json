@@ -1,7 +1,499 @@
 {
- "scored": [],
+ "scored": [
+  {
+   "week": "2026-11-23",
+   "model": "claude-fable-5-2",
+   "spy": 0.0055085253133726475,
+   "desks": {
+    "Cecil": {
+     "n": 10,
+     "missing": [],
+     "ic": 0.6484848484848483,
+     "brier": 0.22874,
+     "skill": 0.08504,
+     "hit": 0.9,
+     "mean_p": 0.5180000000000001,
+     "mean_excess": 0.021773230063673,
+     "top5": 0.030177741914122303,
+     "bottom5": 0.013368718213223696,
+     "engine": 0.020359880211923958,
+     "added": 0.022378951428708303,
+     "rows": [
+      {
+       "ticker": "ALL",
+       "rank": 1,
+       "p": 55,
+       "engine": true,
+       "excess": 0.027743995563178636
+      },
+      {
+       "ticker": "PGR",
+       "rank": 2,
+       "p": 54,
+       "engine": true,
+       "excess": 0.03817843970002888
+      },
+      {
+       "ticker": "TRV",
+       "rank": 3,
+       "p": 53,
+       "engine": false,
+       "excess": 0.02958854994586746
+      },
+      {
+       "ticker": "HIG",
+       "rank": 4,
+       "p": 53,
+       "engine": false,
+       "excess": 0.019157460446733943
+      },
+      {
+       "ticker": "MO",
+       "rank": 5,
+       "p": 52,
+       "engine": false,
+       "excess": 0.0362202639148026
+      },
+      {
+       "ticker": "EIX",
+       "rank": 6,
+       "p": 52,
+       "engine": false,
+       "excess": 0.0037051046997802484
+      },
+      {
+       "ticker": "KMB",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.023345764837852556
+      },
+      {
+       "ticker": "CB",
+       "rank": 8,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0253339454595356
+      },
+      {
+       "ticker": "TROW",
+       "rank": 9,
+       "p": 49,
+       "engine": false,
+       "excess": 0.019301570696385717
+      },
+      {
+       "ticker": "AES",
+       "rank": 10,
+       "p": 48,
+       "engine": true,
+       "excess": -0.004842794627435643
+      }
+     ]
+    },
+    "Marky": {
+     "n": 10,
+     "missing": [],
+     "ic": -0.18787878787878787,
+     "brier": 0.2344,
+     "skill": 0.06240000000000001,
+     "hit": 1.0,
+     "mean_p": 0.516,
+     "mean_excess": 0.02974600100512448,
+     "top5": 0.026528265839692942,
+     "bottom5": 0.032963736170556014,
+     "engine": 0.03244481618085482,
+     "added": 0.028589365929811476,
+     "rows": [
+      {
+       "ticker": "ORLY",
+       "rank": 1,
+       "p": 54,
+       "engine": true,
+       "excess": 0.03423229937145966
+      },
+      {
+       "ticker": "PG",
+       "rank": 2,
+       "p": 53,
+       "engine": true,
+       "excess": 0.02636824284385253
+      },
+      {
+       "ticker": "TGT",
+       "rank": 3,
+       "p": 52,
+       "engine": true,
+       "excess": 0.036733906327252264
+      },
+      {
+       "ticker": "DUK",
+       "rank": 4,
+       "p": 52,
+       "engine": false,
+       "excess": 0.019831621754555773
+      },
+      {
+       "ticker": "ED",
+       "rank": 5,
+       "p": 52,
+       "engine": false,
+       "excess": 0.01547525890134449
+      },
+      {
+       "ticker": "SO",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": 0.02028747415005827
+      },
+      {
+       "ticker": "WMT",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.04573914939006363
+      },
+      {
+       "ticker": "KO",
+       "rank": 8,
+       "p": 51,
+       "engine": false,
+       "excess": 0.02408981609171512
+      },
+      {
+       "ticker": "COST",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": 0.02981721496794032
+      },
+      {
+       "ticker": "AZO",
+       "rank": 10,
+       "p": 50,
+       "engine": false,
+       "excess": 0.044885026253002724
+      }
+     ]
+    },
+    "Ophelia": {
+     "n": 10,
+     "missing": [],
+     "ic": -0.01818181818181818,
+     "brier": 0.23173,
+     "skill": 0.07308000000000003,
+     "hit": 0.9,
+     "mean_p": 0.5149999999999999,
+     "mean_excess": 0.024690044827359058,
+     "top5": 0.027263260846049065,
+     "bottom5": 0.022116828808669053,
+     "engine": 0.015204426311517564,
+     "added": 0.028755309905576842,
+     "rows": [
+      {
+       "ticker": "PG",
+       "rank": 1,
+       "p": 54,
+       "engine": false,
+       "excess": 0.02636824284385253
+      },
+      {
+       "ticker": "WMT",
+       "rank": 2,
+       "p": 54,
+       "engine": false,
+       "excess": 0.04573914939006363
+      },
+      {
+       "ticker": "KO",
+       "rank": 3,
+       "p": 53,
+       "engine": false,
+       "excess": 0.02408981609171512
+      },
+      {
+       "ticker": "DUK",
+       "rank": 4,
+       "p": 53,
+       "engine": false,
+       "excess": 0.019831621754555773
+      },
+      {
+       "ticker": "SO",
+       "rank": 5,
+       "p": 52,
+       "engine": false,
+       "excess": 0.02028747415005827
+      },
+      {
+       "ticker": "EIX",
+       "rank": 6,
+       "p": 52,
+       "engine": true,
+       "excess": 0.0037051046997802484
+      },
+      {
+       "ticker": "PEP",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.035153650140852255
+      },
+      {
+       "ticker": "COST",
+       "rank": 8,
+       "p": 51,
+       "engine": false,
+       "excess": 0.02981721496794032
+      },
+      {
+       "ticker": "AES",
+       "rank": 9,
+       "p": 48,
+       "engine": true,
+       "excess": -0.004842794627435643
+      },
+      {
+       "ticker": "SHW",
+       "rank": 10,
+       "p": 47,
+       "engine": true,
+       "excess": 0.04675096886220809
+      }
+     ]
+    },
+    "pooled": {
+     "n": 30,
+     "missing": [],
+     "ic": 0.12096929040744232,
+     "brier": 0.23162333333333335,
+     "skill": 0.07350666666666661,
+     "hit": 0.9333333333333333,
+     "mean_p": 0.5163333333333333,
+     "mean_excess": 0.025403091965385514,
+     "top5": 0.02798975619995477,
+     "bottom5": 0.022816427730816255,
+     "engine": 0.02266970756809878,
+     "added": 0.02657454242136554,
+     "rows": [
+      {
+       "ticker": "ALL",
+       "rank": 1,
+       "p": 55,
+       "engine": true,
+       "excess": 0.027743995563178636
+      },
+      {
+       "ticker": "PGR",
+       "rank": 2,
+       "p": 54,
+       "engine": true,
+       "excess": 0.03817843970002888
+      },
+      {
+       "ticker": "TRV",
+       "rank": 3,
+       "p": 53,
+       "engine": false,
+       "excess": 0.02958854994586746
+      },
+      {
+       "ticker": "HIG",
+       "rank": 4,
+       "p": 53,
+       "engine": false,
+       "excess": 0.019157460446733943
+      },
+      {
+       "ticker": "MO",
+       "rank": 5,
+       "p": 52,
+       "engine": false,
+       "excess": 0.0362202639148026
+      },
+      {
+       "ticker": "EIX",
+       "rank": 6,
+       "p": 52,
+       "engine": false,
+       "excess": 0.0037051046997802484
+      },
+      {
+       "ticker": "KMB",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.023345764837852556
+      },
+      {
+       "ticker": "CB",
+       "rank": 8,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0253339454595356
+      },
+      {
+       "ticker": "TROW",
+       "rank": 9,
+       "p": 49,
+       "engine": false,
+       "excess": 0.019301570696385717
+      },
+      {
+       "ticker": "AES",
+       "rank": 10,
+       "p": 48,
+       "engine": true,
+       "excess": -0.004842794627435643
+      },
+      {
+       "ticker": "ORLY",
+       "rank": 1,
+       "p": 54,
+       "engine": true,
+       "excess": 0.03423229937145966
+      },
+      {
+       "ticker": "PG",
+       "rank": 2,
+       "p": 53,
+       "engine": true,
+       "excess": 0.02636824284385253
+      },
+      {
+       "ticker": "TGT",
+       "rank": 3,
+       "p": 52,
+       "engine": true,
+       "excess": 0.036733906327252264
+      },
+      {
+       "ticker": "DUK",
+       "rank": 4,
+       "p": 52,
+       "engine": false,
+       "excess": 0.019831621754555773
+      },
+      {
+       "ticker": "ED",
+       "rank": 5,
+       "p": 52,
+       "engine": false,
+       "excess": 0.01547525890134449
+      },
+      {
+       "ticker": "SO",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": 0.02028747415005827
+      },
+      {
+       "ticker": "WMT",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.04573914939006363
+      },
+      {
+       "ticker": "KO",
+       "rank": 8,
+       "p": 51,
+       "engine": false,
+       "excess": 0.02408981609171512
+      },
+      {
+       "ticker": "COST",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": 0.02981721496794032
+      },
+      {
+       "ticker": "AZO",
+       "rank": 10,
+       "p": 50,
+       "engine": false,
+       "excess": 0.044885026253002724
+      },
+      {
+       "ticker": "PG",
+       "rank": 1,
+       "p": 54,
+       "engine": false,
+       "excess": 0.02636824284385253
+      },
+      {
+       "ticker": "WMT",
+       "rank": 2,
+       "p": 54,
+       "engine": false,
+       "excess": 0.04573914939006363
+      },
+      {
+       "ticker": "KO",
+       "rank": 3,
+       "p": 53,
+       "engine": false,
+       "excess": 0.02408981609171512
+      },
+      {
+       "ticker": "DUK",
+       "rank": 4,
+       "p": 53,
+       "engine": false,
+       "excess": 0.019831621754555773
+      },
+      {
+       "ticker": "SO",
+       "rank": 5,
+       "p": 52,
+       "engine": false,
+       "excess": 0.02028747415005827
+      },
+      {
+       "ticker": "EIX",
+       "rank": 6,
+       "p": 52,
+       "engine": true,
+       "excess": 0.0037051046997802484
+      },
+      {
+       "ticker": "PEP",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.035153650140852255
+      },
+      {
+       "ticker": "COST",
+       "rank": 8,
+       "p": 51,
+       "engine": false,
+       "excess": 0.02981721496794032
+      },
+      {
+       "ticker": "AES",
+       "rank": 9,
+       "p": 48,
+       "engine": true,
+       "excess": -0.004842794627435643
+      },
+      {
+       "ticker": "SHW",
+       "rank": 10,
+       "p": 47,
+       "engine": true,
+       "excess": 0.04675096886220809
+      }
+     ]
+    }
+   }
+  }
+ ],
  "late": [],
  "pending": [
-  "2026-11-23"
+  "2026-11-30"
  ]
 }

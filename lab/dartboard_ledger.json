@@ -205,6 +205,19 @@
    "source": "forward_dartboard.py",
    "unmapped": [],
    "logged_at": "2026-11-23T12:19:46-05:00"
+  },
+  {
+   "week": "2026-11-23",
+   "book": 0.024700000000000003,
+   "spy": 0.0055000000000000005,
+   "invested": 0.8,
+   "pct_frozen": 0.6185,
+   "pct_sector": 0.49,
+   "dart_frozen_mean": 0.019584726381638815,
+   "dart_sector_mean": 0.02415936136281523,
+   "source": "forward_dartboard.py",
+   "unmapped": [],
+   "logged_at": "2026-11-30T12:49:19-05:00"
   }
  ]
 }

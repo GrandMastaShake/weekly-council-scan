@@ -1,18 +1,494 @@
 {
- "scored": [],
+ "scored": [
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-13",
+    "slug": "defensives-staples-utilities-breakout",
+    "headline": "The 'Boring' Stocks Kept Winning: household-goods stocks hit a one-year high; utilities broke above their long-term trend for the first time since July; Constellation Energy beat and rose 12%.",
+    "source": "README Market Brief 2026-11-14"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-17",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "TLN",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Constellation's beat points to the same strong power pricing at other nuclear-heavy independent generators"
+     ],
+     "expected": 1,
+     "exposure_source": "Talen Energy 10-K FY2025, Item 1: independent power producer whose fleet includes the Susquehanna nuclear plant; serves data center demand",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.04991711012072919,
+     "priced": false,
+     "signed_5": 0.03653911061266257,
+     "signed_20": null
+    },
+    {
+     "ticker": "LEU",
+     "type": "supplier",
+     "degree": 2,
+     "chain": [
+      "Constellation beats on its nuclear fleet as power demand grows",
+      "reactor owners run harder and longer and contract for more enriched uranium fuel"
+     ],
+     "expected": 1,
+     "exposure_source": "Centrus Energy 10-K FY2025, Item 1: supplies low-enriched uranium to nuclear utilities",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.041736693708861905,
+     "priced": false,
+     "signed_5": -0.08888656476905843,
+     "signed_20": null
+    },
+    {
+     "ticker": "CENX",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "Constellation beats as wholesale power prices and capacity payments rise",
+      "aluminum smelters on market-priced power pay more for electricity, one of their largest costs"
+     ],
+     "expected": -1,
+     "exposure_source": "Century Aluminum 10-K FY2025, Item 1: its Kentucky smelters run on market-based power contracts",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.020517340561259645,
+     "priced": false,
+     "signed_5": 0.08319855957033373,
+     "signed_20": null
+    },
+    {
+     "ticker": "MIR",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Constellation beats on its nuclear fleet",
+      "owners approve more life extensions, uprates and restarts",
+      "plants buy more radiation monitoring and detection equipment"
+     ],
+     "expected": 1,
+     "exposure_source": "Mirion Technologies 10-K FY2025, Item 1: Nuclear & Safety solutions are in more than 98% of nuclear power plants globally",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.030943459282994912,
+     "priced": false,
+     "signed_5": 0.022537330350433704,
+     "signed_20": null
+    },
+    {
+     "ticker": "MSEX",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "money leaving chip stocks lifts large utilities and staples to new highs",
+      "the same defensive buying reaches small regulated water utilities later"
+     ],
+     "expected": 1,
+     "exposure_source": "Middlesex Water 10-K FY2025, Item 1: owns and operates regulated water utility and wastewater systems in New Jersey and Delaware",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.022902437380784013,
+     "priced": false,
+     "signed_5": 0.026481721381321877,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-13",
+    "slug": "hot-cpi-december-hike",
+    "headline": "Prices Ran Hot: October CPI +0.4%, core +0.3% (third hot month); wholesale prices up 6.5% from a year ago, the most since 2022. A Fed governor said the Fed 'ought to' raise rates.",
+    "source": "README Market Brief 2026-11-14"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-17",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "LPLA",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "hot CPI makes a December Fed rate hike nearly certain",
+      "banks pay brokers more on swept client cash when short rates rise"
+     ],
+     "expected": 1,
+     "exposure_source": "LPL Financial 10-K FY2025, Item 1A and Item 7: fees from banks in its client cash programs move with interest rates",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "PCTY",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "hot CPI makes a December Fed rate hike nearly certain",
+      "payroll processors earn more interest on client funds they hold before paying them out"
+     ],
+     "expected": 1,
+     "exposure_source": "Paylocity 10-K FY2026 (June year), Item 1A and Item 7: interest income on funds held for clients",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "CACC",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "hot CPI makes a December Fed rate hike nearly certain",
+      "subprime auto lenders pay more on variable-rate credit lines while the loans they hold stay fixed-rate"
+     ],
+     "expected": -1,
+     "exposure_source": "Credit Acceptance 10-K FY2025, Item 1A: revolving credit facility and warehouse facilities bear interest at variable rates",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "GO",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "prices rise fast for a third month, groceries and rent included",
+      "household budgets tighten further as borrowing costs head up again",
+      "shoppers trade down from regular supermarkets to closeout grocers"
+     ],
+     "expected": 1,
+     "exposure_source": "Grocery Outlet 10-K FY2025, Item 1: an extreme value retailer of name-brand consumables and fresh products",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "EZPW",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "prices rise fast for a third month",
+      "lower-income households run short of cash while bank credit gets dearer",
+      "more of them pawn goods for small short-term loans"
+     ],
+     "expected": 1,
+     "exposure_source": "EZCORP 10-K FY2026 (September year), Item 1: revenue is primarily pawn service charges on pawn loans, plus merchandise sales",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-13",
+    "slug": "iran-tension-tankers-hit",
+    "headline": "Iran Got Tense, Oil Didn't: Trump said the U.S. 'does not need' a deal; two supertankers were reported hit. December oil still fell 2.5% to $88.56, while oil stocks rose 5.4%.",
+    "source": "README Market Brief 2026-11-14"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-17",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "INSW",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "two supertankers are reported hit and the Iran talks stall",
+      "owners ask more to send crude tankers into the Gulf and safer routes tie ships up longer"
+     ],
+     "expected": 1,
+     "exposure_source": "International Seaways 10-K FY2025, Item 1: owns and operates crude and product tankers, VLCCs included",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.004422903267102929,
+     "priced": false,
+     "signed_5": -0.01222033749871898,
+     "signed_20": null
+    },
+    {
+     "ticker": "KTOS",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "the Iran talks stall and ships are hit in the Gulf",
+      "militaries order more target drones and unmanned aircraft to train and equip air and ship defense"
+     ],
+     "expected": 1,
+     "exposure_source": "Kratos 10-K FY2025, Item 1: Unmanned Systems is a reporting segment (target drones and tactical unmanned aircraft)",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.06916795880877813,
+     "priced": false,
+     "signed_5": -0.0781073887374405,
+     "signed_20": null
+    },
+    {
+     "ticker": "VG",
+     "type": "substitute",
+     "degree": 3,
+     "chain": [
+      "ships are hit in the Gulf and the Iran talks stall",
+      "buyers doubt that Gulf LNG can keep passing the Strait of Hormuz",
+      "spot LNG from US plants fetches more"
+     ],
+     "expected": 1,
+     "exposure_source": "Venture Global 10-K FY2025, Item 1: US LNG producer that sells commissioning cargos outside its long-term contracts",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.03982476442792293,
+     "priced": false,
+     "signed_5": -0.038488872812588504,
+     "signed_20": null
+    },
+    {
+     "ticker": "LXU",
+     "type": "substitute",
+     "degree": 3,
+     "chain": [
+      "ships are hit in the Gulf and the Iran talks stall",
+      "Gulf urea and ammonia exports, a large share of world trade, look less dependable",
+      "nitrogen fertilizer prices firm for US makers"
+     ],
+     "expected": 1,
+     "exposure_source": "LSB Industries 10-K FY2025, Item 1: makes ammonia, UAN and other nitrogen products from natural gas at US plants",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.05222653816036038,
+     "priced": false,
+     "signed_5": -0.16196033079439753,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-13",
+    "slug": "nvidia-ceo-huang-resigns",
+    "headline": "NVIDIA Lost Its CEO: Jensen Huang resigned; CFO Colette Kress is interim CEO; reports of an FBI inquiry. NVDA -12.75%, AMD +18.9%, Broadcom +18.2%. NVIDIA reports earnings Tuesday.",
+    "source": "README Market Brief 2026-11-14"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-17",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "AMD",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "NVIDIA's founder exits and buyers place more AI chip orders with its closest rival"
+     ],
+     "expected": 1,
+     "exposure_source": "AMD 10-K FY2025, Item 1: offers AI accelerators, CPUs and GPUs for data centers",
+     "member": true,
+     "bench": "SPY",
+     "runup": -0.11574670288160482,
+     "priced": false,
+     "signed_5": -0.09273922983997307,
+     "signed_20": null
+    },
+    {
+     "ticker": "MRVL",
+     "type": "competitor",
+     "degree": 2,
+     "chain": [
+      "NVIDIA's founder exits and big buyers hedge their dependence on it",
+      "cloud companies push more work onto custom chips built with design partners"
+     ],
+     "expected": 1,
+     "exposure_source": "Marvell 10-K FY2026 (January year), Item 1 and Item 1A: makes custom and semi-custom products for data center customers",
+     "member": true,
+     "bench": "SPY",
+     "runup": -0.09340587528447786,
+     "priced": false,
+     "signed_5": -0.0145472303618146,
+     "signed_20": null
+    },
+    {
+     "ticker": "TER",
+     "type": "supplier",
+     "degree": 2,
+     "chain": [
+      "NVIDIA's founder exits and big buyers hedge toward their own custom accelerators",
+      "more custom chips from cloud companies means more test systems bought to check them"
+     ],
+     "expected": 1,
+     "exposure_source": "Teradyne 10-K FY2025, Item 7: semiconductor test growth from AI in networking and vertically integrated producer compute",
+     "member": true,
+     "bench": "SPY",
+     "runup": -0.09808025008584786,
+     "priced": false,
+     "signed_5": 0.02017348260097873,
+     "signed_20": null
+    },
+    {
+     "ticker": "CRWV",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "NVIDIA's founder exits amid reports of an FBI inquiry",
+      "cloud renters built on early access to NVIDIA's newest systems lose certainty about supply and backing"
+     ],
+     "expected": -1,
+     "exposure_source": "CoreWeave 10-K FY2025, Item 1 and Item 1A: deploys NVIDIA GB200 and GB300 systems first; supply chain risk names NVIDIA",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.09897496367325198,
+     "priced": true,
+     "signed_5": 0.004442889194461341,
+     "signed_20": null
+    },
+    {
+     "ticker": "SANM",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "NVIDIA's founder exits and buyers hedge away from it",
+      "AMD wins more AI accelerator and rack-system orders",
+      "Sanmina, which bought ZT Systems' manufacturing business from AMD, builds more of those racks"
+     ],
+     "expected": 1,
+     "exposure_source": "Sanmina 10-K FY2025 (September year), Item 1A and notes: acquired the data center infrastructure manufacturing business of ZT Systems from AMD",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.045057333570831415,
+     "priced": false,
+     "signed_5": 0.0036245998192895312,
+     "signed_20": null
+    },
+    {
+     "ticker": "APLD",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "NVIDIA's founder exits amid reports of an FBI inquiry",
+      "CoreWeave, built on NVIDIA systems, faces doubts about supply and financing",
+      "Applied Digital's large data center leases depend on CoreWeave as the tenant"
+     ],
+     "expected": -1,
+     "exposure_source": "Applied Digital 10-K FY2026 (May year), Item 1 and notes: data center leases with CoreWeave for 250 MW and more at Polaris Forge 1",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.12007014317665943,
+     "priced": true,
+     "signed_5": 0.03224323394822082,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-13",
+    "slug": "ten-year-yield-crosses-five",
+    "headline": "The 10-Year Crossed 5%: the 10-year Treasury yield rose 0.29 points to 5.15%; the dollar hit a one-year high (103.41); bonds fell along with gold (-4.5%).",
+    "source": "README Market Brief 2026-11-14"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-17",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "ORC",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "the 10-year yield jumps 0.29 points in a week to 5.15%",
+      "leveraged holders of agency mortgage bonds take book-value losses and pay more to hedge"
+     ],
+     "expected": -1,
+     "exposure_source": "Orchid Island Capital 10-K FY2025, Item 1: its primary business is leveraged investment in Agency RMBS",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "BOH",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "the 10-year yield jumps to 5.15% and bonds fall",
+      "banks with big books of old low-yield bonds carry larger paper losses and stay stuck earning under 2% on them"
+     ],
+     "expected": -1,
+     "exposure_source": "Bank of Hawaii 10-K FY2025, Item 7 average balances: about $4.4 billion of taxable held-to-maturity securities yielding 1.77%",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "STC",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "the 10-year yield at 5.15% pulls mortgage rates higher",
+      "fewer home purchases and refinancings close",
+      "title insurers write fewer policies"
+     ],
+     "expected": -1,
+     "exposure_source": "Stewart Information Services 10-K FY2025, Item 1 and Item 7: title revenues depend on home sales, mortgage interest rates and loan originations",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "FND",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "the 10-year yield at 5.15% pulls mortgage rates higher",
+      "fewer existing homes change hands",
+      "fewer new owners replace floors, a main driver of hard-surface flooring sales"
+     ],
+     "expected": -1,
+     "exposure_source": "Floor & Decor 10-K FY2025, Item 1: names existing home sales as a driver of hard surface flooring demand",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "FG",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "the 10-year yield at 5.15% raises the discount rate on pension promises",
+      "company pension plans look better funded, so sponsors can afford to hand them off",
+      "insurers that write pension risk transfer annuities win more deals"
+     ],
+     "expected": 1,
+     "exposure_source": "F&G Annuities & Life 10-K FY2025, Item 1: pension risk transfer solutions serving about 145,000 plan participants",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  }
+ ],
  "pending": [
-  "2026-11-13_defensives-staples-utilities-breakout",
-  "2026-11-13_hot-cpi-december-hike",
-  "2026-11-13_iran-tension-tankers-hit",
-  "2026-11-13_nvidia-ceo-huang-resigns",
-  "2026-11-13_ten-year-yield-crosses-five",
   "2026-11-16_TSN",
   "2026-11-19_WSM",
   "2026-11-20_fear-came-back-vix-doubles",
   "2026-11-20_fed-december-hike-factories-slow",
   "2026-11-20_medicare-audits-hit-insurers",
   "2026-11-20_nvidia-beat-then-probe-reports",
-  "2026-11-20_plain-beat-fancy-staples-hold"
+  "2026-11-20_plain-beat-fancy-staples-hold",
+  "2026-11-23_HPE",
+  "2026-11-24_ADI",
+  "2026-11-27_houthi-strikes-saudi-refineries",
+  "2026-11-27_junk-spreads-widen-in-rally",
+  "2026-11-27_nvidia-rehires-huang-credit-watch",
+  "2026-11-27_retail-beats-rewarded-chip-beats-sold",
+  "2026-11-27_strong-economy-hot-core-fed-hike"
  ],
  "late": []
 }
