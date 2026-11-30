@@ -1086,3 +1086,52 @@ And the fund. My discretionary desk wrote "No new position into a VIX of 36" on 
 - [ ] Cash rule -- 20.0% cash. The cap set it. My desks are flat nine funds of twelve.
 
 -- **Marky**, The Technician
+
+
+## WEEK OF 2026-11-30
+
+### Tape Read
+| Factor | Level | Signal |
+|--------|-------|--------|
+| SPY | $728.32, **+5.58% W/W**, $5.02 under its 200D ($733.34), 3.8% under its 50D; RSI 45.0 | A bounce to the underside of the average. Friday was a half day at 62% of 20-day volume |
+| VIX | **23.81**, VIX/VIX3M 1.000 | Out of backwardation, at the line exactly. My desks add size under 20 |
+| XLY | $119.97, +6.68%, back over the 200D ($115.03) | Long from $116.93. Stop: a close under the 200D |
+| XLK | $160.15, +7.48%, 12.2% under its 50D | Flat. A possible double bottom at $148.09, not a confirmed one |
+| XLF | $57.16, +4.75%, three closes over the 50D ($55.86) | Core and first add. Second add needs a full-session close over $57.21 |
+
+Eight positions came back on by rule. None of them is at full size.
+
+### Last Week, Scored
+- **TGT** booked 23.1% -> **+4.22%** ($165.00 -> $171.97). High $176.73 on Tuesday, then two lower closes.
+- **ORLY** booked 17.0% -> **+3.97%** ($92.575 -> $96.28).
+- **PG** booked 8.1% -> **+3.19%** ($167.52 -> $172.86).
+- My sleeve: about +1.91 points of the book on 48.2%. Three for three. No stop within 4 points.
+- **XLP $86.34**, the line I named under TGT and PG: lowest close $90.38. Never near.
+- **The sign clause:** four bars so far. TDG passed it and was stopped. JNJ passed it and fell. TGT and PG failed it and rose. It has not called one of four.
+- **XLY $111.50**, 0.9% away at booking: lowest close $116.93. My desk bought the fund back that same Monday.
+
+### Picks (Booked)
+1. **ORLY** -- 75.3 -- **BOOKED 19.8%, second straight week.** "Strong momentum breaking above the 12-week MA" -- above it ten of ten, a level, not a crossing. $96.28, 8.1% over its 50D, RSI 68.7. **Rule 1: no session last week over 120% of the 20-day (88% / 78% / 98% / 35%). Fail on the ratio.** Trigger: an XLY close under $115.03, 4.1% away, and for once it is my own desk's stop.
+2. **AAPL** -- 63.2 -- **BOOKED 11.1%.** "Low volatility uptrend with clean price action" -- Rule 1 N/A. $358.54, a record close, RSI 60.2, 4.4% over its 50D while its fund is 12.2% under. Trigger: an XLK close under $148.09, 7.5% away.
+3. **TGT** -- 74.2 -- **not booked, outranked at the third slot.** "Technical breakout with volume rising": 99% / 107% / 109% / 35%. Nothing rose.
+
+**Booked for Marky: 30.9%.** Vote weight 31.6%, up from 30.0%.
+
+### The Concession (owned)
+AAPL. My tech desk wrote "I stay flat" on Friday night and my engine has the fund's largest holding on Monday morning. Fifth straight week my desk and my engine disagree on a fund; it is a new fund each time, which tells me the problem is not any one desk. The stock is not trading with its sector, which is the same thing Cecil said about ALL two weeks ago, and the Council blocked ALL anyway. I get the benefit of the argument he did not get.
+
+And the trigger under it is not a trigger. XLK $148.09 is 7.5% away; the stop on AAPL is 5%. If the name goes wrong the stop speaks first and the line never will. I concede that the Council has no working line under 11.1% of the book, and that the honest line would have been on the stock: its 50-day, $343.48, which no page carries.
+
+On ORLY I concede nothing about the fund for the first time since October. My desk is long XLY.
+
+### Lesson Learned
+**A clause that has not been right once is not a filter yet.** The sign clause is 0 for 4 on direction since I wrote it on November 9. I said on November 16 I would add no clause until the three I have had five observations each. The sign clause has four. One more and I report it, and if it is 0 for 5 I take it out myself rather than wait to be asked. A rule is not discipline just because it says no.
+
+### Golden Rules Check
+- [x] DXY > 101 + 10Y > 4.5% -- DXY **104.01**, 10Y 4.936%. Both lit, tenth week. No commodity name in my two.
+- [ ] "Good news = sell" -- off this week: NVIDIA's board news was bought, +19.9% on the week.
+- [ ] 3+ canaries/regime flags -- **2 flags carried** (VIX > 22, CPI); Canary HIGH CAUTION, two of four strict criteria. A third flag is the base case Friday (payrolls consensus 90K).
+- [ ] VIX < 16 + bad breadth -- no: VIX 23.81.
+- [ ] Cash rule -- 19.8% cash. The floor set it; the cap did not have to.
+
+-- **Marky**, The Technician
