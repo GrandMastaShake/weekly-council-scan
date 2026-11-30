@@ -4,10 +4,21 @@ Lab Pass 66, rules frozen on 2026-11-23. Lab only: not the Council's picks and n
 A line holds the Council's booked week in a defensive week and the trend-strength book in a trending one;
 a change of source costs 0.20%. Nothing is read from this page before the week ending 2027-11-19.
 
-No completed week yet.
+After 1 week(s), to 2026-11-27:
+
+| Line | Value (from 100) | Largest drawdown |
+|---|---|---|
+| on the Council's call | 100.00 | 0.0% |
+| on the 40-week rule | 100.00 | 0.0% |
+| the Council's book | 100.00 | 0.0% |
+| the trend book | 100.00 | 0.0% |
+| SPY | 105.58 | 0.0% |
+
+Defensive weeks on the Council's call: 1 of 1. Cold weeks on the 40-week rule: 1 of 1. Weeks with no Council book: 1.
 
 ## The calls
 
 | Friday | For the week of | Flags up | Call | Issue | Logged | Late |
 |---|---|---|---|---|---|---|
 | 2026-11-20 | 2026-11-23 | 2 | defensive | #223 | 2026-11-23T07:40 | no |
+| 2026-11-27 | 2026-11-30 | 2 | defensive | #240 | 2026-11-29T22:23 | no |

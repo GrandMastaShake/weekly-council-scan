@@ -8,8 +8,8 @@
    "cash": 100.0,
    "positions": {},
    "pending": {
-    "decided_on": "2026-11-20",
-    "enter_open_of": "2026-11-23",
+    "decided_on": "2026-11-27",
+    "enter_open_of": "2026-11-30",
     "sells": [],
     "buys": [],
     "no_buys_because": "cold market"
@@ -24,6 +24,13 @@
      "cash": 100.0,
      "names": 0,
      "spy_close": 689.8099975585938
+    },
+    {
+     "friday": "2026-11-27",
+     "equity": 100.0,
+     "cash": 100.0,
+     "names": 0,
+     "spy_close": 728.3200073242188
     }
    ]
   },
@@ -32,8 +39,8 @@
    "cash": 100.0,
    "positions": {},
    "pending": {
-    "decided_on": "2026-11-20",
-    "enter_open_of": "2026-11-23",
+    "decided_on": "2026-11-27",
+    "enter_open_of": "2026-11-30",
     "sells": [],
     "buys": [],
     "no_buys_because": "cold market"
@@ -48,6 +55,13 @@
      "cash": 100.0,
      "names": 0,
      "spy_close": 689.8099975585938
+    },
+    {
+     "friday": "2026-11-27",
+     "equity": 100.0,
+     "cash": 100.0,
+     "names": 0,
+     "spy_close": 728.3200073242188
     }
    ]
   }
@@ -68,6 +82,23 @@
     "GILD",
     "VLTO",
     "R"
+   ]
+  },
+  {
+   "friday": "2026-11-27",
+   "cold": true,
+   "names_on_screen": 75,
+   "top_ten": [
+    "KYMR",
+    "GKOS",
+    "NTSK",
+    "MRNA",
+    "TGT",
+    "VTRS",
+    "AIZ",
+    "BIIB",
+    "CPAY",
+    "GILD"
    ]
   }
  ]
