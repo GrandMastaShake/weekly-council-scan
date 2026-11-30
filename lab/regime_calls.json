@@ -17,6 +17,21 @@
     "canary": "ELEVATED",
     "posture": "Defensive and still."
    }
+  },
+  {
+   "friday": "2026-11-27",
+   "applies_to_week_of": "2026-11-30",
+   "flags_up": 2,
+   "call": "defensive",
+   "issue": 240,
+   "heading": "Regime flags: 2 up (unchanged, same two as last week)",
+   "carried": false,
+   "logged": "2026-11-29T22:23:23",
+   "late": false,
+   "context_not_scored": {
+    "canary": "HIGH CAUTION",
+    "posture": "Bills first at 4.15%; a third of the duration add on, the rest after Friday; nine funds long at reduced or full size on stops that sit at or just under their 200-days, three flat by cents; no new size until credit confirms, a VIX close under 22, or SPY back over $733.34."
+   }
   }
  ]
 }
