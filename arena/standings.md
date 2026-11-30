@@ -6,14 +6,16 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 
 | Player | Weeks | Avg Weekly Return | Avg Alpha vs SPY | Head-to-Head vs Council | Best Week |
 |---|---|---|---|---|---|
-| GrandMastaShake | 15 | -0.40% | +0.29% | 6-9 | +3.40% (2026-09-21) |
-| Umassalum | 13 | -1.95% | -1.29% | 7-6 | +2.52% (2026-08-03) |
-| 🏛️ The Council | 16 | -0.65% | -0.17% | -- | +2.12% (2026-10-19) |
+| GrandMastaShake | 16 | -0.22% | +0.39% | 7-9 | +3.40% (2026-09-21) |
+| Umassalum | 14 | -1.81% | -1.24% | 7-7 | +2.52% (2026-08-03) |
+| 🏛️ The Council | 17 | -0.47% | -0.04% | -- | +2.47% (2026-11-23) |
 
 ## Weekly Results
 
 | Week | Player | Weekly Return | Alpha vs SPY | Council Return | Week Winner |
 |---|---|---|---|---|---|
+| 2026-11-23 | GrandMastaShake | +2.51% | +1.96% | +2.47% | 🏆 GrandMastaShake |
+| 2026-11-23 | Umassalum | -0.02% | -0.57% | +2.47% | 🏆 GrandMastaShake |
 | 2026-11-16 | GrandMastaShake | -4.06% | +3.92% | -1.80% | 🏆 The Council |
 | 2026-11-16 | Umassalum | -11.45% | -3.47% | -1.80% | 🏆 The Council |
 | 2026-11-09 | Umassalum | +1.41% | -0.26% | +0.91% | 🏆 Umassalum |
@@ -42,6 +44,8 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 | 2026-08-10 | GrandMastaShake | +1.83% | +1.35% | 0.00% (cash -- ENGINE ABORT) | 🏆 GrandMastaShake |
 | 2026-08-03 | Umassalum | +2.52% | -0.66% | -1.03% | 🏆 Umassalum |
 | 2026-07-27 | GrandMastaShake | +0.61% | +0.33% | -1.52% | 🏆 GrandMastaShake |
+
+**Basis note (2026-11-23, closed 2026-11-30):** every book is on the same basis -- validated Monday 2026-11-23 opens -> Friday 2026-11-27 close, a four-session week with a 1:00 PM close Friday (Arena SPY $724.33 -> $728.32, +0.55%; the Tracker's SPY window is identical; SPY had already gapped up 5.00% at that open). **GrandMastaShake +2.51%, alpha +1.96%, wins the week by four hundredths** (five names at 10% each, all green: MRNA +11.37%, GKOS +7.26%, AIZ +3.27%, VTRS +2.38%, R +0.80%; 50% invested; R's entry is its $281.31 open: at the lock the provider's daily bar put that open above the day's high and the file held $280.745 until the settled bar was read at this close; his record against the Council goes to 7-9). **The Council +2.47%, alpha +1.92%** (SHW +5.23%, TGT +4.22%, ORLY +3.97%, PG +3.19%, EIX +0.92%; five of five green, no stop fired; 80.0% invested; its best week on this table). **Umassalum -0.02%, alpha -0.57%** (TSLA +6.74%, LLY +3.51%, BUG +3.11%, AAPL +3.07%; NVDA -9.91%, SPCX -4.61%, VIXY -3.59%, AMZN -2.36%; 65% invested; his record goes to 7-7). All-time averages are recomputed from the weekly rows: the Council's 17-week average return is -0.47%; its average alpha is -0.04% over the 16 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 
 **Basis note (2026-11-16, closed 2026-11-23):** every book is on the same basis -- validated Monday 2026-11-16 opens -> Friday 2026-11-20 close (Arena SPY $749.66 -> $689.81, -7.98%; the Tracker's SPY window is identical). **The Council -1.80%, alpha +6.18%, wins the week** (AES +0.74% the one green; ALL -1.11%, COST -0.81%; TDG -5.00% and FAST -5.01% were stopped by the enforced -5% CORE stop on Thursday and Friday and would have been -7.99% and -8.43% held to the close; 82.7% invested) and beats both players head-to-head. **GrandMastaShake -4.06%, alpha +3.92%** (five funds, all red: XLP -2.87%, XLE -6.22%, XLV -6.97%, XLF -7.10%, MSFT -7.55%; 70% invested, 30% cash did the work; his record goes to 6-9). **Umassalum -11.45%, alpha -3.47%** (NVDA at 40% lost 21.06%; TSLA -10.64%, GTLB -8.32%, SPCX -7.73%, MSFT -7.55%, AMZN -5.94%, AAPL -4.08%; BUG +1.44% the one green; 90% invested; his record goes to 7-6). SPY's -7.98% is the worst week of the Arena's record. All-time averages are recomputed from the weekly rows: the Council's 16-week average return is -0.65%; its average alpha is -0.17% over the 15 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 
