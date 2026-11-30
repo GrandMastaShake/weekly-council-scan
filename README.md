@@ -95,48 +95,48 @@ The regime is **a relief rally inside a correction, with the Fed still hiking**:
 Scored from the weekly price panel in this repo by
 [sector-regime-heatmap](https://github.com/GrandMastaShake/sector-regime-heatmap).
 
-**As of 2026-10-23** -- manual run
+**As of 2026-11-27** -- manual run
 
-> 🧭 &nbsp;**Regime** &nbsp; Hiking cycle, December priced (~84 pct) -- the 10Y closed under 5.00 pct (4.988) on equity stress, not cooling inflation; the market is punishing AI spending down the chain into credit (HY-IG through 250 on one print) while breadth healed; oil over $100 on the December contract into PCE; leadership in energy and the defensives; archetype-1 label retained in name only pending taxonomy review
+> 🧭 &nbsp;**Regime** &nbsp; Hiking cycle, December hike ~95-99 pct priced -- equities repaired on the tape (SPY +5.58 pct, 63.5 pct of members over the 50-day) while credit widened (HY OAS 377, HY-IG 278); the pre-registered -10 pct forward-test trigger fired on the 2026-11-20 close and its diagnosis is owed; the 10Y held under 5.00 pct a second Friday; payrolls Dec 4 into the Dec 9 FOMC; archetype-1 label retained in name only pending taxonomy review
 > 
-> **Confidence** &nbsp; ●○○ low &nbsp;&nbsp;•&nbsp;&nbsp; ✅ 10 supporting &nbsp;&nbsp;•&nbsp;&nbsp; ⚠️ 15 disconfirming
+> **Confidence** &nbsp; ●○○ low &nbsp;&nbsp;•&nbsp;&nbsp; ✅ 10 supporting &nbsp;&nbsp;•&nbsp;&nbsp; ⚠️ 14 disconfirming
 
 ```
 SECTOR                   WEEK                     MONTH
 ────────────────────────────────────────────────────────────────────────
-Energy                    67.6 con ███████░░░     68.4 con ███████░░░
-Healthcare                66.8 con ███████░░░     49.8 neu █████░░░░░
-Real Estate               64.9 con ██████░░░░     54.9 neu █████░░░░░
-Consumer Staples          54.8 neu █████░░░░░     66.7 con ███████░░░
-Technology                52.2 neu █████░░░░░     34.1 unf ███░░░░░░░
-Financials                47.7 neu █████░░░░░     37.1 unf ████░░░░░░
-Utilities                 47.3 neu █████░░░░░     51.9 neu █████░░░░░
-Consumer Discretionary    46.2 neu █████░░░░░     49.3 neu █████░░░░░
-Industrials               44.2 unf ████░░░░░░     32.4 unf ███░░░░░░░
-Communication Services    31.2 unf ███░░░░░░░     37.4 unf ████░░░░░░
-Materials                 29.3 def ███░░░░░░░     36.7 unf ████░░░░░░
+Industrials               71.7 fav ███████░░░     39.6 unf ████░░░░░░
+Technology                70.5 fav ███████░░░     23.9 def ██░░░░░░░░
+Materials                 67.2 con ███████░░░     42.0 unf ████░░░░░░
+Communication Services    66.5 con ███████░░░     57.0 con ██████░░░░
+Healthcare                65.7 con ███████░░░     35.9 unf ████░░░░░░
+Financials                65.2 con ███████░░░     40.1 unf ████░░░░░░
+Consumer Discretionary    65.1 con ███████░░░     57.6 con ██████░░░░
+Real Estate               59.8 con ██████░░░░     53.4 neu █████░░░░░
+Energy                    59.3 con ██████░░░░     27.2 def ███░░░░░░░
+Utilities                 56.8 con ██████░░░░     45.8 neu █████░░░░░
+Consumer Staples          50.3 neu █████░░░░░     64.9 con ██████░░░░
 ```
 
 | | Sector | Week | Month | Confidence |
 |---|---|---:|---:|:---:|
-| 🔵 | **Energy** | 67.6 constructive | 68.4 constructive | ●○○ low |
-| 🔵 | **Healthcare** | 66.8 constructive | 49.8 neutral | ●○○ low |
-| 🔵 | **Real Estate** | 64.9 constructive | 54.9 neutral | ●○○ low |
-| ⚪ | **Consumer Staples** | 54.8 neutral | 66.7 constructive | ●●● high |
-| ⚪ | **Technology** | 52.2 neutral | 34.1 unfavorable | ●○○ low |
-| ⚪ | **Financials** | 47.7 neutral | 37.1 unfavorable | ●●○ medium |
-| ⚪ | **Utilities** | 47.3 neutral | 51.9 neutral | ●●○ medium |
-| ⚪ | **Consumer Discretionary** | 46.2 neutral | 49.3 neutral | ●●○ medium |
-| 🟠 | **Industrials** | 44.2 unfavorable | 32.4 unfavorable | ●○○ low |
-| 🟠 | **Communication Services** | 31.2 unfavorable | 37.4 unfavorable | ●●○ medium |
-| 🔴 | **Materials** | 29.3 defensive | 36.7 unfavorable | ●○○ low |
+| 🟢 | **Industrials** | 71.7 favorable | 39.6 unfavorable | ●○○ low |
+| 🟢 | **Technology** | 70.5 favorable | 23.9 defensive | ●○○ low |
+| 🔵 | **Materials** | 67.2 constructive | 42.0 unfavorable | ●○○ low |
+| 🔵 | **Communication Services** | 66.5 constructive | 57.0 constructive | ●○○ low |
+| 🔵 | **Healthcare** | 65.7 constructive | 35.9 unfavorable | ●○○ low |
+| 🔵 | **Financials** | 65.2 constructive | 40.1 unfavorable | ●○○ low |
+| 🔵 | **Consumer Discretionary** | 65.1 constructive | 57.6 constructive | ●○○ low |
+| 🔵 | **Real Estate** | 59.8 constructive | 53.4 neutral | ●○○ low |
+| 🔵 | **Energy** | 59.3 constructive | 27.2 defensive | ●○○ low |
+| 🔵 | **Utilities** | 56.8 constructive | 45.8 neutral | ●○○ low |
+| ⚪ | **Consumer Staples** | 50.3 neutral | 64.9 constructive | ●○○ low |
 
 `fav` 70+, `con` 55+, `neu` 45+, `unf` 30+, `def` below 30. `n/a` is a
 horizon that was not offered -- the day horizon needs daily bars and this
 feed commits Friday closes only -- never a zero.
 
 Full rationale, per-sector sourcing and the disconfirming evidence are in
-the heatmap's own README and in `data/forecasts/2026-10-23_manual.json` there.
+the heatmap's own README and in `data/forecasts/2026-11-27_manual.json` there.
 
 <!-- HEATMAP:END -->
 
