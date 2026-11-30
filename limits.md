@@ -30,6 +30,8 @@
 
 **2026-11-23 review:** No active resting limits to re-bless -- the ledger is empty for a fifteenth straight week, so no `blessings` counters incremented and no AUTO-CANCEL CANDIDATE flags raised. Recorded rather than skipped. Regime context: after a -8.56% week the pages name re-entry triggers above the market, not bids below it -- Marky's desks come back on closes over the 200-day (XLU $43.90, XLY $115.01, XLB $50.93, XLRE $43.04) or over a gap (XLK $160.69); the nearest things to a below-market bid are Ophelia's staples add at the 20-day ($90.25, 21 cents under XLP's close) with more at the 50-day ($86.34), and Cecil's lists (ETN, JPM, XOM after Nov 29), which carry no price. None was voted. If the owner rests any of these, it belongs here with its blessing counter.
 
+**2026-11-30 review:** No active resting limits to re-bless -- the ledger is empty for a sixteenth straight week, so no `blessings` counters incremented and no AUTO-CANCEL CANDIDATE flags raised. Recorded rather than skipped. Regime context: after a +5.58% week the desks are back in on closes and their levels are stops under the market, not bids -- XLY a close under the 200-day ($115.03), XLF's next add stopped under the 50-day ($55.86), XLU bearish under $42.09 (wiki/synthesis.md Section 5). The pages that name buys name them above the market (XLK over $160.69, XLU over $43.91, XLF over $57.21) or name lists without prices (Cecil: REGN, TXN, XOM, ETN, SYY). None was voted. If the owner rests a bid, it belongs here with its blessing counter.
+
 ## Filled / Cancelled
 
 *None.*

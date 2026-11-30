@@ -18,6 +18,24 @@
 
 ## Entries
 
+### Week of 2026-11-30 -- RE-ENTRY BLOCK LIFTED on ALL and PGR (XLF back over $55.03 Monday, three closes over its 50-day); the book is the engine's own five; Cecil's column, a fourth observation; STEP 00 code update before the scan
+
+**Trigger:** STEP 2 check 7, read the other way. Last Monday ALL and PGR were blocked because the XLF line under them ($55.03) had fired on Fri 2026-11-20. XLF closed $55.65 on Mon Nov 23, back over that line, then $56.11 / $56.51 / $57.16, three closes over its 50-day ($55.86); the financials desk put its first add back and its page lists $55.03 as the old Council stop, "The close under it on Nov 20 was not followed through". The Council lifted the block and booked the engine's book unchanged, with a new and higher XLF line at the 50-day ($55.86). Vote weights Cecil 36.0% / Ophelia 32.4% / Marky 31.6%. See reports/2026-11-30-report.md, Data Integrity Note 4 and Dissonance #1.
+
+**Code update, recorded here because the spec asks for it:** STEP 00 brought six pipeline files up to GitHub main (sha 81ab753) before the scan: config/tickers.py, engines/ophelia.py, fetch_market_data.py, run_scan.py, scripts/backfill_weekly.py, utils/data_utils.py -- the three commits of 2026-11-25 (report context from committed data; Ophelia's reason line; KVUE and ROKU out of the feed list, universe 274 -> 272). The scan ran once, on the updated code. No run was made on the old code, so there is no old-code book and no divergence is measured; none of the three commits touches a scoring path for a name in this book.
+
+**Booked (official):** ALL 21.2% / ORLY 19.8% / DUK 15.3% / PGR 12.8% / AAPL 11.1% / cash 19.8%.
+
+**Shadow K (the XLF block kept on ALL, PGR and TROW -- no Cecil name, as last week):** DUK 21.9% / ORLY 23.0% / AAPL 14.3% / EIX 12.5% / TGT 8.3% / cash 20.0%. The engine's risk controls re-run on the five surviving names, then the 15% floor (76.9% invested), then the owner's cap raise to 80.0% with Ophelia's sleeve frozen (HY OAS 377 > 300) and the 3.1 points going to Marky's three names in proportion. With no exclusions the same procedure reproduces the booked weights to the tenth. The difference from the official book is what lifting the block costs or saves.
+
+**Shadow A (Cecil's column, ALL -> TROW at the same weight):** TROW 21.2% / ORLY 19.8% / DUK 15.3% / PGR 12.8% / AAPL 11.1% / cash 19.8%. By hand at a 4.936% 10-year: ALL 1.60% yield, 334 bps under, 9.4x forward over 6.1x trailing; TROW 4.84%, 10 bps under, 10.8x on both. The column's live record is 1-2.
+
+**Overlap:** ORLY, DUK, AAPL (all three books); PGR (official and Shadow A); ALL (official only); EIX, TGT (Shadow K only); TROW (Shadow A only).
+
+**Resolution:** to be computed 2026-12-07 (date-pinned Mon 2026-11-30 close -> Fri 2026-12-04 close; per-pick, both shadows, the official book on the same basis; XLF vs $55.86, XLY vs $115.03, XLU vs $42.09, XLK vs $148.09; the 10Y vs 5.00%; VIX vs 22 and 30; SPY vs its 200-day). **Three questions, written before the answers are known:** (1) Was one week enough? Does XLF hold its 50-day through ISM, Huang's testimony and payrolls, and do ALL and PGR beat EIX and TGT, the names that would have taken their room? (2) Does the column get its second win, or its third loss: TROW against ALL? (3) AAPL's line is 7.5% away and its stop 5%: if either speaks this week, which one, and did the fund's line tell the Council anything the stop did not?
+
+---
+
 ### Week of 2026-11-23 -- TRIGGER BLOCK: ALL (XLF $55.03, fired Friday) and AES (XLU $43.79, fired Tuesday), PGR blocked as a promotion; CASH CAP met by PROMOTION (PG, SHW) with Ophelia's sleeve FROZEN; no Cecil name in the book
 
 **Trigger:** STEP 2 check 7. The engine's book was ALL 19.0 / TGT 18.4 / AES 17.2 / EIX 15.1 / ORLY 10.2 (80.0% invested after the 15% floor and the cap raise; vote weights Cecil 38.4% / Ophelia 31.6% / Marky 30.0%). Last week's thesis lines under ALL and AES both fired: XLF closed $54.57 on Friday under the Council's $55.03 line, and XLU closed $43.42 on Tuesday under $43.79. A pick whose own trigger has already failed is not booked, and a fired leg is a re-entry block (the owner's ruling, exit-shadow.md header). PGR (Cecil #3) was blocked as a promotion on the XLF line (the 2026-10-12 precedent). PG (Marky #3) and SHW (Ophelia #3) were promoted. The weights are the engine's own risk controls re-run on the five surviving names (30% per name; sponsor cap 50% with two sponsors), then the 15% floor (74.3% invested), then the owner's cap raise to 80.0% with Ophelia's sleeve frozen (HY OAS 352 > 300) and the 5.7 points going to Marky's three names in proportion. See reports/2026-11-23-report.md, Data Integrity Notes 3 and 4.

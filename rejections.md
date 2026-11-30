@@ -4,6 +4,23 @@
 
 ## Entries
 
+### Week of 2026-11-30
+
+Booked: ALL 21.2% / ORLY 19.8% / DUK 15.3% / PGR 12.8% / AAPL 11.1% (19.8% cash -- the pipeline's 15% cash floor on a Tightening stance with 2 carried regime flags, VIX > 22 and CPI, and the Canary at HIGH CAUTION; the engine's five came to 80.2% invested, inside the owner's 20% cash cap, so nothing was raised; no trigger block, no promotion; the re-entry block on ALL and PGR was lifted after XLF closed back over $55.03 on Monday and over its 50-day three times; sector lines XLF 34.0% / XLY 19.8% / XLU 15.3% / XLK 11.1%; see shadow-book.md). Ophelia's rejected candidates:
+
+| Ticker | Ophelia Score | Confidence | Reason for Exclusion |
+|---|---|---|---|
+| EIX | 58 | 48.7 | Her #2 -- outranked, not blocked: the consensus took DUK from her three and four names from the other two desks. Last week's top weight (25.5%), +0.92% from its open, the worst name in a green book. $63.53, 6.7x / 9.8x forward, 5.49% yield, the only name on the board over the 10-year; 6.2% under its 200-day |
+| CMS | 57 | 51.6 | Her #3 -- outranked. Confidence above her #2's (51.6 against 48.7): her confidences do not follow her ranks this week. $71.80, +2.4% on the week, 25.7x / 17.3x forward, 3.18% yield, 0.9% under its 200-day |
+
+Her first name (DUK) is booked, so there is no third rejection this week.
+
+Also mirrored here (not Ophelia's, logged for the same counterfactual): **TROW** (Cecil #3, score 89, conf 71.4) -- outranked; the name his hand-run column would take in place of ALL (Shadow A); $106.57, 10.8x / 10.8x forward, 4.84% yield; **TGT** (Marky #3, score 94, conf 74.2) -- outranked at his third slot despite the second-highest confidence on his list; $171.97, +4.22% in last week's book. No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
+
+counterfactual: to be computed (Monday 2026-12-07, date-pinned Mon 2026-11-30 close -> Fri 2026-12-04 close; EIX and CMS each and equal-weighted, and TROW / TGT each, vs the official booked week).
+
+---
+
 ### Week of 2026-11-23
 
 Booked: EIX 25.5% / TGT 23.1% / ORLY 17.0% / PG 8.1% / SHW 6.3% (20.0% cash -- the pipeline's 15% cash floor on a Tightening stance with 2 raised regime flags, VIX > 22 new and CPI carried, and the Canary ELEVATED; then the owner's 20% cash cap: two trigger blocks (ALL, AES), one blocked promotion (PGR), two promotions (PG, SHW), Ophelia's sleeve frozen at its pre-raise weights under her adopted freeze rule, Marky's three names raised in proportion to reach 80.0%; sector lines XLP 31.2% / XLU 25.5% / XLY 17.0% / XLB 6.3%; see shadow-book.md). Ophelia's rejected candidates:
