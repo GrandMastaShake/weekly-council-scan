@@ -1,0 +1,95 @@
+# Gemini sources graph (sources/gemini/graph).
+#
+# On a pull request that touches the Gemini source files or the builder: run the
+# builder tests and check the committed graph matches the sources. Nothing is
+# committed.
+#
+# On push to main: rebuild the graph and commit it back to main if it changed.
+#
+# No loop: the commit only touches sources/gemini/graph, which the paths below
+# leave out, and commits made with GITHUB_TOKEN do not start new workflow runs.
+# Nothing is committed when the graph did not change.
+
+name: Gemini sources graph
+
+on:
+  pull_request:
+    paths:
+      - "sources/gemini/**"
+      - "!sources/gemini/graph/**"
+      - "tools/gemini_sources/**"
+  push:
+    branches: [main]
+    paths:
+      - "sources/gemini/**"
+      - "!sources/gemini/graph/**"
+      - "tools/gemini_sources/**"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gemini-sources-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  check:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the builder tests
+        run: python -m unittest discover -s tools/gemini_sources -v
+
+      - name: Check the committed graph is up to date and every link resolves
+        run: python tools/gemini_sources/build_gemini_sources.py --check --strict
+
+  rebuild:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run the builder tests
+        run: python -m unittest discover -s tools/gemini_sources -v
+
+      - name: Rebuild the graph
+        run: python tools/gemini_sources/build_gemini_sources.py
+
+      - name: Commit if the graph changed
+        run: |
+          git add sources/gemini/graph
+          if git diff --cached --quiet; then
+            echo "Graph unchanged, nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild Gemini sources graph" -m "Automatic rebuild after Gemini sources changed (run ${GITHUB_RUN_ID})."
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            git pull --rebase origin main
+          done
+          echo "Could not push the rebuilt graph after 3 tries."
+          exit 1
