@@ -2,7 +2,7 @@
 
 Rendered by `python tools/gemini_sources/build_gemini_sources.py`. Do not edit by hand.
 
-**115 Gemini docs in 2 streams, 989 links (877 into this repo's files), 2 missing days, 0 lint findings.**
+**118 Gemini docs in 2 streams, 1017 links (901 into this repo's files), 2 missing days, 0 lint findings.**
 
 ## Map
 
@@ -19,19 +19,20 @@ flowchart LR
   s_post_bell["Gemini: post-bell"]
   s_pre_bell["Gemini: pre-bell"]
   s_post_bell -->|3| r_arena
-  s_post_bell -->|53| r_data
-  s_post_bell -->|80| r_portfolio
-  s_post_bell -->|56| s_pre_bell
+  s_post_bell -->|54| r_data
+  s_post_bell -->|81| r_portfolio
+  s_post_bell -->|57| s_pre_bell
   s_post_bell -->|7| r_reports
-  s_post_bell -->|15| r_scorecards
-  s_post_bell -->|258| r_wiki
-  s_pre_bell -->|61| r_data
+  s_post_bell -->|16| r_scorecards
+  s_post_bell -->|264| r_wiki
+  s_pre_bell -->|63| r_data
   s_pre_bell -->|1| r_macro
-  s_pre_bell -->|58| r_portfolio
+  s_pre_bell -->|60| r_portfolio
+  s_pre_bell -->|1| s_post_bell
   s_pre_bell -->|30| r_reports
   s_pre_bell -->|22| r_scorecards
   s_pre_bell -->|1| r_screen
-  s_pre_bell -->|288| r_wiki
+  s_pre_bell -->|299| r_wiki
 ```
 
 Links between docs of the same stream (red teams, syntheses, follow-ups) are left off the map; the stream table counts them.
@@ -40,22 +41,22 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 
 | Stream | Runner | Docs | First | Last | Links to repo | Links between docs |
 |---|---|---|---|---|---|---|
-| post-bell | gemini-spark | 57 | 2026-09-11 | 2026-12-02 | 416 | 83 |
-| pre-bell | gemini-spark | 58 | 2026-09-14 | 2026-12-02 | 461 | 29 |
+| post-bell | gemini-spark | 58 | 2026-09-11 | 2026-12-03 | 425 | 85 |
+| pre-bell | gemini-spark | 60 | 2026-09-14 | 2026-12-04 | 476 | 31 |
 
 ## Most linked files in this repo
 
 | File or folder | Gemini docs |
 |---|---|
-| portfolio/current.yaml | 115 |
-| wiki/canary-watch.md | 112 |
-| wiki/semiconductors.md | 101 |
-| wiki/economic-calendar.md | 86 |
-| data/market_state.json | 84 |
-| wiki/synthesis.md | 78 |
+| portfolio/current.yaml | 118 |
+| wiki/canary-watch.md | 115 |
+| wiki/semiconductors.md | 104 |
+| wiki/economic-calendar.md | 89 |
+| data/market_state.json | 87 |
+| wiki/synthesis.md | 81 |
+| wiki/earnings-surveillance.md | 36 |
 | wiki/energy.md | 36 |
-| wiki/earnings-surveillance.md | 35 |
-| wiki/tech.md | 29 |
+| wiki/tech.md | 32 |
 | wiki/financials.md | 21 |
 | wiki/communication-services.md | 15 |
 | scorecards/2026-11-02-scorecard.md | 11 |
@@ -63,7 +64,7 @@ Links between docs of the same stream (red teams, syntheses, follow-ups) are lef
 | wiki/healthcare.md | 10 |
 | wiki/materials.md | 10 |
 
-Sureness of links: EXTRACTED 350, INFERRED 639, AMBIGUOUS 0.
+Sureness of links: EXTRACTED 361, INFERRED 656, AMBIGUOUS 0.
 
 ## Missing days
 
