@@ -583,3 +583,4 @@
 2026-12-04T22:37:00-05:00 -- Sector Grid B (Midday) START -- week ended Fri 2026-12-04; tracks: consumer-discretionary, consumer-staples, materials, real-estate.
 2026-12-04T23:10:00-05:00 -- GRID B TRACK 1/4: consumer-discretionary.md pushed (cd2dec2). XLY -0.02% W/W ($119.95); no trigger. Top-10 weights refreshed (first change since Nov 6). ROST -8.6%, AEO -7.5% on Q3.
 2026-12-04T23:35:00-05:00 -- GRID B TRACK 2/4: consumer-staples.md pushed (d9dc066). XLP -0.06% W/W ($92.62); no trigger (sugar -3.9%; grain/soft bars are rolls). Marky's second half stopped Tue at $90.52.
+2026-12-05T00:00:00-05:00 -- GRID B TRACK 3/4: materials.md pushed (cf0af00). XLB +0.84% W/W ($52.59); no trigger. DXY restriction stays ON (104.94 Fri evening; 105.04 Thu 52-week closing high). CRH in / FCX out of the top ten.
