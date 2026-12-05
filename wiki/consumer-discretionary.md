@@ -2,7 +2,7 @@
 
 > **Sector:** Consumer Discretionary | **ETF:** Consumer Discretionary Select Sector SPDR (XLY) | **Expense Ratio:** 0.08%
 >
-> *"XLY rose 6.68% to $119.97, its second-best week on the two-year bars, and gave back every cent of last week's fall but one: the Nov 13 close was $119.98. Monday's $116.93 closed over the 200-day, so I'm long again from there. Tesla did almost half of it on SpaceX merger talk. Every name on this page rose. Confidence jumped to 103.3 and mortgages eased to 7.21%."*
+> *"XLY closed at $119.95, two cents under last Friday, after reaching $121.41 on Tuesday. Cyber Monday set a record at $15.6 billion online; the stores told a different story, and the apparel names paid for it. Ross fell 8.6% on no news, Nike 5.9%, Lululemon 5.1%. November payrolls fell. I'm still long from $116.93, the stop is the 200-day, and the fund never came near it."* — Marky
 
 ---
 
@@ -10,21 +10,21 @@
 
 | Metric | Current | 1W Ago | Change |
 |---|---|---|---|
-| Price | $119.97 | $112.46 | **+6.68%** |
+| Price | $119.95 | $119.97 | **-0.02%** |
 | 52W Range | $105.22 – $123.75 (closing basis, dividend-adjusted) | $105.22 – $123.75 | Unchanged |
-| AUM | ~$22.4B (yfinance totalAssets) | ~$22.4B (carried) | — |
-| YTD Return | **+1.1%** (price basis) | -5.2% | ~6.6 pts behind SPY (+7.6%) |
+| AUM | ~$23.1B (yfinance totalAssets) | ~$22.4B | yfinance |
+| YTD Return | **+1.1%** (price basis) | +1.1% | ~6.5 pts behind SPY (+7.6%) |
 | P/E Ratio | ~25.1 (yfinance trailing) | ~25.1 | yfinance |
-| Dividend Yield | ~0.81% | ~0.81% | yfinance |
-| Beta | ~1.10 (3Y; carried) | ~1.10 | yfinance beta3Year |
+| Dividend Yield | ~0.78% | ~0.81% | yfinance |
+| Beta | ~0.97 (yfinance beta3Year) | ~1.10 (carried) | Now read from yfinance |
 | Total Holdings | 47 (carried; not re-sourced) | — | — |
-| Avg Daily Volume | Monday 11.6M (heaviest); 20D avg 10.1M | Friday 12.6M | Friday's half session 5.5M |
+| Avg Daily Volume | Tuesday 14.4M (heaviest); 20D avg 8.5M | Monday 11.6M | Friday 6.6M |
 
-Week path (four sessions; Thanksgiving closed, Friday half day): **Mon $116.93**, Tue $117.72, Wed $117.49, **Fri $119.97**. Intraday range **$113.85–$120.05**. Every last bar is dated Fri Nov 27; the half session had long settled when the bars were pulled (~10:40 PM ET), so no repair pull was needed. All Nov 20 closes match last week's page.
+Week path: Mon $120.29, **Tue $121.41** (week's high close), Wed $121.36, Thu $120.77, **Fri $119.95**. Intraday range **$119.36–$121.82**. Every last bar is dated Fri Dec 4 and looked settled at ~10:45 PM ET, so no repair pull. The Nov 27 close matches last week's page.
 
-**Marky Tape Read:** **Long again.** The page's rule was to come back on a close over the 200D ($115.01); Monday closed at $116.93 and I took it there. Friday's $119.97 is **+$3.04** on the position. The fund is back over the 20D ($118.34), the 50D ($114.69) and the 200D ($115.03). RSI 56.6, from 39.9. Only the week of May 16, 2025 (+7.54%) was better on the two-year bars. Stop: a close back under the 200D.
+**Marky Tape Read:** **Still long from $116.93; +$3.02 at Friday's close.** The fund held over the 20D ($118.99), the 50D ($115.64) and the 200D ($115.15) every session. RSI **55.0**, from 56.6. Three down closes after Tuesday, the last one on Friday's tech sell-off, but none of them tested anything. Stop unchanged: a close under the 200D.
 
-**Ophelia Macro Read:** The tape turned before the data did, but the data agreed. **SPY rose 5.58% to $728.32**, its second-best week on the two-year bars, though it is still under its 200D ($730.98). **VIX closed 23.81** (35.89). Grid A's pages carry the cause: Nvidia reinstated Jensen Huang and AI stocks bounced; Wednesday's 4% Nasdaq drop on AI selling and tariff proposals (Reuters headline) was erased Friday. For the consumer: **Conference Board confidence jumped to 103.3** from 91.9 (Nov 24), the highest since January 2025 and above every forecast. **Freddie Mac's 30-year eased to 7.21%** (Nov 25, a day early for the holiday) from 7.28%. **The 10Y closed 4.94%** (4.91%). **WTI settled $83.98** on Nov 20 (market_state, CLZ26) and read **~$83** Friday evening (CL=F $83.08, now the January contract).
+**Ophelia Macro Read:** **SPY -0.03% to $728.08**, all of it lost Friday (-1.5%) on Nvidia's delayed 10-Q and a WSJ report that OpenAI missed its targets (headlines). **November payrolls fell**: Reuters' headline says the economy unexpectedly lost jobs while unemployment fell to 4.0%; the figure was not read first-hand. Bloomberg reports traders pared Fed-hike bets on it. **The 10Y closed 5.02%** (4.94%), back over 5% after two Fridays under; it touched 5.10% intraday. **Freddie Mac's 30-year held at 7.21%** (Dec 3, GlobeNewswire release); 15-year 6.50%. **VIX 21.67** (23.81). **WTI settled $83.08** on Nov 27 (market_state, CLF27) and read ~$83 Friday evening (CL=F $83.07).
 
 ---
 
@@ -32,42 +32,42 @@ Week path (four sessions; Thanksgiving closed, Friday half day): **Mon $116.93**
 
 | Rank | Ticker | Name | Weight | Price | Wk Change | Mean Target | Implied | Fwd P/E | Yield | Signal |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | AMZN | Amazon | 21.3% | $254.12 | +2.96% | $326.34 | +28.4% | 23.3 | — | ⚡ |
-| 2 | TSLA | Tesla | 18.8% | $400.00 | **+15.67%** | $419.05 | +4.8% | 185.3 | — | 🔥 |
-| 3 | HD | Home Depot | 5.5% | $362.15 | **+6.82%** | $375.41 | +3.7% | 23.0 | 2.6% | 🔥 |
-| 4 | MCD | McDonald's | 4.5% | $282.62 | +3.43% | $299.00 | +5.8% | 20.7 | 2.7% | 🔥 |
-| 5 | TJX | TJX Companies | 4.1% | $143.77 | +2.97% | $165.40 | +15.0% | 25.2 | 1.3% | ⚡ |
-| 6 | SBUX | Starbucks | 3.1% | $108.80 | **+5.50%** | $111.07 | +2.1% | 29.2 | 2.3% | 🔥 |
-| 7 | LOW | Lowe's | 3.1% | $236.46 | **+7.07%** | $249.91 | +5.7% | 18.6 | 2.1% | 🔥 |
-| 8 | BKNG | Booking Holdings | 2.9% | $150.39 | +3.78% | $215.06 | +43.0% | 12.3 | 1.1% | ⚠️ |
-| 9 | MAR | Marriott | 2.2% | $421.01 | +3.53% | $422.81 | +0.4% | 31.2 | 0.7% | ⚡ |
-| 10 | HLT | Hilton | 2.1% | $369.94 | +3.84% | $375.48 | +1.5% | 35.4 | 0.2% | ⚡ |
-| — | ROST | Ross Stores | (outside top 10) | $224.21 | **+5.04%** | $265.11 | +18.2% | 24.9 | 0.8% | ⚡ |
-| — | DASH | DoorDash | (outside top 10) | $167.90 | **+10.03%** | $250.39 | +49.1% | 22.0 | — | ⚠️ |
-| — | GM | General Motors | (outside top 10) | $85.20 | **+8.25%** | $101.38 | +19.0% | 5.8 | 0.9% | ⚡ |
-| — | NKE | Nike | (outside top 10) | $37.32 | **+13.37%** | $36.50 | -2.2% | 27.2 | 4.5% | ⚡ |
-| — | F | Ford Motor | (outside top 10) | $12.33 | **+10.38%** | $14.96 | +21.3% | 6.6 | 4.9% | ⚡ |
-| — | LULU | Lululemon | (outside top 10) | $108.01 | **+5.25%** | $104.40 | -3.3% | 12.5 | — | ⚡ |
-| — | CMCSA | Comcast | (not in XLY; tracked) | $26.08 | +4.74% | $27.98 | +7.3% | 7.4 | 5.1% | 🔥 |
-| — | DIS | Walt Disney | (not in XLY; tracked) | $127.24 | **+7.85%** | $131.34 | +3.2% | 14.9 | 1.6% | 🔥 |
-| — | DG | Dollar General | (not in XLY; tracked) | $138.84 | **+6.37%** | $143.57 | +3.4% | 16.7 | 1.7% | ⚡ |
+| 1 | AMZN | Amazon | 22.0% | $254.52 | +0.16% | $326.34 | +28.2% | 23.3 | — | ⚡ |
+| 2 | TSLA | Tesla | 18.7% | $410.65 | +2.66% | $422.71 | +2.9% | 190.2 | — | 🔥 |
+| 3 | HD | Home Depot | 5.7% | $356.79 | -0.83% (adj.) | $375.66 | +5.3% | 22.8 | 2.6% | ⚡ |
+| 4 | MCD | McDonald's | 4.6% | $284.64 | +1.42% (adj.) | $297.97 | +4.7% | 20.9 | 2.8% | 🔥 |
+| 5 | TJX | TJX Companies | 3.9% | $138.83 | **-3.44%** | $165.40 | +19.1% | 24.4 | 1.4% | ⚠️ |
+| 6 | LOW | Lowe's | 3.3% | $239.53 | +1.30% | $249.91 | +4.3% | 18.8 | 2.1% | 🔥 |
+| 7 | SBUX | Starbucks | 3.1% | $109.37 | +0.52% | $111.58 | +2.0% | 29.3 | 2.3% | 🔥 |
+| 8 | BKNG | Booking Holdings | 2.8% | $150.50 | +0.07% | $215.06 | +42.9% | 12.3 | 1.1% | ⚠️ |
+| 9 | MAR | Marriott | 2.3% | $423.03 | +0.48% | $424.92 | +0.4% | 31.4 | 0.7% | ⚡ |
+| 10 | HLT | Hilton | 2.1% | $369.84 | +0.01% (adj.) | $375.52 | +1.5% | 35.4 | 0.2% | ⚡ |
+| — | ROST | Ross Stores | (outside top 10) | $205.03 | **-8.55%** | $265.11 | +29.3% | 22.8 | 0.9% | 🔴 |
+| — | DASH | DoorDash | (outside top 10) | $171.39 | +2.08% | $250.40 | +46.1% | 22.5 | — | ⚠️ |
+| — | GM | General Motors | (outside top 10) | $84.39 | -0.73% (adj.) | $102.08 | +21.0% | 5.7 | 0.9% | ⚡ |
+| — | NKE | Nike | (outside top 10) | $34.74 | **-5.85%** (adj.) | $36.53 | +5.1% | 25.4 | 4.6% | 🔴 |
+| — | F | Ford Motor | (outside top 10) | $11.98 | -2.84% | $15.07 | +25.8% | 6.4 | 5.3% | ⚡ |
+| — | LULU | Lululemon | (outside top 10) | $102.56 | **-5.05%** | $104.23 | +1.6% | 12.1 | — | ⚠️ |
+| — | CMCSA | Comcast | (not in XLY; tracked) | $24.45 | **-6.25%** | $27.98 | +14.4% | 6.9 | 5.3% | ⚠️ |
+| — | DIS | Walt Disney | (not in XLY; tracked) | $130.03 | +2.19% | $131.34 | +1.0% | 15.2 | 1.5% | 🔥 |
+| — | DG | Dollar General | (not in XLY; tracked) | $138.17 | -0.48% | $144.23 | +4.4% | 16.6 | 1.8% | ⚡ |
 
-All prices are Fri Nov 27 half-session closes (daily bars, auto-adjusted, pulled Fri evening ~10:40 PM ET); weekly changes are against the settled Fri Nov 20 daily-bar closes, which match last week's page. Targets, forward P/E and yields are from the same pull.
+All prices are Fri Dec 4 closes (daily bars, auto-adjusted, pulled Fri evening ~10:45 PM ET); weekly changes are against the settled Fri Nov 27 daily-bar closes. **Restatements (dividends, the bar is used):** HD $359.78 (page $362.15; $2.33 ex Dec 3), MCD $280.66 ($282.62; $1.93 ex Dec 1), NKE $36.90 ($37.32; $0.41 ex Dec 1), GM $85.01 ($85.20; $0.18 ex Dec 4), HLT $369.79 ($369.94). Targets, forward P/E and yields are from the same pull.
 
 > 🔥 = New high / strong momentum | ⚡ = Neutral / stable | ⚠️ = Pullback / caution | 🔴 = Breakdown / value trap
-> **Weights (Yahoo funds_data, Nov 27): AMZN 21.3%, TSLA 18.8%, HD 5.5%, MCD 4.5%, TJX 4.1%, SBUX 3.1%, LOW 3.1%, BKNG 2.9%, MAR 2.2%, HLT 2.1%** — identical to the sixth decimal for a fourth straight snapshot; Yahoo has not refreshed it. AMZN + TSLA = **40.1%** on the stale figures. CMCSA and DIS are communication-services names and DG is a staples name; they stay on this page as consumer reads.
+> **Weights (Yahoo funds_data, Dec 4): AMZN 22.0%, TSLA 18.7%, HD 5.7%, MCD 4.6%, TJX 3.9%, LOW 3.3%, SBUX 3.1%, BKNG 2.8%, MAR 2.3%, HLT 2.1%.** Yahoo refreshed the snapshot for the first time since Nov 6: Amazon up 0.7 points, Lowe's now ahead of Starbucks, same ten names. AMZN + TSLA = **40.6%**. CMCSA and DIS are communication-services names and DG is a staples name; they stay on this page as consumer reads.
 
-**Every one of the 19 names rose.** By rough weighting TSLA added about **2.9 points** and AMZN about **0.6**, together 3.6 of the 6.7.
+**Ten of the 19 names rose, nine fell**; eight of the top ten rose. The gains were small and the losses were in apparel and off-price retail. By rough weighting TSLA added about **0.5 points** and TJX took off about 0.1.
 
-**Tesla: +15.7%** to $400.00, back over all three averages (200D $381.00). Stocktwits headlines call it the best week in 18 months; IBD (Nov 24) reports Tesla and SpaceX picked board members to negotiate a merger, and UBS lifted its robotaxi valuation to $80B (Proactive, Nov 24). A Stocktwits headline Friday says the Texas Cybercab fleet topped 1,000. All headlines; nothing read first-hand.
+**Tesla: +2.7%** to $410.65, up to $424.76 Thursday and down 3.3% Friday. Tesla's board chair said there is no deal yet with SpaceX (WSJ, Dec 3); IBT reports the companies aim to announce before Christmas. Shareholders re-elected three directors at Thursday's annual meeting (InvestorsHub), and Bloomberg (Dec 4) reports a partial China approval for driver assistance. Headlines only.
 
-**Amazon: +3.0%** to $254.12, under its 20D ($257.70) but over the 200D ($246.03). It fell to $244.43 on Wednesday's AI selloff and led the Dow on Friday (MarketWatch).
+**Amazon: +0.2%** to $254.52, under its 20D ($259.41). It rose to $262.48 Tuesday and gave it back with the AI sell-off. The NY Post (Dec 3) reports Amazon plans to scrap a New York City warehouse expansion over a delivery-fee bill.
 
-**Housing retail kept going.** **Lowe's +7.1%** and **Home Depot +6.8%**, both up every session; HD is $13 from its 52-week closing high ($382.74). Mortgage relief and the confidence print helped; no new company news was found.
+**Off-price and apparel sold.** **Ross -8.6%**, five straight lower closes to its lowest close since March 3, with no dated headline this week; its Nov 19 print held the Q4 outlook. **TJX -3.4%** despite an S&P upgrade to A+ (Investing.com, Nov 30). **Nike -5.9%** and **Lululemon -5.1%**: a Stocktwits headline (Nov 30) ties both to weak Black Friday store traffic. Comcast -6.3% had no dated item.
 
-**Nike: +13.4%** to $37.32 from the lowest close on the two-year bars; the same percentage as last week's drop, but still under the Nov 13 close ($37.99). No company catalyst found; it is now over the Street's mean target. **Ford +10.4%**, **DoorDash +10.0%** (a $1.79B loan facility for its Instacart deal, InvestorsHub headline, Nov 23). **Disney** closed at a 52-week closing high ($127.24).
+**Dollar General reported Thursday.** It beat consensus and missed the whisper (Earnings Whispers); Proactive says sales growth slowed and the Q4 outlook disappointed, InvestorsHub says the annual guide improved. The stock opened at $126.71, closed Thursday +0.5%, and rose 3.1% Friday.
 
-**Cecil Fundamental Read:** A week ago Nike was a company guiding sales down through 2028; this week it is 13% higher with nothing new said. That's a short squeeze or a relief rally, not a re-rating. Booking is still 12.3x forward and still under all three averages; I keep watching. Home Depot at 23x is $13 from its high with the Street's target $13 above that. The cheap names are the autos: GM at 5.8x and Ford at 6.6x, both up 8-10%.
+**Cecil Fundamental Read:** Ross at 22.8x is now 29% under the Street's target after a quarter it beat; that's a held guide being repriced, and I want to see the holiday number before I call it cheap. Nike gave back about half of last week's squeeze. Booking at 12.3x and the autos under 7x are still the cheapest names here; Morgan Stanley upgraded Ford on Friday (Investing.com) and Ford still fell 2.8%.
 
 ---
 
@@ -77,13 +77,13 @@ All prices are Fri Nov 27 half-session closes (daily bars, auto-adjusted, pulled
 
 | Ticker | Name | Market Cap | Price | Weekly Change | Catalyst | Council Read |
 |---|---|---|---|---|---|---|
-| AEO | American Eagle | **$3.80B** ✅ | $22.65 | **+5.9%** | Q3 print **Dec 2** (Yahoo); Earnings Whispers preview (Nov 24) frames it as Aerie strength against flat AE comps | Over all three averages; RSI 64.9. Now 18% over the Street's mean target ($19.20) |
-| SHAK | Shake Shack | **$3.35B** ✅ | $78.23 | **+8.7%** | No new headline after the Nov 5 print | Back over the 200D ($73.14) and all three averages |
-| RVLV | Revolve Group | **$1.42B** ✅ | $19.96 | **+8.7%** | No new headline found | Over the 20D ($19.60), still under the 50D and 200D |
-| BJRI | BJ's Restaurants | **$1.39B** ✅ | $63.25 | **+10.0%** | No new headline after the Nov 5 print (comps +8.1%, year raised) | Back over the 20D and 50D; best of the five |
-| EYE | National Vision | **$1.34B** ✅ | $17.22 | +3.0% | No new headline after the Nov 12 print | Laggard; still under the 20D ($17.71) and 200D |
+| AEO | American Eagle | **$3.51B** ✅ | $20.95 | **-7.5%** | **Q3 reported Dec 2.** Proactive: flagship-brand weakness overshadowed an earnings beat; Earnings Whispers: missed the whisper, raised the holiday outlook. Opened Thursday at $19.49 | Still over the 50D ($19.64) and 200D, under the 20D ($21.54). Now 6% over the Street's mean target ($19.70) |
+| SHAK | Shake Shack | **$3.19B** ✅ | $74.34 | **-5.0%** | QSR feature (Dec 3) on its value-and-premium menu positioning; no company news | Gave back most of last week's gain; under the 20D ($75.21), over the 50D and 200D |
+| BJRI | BJ's Restaurants | **$1.46B** ✅ | $66.70 | **+5.5%** | No dated headline found | Over all three averages; RSI 64.7. Best of the five a second week |
+| EYE | National Vision | **$1.46B** ✅ | $18.71 | **+8.7%** | No dated headline found | Back over the 20D ($17.79) and 50D; still under the 200D ($20.18) |
+| RVLV | Revolve Group | **$1.35B** ✅ | $19.04 | **-4.6%** | No dated headline found | Under all three averages again (20D $19.16) |
 
-**Council Note:** All five re-verified below $5B at the Nov 27 close; no rotations. One Finviz news pull covered all five; only AEO had a dated item this week, so the other catalyst cells are carries. All five rose.
+**Council Note:** All five re-verified below $5B at the Dec 4 close; no rotations. One Finviz news pull covered all five; only AEO and SHAK had dated items. Two rose, three fell.
 
 ---
 
@@ -92,21 +92,21 @@ All prices are Fri Nov 27 half-session closes (daily bars, auto-adjusted, pulled
 | Level | Price | Significance |
 |---|---|---|
 | 52W High | $123.75 | Resistance (closing basis, Jan 12) |
-| Week High | $120.05 | Friday intraday |
-| Current Price | $119.97 | Friday close; +6.68% W/W, the week's high close |
-| Old long entry | $118.16 | Nov 2 close; stopped Nov 20 at $112.46 |
-| 20-Day MA | $118.34 | Reclaimed |
-| **New long entry** | **$116.93** | **Mon Nov 23 close, the first close over the 200D** |
-| 200-Day MA | $115.03 | Reclaimed Monday; the stop line |
-| 50-Day MA | $114.69 | Reclaimed |
-| Last week's low close | $112.46 | Nov 20 |
+| Week High | $121.82 | Wednesday intraday |
+| Week's high close | $121.41 | Tuesday |
+| Current Price | $119.95 | Friday close; -0.02% W/W |
+| 20-Day MA | $118.99 | Held all week |
+| **Long entry** | **$116.93** | **Mon Nov 23 close**; +$3.02 |
+| 50-Day MA | $115.64 | — |
+| 200-Day MA | $115.15 | The stop line |
+| Nov 20 low close | $112.46 | — |
 | Prior Range Low | $111.50 | Oct 14 close |
 | Structural Support | $105.22–$105.66 | 52W low zone (closing basis) |
-| RSI(14) | 56.6 | From 39.9 |
+| RSI(14) | 55.0 | From 56.6 |
 
-**Marky Setup Assessment:** **Long from $116.93 (Mon Nov 23 close); +$3.04 at Friday's close. Stop: a close under the 200D ($115.03).** The re-entry rule fired the first session it could. The overhead is $123.75, the 52-week closing high. I don't add until VIX is under 20.
+**Marky Setup Assessment:** **Long from $116.93; +$3.02. Stop: a close under the 200D ($115.15).** The fund stalled $2.34 under the 52-week closing high and gave back a dollar and a half from Tuesday. Nothing broke. VIX is 21.67, still over the 20 I want before adding.
 
-**The relative strength story:** XLY **+6.68% vs SPY +5.58%**, about 1.1 points better. YTD **XLY +1.1% vs SPY +7.6%**. XLP's weekly move is on the staples page.
+**The relative strength story:** XLY **-0.02% vs SPY -0.03%**, level. YTD **XLY +1.1% vs SPY +7.6%**. XLP's week is on the staples page.
 
 ---
 
@@ -114,20 +114,20 @@ All prices are Fri Nov 27 half-session closes (daily bars, auto-adjusted, pulled
 
 | Factor | Level | Implication for XLY |
 |---|---|---|
-| **10Y Treasury** | **4.94%** (4.91%); 30Y 5.32%; 3M bill 4.15% | Flat on the week; held under 5% all week (high 4.98% intraday) |
-| **30Y Mortgage (Freddie Mac)** | **7.21%** (Nov 25), from 7.28%; 15Y 6.54% | Released Wednesday for the holiday (via TipRanks, RateZip, wrenews; Freddie Mac page not read directly this week) |
-| **Conference Board Confidence (Nov)** | **103.3**, from 91.9 (revised; page carried 91.7) | Nov 24 (StockAnalysis, Advisor Perspectives, PR Newswire). Highest since January 2025; expectations 83.6, present situation 132.8 (The Hill). Survey cutoff Nov 17 |
-| **UMich Sentiment (Nov)** | Not re-sourced; one secondary source gives the prelim as 71.8, against 51.0 carried on this page | Conflict not resolved; neither read first-hand. Final not sourced |
-| **Retail sales (Oct)** | +0.2% m/m (carried, Census Nov 17) | November report mid-December |
-| **Black Friday** | Adobe expected online sales over $13B (Investing.com headline, Nov 27); Adobe's September forecast was $12.9B, +9.2% | Actual figures not out when this ran |
-| **Payrolls (Oct)** | +165K; unemployment 4.1% (carried) | November report next week (Reuters week-ahead headline) |
-| **FOMC posture** | 3.75–4.00% (held Oct 28) | Futures pricing not re-sourced; meeting Dec 8–9 |
-| **WTI Crude** | **$83.98** settled Nov 20 (market_state, CLZ26); **~$83** (Fri evening, CL=F $83.08, January contract) | The Nov 27 settlement lands in market_state Saturday. Brent ~$91 (Fri evening, BZ=F) |
-| **DXY** | 104.01 (Fri evening, DX-Y.NYB) | From 103.81; Monday's 104.32 was a 52-week closing high |
-| **VIX** | **23.81**, from 35.89 | Still above its 200D (18.83) |
-| SPY (context) | $728.32, +5.58% W/W | Still under its 200D ($730.98) |
+| **10Y Treasury** | **5.02%** (4.94%); 30Y 5.38%; 3M bill 4.22% | Back over 5% on the Friday close; 5.08% Wed–Thu closes, 5.10% intraday |
+| **30Y Mortgage (Freddie Mac)** | **7.21%** (Dec 3), unchanged; 15Y 6.50% from 6.54% | Freddie Mac release via GlobeNewswire; Khater says purchase applications rose for two weeks |
+| **Payrolls (Nov)** | **Fell** (Reuters headline: "unexpectedly loses jobs"); unemployment **4.0%** | Released Fri Dec 4. The payroll figure was not read first-hand. Bloomberg: traders pared hike bets |
+| **Cyber Monday / Cyber Week** | **$15.6B** online, a record, +9.5% y/y; Cyber Week **$48.6B**, about +10% | Adobe (Dec 1), via Adobe release and Anadolu. Beat Adobe's $15.1B forecast |
+| **Black Friday stores** | Weak foot traffic (Stocktwits headline, Nov 30) | Not quantified; tied to NKE and LULU |
+| **Conference Board Confidence (Nov)** | 103.3 (carried, Nov 24) | December print later this month |
+| **UMich Sentiment** | Not re-sourced | December prelim not yet out |
+| **FOMC posture** | 3.75–4.00%; meeting **Dec 8–9** | Citi expects back-to-back hikes (Stocktwits, Dec 2, via Grid A); hike bets pared Friday. FedWatch odds not sourced |
+| **WTI Crude** | **$83.08** settled Nov 27 (market_state, CLF27); **~$83** (Fri evening, CL=F $83.07) | Flat, provisional. Brent ~$91 (Fri evening, BZ=F) |
+| **DXY** | **104.94** (Fri evening, DX-Y.NYB; provisional) | From 104.01; Thursday's 105.04 was a 52-week closing high |
+| **VIX** | **21.67**, from 23.81 | 18.38 Wednesday; back over 20 Friday |
+| SPY (context) | $728.08, -0.03% W/W | Under its 200D ($732.42) |
 
-**Ophelia Verdict:** Last week I said the consumer numbers were fine and the fund fell anyway. This week the confidence number caught up with the tape: 103.3 is the best reading since January 2025, and the Conference Board ties it to jobs. Mortgages eased seven basis points. I move from cautious to **neutral on the non-megacap names** and stay **underweight the index**, because 40% of it is still two stocks and one of them just rose 16% on merger talk. VIX at 24 is not calm.
+**Ophelia Verdict:** The online number was a record and the payroll number was a loss, and the consumer stocks split along that line: Amazon, the restaurants and the hotels held, the store-based apparel names fell. A jobs loss with unemployment at 4.0% is not a recession print, but it is the first soft one I've seen since the confidence spike. **Neutral on the non-megacap names, underweight the index**, unchanged. The 10-year back over 5% doesn't help housing; mortgages have stopped falling.
 
 ---
 
@@ -135,41 +135,40 @@ All prices are Fri Nov 27 half-session closes (daily bars, auto-adjusted, pulled
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### This Week's Story: The Round Trip
+### This Week's Story: Record Clicks, Empty Aisles
 
-XLY rose **6.68% to $119.97**, its second-best week on the two-year bars, a week after its second-worst. It closed one cent under the Nov 13 close. SPY rose 5.58%.
+XLY closed **$119.95, -0.02%**, a week after its +6.7% bounce. SPY was flat too, after a Friday sell-off in tech.
 
-**Catalyst 1: the market.** VIX fell from 35.89 to 23.81. Grid A's pages carry the AI story: Nvidia reinstated Huang on Monday. Wednesday's AI and tariff selloff took the Nasdaq down 4% (Reuters headline) and Friday's half session undid it.
+**Catalyst 1: the holiday weekend.** Adobe counted a record $15.6 billion online on Cyber Monday and $48.6 billion over Cyber Week, both up about 10%. Store traffic on Black Friday was reported weak, and Nike and Lululemon fell more than 5%.
 
-**Catalyst 2: Tesla.** +15.7%, about 2.9 points of the fund's 6.7, on reports that Tesla and SpaceX boards are negotiating a merger and on robotaxi upgrades. Headlines only.
+**Catalyst 2: off-price retail.** Ross fell five straight sessions, 8.6% in all, to its lowest close since March, with no news; TJX fell 3.4%. Both had beaten in November and held or raised guides.
 
-**Catalyst 3: confidence.** The Conference Board index jumped 11.4 points to 103.3, beating every forecast. The survey closed Nov 17, before last week's selloff finished.
+**Catalyst 3: the reports.** American Eagle beat on profit but showed weakness at its flagship brand and fell 7.5%. Dollar General beat consensus, missed the whisper, opened 5% lower Thursday and finished the week nearly flat.
 
-**Catalyst 4: housing retail and rates.** Lowe's +7.1% and Home Depot +6.8%, up every session, as the 30-year mortgage eased to 7.21%.
+**Catalyst 4: jobs and rates.** November payrolls fell, by Reuters' headline, while unemployment dropped to 4.0%. The 10-year closed back over 5% and mortgages stayed at 7.21%.
 
-**Catalyst 5: the beaten-down names.** Nike +13.4%, Ford +10.4%, DoorDash +10.0%. All 19 tracked names and all five small caps rose.
+**Catalyst 5: Tesla.** +2.7%. The merger is still talk: Tesla's chair said no deal yet.
 
-**The Bottom Line:** Marky is long again from $116.93. **Trigger: XLY moved more than 5% in a week. Issue opened.** Black Friday results and the November payrolls report are the next tests.
+**The Bottom Line:** **No trigger.** XLY -0.02% (threshold ±5%); no major retailer missed (Dollar General beat consensus; American Eagle is a small cap); no confidence print this week; no housing or auto sales collapse found. Lululemon (Dec 8), the FOMC (Dec 8–9) and CPI (Dec 10) are next.
 
 ---
 
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
 
-Company dates are Yahoo Finance calendar dates pulled Nov 27, not company-confirmed; EPS is the Yahoo consensus mean. **Lululemon moved to Dec 8 from Dec 10.**
+Company dates are Yahoo Finance calendar dates pulled Dec 4, not company-confirmed; EPS is the Yahoo consensus mean.
 
 | Company | Ticker | Date | Quarter | EPS Est. | Key Metric to Watch |
 |---|---|---|---|---|---|
-| **Black Friday / Cyber Monday** | — | Nov 27 / Nov 30 | — | — | Adobe's online totals; Cyber Monday forecast $15.1B |
-| **American Eagle** | AEO | Dec 2, 2026 | Q3 | $0.50 | Aerie vs AE comps; the stock is over its mean target |
-| **Dollar General** | DG | Dec 3, 2026 | Q3 | $1.41 | Low-income traffic |
-| **November payrolls** | — | Early December | — | — | Date not re-sourced |
-| **Lululemon** | LULU | **Dec 8, 2026** | Q3 | $1.03 | U.S. comps |
-| **FOMC** | — | Dec 8–9, 2026 | — | — | Hike pricing not re-sourced |
-| **Nike** | NKE | Dec 17, 2026 | Q2 FY2027 | $0.38 | The multi-year sales guide, read first-hand |
+| **Lululemon** | LULU | **Dec 8, 2026** | Q3 | $1.03 | U.S. comps after weak Black Friday traffic |
+| **FOMC** | — | Dec 8–9, 2026 | — | — | Hike or hold after a payroll loss |
+| **CPI (Nov)** | — | Dec 10, 2026 | — | — | — |
+| **Nike** | NKE | Dec 17, 2026 | Q2 FY2027 | $0.38 | The multi-year sales guide |
+| **Tesla / GM / Starbucks** | TSLA / GM / SBUX | Jan 27, 2027 | Q4 | $0.50 / $2.50 / $0.75 | — |
+| **Amazon** | AMZN | Feb 4, 2027 | Q4 | $2.49 | Holiday quarter |
 
-AMZN, TSLA, HD, MCD, TJX, SBUX, LOW, BKNG, MAR, HLT, ROST, DASH, GM, F, CMCSA and DIS are past their prints.
+AEO and DG reported this week; the rest of the tracked names are past their prints and next report from late January.
 
-**Marky's Binary Event Read:** No large holding reports in December. Lululemon and Nike are under 1% of the fund each. The binary events are macro: payrolls and the Fed.
+**Marky's Binary Event Read:** Lululemon is under 1% of the fund. The binaries are the Fed on Wednesday and CPI on Thursday.
 
 ---
 
@@ -177,44 +176,43 @@ AMZN, TSLA, HD, MCD, TJX, SBUX, LOW, BKNG, MAR, HLT, ROST, DASH, GM, F, CMCSA an
 
 ### 🟢 Bull Case
 - **A close over $123.75** puts the fund at a 52-week closing high
-- **Black Friday and Cyber Monday beat** Adobe's forecasts, confirming the confidence print
-- **Mortgages keep easing** toward 7% and housing retail extends
+- **The Fed holds** after the payroll loss and the 10Y slips back under 5%
+- **Adobe's online records carry through December**
 - **VIX back under 20**
 
 ### 🔴 Bear Case
-- **A close back under the 200D ($115.03)** stops the new long and makes this week a bounce inside a downtrend
-- **Tesla merger talk fades**; at 18.8% of the fund a reversal of this week's 15.7% would cost about 3 points
-- **Wednesday's tariff proposals** become policy (Reuters headline only; details not sourced)
-- **The confidence survey is stale**: it closed Nov 17, before the worst of last week's selloff
+- **A close under the 200D ($115.15)** stops the long
+- **A Fed hike on Dec 9** with the 10Y over 5% and mortgages stuck at 7.21%
+- **The payroll loss starts a trend**; the next confidence print turns down
+- **Store-based retail keeps losing** to online through the holiday
 
 ### ⚠️ The Wild Card
-**Tesla–SpaceX.** If a merger is announced, the fund's second-largest holding becomes a different company with a different risk profile. Nothing has been announced; RBC expects an announcement by early 2027 (Stocktwits headline, Nov 24).
+**Tesla–SpaceX.** IBT reports an announcement could come before Christmas; Tesla's chair says no deal yet. At 18.7% of the fund, the terms matter.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Confidence at a 22-month high and mortgages lower: the consumer case is better than it was a week ago. The index case still runs through two stocks. Neutral on the rest, underweight the index."*
+**Ophelia:** *"Record online sales, a payroll loss, the 10-year back over 5%. Neutral on the rest, underweight the index, and I want to see the Fed before I change either."*
 
-**Marky:** *"Long from $116.93, the first close over the 200-day. Up $3.04. Stop is a close under $115.03. Next resistance is the 52-week closing high at $123.75."*
+**Marky:** *"Long from $116.93, up $3.02. Stop is a close under $115.15. Overhead is $123.75."*
 
-**Cecil:** *"Nike rose 13% on no news and now sits over its target; that's not a buy. The autos are under seven times earnings. Booking is still 12 times and still under its averages; I wait for the tape."*
+**Cecil:** *"Ross is 29% under its target and I still wait for the holiday number. The autos and Booking are the cheap ones; none of them moved for me this week."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET): daily bars through the Fri Nov 27 close for XLY and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 20 daily-bar close; 20D/50D/200D, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, yields, market caps, AUM; XLY top-10 weights via funds_data (unchanged since Nov 6); earnings-calendar dates and consensus EPS. CSVs in the job's local working folder: quotes_XLY.csv, quotes_MAC.csv, top10_XLY.csv, bars_*.csv
-- Conference Board November confidence: StockAnalysis, Advisor Perspectives (Nov 24), PR Newswire release (Nov 24), The Hill
-- Freddie Mac PMMS Nov 25: TipRanks, RateZip (Nov 26), wrenews; Freddie Mac's own page not read this week
-- Finviz news headlines (pulled Nov 27): Tesla (IBD, Stocktwits, Proactive, MarketWatch), Amazon (MarketWatch, Investing.com Adobe headline), DoorDash (InvestorsHub), AEO (Earnings Whispers), market wraps (Reuters, Bloomberg, CNBC)
-- Adobe 2026 holiday forecast (news.adobe.com, Sept 2026)
-- Market context (Nvidia, SPY, VIX): this repo's wiki/tech.md and logs/cron.log, Grid A run of Nov 27; not re-sourced here
-- WTI settlement: repo data/market_state.json (Nov 20, CLZ26 $83.98)
-- Not re-sourced this week: UMich November sentiment (conflicting figures); Black Friday actuals; Fed-funds futures; payrolls date; the tariff proposals; any Tesla or Nike filing; news on SHAK, RVLV, BJRI, EYE; holdings count and beta
+- yfinance 1.6.0 (pulled Fri Dec 4, 2026, ~10:45 PM ET): daily bars through the Fri Dec 4 close for XLY and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 27 daily-bar close; 20D/50D/200D, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, yields, market caps, AUM, beta; XLY top-10 weights via funds_data (refreshed Dec 4); dividends (HD, MCD, NKE, GM, HLT); earnings-calendar dates and consensus EPS
+- Freddie Mac PMMS Dec 3 ("Mortgage Rates Hold Steady at 7.21%", GlobeNewswire release)
+- Adobe Cyber Monday 2026 (news.adobe.com, Dec 1; Anadolu Agency)
+- Finviz news headlines (pulled Dec 4): Reuters (November payrolls; Wall Street drop), Bloomberg (Treasuries rally on weak jobs; Tesla China nod), WSJ (Tesla chair, Dec 3; OpenAI misses targets; Nvidia 10-Q delay), IBT (Tesla–SpaceX timing), InvestorsHub (Tesla annual meeting; DG), NY Post (Amazon NYC), Stocktwits (NKE/LULU Black Friday traffic, Nov 30), Proactive and Earnings Whispers (AEO, DG), Investing.com (TJX S&P upgrade, Nov 30; Ford upgrade, Dec 4), QSR (Shake Shack)
+- Fed context (Citi hike call): this repo's Grid A pages of Dec 4; not re-sourced here
+- WTI settlement: repo data/market_state.json (Nov 27, CLF27 $83.08)
+- Not re-sourced this week: the November payroll figure; UMich; FedWatch odds; any cause for ROST's, CMCSA's or RVLV's moves; catalysts for BJRI and EYE; holdings count
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-11-27 (data as of Fri 2026-11-27 close; Grid B Friday-night run)*
+*Last updated by Saturday Research Crew: 2026-12-04 (data as of Fri 2026-12-04 close; Grid B Friday-night run)*
 *Next update: Every Saturday*
-*Data sources: yfinance (Yahoo-sourced), repo market_state, Freddie Mac, company IR releases and SEC filings, Council desk logs*
+*Data sources: yfinance (Yahoo-sourced), repo market_state, Freddie Mac, Adobe, company IR releases and SEC filings, Council desk logs*
