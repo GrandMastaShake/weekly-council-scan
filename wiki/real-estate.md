@@ -2,7 +2,7 @@
 
 > **Sector:** Real Estate | **ETF:** Real Estate Select Sector SPDR (XLRE) | **Expense Ratio:** 0.08%
 >
-> *"The 10-year closed under 5% for a second Friday, 4.94%, and this time the fund went with it: XLRE rose 3.96% to $44.14, back over its 200-day on Tuesday. That's the condition I set last week, and I'm back to normal size. Every large name rose. Simon closed at a two-year high. Mortgages eased to 7.21%. The rally was a risk-on week, not a rates week, but the 10-year didn't fight it, and for this sector that's enough."* — Ophelia
+> *"The 10-year closed 5.02% on Friday, back over 5% after two Fridays under, and the fund rose anyway: XLRE +0.50% to $44.36, its high close of the week, on the day payrolls fell and tech sold off. Welltower closed at a two-year high. Mortgages held at 7.21%. My condition for normal size was a 10-year under 5% with the fund over its 200-day; I have the second half of that and not the first. I go back to half size and wait for the Fed."* — Ophelia
 
 ---
 
@@ -10,20 +10,20 @@
 
 | Metric | Current | 1W Ago | Change |
 |---|---|---|---|
-| Price | $44.14 | $42.46 | **+3.96%** |
+| Price | $44.36 | $44.14 | **+0.50%** |
 | 52W Range | $38.96 – $45.63 (closing basis, dividend-adjusted bars) | $38.96 – $45.63 | Unchanged |
-| AUM | ~$8.2B (yfinance totalAssets) | ~$8.2B (carried) | — |
-| YTD Return | **+12.0%** (price basis) | +7.8% | ~4.4 pts ahead of SPY (+7.6%) |
-| P/E Ratio | ~29.5 (yfinance trailing) | ~29.6 | yfinance |
-| Dividend Yield | ~3.34% (yfinance) | ~3.34% | vs the 4.94% 10Y, **-160bp** (from -157bp) |
-| Beta | ~0.93 (3Y; carried) | ~0.93 | — |
+| AUM | ~$8.3B (yfinance totalAssets) | ~$8.2B | yfinance |
+| YTD Return | **+12.6%** (price basis) | +12.0% | ~5 pts ahead of SPY (+7.6%) |
+| P/E Ratio | ~29.6 (yfinance trailing) | ~29.5 | yfinance |
+| Dividend Yield | ~3.30% (yfinance) | ~3.34% | vs the 5.02% 10Y, **-172bp** (from -160bp) |
+| Beta | ~0.78 (yfinance beta3Year) | ~0.93 (carried) | Now read from yfinance |
 | Total Holdings | ~30 (carried) | — | — |
 
-Week path (four sessions; Thanksgiving closed, Friday half day): Mon $42.90, **Tue $43.46**, Wed $43.86, **Fri $44.14**. Four higher closes. Intraday range **$42.51–$44.17**. Every last bar is dated Fri Nov 27; the half session had settled when pulled, so no repair pull. The Nov 20 close matches last week's page.
+Week path: Mon $43.69, **Tue $43.56** (week's low close), Wed $43.79, Thu $43.89, **Fri $44.36**. Intraday range **$43.27–$44.44**. Every last bar is dated Fri Dec 4 and looked settled when pulled (~10:45 PM ET), so no repair pull. The Nov 27 close matches last week's page.
 
-**Marky Tape Read:** **Long again from $43.46.** The re-entry rule was a close over the 200D; Monday's $42.90 missed it ($43.05), Tuesday's $43.46 cleared it ($43.06) and I took it there. Friday's $44.14 is **+$0.68**. The fund is over the 20D ($43.88), the 50D ($42.62) and the 200D ($43.09). RSI **57.3**, from 40.8. Fifth-best week on the two-year bars. Stop: a close back under the 200D.
+**Marky Tape Read:** **Long from $43.46; +$0.90.** Monday and Tuesday slipped to $43.56, 44 cents over the 200D ($43.12); then three higher closes, Friday the best (+1.1%). The fund is over the 20D ($43.85), the 50D ($42.79) and the 200D. RSI **58.8**, from 57.3. Stop unchanged: a close under the 200D.
 
-**Ophelia Macro Read:** **The 10-year closed 4.94%** (4.91%), under 5% all week (high 4.98% intraday). **The 30-year 5.32%** (5.30%). 3M bill 4.15%. **SPY +5.58%; VIX 23.81** (35.89). **Freddie Mac's 30-year eased to 7.21%** (Nov 25, released a day early) from 7.28%; 15-year 6.54% (via TipRanks and RateZip; Freddie's page not read directly). **Conference Board confidence 103.3** (Nov 24) from 91.9, the best since January 2025. **Trepp:** the November CMBS report is not yet out (due early December); October's 7.87% stands. No Fed-pricing update was sourced. **DXY 104.01** (Fri evening).
+**Ophelia Macro Read:** **The 10-year closed 5.02%** (4.94%), with 5.08% closes Wednesday and Thursday and a 5.10% intraday high; Friday's weak payrolls pulled it back from there. **The 30-year 5.38%** (5.32%); 3M bill 4.22%. **November payrolls fell** (Reuters headline: "unexpectedly loses jobs"; unemployment 4.0%) and Bloomberg reports traders pared Fed-hike bets. **Freddie Mac's 30-year held at 7.21%** (Dec 3 release); 15-year 6.50%. **SPY -0.03%; VIX 21.67** (23.81). **Trepp:** the November CMBS report was not found; KBRA's index for its rated private-label CMBS rose 8bp to **7.8%** in November (KBRA research note). **DXY 104.94** (Fri evening).
 
 ---
 
@@ -31,31 +31,30 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $42.90, **T
 
 | Rank | Ticker | Name | Weight | Price | Change | Yield | Mean Target (Implied) | RSI | Signal |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | WELL | Welltower | 11.3% | $249.69 | +3.89% | 1.4% | $265.45 (+6.3%) | 62.9 | 🔥 |
-| 2 | PLD | Prologis | 8.1% | $126.95 | +3.63% | 3.4% | $152.07 (+19.8%) | 48.3 | ⚠️ |
-| 3 | EQIX | Equinix | 6.7% | $984.87 | +1.72% | 2.1% | $1,234.88 (+25.4%) | 44.6 | ⚠️ |
-| 4 | AMT | American Tower | 5.9% | $184.93 | +0.39% | 3.9% | $216.13 (+16.9%) | 50.7 | ⚡ |
-| 5 | PSA | Public Storage | 5.0% | $338.20 | +3.93% | 3.6% | $344.39 (+1.8%) | 66.1 | 🔥 |
-| 6 | SPG | Simon Property Group | 4.8% | $235.27 | +4.87% | 3.9% | $235.24 (0.0%) | 67.8 | 🔥 |
-| 7 | DLR | Digital Realty Trust | 4.3% | $167.16 | +2.89% | 2.9% | $224.00 (+34.0%) | 40.9 | ⚠️ |
-| 8 | VMRK | Vivmark Residential | 4.3% | $65.56 | +4.00% | 4.3% | $71.82 (+9.5%) | 61.4 | ⚡ |
-| 9 | VTR | Ventas | 4.3% | $88.59 | +2.36% | 2.4% | $99.82 (+12.7%) | 55.8 | ⚡ |
-| 10 | O | Realty Income | 4.3% | $60.51 | +4.27% | 5.5% | $63.77 (+5.4%) | 67.5 | 🔥 |
-| — | CBRE | CBRE Group | (outside top 10) | $139.80 | **+10.32%** | — | $170.25 (+21.8%) | 60.8 | 🔥 |
-| — | CCI | Crown Castle | (outside top 10) | $84.20 | +2.18% | 5.1% | $93.61 (+11.2%) | 50.0 | ⚡ |
-| — | SBAC | SBA Communications | (outside top 10) | $177.63 | +2.48% | 2.9% | $222.19 (+25.1%) | 47.7 | ⚡ |
+| 1 | WELL | Welltower | 11.7% | $254.11 | +1.77% | 1.4% | $266.68 (+4.9%) | 64.1 | 🔥 |
+| 2 | PLD | Prologis | 8.0% | $128.37 | +1.12% | 3.4% | $152.07 (+18.5%) | 52.9 | ⚠️ |
+| 3 | EQIX | Equinix | 6.4% | $1,014.52 | **+3.01%** | 2.0% | $1,234.88 (+21.7%) | 51.3 | ⚡ |
+| 4 | AMT | American Tower | 5.7% | $187.78 | +1.54% | 3.9% | $217.13 (+15.6%) | 55.4 | ⚡ |
+| 5 | SPG | Simon Property Group | 5.1% | $232.59 | -1.14% | 4.0% | $238.76 (+2.7%) | 60.9 | ⚡ |
+| 6 | PSA | Public Storage | 5.0% | $338.20 | 0.00% | 3.6% | $344.39 (+1.8%) | 61.9 | ⚡ |
+| 7 | VMRK | Vivmark Residential | 4.5% | $66.39 | +1.27% | 4.3% | $71.78 (+8.1%) | 62.9 | ⚡ |
+| 8 | O | Realty Income | 4.4% | $60.25 | +0.02% (adj.) | 5.5% | $63.82 (+5.9%) | 63.1 | ⚡ |
+| 9 | VTR | Ventas | 4.4% | $90.74 | +2.43% | 2.3% | $100.18 (+10.4%) | 63.1 | 🔥 |
+| 10 | CBRE | CBRE Group | 4.4% | $136.08 | -2.66% | — | $170.25 (+25.1%) | 54.0 | ⚠️ |
+| — | DLR | Digital Realty Trust | (left the top 10) | $169.42 | +1.35% | 2.9% | $223.70 (+32.0%) | 45.3 | ⚠️ |
+| — | CCI | Crown Castle | (outside top 10) | $85.90 | +2.02% | 5.1% | $94.02 (+9.5%) | 54.7 | ⚡ |
+| — | SBAC | SBA Communications | (outside top 10) | $181.70 | +2.29% | 2.9% | $222.19 (+22.3%) | 53.6 | ⚡ |
 
 > 🔥 = New high / strong momentum | ⚡ = Neutral / stable | 🔴 = Breakdown / rate-pressure | ⚠️ = Pullback / caution
-> *Prices are Fri Nov 27 half-session closes (daily bars, auto-adjusted, pulled Fri evening ~10:40 PM ET); weekly changes are against the settled Fri Nov 20 closes, which match last week's page. VMRK was priced in a separate pull. Yields, targets and RSI are from the same pull. **Weights (Yahoo funds_data, Nov 27): WELL 11.3%, PLD 8.1%, EQIX 6.7%, AMT 5.9%, PSA 5.0%, SPG 4.8%, DLR 4.3%, VMRK 4.3%, VTR 4.3%, O 4.3%** — the same snapshot since Nov 6; Yahoo has not refreshed it.*
+> *Prices are Fri Dec 4 closes (daily bars, auto-adjusted, pulled Fri evening ~10:45 PM ET); weekly changes are against the settled Fri Nov 27 closes. **Restatement:** O's adjusted Nov 27 bar reads $60.24 (page $60.51; $0.274 dividend ex Nov 30); the bar is used. All other Nov 27 closes match. Yields, targets and RSI are from the same pull. **Weights (Yahoo funds_data, Dec 4): WELL 11.7%, PLD 8.0%, EQIX 6.4%, AMT 5.7%, SPG 5.1%, PSA 5.0%, VMRK 4.5%, O 4.4%, VTR 4.4%, CBRE 4.4%.** Yahoo refreshed the snapshot for the first time since Nov 6: **CBRE enters the top ten and Digital Realty (4.3% last snapshot) leaves it.***
 
-**The week, by group.** All thirteen large names rose.
-- **Brokerage led.** **CBRE +10.3%**, back over all three averages, with the S&P's best week since April 2025 behind it.
-- **Malls and net lease.** **SPG +4.9%** to $235.27, a new two-year closing high and right on the Street's mean target. CRE Daily and Bisnow report Simon suing to evict a José Andrés-affiliated restaurant over $2M of unpaid rent; a tenant dispute, not a credit signal. **O +4.3%**, back over its 200D ($60.16).
-- **Healthcare and storage.** WELL +3.9% to within 57 cents of its July closing high; PSA +3.9%, VTR +2.4%.
-- **Logistics.** **PLD +3.6%** off last week's 52-week closing low ($122.50); still under the 20D, 50D and 200D. CRE Daily (Nov 27) reports Prologis sold a Lehigh Valley warehouse to Fluidstack, an AI-cloud company, for $163M. A sale, not a lease; not read.
-- **Data centers and towers lagged.** EQIX +1.7% and DLR +2.9% recovered less than a third of last week's losses; both stay under all three averages. AMT +0.4%, CCI +2.2%, SBAC +2.5%. **No data-center leasing announcement was found this week.**
+**The week, by group.** Ten of the thirteen large names rose, PSA was flat, SPG and CBRE fell.
+- **Healthcare led.** **WELL +1.8%** to $254.11, a 52-week and two-year closing high; **VTR +2.4%**.
+- **Data centers and towers caught up a little.** **EQIX +3.0%** back to its 50D ($1,008.09) and just under the 20D and 200D; **DLR +1.4%**, still under all three averages. **SBAC +2.3%, CCI +2.0%, AMT +1.5%.** **No data-center leasing announcement was found this week.**
+- **Logistics.** **PLD +1.1%**, back over its 20D ($127.23), still under the 50D and 200D.
+- **Malls and brokerage gave some back.** **SPG -1.1%** from last week's two-year high; **CBRE -2.7%** after its +10.3% week. **O** and **PSA** flat.
 
-**Cecil Fundamental Read:** I hold O from $56.08 (5.5% yield, 7.9% in the money) and Prologis. Simon is at its target and its high; good for holders, nothing for me. DLR at $167 is still 34% under its target and lagged the bounce; I said I'd wait for the AI selling to stop, and one week of tech rallying isn't that. Crown Castle at 5.1% stays on my study list.
+**Cecil Fundamental Read:** I hold O from $56.08 (5.5% yield, 7.4% in the money) and Prologis. Welltower at a two-year high at 85x forward earnings (yfinance) is a momentum name now, not mine. Digital Realty left the top ten at 32% under its target and still under every average; I keep waiting. Crown Castle at 5.1% stays on my study list.
 
 ---
 
@@ -65,13 +64,13 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $42.90, **T
 
 | Ticker | Name | Mkt Cap | Price | Weekly Change | Yield | Signal | Council Read |
 |---|---|---|---|---|---|---|---|
-| UE | Urban Edge Properties | $2.91B | $21.10 | +2.88% | 4.0% | ⚡ | No dated item found. Back over the 200D ($21.04) by six cents |
-| GTY | Getty Realty | $1.96B | $29.16 | +2.82% | 6.9% | ⚡ | No dated item found. Over the 20D and 50D, under the 200D ($31.30) |
-| CTO | CTO Realty Growth | $0.78B | $20.15 | +2.65% | 7.5% | ⚡ | No dated item found. Over the 20D and 200D, five cents under the 50D |
-| SAFE | Safehold | $0.69B | $9.80 | **+5.83%** | 7.3% | ⚠️ | No new dated item. **Monday's $9.24 was another two-year closing low**, then three up days. Still under all three averages; RSI 40.3 |
-| BRT | BRT Apartments | $0.25B | $13.41 | **+6.18%** | 7.6% | ⚠️ | No dated item found. **Monday's $12.43 was a new two-year closing low** (old: $12.56), then +7.9% to Friday. Over the 20D, under the 50D and 200D |
+| UE | Urban Edge Properties | $2.87B | $20.83 | -1.28% | 4.1% | ⚡ | No dated item found. Slipped back under the 200D ($21.06); over the 20D and 50D |
+| GTY | Getty Realty | $1.92B | $28.54 | -2.13% | 7.1% | ⚡ | No dated item found. Under the 20D ($28.58) by four cents and the 200D; over the 50D |
+| CTO | CTO Realty Growth | $0.77B | $19.74 | -2.03% | 7.8% | ⚡ | No dated item found. Under all three averages (20D $19.98) |
+| SAFE | Safehold | $0.65B | $9.29 | **-5.20%** | 7.6% | 🔴 | No dated item found. **Wednesday's $9.20 was another two-year closing low.** Under all three averages; RSI 36.4. The Nov 3 print put the dividend "under scrutiny" (Earnings Whispers) |
+| BRT | BRT Apartments | $0.24B | $12.80 | **-4.55%** | 7.6% | ⚠️ | No dated item found. Friday volume 417K against a 20-day average of 72K. 37 cents over its Nov 23 two-year closing low ($12.43); under all three averages |
 
-**Small-Cap Sector Read:** All five re-verified under $5B at the Nov 27 close. No rotations. All five rose. Safehold and BRT both set two-year closing lows on Monday before bouncing; last week's credit read on Safehold stands until it holds over its 20D ($10.14).
+**Small-Cap Sector Read:** All five re-verified under $5B at the Dec 4 close. No rotations. All five fell, in a week the fund rose. Safehold made another two-year low and BRT traded six times its usual volume on Friday without a headline; the credit read on both stands, and the "credit stress" scenario's trigger (a break of last week's lows) was hit by SAFE.
 
 ---
 
@@ -80,22 +79,21 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $42.90, **T
 | Level | Price | Significance |
 |---|---|---|
 | 52W High | $45.63 | Untouched since July 28 |
-| **Current Price** | **$44.14** | Fri 11/27 close; +3.96% W/W; the week's high close |
-| 20-Day MA | $43.88 | Reclaimed Wednesday |
-| **New long entry** | **$43.46** | **Tue Nov 24 close, the first close over the 200D** |
-| 200-Day MA | $43.09 | Reclaimed Tuesday; the stop line |
-| Old stop exit | $42.88 | Nov 19 |
-| 50-Day MA | $42.62 | Reclaimed Monday |
-| Week Low | $42.51 | Monday intraday |
-| Last week's low close | $42.46 | Nov 20 |
-| Oct 28 close | $42.13 | — |
+| Week High | $44.44 | Friday intraday |
+| **Current Price** | **$44.36** | Fri 12/4 close; +0.50% W/W; the week's high close |
+| 20-Day MA | $43.85 | Held Wednesday on |
+| Week's low close | $43.56 | Tuesday |
+| **Long entry** | **$43.46** | **Tue Nov 24 close**; +$0.90 |
+| 200-Day MA | $43.12 | The stop line |
+| 50-Day MA | $42.79 | — |
+| Oct 28 close | $42.13 | Ophelia's defensive line |
 | The Magnet | $40.00 | Untested |
 | Structural Low | $38.96 | 52W bottom (closing basis) |
-| RSI(14) | 57.3 | From 40.8 |
+| RSI(14) | 58.8 | From 57.3 |
 
-**Marky Setup Assessment:** **Long from $43.46 (Tuesday's close over the 200D), +$0.68.** Stop: a close under the 200D ($43.09). Last week the fund fell while yields fell; this week it rose with yields flat. I'll take a fund that moves with the tape over one that ignores it. Overhead: $45.63, the 52-week closing high.
+**Marky Setup Assessment:** **Long from $43.46, +$0.90.** Stop: a close under the 200D ($43.12). The fund rose on the day the 10-year was back over 5%, because the 10-year was falling that day. Overhead: $45.63, the 52-week closing high, $1.27 away.
 
-**The relative strength story:** XLRE **+3.96% vs SPY +5.58%**, about 1.6 points behind in a risk-on week. YTD: **XLRE +12.0% vs SPY +7.6%**. XLP +2.45%, XLY +6.68% and XLB +7.88% in the same week.
+**The relative strength story:** XLRE **+0.50% vs SPY -0.03%**, about half a point better; XLB +0.84%, XLY -0.02%, XLP -0.06% the same week. YTD: **XLRE +12.6% vs SPY +7.6%**.
 
 ---
 
@@ -103,96 +101,94 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $42.90, **T
 
 | Factor | Level | Implication for XLRE |
 |---|---|---|
-| 10Y Treasury | **4.94%** Fri close (4.91%) | **Second Friday under 5%**; under 5% every day this week. Not a new break above 5% or below 4%; no rate trigger. Issue #206 stands as opened |
-| 30Y Treasury | **5.32%** (5.30%) | Flat |
-| 30Y Mortgage | **7.21%** (Freddie Mac, Nov 25), from 7.28%; 15Y 6.54% | Via secondary sources; picks up last Friday's drop in yields |
-| Consumer confidence | **103.3** (Conference Board, Nov 24), from 91.9 | Helps mall and strip tenants (SPG, UE) |
-| Fed Posture | 3.75–4.00% (held Oct 28); Dec 8–9 meeting | Futures pricing not re-sourced |
-| DXY | 104.01 (Fri evening, DX-Y.NYB) | Monday's 104.32 a 52-week closing high |
-| Data Center Demand | **No new leasing announcement found**; EQIX +1.7%, DLR +2.9% | Prologis's $163M warehouse sale to Fluidstack (CRE Daily, Nov 27) is an AI-adjacent sale, not a leasing announcement. October's record bookings (#189) remain the last hard data |
-| Trepp CMBS Delinquency | October: overall 7.87% (carried); November report not yet found | Due early December |
+| 10Y Treasury | **5.02%** Fri close (4.94%) | **Back over 5% on a weekly close**, after two Fridays under (4.91%, 4.94%). The trigger condition is met; **standing issue #206** (10Y above 5%, opened Nov 13) is still open, so no duplicate issue was opened. Not near 4% |
+| 30Y Treasury | **5.38%** (5.32%) | — |
+| 30Y Mortgage | **7.21%** (Freddie Mac, Dec 3), unchanged; 15Y 6.50% from 6.54% | Freddie Mac release via GlobeNewswire; Khater cites two weeks of rising purchase applications |
+| Payrolls (Nov) | Fell (Reuters headline); unemployment 4.0% | The figure was not read first-hand |
+| Fed Posture | 3.75–4.00%; **Dec 8–9** meeting | Hike bets pared Friday (Bloomberg headline); Reuters reports money-market inflows at a 6½-year high on hike expectations. FedWatch odds not sourced |
+| DXY | 104.94 (Fri evening, DX-Y.NYB) | Thursday's 105.04 a 52-week closing high |
+| Data Center Demand | **No new leasing announcement found**; EQIX +3.0%, DLR +1.4% | October's record bookings (#189) remain the last hard data. DLR dropped out of Yahoo's top ten |
+| CMBS Delinquency | **Trepp November not found**; October 7.87% (carried). **KBRA November: 7.8%, +8bp** (KBRA-rated private-label CMBS) | Different index; not a Trepp substitute |
 | CRE refinancing | No new default found this week | — |
-| SPY (context) | $728.32, **+5.58% W/W**; VIX **23.81** | — |
+| SPY (context) | $728.08, **-0.03% W/W**; VIX **21.67** | — |
 
-**Ophelia Verdict:** **Back to normal size.** Last week I asked for a second Friday under 5% with the fund back over its 200-day before adding. I have both: 4.94% and $44.14 against a 200D of $43.09. Mortgages eased and confidence jumped. What I don't have is a reason for yields to fall further; the 10Y was flat on the week. Defensive again on a 10Y close over 5.30% or a fund close under $42.13.
+**Ophelia Verdict:** **Back to half size.** I went to normal size on a second Friday under 5% with the fund over its 200-day. The 10-year is back at 5.02%, so half of that condition is gone. The fund didn't break, which is worth noting: on Friday it rose with yields falling, the way a rate-sensitive sector should. The Fed meets Tuesday and Wednesday and CPI follows Thursday; I don't add into that. Normal size again on a Friday close under 5%; defensive on a 10Y close over 5.30% or a fund close under $42.13.
 
 ---
 
-## THE WEEKLY NARRATIVE — What's Actually Moving XLRE (week ending 2026-11-27)
+## THE WEEKLY NARRATIVE — What's Actually Moving XLRE (week ending 2026-12-04)
 
-### This Week's Story: Rates Held, the Fund Followed the Tape
+### This Week's Story: 5% Again, and the Fund Shrugged
 
-XLRE rose **3.96% to $44.14**, four higher closes, while SPY rose 5.58%.
+XLRE rose **0.50% to $44.36**, closing the week at its high, while SPY was flat.
 
-**The 10-year stayed put.** It closed 4.94%, three basis points higher, under 5% every day. After last week's flight to bonds, it did not give the yield back.
+**The 10-year went back over 5%.** It closed at 5.08% Wednesday and Thursday as Wall Street talked about Fed hikes, then fell to 5.02% Friday when November payrolls showed a loss.
 
-**The fund got its 200-day back.** Tuesday's $43.46 close was over the 200-day; Marky re-entered and Ophelia went back to normal size on Friday's second close under 5%.
+**The fund held its 200-day.** Tuesday's $43.56 was the low close, 44 cents over the line, and Friday was the best day of the week.
 
-**Every large name rose.** CBRE led with 10.3%. Simon closed at a two-year high, on its Street target. Realty Income and Welltower rose about 4%.
+**Healthcare and data centers led.** Welltower made a two-year high; Equinix rose 3%. No leasing news was found.
 
-**Data centers lagged.** Equinix and Digital Realty recovered less than a third of last week's losses. No leasing news was found.
+**The index changed.** Yahoo's refreshed holdings put CBRE in the top ten and took Digital Realty out.
 
-**Mortgages eased.** Freddie Mac's 30-year fell to 7.21% from 7.28%, and the Conference Board's confidence index jumped to its best since January 2025.
+**The small caps didn't follow.** All five fell; Safehold made another two-year low.
 
-**The small caps bounced off lows.** Safehold and BRT set two-year closing lows Monday and rose the rest of the week.
-
-**The Bottom Line:** **No trigger:** XLRE +3.96% (threshold ±5%); no REIT reported; no data-center leasing announcement found; no CRE refinancing default found; the 10Y at 4.94% is not a new break above 5% or below 4%.
+**The Bottom Line:** **The 10Y closed back above 5% (5.02%), a new break after two Fridays under; issue #206 is open for the 10Y above 5%, so it was not duplicated.** XLRE +0.50% (threshold ±5%); no REIT reported; no data-center leasing announcement found; no CRE refinancing default found.
 
 ---
 
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
 
-Company dates are Yahoo Finance calendar dates pulled Nov 27, not company-confirmed. **Yahoo has rolled most past dates forward to February.**
+Company dates are Yahoo Finance calendar dates pulled Dec 4, not company-confirmed.
 
 | Company / Event | Ticker | Date | Key Metric |
 |---|---|---|---|
-| **Freddie Mac PMMS** | — | Nov 25 ✔ | **7.21%**, from 7.28% |
-| **Trepp CMBS (Nov)** | — | Early December | Office; whether October's dip was one loan |
-| **November payrolls** | — | Early December (date not re-sourced) | — |
-| **FOMC** | — | Dec 8–9 | Whether a hike is still priced |
-| **CPI (Nov)** | — | Thu Dec 10 | Whether October's heat repeats |
+| **Freddie Mac PMMS** | — | Dec 3 ✔ | **7.21%**, unchanged |
+| **Trepp CMBS (Nov)** | — | Not yet found | Office; whether October's dip held |
+| **FOMC** | — | Dec 8–9 | Hike or hold after the payroll loss |
+| **CPI (Nov)** | — | Thu Dec 10 | — |
 | **Prologis** | PLD | Jan 20, 2027 | Q4 2026 |
 | **Simon Property** | SPG | Feb 1, 2027 | Q4 2026 |
 | **Welltower / Equinix / Digital Realty** | WELL / EQIX / DLR | Feb 9 / Feb 10 / Feb 11, 2027 | Q4 2026 |
+
+Dates re-pulled Dec 4; unchanged from last week.
 
 ---
 
 ## RISK SCENARIOS
 
-| Scenario | Probability (ch. from 11/20) | Trigger | XLRE Impact | Action |
+| Scenario | Probability (ch. from 11/27) | Trigger | XLRE Impact | Action |
 |---|---|---|---|---|
-| Runs to the 52W high | 25% (new) | 10Y drifts toward 4.75%; risk-on holds | +3% to $45.63 | Hold full size |
-| Range $43–$45 | 35% (was 30%, "$42–$43.7") | VIX 20–25; yields flat | ±2% | Hold |
-| Loses the 200D again | 20% (was 30%, "recovers the 200D") | Payrolls or CPI push yields back toward 5% | -3% | Marky's stop |
+| Runs to the 52W high | 20% (was 25%) | Fed holds; 10Y back under 5% | +3% to $45.63 | Ophelia back to normal size |
+| Range $43–$45 | 35% (unchanged) | 10Y holds 4.9–5.1% | ±2% | Hold half size |
+| Loses the 200D again | 25% (was 20%) | Fed hikes; CPI hot on Dec 10 | -3% | Marky's stop |
 | Rate scare returns | 10% (unchanged) | 10Y back over 5.30% | -4–6% | Ophelia defensive |
-| Credit stress | 10% (was 15%) | Safehold and BRT break Monday's lows | Small caps -10% | Stay out of SAFE and BRT |
+| Credit stress | 10% (unchanged) | SAFE broke Monday's low (Wednesday); spreads to large caps | Small caps -10% | Stay out of SAFE and BRT |
 
-*Probabilities are the desk's judgment, not a model output. Last week's "AI selloff keeps hitting data centers" case (25%) is folded into the 200D case after tech's rebound.*
+*Probabilities are the desk's judgment, not a model output.*
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Second Friday under 5%, fund over its 200-day: that was my condition, and I'm back to normal size. Defensive on a 10Y over 5.30% or a close under $42.13."*
+**Ophelia:** *"The 10-year is back at 5.02%; I'm back to half size. Normal again on a Friday under 5%. Defensive on a 10Y over 5.30% or a close under $42.13."*
 
-**Marky:** *"Long from $43.46, the first close over the 200-day. Up 68 cents. Stop is a close under $43.09; overhead is $45.63."*
+**Marky:** *"Long from $43.46, up 90 cents. Stop is a close under $43.12; overhead is $45.63."*
 
-**Cecil:** *"Realty Income and Prologis I hold. Simon is at its target. Digital Realty lagged the bounce at 34% under the Street, and I still wait."*
+**Cecil:** *"Realty Income and Prologis I hold. Welltower is a momentum stock at its high. Digital Realty is out of the top ten and still under every average; I still wait."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET; VMRK in a separate pull): daily bars through the Fri Nov 27 close for XLRE, ^TNX, ^TYX, ^IRX and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 20 daily-bar close; 20D/50D/200D by day, Wilder RSI(14), 52-week and two-year closing highs and lows; mean targets, yields, market caps, AUM; XLRE top-10 weights via funds_data; earnings-calendar dates. CSVs in the job's local working folder: quotes_XLRE.csv, quotes_VMRK.csv, quotes_MAC.csv, top10_XLRE.csv, bars_*.csv
-- Freddie Mac PMMS Nov 25 (7.21%; 15-year 6.54%) via TipRanks, RateZip and wrenews; Freddie Mac's page not read directly this week
-- Conference Board November confidence: StockAnalysis, Advisor Perspectives, PR Newswire (Nov 24)
-- Finviz headlines: CRE Daily (Prologis / Fluidstack sale, Nov 27; Simon eviction suit, Nov 27), Bisnow (Simon, Nov 25)
-- Data-center leasing search (Nov 27): nothing dated this week; the Digital Realty $855M bookings item is from the Oct 29 print
-- Market context: wiki/tech.md and logs/cron.log, Grid A run of Nov 27
-- Not re-sourced this week: Trepp November (not yet found); Fed-funds pricing; payrolls date; dated causes for any large-name move; VMRK, SAFE, BRT company news; holdings count and beta
+- yfinance 1.6.0 (pulled Fri Dec 4, 2026, ~10:45 PM ET): daily bars through the Fri Dec 4 close for XLRE, ^TNX, ^TYX, ^IRX and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Nov 27 daily-bar close; 20D/50D/200D by day, Wilder RSI(14), 52-week and two-year closing highs and lows; mean targets, yields, market caps, AUM, beta; O dividend; XLRE top-10 weights via funds_data (refreshed Dec 4); earnings-calendar dates
+- Freddie Mac PMMS Dec 3 ("Mortgage Rates Hold Steady at 7.21%", GlobeNewswire release)
+- KBRA "CMBS Loan Performance Trends: November 2026" (via search summary; not read in full)
+- Finviz headlines (Dec 4): Reuters (November payrolls; money-market inflows), Bloomberg (Treasuries and hike bets); Earnings Whispers (Safehold, Nov 3)
+- Data-center leasing and small-cap news: Finviz pulls for DLR, EQIX, CBRE, WELL, SPG, PLD, SAFE, AMT, BRT, UE, GTY, CTO, VMRK returned nothing dated this week
+- Not re-sourced this week: Trepp November; the payroll figure; FedWatch odds; dated causes for any large-name move; SAFE and BRT news; holdings count
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-11-27 (data as of Fri 2026-11-27 close; Grid B Friday-night run)*
+*Last updated by Saturday Research Crew: 2026-12-04 (data as of Fri 2026-12-04 close; Grid B Friday-night run)*
 *Next update: Every Saturday*
-*Data sources: yfinance (Yahoo-sourced), Freddie Mac, Trepp (via CRE Daily / Connect CRE), company SEC filings, Council desk logs*
+*Data sources: yfinance (Yahoo-sourced), Freddie Mac, KBRA, company SEC filings, Council desk logs*
