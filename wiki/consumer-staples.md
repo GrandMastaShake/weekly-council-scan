@@ -2,7 +2,7 @@
 
 > **Sector:** Consumer Staples | **ETF:** Consumer Staples Select Sector SPDR (XLP) | **Expense Ratio:** 0.08%
 >
-> *"XLP rose 2.45% to $92.68, a new 52-week closing high, in a week the index rose 5.58%. It lagged the rally the way it should, and still closed the week at the top. All ten of the largest holdings rose. Altria wants to buy Imperial Brands for about $30 billion. Sugar rose 10% on the March contract with no roll behind it, and that's the trigger. Costco paid a $30 special dividend and is still over its target at 44 times."* — Cecil
+> *"XLP closed at $92.62, six cents under last week's high, after Tuesday's $90.52 broke the 20-day and took Marky's new half. Costco, Procter, Altria and Target all made 52-week closing highs; Walmart fell 4.8% with nothing said. Kroger beat on buybacks and trimmed its sales view. Sugar gave back 3.9%. A flat week for the fund, and a mixed one under it."* — Cecil
 
 ---
 
@@ -10,21 +10,21 @@
 
 | Metric | Current | 1W Ago | Change |
 |---|---|---|---|
-| Price | **$92.68** | $90.46 | **+2.45%** |
-| 52W Range | $75.17 – **$92.68** (closing basis, dividend-adjusted) | $74.94 – $92.60 | **New closing high Friday**; the low end moved as the window rolled |
-| AUM | ~$15.0B (yfinance totalAssets) | ~$15.0B (carried) | — |
-| YTD Return | **+21.6%** (price basis) | +18.7% | Ahead of SPY (+7.6%) and XLY (+1.1%) |
-| P/E Ratio | ~24.9 (yfinance trailing) | ~24.9 | yfinance |
-| Dividend Yield | ~2.46% (yfinance) | ~2.46% | vs the 4.94% 10Y, **-248bp** of carry (from -245bp) |
-| Beta | ~0.39 (3Y; carried) | ~0.39 | — |
+| Price | **$92.62** | $92.68 | **-0.06%** |
+| 52W Range | $75.17 – $92.68 (closing basis, dividend-adjusted) | $75.17 – $92.68 | Unchanged; Friday closed 6 cents under the high |
+| AUM | ~$16.1B (yfinance totalAssets) | ~$15.0B | yfinance |
+| YTD Return | **+21.5%** (price basis) | +21.6% | Ahead of SPY (+7.6%) and XLY (+1.1%) |
+| P/E Ratio | ~26.6 (yfinance trailing) | ~24.9 | yfinance |
+| Dividend Yield | ~2.41% (yfinance) | ~2.46% | vs the 5.02% 10Y, **-261bp** of carry (from -248bp) |
+| Beta | ~0.35 (yfinance beta3Year) | ~0.39 (carried) | Now read from yfinance |
 | Total Holdings | 34 (carried; not re-sourced) | 34 | — |
-| Avg Daily Volume | Monday 25.3M (20D ~22.4M) | Friday 34.4M | Friday's half session 12.2M |
+| Avg Daily Volume | Friday 15.1M (20D ~20.1M) | — | — |
 
-Week path (four sessions; Thanksgiving closed, Friday half day): Mon $90.38, Tue $91.88, Wed $92.30, **Fri $92.68**. Intraday range **$89.46–$92.87**. Every last bar is dated Fri Nov 27; the half session had settled when pulled (~10:40 PM ET), so no repair pull. The Nov 20 close matches last week's page.
+Week path: Mon $91.21, **Tue $90.52**, Wed $91.67, Thu $91.70, **Fri $92.62**. Intraday range **$90.18–$93.75**. Every last bar is dated Fri Dec 4 and looked settled when pulled (~10:45 PM ET), so no repair pull. The Nov 27 close matches last week's page.
 
-**Marky Tape Read:** **Full size again.** The rule was to buy the second half back on a close over $92.60; Friday closed **$92.68**, a new 52-week closing high, and I took it there. The half from $81.70 is +$10.98. Monday's $90.38 held the 20D ($90.37) by one cent. RSI **62.7**, from 54.8. The fund rose every session after Monday.
+**Marky Tape Read:** **Half size again.** The new half from $92.68 had its stop on a close under the 20D; Monday's $91.21 held it by two cents ($91.19), Tuesday's **$90.52 broke it ($91.18)** and I sold there, -$2.16. The old half from $81.70 is +$10.92; its stop is the 50D ($87.96), nowhere near. The fund recovered to $92.62 by Friday and reached $93.75 intraday without closing over $92.68. RSI **60.0**, from 62.7. **Re-entry: a close over $92.68.**
 
-**Ophelia Macro Read:** **SPY rose 5.58%** and **VIX fell to 23.81** (35.89); XLP rose 2.45%, less than half the index, and still made a new high. MarketWatch (Nov 23) had consumer staples among Monday's biggest losers as money went back to AI; by Wednesday it was back in. **The 10Y closed 4.94%** (4.91%); carry gap -248bp. **DXY 104.01** (Fri evening, DX-Y.NYB; 103.81); Monday's 104.32 was a 52-week closing high, a headwind for PG, KO, PM and MDLZ overseas sales. **Conference Board confidence 103.3** (Nov 24) from 91.9. IBD (Nov 25) reports Trump doubling down on tariffs and Walmart dipping on it; Reuters headlines tie Wednesday's selloff partly to tariff proposals. Details not sourced. Softs: **sugar 18.77¢ (+10.2%)**, the largest ag move and the trigger; see the overlay for the grain and cocoa roll checks. **WTI settled $83.98** on Nov 20 (market_state, CLZ26); ~$83 Friday evening (CL=F, January).
+**Ophelia Macro Read:** **SPY -0.03%**, with Friday's tech sell-off (-1.5%) taking back the week's gains; XLP rose 1.0% on Friday. **November payrolls fell** (Reuters headline; unemployment 4.0%), and traders pared Fed-hike bets (Bloomberg headline). **The 10Y closed 5.02%** (4.94%), back over 5%; carry gap -261bp. **DXY 104.94** (Fri evening, DX-Y.NYB; provisional); Thursday's 105.04 was a 52-week closing high, more overseas-sales headwind for PG, KO, PM and MDLZ. **Sugar fell 3.9%** to 18.04¢ and Bloomberg reports Bunge plans to exit sugar trading after a prolonged slump. **WTI settled $83.08** on Nov 27 (market_state, CLF27); ~$83 Friday evening.
 
 ---
 
@@ -32,41 +32,43 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $90.38, Tue
 
 | Rank | Ticker | Name | Weight | Price | Change (W/W) | Fwd P/E | Yield | Mean Target (Implied) | Signal |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | WMT | Walmart | 11.1% | $133.13 | **+4.05%** | 41.2 | 0.8% | $136.80 (+2.8%) | 🔥 |
-| 2 | COST | Costco | 9.1% | $1,097.81 | +2.40% (adj.) | 43.8 | 0.5% | $1,083.69 (-1.3%) | ⚠️ |
-| 3 | PG | Procter & Gamble | 7.6% | $172.86 | +2.06% | 23.3 | 2.5% | $176.70 (+2.2%) | 🔥 |
-| 4 | KO | Coca-Cola | 7.4% | $97.40 | +0.42% | 27.6 | 2.2% | $99.84 (+2.5%) | ⚡ |
-| 5 | PM | Philip Morris Intl | 6.6% | $187.80 | +2.02% | 20.8 | 3.5% | $212.69 (+13.3%) | ⚠️ |
-| 6 | MO | Altria | 4.7% | $76.89 | +2.70% | 13.0 | 5.8% | $73.57 (-4.3%) | ⚡ |
-| 7 | CL | Colgate-Palmolive | 4.4% | $99.76 | +1.06% | 24.3 | 2.1% | $101.90 (+2.1%) | ⚡ |
-| 8 | MDLZ | Mondelez | 4.3% | $67.77 | +2.25% | 20.2 | 3.1% | $70.64 (+4.2%) | ⚡ |
-| 9 | PEP | PepsiCo | 4.1% | $144.60 | +2.89% | 16.8 | 4.1% | $141.27 (-2.3%) | ⚡ |
-| 10 | TGT | Target | 4.0% | $171.97 | **+3.70%** | 17.6 | 2.7% | $172.54 (+0.3%) | 🔥 |
-| — | KMB | Kimberly-Clark | (outside top 10) | $109.11 | +2.57% | 15.3 | 4.7% | $118.12 (+8.3%) | ⚡ |
-| — | KDP | Keurig Dr Pepper | (outside top 10) | $35.45 | +1.75% | 14.0 | 2.6% | $38.78 (+9.4%) | ⚡ |
-| — | STZ | Constellation Brands | (outside top 10) | $140.98 | -0.63% | 11.6 | 2.9% | $154.17 (+9.4%) | ⚡ |
-| — | EL | Estée Lauder | (outside top 10) | $112.02 | **+12.63%** | 27.6 | 1.3% | $116.49 (+4.0%) | 🔥 |
-| — | SYY | Sysco | (outside top 10) | $83.31 | **+6.58%** | 15.4 | 2.7% | $91.25 (+9.5%) | 🔥 |
-| — | HSY | Hershey | (outside top 10) | $182.77 | +4.15% | 19.3 | 3.2% | $180.90 (-1.0%) | ⚡ |
-| — | MNST | Monster Beverage | (outside top 10) | $42.59 | -2.52% | 32.8 | — | $50.21 (+17.9%) | ⚠️ |
-| — | GIS | General Mills | (outside top 10) | $35.85 | +0.31% | 11.4 | 6.7% | $36.53 (+1.9%) | ⚡ |
-| — | CPB | Campbell's | (outside top 10) | $24.17 | +1.64% | 13.3 | 4.2% | $20.85 (-13.7%) | ⚡ |
-| — | KR | Kroger | (outside top 10) | $69.36 | +1.34% | 12.6 | 2.2% | $70.22 (+1.2%) | ⚡ |
+| 1 | WMT | Walmart | 11.5% | $126.76 | **-4.78%** | 39.3 | 0.8% | $136.80 (+7.9%) | ⚠️ |
+| 2 | COST | Costco | 9.5% | $1,105.04 | +0.66% | 44.1 | 0.5% | $1,095.58 (-0.9%) | 🔥 |
+| 3 | PG | Procter & Gamble | 8.0% | $175.88 | +1.75% | 23.6 | 2.5% | $177.96 (+1.2%) | 🔥 |
+| 4 | KO | Coca-Cola | 7.4% | $95.72 | -1.18% (adj.) | 27.1 | 2.2% | $99.76 (+4.2%) | ⚡ |
+| 5 | PM | Philip Morris Intl | 5.7% | $190.62 | +1.50% | 21.2 | 3.4% | $212.06 (+11.2%) | ⚡ |
+| 6 | MO | Altria | 4.5% | $79.28 | **+3.11%** | 13.3 | 5.8% | $74.43 (-6.1%) | 🔥 |
+| 7 | CL | Colgate-Palmolive | 4.5% | $99.08 | -0.68% | 24.2 | 2.2% | $102.05 (+3.0%) | ⚡ |
+| 8 | TGT | Target | 4.4% | $176.84 | +2.83% | 18.1 | 2.6% | $172.54 (-2.4%) | 🔥 |
+| 9 | MDLZ | Mondelez | 4.3% | $66.53 | -1.83% | 19.8 | 3.1% | $70.64 (+6.2%) | ⚡ |
+| 10 | PEP | PepsiCo | 4.2% | $138.17 | **-3.42%** (adj.) | 16.1 | 4.2% | $141.27 (+2.2%) | ⚠️ |
+| — | KMB | Kimberly-Clark | (outside top 10) | $109.77 | +1.79% (adj.) | 15.4 | 4.7% | $118.12 (+7.6%) | ⚡ |
+| — | KDP | Keurig Dr Pepper | (outside top 10) | $35.16 | -0.82% | 13.9 | 2.6% | $38.78 (+10.3%) | ⚡ |
+| — | STZ | Constellation Brands | (outside top 10) | $147.31 | **+4.49%** | 12.2 | 2.9% | $154.91 (+5.2%) | 🔥 |
+| — | EL | Estée Lauder | (outside top 10) | $114.03 | +2.11% (adj.) | 28.1 | 1.2% | $116.56 (+2.2%) | ⚡ |
+| — | SYY | Sysco | (outside top 10) | $83.38 | +0.08% | 15.4 | 2.7% | $91.25 (+9.4%) | ⚡ |
+| — | HSY | Hershey | (outside top 10) | $178.56 | -2.30% | 18.9 | 3.3% | $180.81 (+1.3%) | ⚡ |
+| — | MNST | Monster Beverage | (outside top 10) | $45.15 | **+6.01%** | 34.7 | — | $50.33 (+11.5%) | 🔥 |
+| — | GIS | General Mills | (outside top 10) | $33.51 | **-6.53%** | 10.7 | 7.3% | $36.24 (+8.1%) | 🔴 |
+| — | CPB | Campbell's | (outside top 10) | $23.39 | -3.23% | 12.8 | 4.2% | $20.91 (-10.6%) | ⚡ |
+| — | KR | Kroger | (outside top 10) | $70.30 | +1.36% | 12.8 | 2.3% | $72.04 (+2.5%) | ⚡ |
 
 > 🔥 = Deep value / high yield / strength | ⚡ = Neutral / stable | ⚠️ = Expensive / under pressure | 🔴 = Event-driven stress
 >
-> *Prices are Fri Nov 27 half-session closes (daily bars, auto-adjusted, pulled Fri evening ~10:40 PM ET); weekly changes are against the settled Fri Nov 20 daily-bar closes. **Restatement:** Costco paid a **$30.00 special dividend** (ex-date Nov 24, yfinance dividends), so the adjusted Nov 20 bar reads $1,072.03 against the page's $1,102.15; the bar is used. On unadjusted prices COST fell 0.4%. All other Nov 20 closes match last week's page. **Weights (Yahoo funds_data, Nov 27): WMT 11.1%, COST 9.1%, PG 7.6%, KO 7.4%, PM 6.6%, MO 4.7%, CL 4.4%, MDLZ 4.3%, PEP 4.1%, TGT 4.0%** — unchanged for a fourth snapshot; Yahoo has not refreshed it.*
+> *Prices are Fri Dec 4 closes (daily bars, auto-adjusted, pulled Fri evening ~10:45 PM ET); weekly changes are against the settled Fri Nov 27 daily-bar closes. **Restatements (dividends; the bar is used):** KO $96.86 (page $97.40; $0.53 ex Dec 1), PEP $143.07 ($144.60; $1.48 ex Dec 4), KMB $107.84 ($109.11; $1.28 ex Dec 4), EL $111.67 ($112.02; $0.35 ex Nov 30). All other Nov 27 closes match. **Weights (Yahoo funds_data, Dec 4): WMT 11.5%, COST 9.5%, PG 8.0%, KO 7.4%, PM 5.7%, MO 4.5%, CL 4.5%, TGT 4.4%, MDLZ 4.3%, PEP 4.2%.** Yahoo refreshed the snapshot for the first time since Nov 6: same ten names, Target up from tenth to eighth, Philip Morris down 0.9 points.*
 
-**The breadth.** All ten of the top ten rose. Of the 20 large names, 18 rose; STZ (-0.6%) and MNST (-2.5%) fell. **COST** (adjusted) closed at a 52-week closing high Friday; **PG** and **MDLZ** made theirs Wednesday.
+**The breadth.** Five of the top ten rose and five fell; of the 20 large names, 11 rose. **COST** ($1,105.04), **PG** ($175.88), **MO** ($79.28) and **TGT** ($176.84) all closed at 52-week closing highs on Friday.
 
 **The moves.**
-- **MO +2.7%. Altria is weighing a takeover of Imperial Brands**, about $30B (Proactive), with Japan Tobacco also reported interested; Imperial had its best day since 1999 (Investing.com, Nov 26). WSJ (Nov 26) first reported it; IBT says Altria has until Christmas Eve to decide, which reads like a UK takeover-code deadline. Bloomberg (Nov 27) says the bid could affect Altria's AB InBev stake. Stifel calls a deal accretive (Stocktwits). Headlines only; nothing read first-hand.
-- **WMT +4.1%** to $133.13, 75 cents under its May closing high. Bank of America says its value pitch supports share gains (Proactive, Nov 20). The Q3 results (Nov 19) were again **not re-sourced**.
-- **EL +12.6%**, recovering more than last week's 11.0% fall; no cause found for either move.
-- **SYY +6.6%**, back over all three averages. **PM +2.0%**, still under its 20D and 50D after last week's unexplained 7.5% drop.
-- **Shrinkflation / GLP-1:** no new U.S. regulatory action searched this week (not re-sourced).
+- **WMT -4.8%** to $126.76, down four of five sessions; no dated cause found. MediaPost (Nov 30) says it won Black Friday. It is still over its 50D ($120.44).
+- **KR +1.4%.** Kroger reported Thursday: an EPS beat and a raised EPS outlook, but WSJ says it trimmed sales expectations and Earnings Whispers says identical sales stalled near zero, with the EPS gain leaning on buybacks and LIFO. It fell 3% premarket Thursday and rose 3.8% Friday.
+- **PEP -3.4%** (adjusted). WSJ (Dec 2): Regal Entertainment moved its pouring rights to Coca-Cola, "another blow to Pepsi."
+- **MO +3.1%** to a closing high. No new Altria item; IntelliNews (Nov 29) says Japan Tobacco is eyeing Imperial's U.S. business. The reported Christmas Eve decision deadline stands (IBT; not confirmed).
+- **COST** heads into its Dec 10 print at a high; Proactive (Dec 3) says BofA raised its estimates, and Stocktwits (Dec 4) has RBC flagging the valuation. Michael Burry disclosed bets against Costco and Coca-Cola (Proactive, Dec 1).
+- **GIS -6.5%** to $33.51, 7.3% yield, with no dated item; it reports Dec 17.
+- **Shrinkflation / GLP-1:** not re-sourced this week.
 
-**Cecil Fundamental Read:** Altria buying Imperial would be a 13x company taking on debt to buy more cigarettes at a lower multiple; Stifel says accretive, and it probably is, on paper. I want the price and the financing before I have an opinion. Walmart at 41x and Costco at 44x after a $30 special are not where I look. Sysco at 15.4x rose 6.6% and is still 9.5% under its target; it stays on my list. Campbell's is 14% over its target after its run; that's done.
+**Cecil Fundamental Read:** Kroger is a buyback story now, not a grocery one; a 17% EPS jump on flat identical sales is not what I pay 12.8x for. General Mills at 10.7x and a 7.3% yield is getting into my range, but a dividend that big says the market doubts the payout; I want the Dec 17 print first. Walmart lost 5% and is still 39x. Sysco at 15.4x, 9% under its target, stays my name.
 
 ---
 
@@ -76,13 +78,13 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $90.38, Tue
 
 | Ticker | Name | Market Cap | Price | Weekly Change | Catalyst | Council Read |
 |---|---|---|---|---|---|---|
-| CHEF | The Chefs' Warehouse | **$4.42B** ✅ | $101.75 | -0.9% | No dated item found this week | Under the 20D ($104.40) and 50D ($107.98). **$0.58B from graduation**, from $0.54B |
-| ANDE | The Andersons | **$1.46B** ✅ | $43.37 | -3.6% | No dated item found; the Nov 4 Harvestone ethanol deal ($915M) remains the last news | New 52-week closing low Wednesday ($42.62). RSI 17.2; 6.8x forward |
-| NOMD | Nomad Foods | **$1.68B** ✅ | $12.00 | **+4.3%** | No dated item found | Back over the 20D ($11.81); 7.5x forward, 5.7% yield |
-| UVV | Universal Corp | **$0.83B** ✅ | $33.21 | +3.0% | No dated item found | Monday's $32.12 was another two-year closing low, then four up days. RSI 28.4; yield 10.2% |
-| JBSS | John B. Sanfilippo & Son | **$0.72B** ✅ | $61.18 | +0.2% | No dated item found | Over the 20D ($57.97), under the 50D and 200D |
+| CHEF | The Chefs' Warehouse | **$4.70B** ✅ | $108.25 | **+6.4%** | No dated item found | Back over the 20D ($104.59) and 50D ($107.44). **$0.30B from graduation**, from $0.58B |
+| ANDE | The Andersons | **$1.49B** ✅ | $44.20 | +1.9% | No dated item found | Off last week's 52-week closing low ($42.62); RSI 27.1, still under all three averages. 6.9x forward |
+| NOMD | Nomad Foods | **$1.68B** ✅ | $12.02 | +0.2% | No dated item found | Over the 20D ($11.72) and 50D; 7.5x forward, 5.8% yield |
+| UVV | Universal Corp | **$0.90B** ✅ | $36.26 | **+9.2%** | No dated item found | Best of the five; back over the 20D ($35.49), under the 50D and 200D. Yield 9.2% |
+| JBSS | John B. Sanfilippo & Son | **$0.70B** ✅ | $59.52 | +0.6% (adj.) | **$2.00 dividend, ex Dec 4** (yfinance) | Adjusted prior close $59.15 (page $61.18). Over the 20D ($57.85), under the 50D and 200D |
 
-**Council Note:** All five re-verified sub-$5B at the Nov 27 close. No rotation. One Finviz news pull covered ANDE, UVV and CHEF and returned nothing dated for them; NOMD and JBSS were not separately searched. Sugar's rally is a cost for JBSS's confection lines and nothing for the others.
+**Council Note:** All five re-verified sub-$5B at the Dec 4 close. No rotation; CHEF is the one to watch for graduation. One Finviz news pull covered all five and returned nothing dated for any of them. All five rose.
 
 ---
 
@@ -90,21 +92,21 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $90.38, Tue
 
 | Level | Price | Significance |
 |---|---|---|
-| Week High (intraday) | $92.87 | Friday |
-| **52W Closing High / Current Price** | **$92.68** | Fri 11/27 close; +2.45% W/W; **second-half re-entry** |
-| Old closing high | $92.60 | Mon Nov 16; the re-entry line |
-| 20-Day MA | $91.10 | Held all week (Monday by one cent) |
-| Last week's low close | $89.86 | Nov 19 |
-| Week Low | $89.46 | Monday intraday |
-| 50-Day MA | $87.03 | Stop on the first half |
-| 200-Day MA | $84.37 | — |
-| Half-one entry | $81.70 | +$10.98 |
+| Week High (intraday) | $93.75 | Friday; not held into the close |
+| **52W Closing High** | **$92.68** | Nov 27; **the re-entry line for the second half** |
+| Current Price | $92.62 | Fri 12/4 close; -0.06% W/W |
+| 20-Day MA | $91.37 | Broken Tuesday, reclaimed Wednesday |
+| Second-half exit | $90.52 | Tue Dec 1 close; -$2.16 from $92.68 |
+| Week Low | $90.18 | Tuesday intraday |
+| 50-Day MA | $87.96 | Stop on the first half |
+| 200-Day MA | $84.49 | — |
+| Half-one entry | $81.70 | +$10.92 |
 | Deep Support | $75.17 | 52W bottom (closing basis) |
-| RSI(14) | 62.7 | From 54.8 |
+| RSI(14) | 60.0 | From 62.7 |
 
-**Marky Setup Assessment:** **Full size: half from $81.70, half from $92.68 (Friday's close over $92.60).** Stops: the new half on a close under the 20D ($91.10), the old half on a close under the 50D ($87.03). A half-session close is a thin signal; if Monday gives it back under $92.60 I won't argue with the 20D.
+**Marky Setup Assessment:** **Half size: the half from $81.70 stays, stop a close under the 50D ($87.96). The half from $92.68 was stopped Tuesday at $90.52.** I said a half-session breakout was a thin signal and it was. I buy it back on a close over $92.68; Friday missed by six cents.
 
-**Relative Strength:** XLP **+2.45% vs SPY +5.58%** and XLY +6.68%: it lagged the rally by about three points, after beating the selloff by six and a half. YTD: XLP +21.6% vs SPY +7.6% vs XLY +1.1%.
+**Relative Strength:** XLP **-0.06% vs SPY -0.03%** and XLY -0.02%: all three flat. YTD: XLP +21.5% vs SPY +7.6% vs XLY +1.1%.
 
 ---
 
@@ -112,96 +114,99 @@ Week path (four sessions; Thanksgiving closed, Friday half day): Mon $90.38, Tue
 
 | Factor | Level | Implication for XLP |
 |---|---|---|
-| **10Y Treasury** | **4.94%** (4.91%); 30Y 5.32%; 3M bill 4.15% | Flat. Carry gap -248bp |
-| **Conference Board Confidence (Nov)** | **103.3** from 91.9 (Nov 24) | Highest since January 2025; a risk-on reading, not a staples one |
-| **CPI / food at home (Oct)** | +0.4% m/m; food at home +0.4% (carried) | November CPI Dec 10 |
-| **FOMC** | 3.75–4.00%; Dec 8–9 meeting | Futures pricing not re-sourced |
-| **DXY** | 104.01 (Fri evening, DX-Y.NYB) vs 103.81 | Monday's 104.32 a 52-week closing high; overseas-sales headwind |
-| **WTI / Brent** | $83.98 settled Nov 20 (market_state, CLZ26); ~$83 / ~$91 (Fri evening, CL=F / BZ=F) | CL=F is now the January contract |
-| **Sugar** | **18.77¢ (+10.2%)**, Fri bar SB=F, March 2027 contract | **No roll:** the March contract has been front since October and the bars rose four straight sessions. Kalkine has 18.87¢ and about +10.8%; Saxo (Nov 27) cites possible U.S. tariffs on Brazilian sugar and a weaker India crop. **Provisional:** a holiday-session Yahoo bar, not a feed settlement |
-| **Cocoa** | $5,499 (+7.3%), Fri bar CC=F | **Probable roll artifact:** volume on the continuous symbol was 31, 0 and 0 Monday–Wednesday, then 17,871 Friday, the pattern of a contract switch. Not called a move |
-| **Grains** | Corn $4.63 (+6.6%), wheat $5.91 (+2.9%), Fri bars ZC=F/ZW=F | Both jumped on Friday alone (corn +5.3%, wheat +4.5%) as December first notice (Nov 30) nears; **possible roll**, not verified. Not called a move |
-| **Coffee** | $2.76 (+0.3%) | Quiet |
-| **Altria / Imperial** | Reported ~$30B bid under consideration | M&A, not a regulatory or earnings event |
+| **10Y Treasury** | **5.02%** (4.94%); 30Y 5.38%; 3M bill 4.22% | Back over 5%. Carry gap -261bp |
+| **Payrolls (Nov)** | Fell (Reuters headline); unemployment 4.0% | The figure was not read first-hand |
+| **CPI / food at home (Oct)** | +0.4% m/m; food at home +0.4% (carried) | November CPI **Dec 10** |
+| **FOMC** | 3.75–4.00%; **Dec 8–9** meeting | Hike bets pared Friday (Bloomberg headline); FedWatch odds not sourced |
+| **DXY** | **104.94** (Fri evening, DX-Y.NYB) vs 104.01 | Thursday's 105.04 a 52-week closing high; overseas-sales headwind |
+| **WTI / Brent** | $83.08 settled Nov 27 (market_state, CLF27); ~$83 / ~$91 (Fri evening, CL=F / BZ=F) | Flat |
+| **Sugar** | **18.04¢ (-3.9%)**, Fri bar SB=F, March 2027 contract | Down four of five sessions; gives back about 40% of last week's provisional +10.2%. Bunge to exit sugar trading (Bloomberg, Dec 4). No roll: volume steady all week |
+| **Grains** | Corn $4.60 (+3.0%), wheat $5.83 (+2.9%), Fri bars ZC=F / ZW=F | **Roll artifact likely:** volume on both continuous symbols was a few thousand contracts or less Monday–Thursday, then 136K and 68K Friday, the pattern of a contract switch. Not called a move |
+| **Cocoa / Coffee** | $5,459 (+1.4%) / $2.67 (-4.8%), Fri bars | Same thin-volume pattern Mon–Thu (cocoa 0 contracts, coffee single digits); **not used** |
+| **Kroger (Dec 3)** | EPS beat, EPS outlook raised, sales view trimmed | Grocery volume soft (WSJ, Earnings Whispers) |
 | **GLP-1 / private label / shrinkflation** | Not re-sourced this week | — |
-| SPY (context) | $728.32, **+5.58% W/W**; VIX **23.81** | Second-best SPY week on the two-year bars |
+| SPY (context) | $728.08, -0.03% W/W; VIX **21.67** | Friday -1.5% on Nvidia and OpenAI headlines |
 
-**Ophelia Verdict:** **Defensive-lean, unchanged.** I added the first piece at the 20D last week and the fund made a new high without coming back to the 50D, so the second piece waits. The cost side moved: sugar up 10% matters to Hershey, Mondelez, Coca-Cola and Pepsi, and it comes on top of a dollar at a 52-week high. Neither has shown up in the stocks yet; Hershey rose 4%. A staples fund at a high with VIX still at 24 is doing its job, and I don't chase it.
+**Ophelia Verdict:** **Defensive-lean, unchanged.** Friday was the case for this sector in one day: tech fell, payrolls missed, and XLP rose 1%. The 10-year back over 5% is the cost,, and the carry gap widened to -261bp. Sugar coming back helps Hershey and Mondelez on paper; neither stock showed it. I still want the 50-day before I add.
 
 ---
 
-## THE WEEKLY NARRATIVE — What's Actually Moving XLP (week ending 2026-11-27)
+## THE WEEKLY NARRATIVE — What's Actually Moving XLP (week ending 2026-12-04)
 
-### This Week's Story: A New High in a Risk-On Week
+### This Week's Story: Four Highs and a Walmart Hole
 
-XLP closed **$92.68, +2.45%**, a new 52-week closing high, in a four-session week when SPY rose 5.58% and VIX fell 12 points.
+XLP closed **$92.62, -0.06%**, six cents under last week's 52-week closing high. SPY was flat too.
 
-**Monday tested it.** With money rushing back to AI, MarketWatch listed consumer stocks among the S&P's biggest losers. XLP closed one cent over its 20-day and rose every session after.
+**Tuesday shook out the breakout.** The fund closed at $90.52, under its 20-day, and Marky sold the half he'd bought at the high. By Friday it was back within six cents.
 
-**The biggest names led.** Walmart rose 4.1% to within 75 cents of its May high; Procter and Mondelez made new closing highs Wednesday, Costco Friday. All ten top holdings rose.
+**The leaders kept leading.** Costco, Procter & Gamble, Altria and Target all closed at 52-week highs on Friday.
 
-**Big Tobacco went shopping.** Altria is weighing a roughly $30 billion bid for Imperial Brands, with Japan Tobacco also circling. Altria rose 2.7%.
+**Walmart didn't.** The largest holding fell 4.8% on no dated news, and it was the biggest drag on the fund (about half a point).
 
-**Costco paid $30 a share.** The special dividend went ex on Tuesday; adjusted, the stock rose 2.4%.
+**Kroger showed the grocery problem.** It beat on earnings and raised its EPS view, but trimmed sales expectations with identical sales near flat.
 
-**Sugar spiked.** Raw sugar rose about 10% on the March contract, on tariff talk about Brazilian imports and a smaller Indian crop. Cocoa and the grains also printed big gains, but their bars carry the marks of contract rolls and are not counted.
+**Pepsi lost a customer.** Regal moved its fountain business to Coca-Cola.
 
-**The Bottom Line:** **Trigger: a commodity price spike, sugar +10.2% on the week (provisional, Friday holiday-session bar). Issue opened.** No staples earnings miss and no shrinkflation action found; XLP +2.45% is inside ±5%.
+**Sugar cooled.** Raw sugar fell 3.9%, and Bunge said it would leave sugar trading. The grain and soft bars show contract rolls and are not counted.
+
+**The Bottom Line:** **No trigger.** XLP -0.06% (threshold ±5%); Kroger beat; no commodity spike (sugar -3.9%; grain and cocoa moves are roll artifacts); no shrinkflation action found. Last week's sugar issue (#236) stands as opened.
 
 ---
 
 ## EARNINGS CALENDAR
 
-Company dates are Yahoo Finance calendar dates pulled Nov 27, not company-confirmed; EPS is the Yahoo consensus mean.
+Company dates are Yahoo Finance calendar dates pulled Dec 4, not company-confirmed; EPS is the Yahoo consensus mean.
 
 | Date | Ticker | Company | EPS Est. | Focus |
 |---|---|---|---|---|
-| Thu Dec 3 | KR | Kroger | $1.16 | Grocery margin with food inflation back |
-| Wed Dec 9 | CPB | Campbell's | $0.41 | Now 14% over its target |
-| Thu Dec 10 | COST | Costco | $4.90 | 44x after the special |
+| Tue Dec 8–Wed Dec 9 | — | FOMC | — | Hike or hold after a payroll loss |
+| Wed Dec 9 | CPB | Campbell's | $0.41 | The guided trough quarter (Earnings Whispers) |
+| Thu Dec 10 | COST | Costco | $4.91 | 44x at a high; comps without the fee-hike tailwind |
 | Thu Dec 10 | — | CPI (Nov) | — | Food at home after October's +0.4% |
-| Thu Dec 17 | GIS | General Mills | $0.94 | The 6.7% yield |
+| Thu Dec 17 | GIS | General Mills | $0.94 | The 7.3% yield |
 | Thu Dec 24 | MO | Altria | — | Reported deadline to decide on Imperial (IBT headline; not confirmed) |
 | Thu Jan 7 | STZ | Constellation Brands | $2.72 | — |
 
-WMT, TGT, MNST and the rest of the top ten are past their prints; PG next reports Jan 22 (Yahoo).
+KR reported Dec 3. PG next reports Jan 22 (Yahoo).
 
 ---
 
 ## RISK SCENARIOS
 
-| Scenario | Probability (ch. from 11/20) | Trigger | XLP Impact | Action |
+| Scenario | Probability (ch. from 11/27) | Trigger | XLP Impact | Action |
 |---|---|---|---|---|
-| Holds the high and grinds up | 35% (was 30%) | Rally stays orderly; defensives keep their bid | +1–3% | Marky holds full size |
-| Rotation out on a risk-on extension | 30% (new) | SPY reclaims its 200D; money leaves defensives for cyclicals | -2–4% to the 20D | Marky's 20D stop on the new half |
-| Chops between the 20D and the 50D | 25% (was 35%) | VIX stays 20–30 | -2–4% | Ophelia's second add at the 50D |
-| Input costs bite | 10% (was 10%, "volume weakness") | Sugar and the dollar keep rising into Q4 guides | HSY, MDLZ, KO, PEP -5% | Stay with the non-sugar names |
+| Breaks out over $92.68 | 30% (was 35%, "holds the high") | Tech weakness continues; Costco beats | +1–3% | Marky rebuys the second half |
+| Chops between the 20D and the 50D | 35% (was 25%) | VIX 20–25; Fed holds | -2–4% | Ophelia's add at the 50D |
+| Rotation out on a risk-on rebound | 20% (was 30%) | Tech rebounds after the FOMC | -2–4% | First half's 50D stop |
+| Rates bite | 15% (was 10%, "input costs bite") | Fed hikes; 10Y holds over 5% | Bond proxies (KO, PG, CL) -4% | Stay with Sysco and Kroger-type names |
 
-*Probabilities are the desk's judgment, not a model output. The 25% liquidation case from last week did not happen and is folded into the 20D case.*
+*Probabilities are the desk's judgment, not a model output. The input-cost case is folded into the rates case as sugar fell back.*
 
 ## COUNCIL READ
 
-- **Ophelia (risk/regime):** **Defensive-lean** (unchanged). New high on a risk-on week. I hold the second add for the 50D and watch sugar and the dollar.
-- **Marky (momentum):** Bought the second half back at $92.68 on the close over $92.60. Full size. Stops: 20D for the new half, 50D for the old.
-- **Cecil (value):** Sysco at 15x is still my name. I want Altria's price and financing before I judge the Imperial bid. Campbell's has run past its target; I'm done there.
+- **Ophelia (risk/regime):** **Defensive-lean** (unchanged). The sector did its job on Friday. Carry is the cost at -261bp. I add at the 50D, not before.
+- **Marky (momentum):** Second half stopped at $90.52 Tuesday. Half size from $81.70, stop the 50D. Rebuy on a close over $92.68.
+- **Cecil (value):** Sysco is still my name. General Mills is getting cheap enough to study; I wait for Dec 17. Kroger's beat was buybacks.
 
-**Consensus:** Full momentum size at a new high; sugar trigger flagged. **Trigger: commodity spike (sugar). Issue opened.**
+**Consensus:** Half momentum size six cents under the high. **No trigger this week.**
 
 ---
 
 ## SOURCES & REFERENCES
 
-- **Price/momentum data:** Yahoo Finance daily bars via yfinance 1.6.0 (pulled Fri Nov 27, 2026, ~10:40 PM ET), Fri 2026-11-20 → Fri 2026-11-27 closes (auto_adjust=True); RSI(14), 20D/50D/200D by day, 52-week closing highs and lows; forward P/E, yields, mean targets, market caps, AUM; COST dividends (special $30.00, Nov 24); XLP top-10 weights via funds_data; earnings-calendar dates and consensus EPS. CSVs in the job's local working folder: quotes_XLP.csv, quotes_MAC.csv, top10_XLP.csv, bars_*.csv
-- **Altria / Imperial:** Finviz headlines: WSJ (Nov 26), Proactive (Nov 27), Bloomberg (Nov 27), Investing.com (Nov 26), International Business Times (Nov 26), NY Post (Nov 26), Stocktwits/Stifel (Nov 27). Not read first-hand
-- **Sugar:** Kalkine ("Is Sugar's Rally a Problem for Coca-Cola and Hershey?"); Saxo commodities weekly (Nov 27); CMB News (Nov 25–26)
-- **Walmart / tariffs / staples Monday:** IBD (Nov 25), Proactive/BofA (Nov 20), MarketWatch (Nov 23); Finviz headlines
-- **Conference Board:** StockAnalysis, Advisor Perspectives, PR Newswire (Nov 24)
-- **Commodities:** WTI settled $83.98 on Nov 20 (data/market_state.json, CLZ26); Nov 27 levels are Fri-evening Yahoo reads and Friday bars, not feed settlements
-- **Not re-sourced this week:** Walmart's Q3 results (second week); causes for the EL, PM, ANDE and UVV moves; small-cap catalysts; shrinkflation and GLP-1 news; Fed-funds pricing; cocoa and grain contract months (roll suspected from volume, not confirmed); holdings count and beta
-- **Cross-references:** issues #113, #127 (rate regime), #162 (Canary XLP correlation flip), #168 (last XLP trigger), #232–#235 (this week's sector triggers)
+- **Price/momentum data:** Yahoo Finance daily bars via yfinance 1.6.0 (pulled Fri Dec 4, 2026, ~10:45 PM ET), Fri 2026-11-27 → Fri 2026-12-04 closes (auto_adjust=True); RSI(14), 20D/50D/200D by day, 52-week closing highs and lows; forward P/E, yields, mean targets, market caps, AUM, beta; dividends (KO, PEP, KMB, EL, JBSS); XLP top-10 weights via funds_data (refreshed Dec 4); earnings-calendar dates and consensus EPS; futures bars and volumes for SB=F, ZC=F, ZW=F, CC=F, KC=F
+- **Kroger:** Finviz headlines: WSJ, Proactive, Earnings Whispers, InvestorsHub, Investing.com, Stocktwits (Dec 3–4). Not read first-hand
+- **PepsiCo / Regal:** WSJ (Dec 2), Investing.com (Dec 2)
+- **Costco:** Proactive/BofA (Dec 3), Stocktwits/RBC (Dec 4), Earnings Whispers (Dec 2), Proactive/Burry (Dec 1)
+- **Altria / Imperial:** IntelliNews (Nov 29); IBT (Nov 26) for the reported deadline
+- **Walmart:** MediaPost (Nov 30); no cause for the decline found
+- **Sugar:** Bloomberg ("Bunge Plans to Exit Sugar Trading After Prolonged Market Slump", Dec 4)
+- **Macro:** Reuters (November payrolls), Bloomberg (Treasuries and hike bets), Dec 4 headlines; WTI from data/market_state.json (Nov 27, CLF27)
+- **Not re-sourced this week:** the payroll figure; causes for the WMT, GIS, UVV and CHEF moves; small-cap catalysts; shrinkflation and GLP-1 news; Fed-funds pricing; contract months for grains and softs (roll inferred from volume); holdings count
+- **Cross-references:** issues #113, #127 (rate regime), #162 (Canary XLP correlation flip), #206 (10Y above 5%), #236 (last week's sugar trigger)
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-11-27 (data as of Fri 2026-11-27 close; Grid B Friday-night run)*
+*Last updated by Saturday Research Crew: 2026-12-04 (data as of Fri 2026-12-04 close; Grid B Friday-night run)*
 *Next update: Every Saturday*
 *Data sources: yfinance (Yahoo-sourced), repo market_state, company SEC filings, Council desk logs*
