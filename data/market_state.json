@@ -1,77 +1,76 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-04",
   "commodities": {
     "GOLD": {
       "contract": "GCZ26",
-      "d13w": null,
-      "d13w_reason": "no GOLD settlement on the nearest-expiry contract for 2026-08-28: The file holds the December contract. The nearest-expiry contract was September, which expired on 2026-09-28.",
-      "d1w": 3.6,
-      "d4w": -6.3,
-      "d52w": -13.7,
-      "pctile_2y": 43,
-      "px": 3639.6
+      "d13w": -15.2,
+      "d1w": 3.2,
+      "d4w": -7.6,
+      "d52w": -10.8,
+      "pctile_2y": 45,
+      "px": 3756.4
     },
     "SILVER": {
       "contract": "SIZ26",
-      "d13w": -35.6,
-      "d1w": 5.2,
-      "d4w": -12.1,
-      "d52w": -23.5,
+      "d13w": -30.8,
+      "d1w": 5.8,
+      "d4w": -11.8,
+      "d52w": -21.8,
       "pctile_2y": 41,
-      "px": 43.17
+      "px": 45.68
     },
     "WTI": {
       "contract": "CLF27",
-      "d13w": -0.4,
-      "d1w": -0.4,
-      "d4w": -20.2,
-      "d52w": 41.9,
+      "d13w": -9.1,
+      "d1w": 0.1,
+      "d4w": -8.5,
+      "d52w": 38.4,
       "pctile_2y": 69,
-      "px": 83.08
+      "px": 83.15
     }
   },
   "fx": {
     "DXY": {
-      "d13w": 4.3,
-      "d1w": 0.2,
-      "d4w": 2.1,
-      "d52w": 4.6,
-      "pctile_2y": 85,
-      "px": 104.01
+      "d13w": 5.8,
+      "d1w": 0.9,
+      "d4w": 2.5,
+      "d52w": 6.0,
+      "pctile_2y": 88,
+      "px": 104.9
     }
   },
   "index": {
     "DIA": {
-      "d13w": -5.1,
-      "d1w": 5.5,
-      "d4w": -1.8,
-      "d52w": 7.4,
-      "pctile_2y": 75,
-      "px": 507.6
+      "d13w": -5.0,
+      "d1w": -0.0,
+      "d4w": -0.9,
+      "d52w": 6.8,
+      "pctile_2y": 74,
+      "px": 507.56
     },
     "IWM": {
-      "d13w": -7.4,
-      "d1w": 6.7,
-      "d4w": -2.0,
-      "d52w": 10.9,
-      "pctile_2y": 71,
-      "px": 273.79
+      "d13w": -6.8,
+      "d1w": 0.7,
+      "d4w": 0.8,
+      "d52w": 10.8,
+      "pctile_2y": 73,
+      "px": 275.8
     },
     "QQQ": {
-      "d13w": -9.1,
-      "d1w": 7.0,
-      "d4w": -5.7,
-      "d52w": 5.5,
+      "d13w": -9.0,
+      "d1w": 0.5,
+      "d4w": -0.3,
+      "d52w": 5.0,
       "pctile_2y": 70,
-      "px": 650.99
+      "px": 654.41
     },
     "SPY": {
-      "d13w": -5.3,
-      "d1w": 5.6,
-      "d4w": -3.6,
-      "d52w": 7.5,
-      "pctile_2y": 72,
-      "px": 728.32
+      "d13w": -5.5,
+      "d1w": -0.0,
+      "d4w": -1.0,
+      "d52w": 7.1,
+      "pctile_2y": 71,
+      "px": 728.08
     }
   },
   "macro": null,
@@ -81,159 +80,163 @@
     "fed_funds_range_as_of": "2026-09-16",
     "fed_stance": "Hike",
     "fed_stance_as_of": "2026-09-16",
-    "next_macro_gate": "Holiday week: 2Y auction Mon Nov 23; Consumer Confidence and the 5Y auction Tue Nov 24; October PCE, Q3 GDP second estimate, durable goods, claims, the 7Y auction and the Beige Book all Wed Nov 25; Thanksgiving Nov 26 (markets closed), early close Nov 27; ISM Manufacturing Dec 1; November payrolls Dec 4; FOMC decision Dec 9 (held 3.75-4.00 on Oct 28; December hike odds ~95-96% after the October minutes); November CPI Dec 10",
-    "next_macro_gate_as_of": "2026-11-21"
+    "next_macro_gate": "Payrolls week: Chicago PMI and Dallas Fed Mon Nov 30 (OPEC+ ministerial Sun Nov 29); ISM Manufacturing, JOLTS and Bowman testimony Tue Dec 1; ADP Wed Dec 2; ISM Services, claims and Huang's Senate Banking testimony Thu Dec 3; November payrolls Fri Dec 4 (consensus 90K); FOMC Dec 8-9 (held 3.75-4.00 on Oct 28; December hike odds ~95% per CME FedWatch Nov 18, later reports near 99%); November CPI Dec 10",
+    "next_macro_gate_as_of": "2026-11-28"
   },
   "rates": {
     "US10Y": {
-      "d1w_bps": 2,
-      "lvl": 4.94,
-      "pctile_2y": 91
+      "d1w_bps": 9,
+      "lvl": 5.02,
+      "pctile_2y": 94
     },
     "US2Y": {
-      "d1w_bps": 6,
-      "lvl": 4.69,
-      "pctile_2y": 92
+      "d1w_bps": null,
+      "d1w_bps_reason": "no Treasury 2-year for 2026-12-04 (no treasury-sourced rates.US2Y in that week's file, and no us2y_treasury.json entry); the 2YY=F future is never substituted",
+      "lvl": null,
+      "lvl_reason": "no Treasury 2-year for 2026-12-04 (no treasury-sourced rates.US2Y in that week's file, and no us2y_treasury.json entry); the 2YY=F future is never substituted",
+      "pctile_2y": null,
+      "pctile_2y_reason": "no Treasury 2-year for 2026-12-04 (no treasury-sourced rates.US2Y in that week's file, and no us2y_treasury.json entry); the 2YY=F future is never substituted"
     },
-    "curve_2s10s_bps": 25
+    "curve_2s10s_bps": null,
+    "curve_2s10s_bps_reason": "requires US10Y and US2Y closes for 2026-12-04"
   },
-  "regime": "risk-off / curve-positive / policy-hike",
+  "regime": "risk-off / curve-unknown / policy-hike",
   "schema": "market-state/v1",
   "sectors": {
     "SMH": {
-      "corr_prev": 0.962,
-      "corr_spy_4w": 0.981,
-      "d13w": -20.4,
-      "d1w": 10.0,
-      "d4w": -15.8,
-      "d52w": 25.3,
+      "corr_prev": 0.981,
+      "corr_spy_4w": 0.999,
+      "d13w": -22.3,
+      "d1w": 0.2,
+      "d4w": -5.0,
+      "d52w": 21.3,
       "pctile_2y": 69,
-      "px": 440.06
+      "px": 440.79
     },
     "XLB": {
-      "corr_prev": 0.882,
-      "corr_spy_4w": 0.955,
-      "d13w": -1.9,
-      "d1w": 7.9,
-      "d4w": -1.1,
-      "d52w": 18.2,
-      "pctile_2y": 89,
-      "px": 52.15
+      "corr_prev": 0.955,
+      "corr_spy_4w": 0.956,
+      "d13w": 0.3,
+      "d1w": 0.8,
+      "d4w": 1.2,
+      "d52w": 20.9,
+      "pctile_2y": 93,
+      "px": 52.59
     },
     "XLC": {
-      "corr_prev": 0.626,
-      "corr_spy_4w": 0.881,
-      "d13w": -4.9,
-      "d1w": 7.4,
-      "d4w": 7.6,
-      "d52w": -6.0,
+      "corr_prev": 0.881,
+      "corr_spy_4w": 0.998,
+      "d13w": -3.6,
+      "d1w": 0.5,
+      "d4w": 3.1,
+      "d52w": -6.9,
       "pctile_2y": 41,
-      "px": 107.48
+      "px": 108.03
     },
     "XLE": {
-      "corr_prev": 0.69,
-      "corr_spy_4w": 0.719,
-      "d13w": -1.6,
-      "d1w": 1.9,
-      "d4w": -11.9,
-      "d52w": 39.4,
-      "pctile_2y": 86,
-      "px": 61.67
+      "corr_prev": 0.719,
+      "corr_spy_4w": 0.873,
+      "d13w": -1.8,
+      "d1w": 2.0,
+      "d4w": 2.1,
+      "d52w": 40.1,
+      "pctile_2y": 90,
+      "px": 62.91
     },
     "XLF": {
-      "corr_prev": 0.943,
-      "corr_spy_4w": 0.952,
-      "d13w": -1.6,
-      "d1w": 4.7,
-      "d4w": 1.2,
-      "d52w": 8.5,
-      "pctile_2y": 91,
-      "px": 57.16
+      "corr_prev": 0.952,
+      "corr_spy_4w": 0.989,
+      "d13w": -2.8,
+      "d1w": -1.2,
+      "d4w": -1.2,
+      "d52w": 6.4,
+      "pctile_2y": 88,
+      "px": 56.45
     },
     "XLI": {
-      "corr_prev": 0.981,
-      "corr_spy_4w": 0.995,
-      "d13w": -6.5,
-      "d1w": 5.9,
-      "d4w": -1.1,
-      "d52w": 8.7,
-      "pctile_2y": 64,
-      "px": 165.56
+      "corr_prev": 0.995,
+      "corr_spy_4w": 0.981,
+      "d13w": -2.6,
+      "d1w": 3.1,
+      "d4w": 4.9,
+      "d52w": 11.4,
+      "pctile_2y": 73,
+      "px": 170.65
     },
     "XLK": {
-      "corr_prev": 0.961,
-      "corr_spy_4w": 0.978,
-      "d13w": -13.8,
-      "d1w": 7.5,
-      "d4w": -10.8,
-      "d52w": 12.3,
+      "corr_prev": 0.978,
+      "corr_spy_4w": 0.999,
+      "d13w": -14.1,
+      "d1w": 0.4,
+      "d4w": -2.4,
+      "d52w": 10.1,
       "pctile_2y": 71,
-      "px": 160.15
+      "px": 160.81
     },
     "XLP": {
-      "corr_prev": 0.995,
-      "corr_spy_4w": 0.966,
-      "d13w": 8.5,
-      "d1w": 2.5,
-      "d4w": 3.6,
-      "d52w": 19.2,
-      "pctile_2y": 99,
-      "px": 92.68
+      "corr_prev": 0.966,
+      "corr_spy_4w": 0.948,
+      "d13w": 9.5,
+      "d1w": -0.1,
+      "d4w": 2.8,
+      "d52w": 20.5,
+      "pctile_2y": 98,
+      "px": 92.62
     },
     "XLRE": {
-      "corr_prev": 0.805,
-      "corr_spy_4w": 0.88,
-      "d13w": -0.8,
-      "d1w": 4.0,
-      "d4w": 2.2,
-      "d52w": 8.7,
-      "pctile_2y": 86,
-      "px": 44.14
+      "corr_prev": 0.88,
+      "corr_spy_4w": 0.983,
+      "d13w": 1.0,
+      "d1w": 0.5,
+      "d4w": 0.8,
+      "d52w": 11.1,
+      "pctile_2y": 88,
+      "px": 44.36
     },
     "XLU": {
-      "corr_prev": 0.953,
-      "corr_spy_4w": 0.989,
-      "d13w": 2.3,
-      "d1w": 2.4,
-      "d4w": 0.7,
-      "d52w": -1.5,
-      "pctile_2y": 69,
-      "px": 43.73
+      "corr_prev": 0.989,
+      "corr_spy_4w": 0.969,
+      "d13w": 3.1,
+      "d1w": 1.6,
+      "d4w": 3.0,
+      "d52w": 4.7,
+      "pctile_2y": 79,
+      "px": 44.41
     },
     "XLV": {
-      "corr_prev": 0.929,
-      "corr_spy_4w": 0.978,
-      "d13w": 7.6,
-      "d1w": 3.9,
-      "d4w": -0.4,
-      "d52w": 18.3,
-      "pctile_2y": 96,
-      "px": 184.2
+      "corr_prev": 0.978,
+      "corr_spy_4w": 0.997,
+      "d13w": 8.1,
+      "d1w": 0.6,
+      "d4w": 0.3,
+      "d52w": 22.5,
+      "pctile_2y": 98,
+      "px": 185.38
     },
     "XLY": {
-      "corr_prev": 0.892,
-      "corr_spy_4w": 0.94,
-      "d13w": 2.4,
-      "d1w": 6.7,
-      "d4w": 4.0,
-      "d52w": 2.1,
-      "pctile_2y": 89,
-      "px": 119.97
+      "corr_prev": 0.94,
+      "corr_spy_4w": 0.984,
+      "d13w": 4.4,
+      "d1w": -0.0,
+      "d4w": 2.0,
+      "d52w": 0.8,
+      "pctile_2y": 88,
+      "px": 119.95
     }
   },
   "upcoming": [
     {
       "binary": null,
-      "event": "Holiday week: 2Y auction Mon Nov 23; Consumer Confidence and the 5Y auction Tue Nov 24; October PCE, Q3 GDP second estimate, durable goods, claims, the 7Y auction and the Beige Book all Wed Nov 25; Thanksgiving Nov 26 (markets closed), early close Nov 27; ISM Manufacturing Dec 1; November payrolls Dec 4; FOMC decision Dec 9 (held 3.75-4.00 on Oct 28; December hike odds ~95-96% after the October minutes); November CPI Dec 10",
-      "when": "2026-11-21"
+      "event": "Payrolls week: Chicago PMI and Dallas Fed Mon Nov 30 (OPEC+ ministerial Sun Nov 29); ISM Manufacturing, JOLTS and Bowman testimony Tue Dec 1; ADP Wed Dec 2; ISM Services, claims and Huang's Senate Banking testimony Thu Dec 3; November payrolls Fri Dec 4 (consensus 90K); FOMC Dec 8-9 (held 3.75-4.00 on Oct 28; December hike odds ~95% per CME FedWatch Nov 18, later reports near 99%); November CPI Dec 10",
+      "when": "2026-11-28"
     }
   ],
   "vol": {
     "VIX": {
-      "d1w": -33.7,
-      "lvl": 23.81,
-      "pctile_2y": 89
+      "d1w": -9.0,
+      "lvl": 21.67,
+      "pctile_2y": 84
     }
   },
-  "weekly_files_read": 121
+  "weekly_files_read": 122
 }
