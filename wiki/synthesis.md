@@ -1,166 +1,162 @@
-# Weekly Council Synthesis — Week Ending Friday, November 27, 2026
+# Weekly Council Synthesis — Week Ending Friday, December 4, 2026
 
-> ✅ **DATA FRESHNESS (STEP 0a INPUT GUARD, then STEP 0, both checked first). ALL FIVE GUARD CHECKS PASSED AT FIRST LOOK; NO WAIT. ALL FIFTEEN WIKIS ARE FRESH AND THE TRUTH LAYER IS CURRENT. THIS JOB RAN ON SCHEDULE (Saturday 2026-11-28, ~20:29 ET).**
+> ✅ **DATA FRESHNESS (STEP 0a INPUT GUARD, then STEP 0, both checked first). ALL FIVE GUARD CHECKS PASSED AT FIRST LOOK; NO WAIT. ALL FIFTEEN WIKIS ARE FRESH AND THE TRUTH LAYER IS CURRENT. THIS JOB RAN ON SCHEDULE (Saturday 2026-12-05, ~20:29 ET).**
 >
-> - **Input guard.** (1) `data/market_state.json` as_of **2026-11-27**, the week's last session (Thanksgiving closed, Friday a half session). (2) `macro/facts.json` generated **2026-11-28** (Canary Watch, commit 7a21a32). (3) No `stale: true` on WTI or gold: both are the feed's Nov 27 contract settlements (CLF27, GCZ26). (4) All fifteen wikis stamped on or after Nov 27. (5) `logs/cron.log` shows a START and an END for Grids A, B and C (Friday night), the feed builder (09:25–09:45), Semis + Economic Calendar (18:40–18:48), Earnings Surveillance (19:16–19:58) and Canary Watch (19:46–20:03); nothing was in flight. Canary's END landed 26 minutes before this job started.
-> - **Fresh, stamped 2026-11-27 (Friday-night runs, Friday bars):** tech, financials, healthcare, industrials (Grid A); consumer-discretionary, consumer-staples, materials, real-estate (Grid B); utilities, energy, communication-services (Grid C). **Fresh, stamped 2026-11-28:** semiconductors, economic-calendar, earnings-surveillance, canary-watch. **No wiki is over the 7-day line. No stale page.**
-> - **Every macro number below equals facts.json:** 10Y **4.936%**, 5Y **4.746%**, 2Y **4.61%**, 3M **4.153%**, 10Y–2Y **+33**, 10Y–3M **+78**, VIX **23.81**, SPY **$728.32**, DXY **104.01**, EUR/USD 1.0972, USD/JPY 159.281, WTI **$83.08** (CLF27), gold **$3,639.60** (GCZ26), copper **$5.517**, BTC **$59,866**, HYG **$76.61**, LQD **$104.00**, fed funds **3.75–4.00%**, stance **Hike**. All twelve sector ETF closes and week changes on the sector pages match facts.json to the cent.
-> - **Two fields to read twice.** The **2Y (4.61%) is FRED's Wednesday Nov 25 print**, so the **10Y–2Y of +33** pairs Friday's 10-year with Wednesday's 2-year; same-day Wednesday is +24. Grid A's pages read Treasury's Friday par curve: 2Y **4.69%**, +6 bps Friday to Friday, and 2s10s **+25**. The two sources point opposite ways on the front end; section 7 carries it and the issue filed this run names it. And **credit was not readable on the Friday-night pages** (FRED timed out for Grid A, "last read 3.52%"); Canary fetched it through a second path: **HY OAS 377 (+25 bps), HY–IG 278, CCC 1,417**. The sector pages' "HYG +0.4% doesn't tell me spreads tightened" now has its answer: they widened.
-> - **What the Friday-night pages could not settle.** WTI on the same contract was **-0.4%** (energy's "-$0.33" was right; tech's and financials' "-$0.90" crossed the December expiry). Gold settled **+3.6%** on GCZ26 (materials' "+4.4%" was a later continuous contract). Copper's week is **+0.73%** (materials' "+2.3%" crossed a roll).
+> - **Input guard.** (1) `data/market_state.json` as_of **2026-12-04**, the week's last session (five full sessions). (2) `macro/facts.json` generated **2026-12-05** (Canary Watch, commit 67cf40a, pushed 19:50 ET). (3) No `stale: true` on WTI or gold: both are the feed's Dec 4 contract settlements (CLF27, GCZ26). (4) All fifteen wikis stamped on or after Dec 4. (5) `logs/cron.log` shows a START and an END for Grids A, B and C (Friday night), the feed builder (09:25–09:40), Semis + Economic Calendar (18:39–18:47), Earnings Surveillance (19:16–19:52) and Canary Watch (19:49–19:54); nothing was in flight. `truth_check --staleness` on a copy of the tree: 16 ok, 1 warn (`universe.md` carries no stamp; it is not one of the fifteen), 0 fail.
+> - **Fresh, stamped 2026-12-04 (Friday-night runs, Friday bars):** tech, financials, healthcare, industrials (Grid A); consumer-discretionary, consumer-staples, materials, real-estate (Grid B); utilities, energy, communication-services (Grid C). **Fresh, stamped 2026-12-05:** semiconductors, economic-calendar, earnings-surveillance, canary-watch. **No wiki is over the 7-day line. No stale page.**
+> - **Every macro number below equals facts.json:** 10Y **5.022%**, 5Y **4.859%**, 2Y **4.86%**, 3M **4.218%**, 10Y–2Y **+16**, 10Y–3M **+80**, VIX **21.67**, SPY **$728.08**, DXY **104.90**, EUR/USD 1.0813, USD/JPY 160.935, WTI **$83.15** (CLF27), gold **$3,756.40** (GCZ26), copper **$5.578**, BTC **$45,358**, HYG **$76.35**, LQD **$103.24**, fed funds **3.75–4.00%**, stance **Hike**. All twelve sector ETF closes and week changes on the sector pages match facts.json to the cent.
+> - **Fields to read twice.** The **2Y (4.86%) is FRED's Thursday Dec 3 print**, so the **10Y–2Y of +16** pairs Friday's 10-year with Thursday's 2-year; same-day Thursday is **+22** (Grid A's Treasury par curve agrees: 2Y 4.86%, 10Y 5.08%, +22). facts.json's 2-year moved **+25** against Wednesday Nov 25; like for like against Friday Nov 27 (4.69%) it is **+17**, the figure Grid A prints. **Credit rows are Thursday's** (HY OAS **348**, HY–IG **255**); Friday's payrolls-day print posts Monday. **Gold** is three numbers on the Grid: facts.json's December settlement $3,756.40 (+3.2% on the feed), materials' and tech's Friday-evening continuous read ~$3,820 (+5.0%), and the calendar's ~$3,783 (+3.95%). December gold is in its delivery month; the feed's Finviz cross-check put @GC 1.7% over the feed. Section 7 carries all three.
 
 ---
 
 ## 1. CECIL'S SYNTHESIS — Fundamentalist Lens
 
-**The prices went up and the numbers did not move.** Every multiple on the Grid rose on price alone: SMH to **23.8x** from 21.6x, NVIDIA to **16.0x** trailing from 13.5x (semis; tech's forward read is 9.1x), XLK to ~28.2x, XLI to ~26.6x, XLC to 17.1x. No estimate was raised to meet them. Cecil's line on Canary is the week in one sentence: *"Stocks went up 5.6% and high yield widened 25 basis points. That is the warning, not the bounce."*
+**The week's valuation story is one word: auditable.** NVIDIA delayed its fiscal Q3 10-Q and acknowledged material weaknesses in internal control over financial reporting (WSJ, Reuters, Axios headlines; issue #250). Its multiple did not get cheaper so much as unreadable: **14.9x trailing** on the semis page, **8.4x forward** on the tech page, both on numbers "the company's own controls haven't signed off." Semis' Cecil: *"Fifteen times earnings isn't cheap when the earnings haven't cleared the auditors."* Tech's: *"I don't buy a company I can't read at any multiple."* The same week, **Marvell** beat by a whisker, guided Q4 to $3.9B and rose **8.1%**; **Salesforce** beat by **20%**, guided below and fell **4.9%** (the earnings page: 24 of 30 $10B+ reporters beat, average day **+0.8%**, and "the guide set the price"). **The market paid for clean numbers and a guide that bends up, and discounted anything it could not audit.**
 
-**The market paid for troughs and fined peaks.** The cleanest pair on the Grid: **Analog Devices** beat, posted a record year (+38% revenue, $5.5B free cash flow), guided flat and fell **17.4%** in a day ("the market selling a peak, not a miss"); **Deere** missed by 4%, guided 2027 profit flat, called the bottom of large ag and rose **4.4%** ("an honest quarter, the one I respect"). The earnings page shows the same split by industry: DKS, DLTR, BBY, ANF and KSS beat and were paid; HPE (-16.3%), ADI and NTNX (-15.2%) beat and were sold, all in the Nov 24 session. A 90% beat rate among $10B+ reporters told you nothing about which side of that line a name sat.
+**Value against traps, across the Grid.**
+- **Cheap and on the list:** **Comcast at 6.9x and 5.3%** after five straight lower closes with no news ("the name I would buy first; I want one week that does not make a lower close"). **Exxon at 13.0x**, 14% to target, first on the energy list now that OPEC+ deferred to June, but "not above the 50-day ($168.14)." **ETN at 20.8x**, still first on industrials and still not started: "Friday showed it still trades with the AI names." **Sysco at 15.4x**, 9% under target. **BAC at 9.0x** and **C at 8.9x**, both waiting (BAC on a clean Jan 15 quarter, Citi on a regulator). **JPM at 12.4x** moves from "unread" to "on the list, waiting for the curve." **TXN**, the one top-ten chip 4.9% over its 200-day. **SRE at 14.8x**, over its 50-day. **CCI at 5.1%** on study.
+- **Cheap and trapped:** **MU at 9.8x trailing / 3.6x forward** after a Goldman upgrade, with TrendForce dating the DRAM peak to late 2027 ("priced for that peak already," semis; "a cycle trap," tech). **NUE 11.5x, STLD 9.8x**: "still what I want, and the rule still says no" (DXY restriction). **GIS at 10.7x with a 7.3% yield**: "a dividend that big says the market doubts the payout"; Dec 17 first. **Ross at 22.8x, 29% under target** after a held guide; the holiday number first. **MPC at 6.6x** while the diesel crack fell about $9 to ~$62: "the stocks are ahead of the margin."
+- **Priced, not chased:** **PANW at 94.8x forward**, 11% over its target after +27.2%. **REGN at 14.1x** and **AMGN at 19.3x**, both at records and over their targets ("REGN ran without me; I don't chase"). **ADP** at a record, 4.7% over target ("a payroll processor, not a factory"). **Costco at 44x** into Thursday's print. **Walmart at 39x** after -4.8%. **Welltower at ~85x**, "a momentum name now." **ED** 7% over target. **Disney** 1% from target.
 
-**NVIDIA: one of three answers.** Huang's reinstatement answers who runs the company. It does not answer the reported SEC matter, and it opened a new question: S&P put the AA rating on watch negative, citing the board's five-day reversal after "input from senior levels of the US government." **He still does not start NVDA.** He holds the **MSFT** add (20.3x) and his LRCX third.
+**Dividend-yield spreads that matter.** The 10-year at **5.022%** and the 3-month bill at **4.218%** set the bar, and almost nothing clears it. **XLU 2.78% → -224bp** (from -215), **XLP 2.41% → -261bp** (from -248), **XLRE 3.30% → -172bp** (from -160): all three shelters got more expensive to hold in carry terms in the same week money moved into them. The yields that compete: **Verizon 6.0% (~+95bp over the 10-year)**, **Altria 5.8%**, **Realty Income 5.5%**, **Comcast 5.3%**, **Avista 5.0%**, **GIS 7.3%** (with the payout doubt). Bills still beat every sector ETF yield on the Grid.
 
-**Where he sees value.** **REGN at 13.7x** at a two-year closing high, "the quality name I'd own next." **TXN**, the only top-ten chip back over its 200-day. **XOM at 12.8x**, first on the energy list, after Sunday's OPEC+ meeting. **ETN**, still first on the industrials list and still not started: "the Street cut ETN and GEV again." **SYY at 15.4x**, 9.5% under target. **CMCSA at 7.4x** with 5.1%. **GM 5.8x, F 6.6x.** **NUE 10.8x and STLD 9.5x**, "the names I'd want, and the rule says no" (DXY restriction). **JPM** on the list while credit is unread. **CCI** at 5.1%, **SRE** at 14.3x and **BKNG** at 12.3x, watched.
-
-**Traps, in his words.** **MU** at 3.2x forward with BNP halving its target: "cheap on a peak E is not cheap." **Charter** +19.5% at 3.4x: "I do not buy what I cannot explain." **Nike** +13.4% on no news and over its target: "a short squeeze or a relief rally, not a re-rating." **The miners**, "on estimates that still have to come down; Deutsche Bank has started." **Citi**: "a management shake-up is the start of answering a controls failure, not the end." **AMGN and GILD** over their targets; **Costco** at 44x after a $30 special; **Campbell's** 14% over target, "done"; **Altria–Imperial**, price and financing first.
-
-**His book, marked by the pages.** Up: **TMUS +16.1%**, **VZ +14.1%**, **PPG 16% over basis**, **GE +13.4%**, **O 7.9% in the money**, **DTE +7.5%**, **LMT third +6.8%**, **AXP +4.9% on the week** (held; add line is its 200-day, 1.4% away). Down: **VST -19.3%** (the $112.89 line held), **LRCX third -16.3%**, **NFLX half -14.4%**, **UNH -13.7%**, **ELV -6.4%**, **SLB -5.4%** (from -12.5%), **CVS -1.5%**, **EOG -1.2%**. He adds to nothing this week.
-
-**Dividend spreads that matter.** Against facts.json's **10Y 4.936%**: utilities' **2.79%** sits **-215 bps** under (from -212), staples' **2.46%** **-248 bps** (from -245), real estate's **3.34%** **-160 bps** (from -157). The gaps widened 3 bps and all three funds rose 2.4–4.0%: the proxies are still trading as low-beta stocks, not as bonds. Yields that clear the 10-year: **UVV 10.2%**, **BRT 7.6%**, **CTO 7.5%**, **SAFE 7.3%**, **GTY 6.9%**, **GIS 6.7%**, **VZ 6.0%** (~105 bps over), **MO 5.8%**, **NOMD 5.7%**, **O 5.5%**, **EIX 5.5%**, **CMCSA 5.1%**, **CCI 5.1%**. The carriers did their job twice, up in the selloff and up in the bounce, and comm services' Ophelia upgraded telecom yield to positive on it.
+**His book, marked by the pages.** Up: **GE +17.9%**, **VZ +16.3%**, **TMUS +14.8%**, **LMT third +10.6%**, **DTE +7.7%**, **O 7.4% in the money**, **PPG 17% over basis**, **CVS third +2.6%**. Down: **NFLX half -18.5%** (now out of XLC's top ten), **VST -15.1%** (recovering from -19.3%; the $112.89 line held), **LRCX third -14.6%**, **UNH -11.0%**, **SLB -7.6%** ("the name I watch for a stop"), **ELV -7.4%**, **AXP -2.3% on the week** (3.5% under its 200-day add line), **EOG -0.4%**. MSFT add held at 18.6x ("I do not add again into a report that OpenAI, its largest AI partner, trails its revenue plan"). **He adds to nothing this week**, and the reason is the same on six pages: the Fed, CPI and NVIDIA's filing all land Wednesday–Thursday.
 
 ---
 
 ## 2. MARKY'S SYNTHESIS — Technician Lens
 
-**The rules bought back what they sold.** SPY **+5.58% to $728.32**, QQQ **+7.0%** ($650.99), DIA **+5.5%** ($507.60), IWM **+6.7%** ($273.79). VIX **26.62 / 26.36 / 28.29 / 23.81**, Friday the low of the week; VIX/VIX3M backwardated Monday to Wednesday and **1.000** on Friday. **All twelve sector funds rose.** SPY is still **0.7% under its 200-day ($733.34)** and 3.8% under its 50-day ($757.20).
+**Four days up, one day down, same place.** SPY closed **$728.08**, -0.03% on the week, after four sessions to $739 and **-1.50% Friday**. The Friday break was narrow: **XLK -3.76%, SMH -6.05%**, while XLV (+1.57%), XLP (+1.0%), XLRE (+1.1%) and XLB (+0.7%) rose the same session. Canary: *"The index went nowhere and the stocks inside it went up"*: **RSP +0.64% vs SPY -0.03%**, **64.0%** of S&P members over their 50-day, **60.0%** over the 200-day, **28 new highs** on payrolls day. SPY itself is **0.9% under its 200-day ($734.65)** and 3.4% under its 50-day ($753.89).
 
-**Breadth by the Grid's own count.** Up on the week: **12 of 12**. **Above the 50-day: 7 of 12** (XLF, XLB, XLV, XLU, XLP, XLRE, XLY), from 3. **Above the 200-day: 7 of 12** (XLF, XLB, XLE, XLV, XLP, XLRE, XLY), from 4. Retaken: XLY's 200-day Monday, XLRE's Tuesday, XLB's Wednesday. Canary's index count agrees in direction: **63.5%** of S&P members over the 50-day, from 42.7%, and new lows zero on Friday. Market-wide only **37.6%**.
+**The Grid's positions: eleven of twelve long, at mixed size.** New this week: **XLC starter** at $109.26 (Monday, over the 50-day; stop $104.85), **XLI second third** at $170.02 (Tuesday, 50-day retaken), **XLE second half** at $63.09 (Tuesday; full, average $62.38), **XLU starter** at $44.50 (Wednesday, first close over the 200-day since Nov 16). Whipsaws: **XLV's re-added half** came off at Tuesday's $180.79 and went back on at Thursday's $182.52; **XLP's second half** was stopped at $90.52 Tuesday, and Friday closed six cents under the $92.68 rebuy line. **XLK stays flat**: four closes over $160.69, none on volume over the 15.9M 20-day, and Friday's low ($160.15) was last Friday's close to the cent. **SMH: long half from $460.18**, Thursday closed **18 cents under the add** ($469.35), Friday took 6%; position -4.2%, stop $418.41 untouched.
 
-**The re-entry ledger.** Marky left last week long three funds at reduced size. He leaves this one long in nine of twelve funds:
-- **XLY** re-long at **$116.93** (Mon, first close over the 200-day); +$3.04.
-- **XLI** starter third at **$162.47** (Mon, close over $161.74 on volume); stop a close under $155.81.
-- **SMH** long half at **$460.18** (Mon, close over $447.48 on volume). Two days later it was $422.46. **-4.4%**: "I didn't write an exit, and I should have." Out under **$418.41**.
-- **XLRE** re-long at **$43.46** (Tue); **XLB** at **$51.21** (Wed), stop 30 cents under; **XLV** back to full at **$183.68** (Wed, second close over $181.30).
-- **XLP** second half at **$92.68** (Fri, a 52-week closing high); **XLE** half at **$61.67** (Fri, over $61.29) — half size *because* the close was a 21M-share half session.
-- **XLF** holds core and first add; the second add needs a **full-session** close over $57.21. Friday missed by 5 cents, and "I do not count a half-session close for an add."
-- **Still flat, by cents:** **XLK** 54 cents under $160.69 (Monday had the close without the strength, Wednesday the strength without the close), **XLC** 47 cents under its 50-day ($107.95), **XLU** 18 cents under its 200-day ($43.91).
+**Levels that matter.**
+- **The 200-days that held or broke:** XLI closed Thursday **15 cents under its 200-day ($172.43)**, then turned away at Friday's open, a twelfth Friday under. XLC tagged its **200-day ($111.22)** intraday Wednesday and was sold. XLU took its **200-day ($43.89)**. XLK is **6.5% under its own ($171.99)**; SMH **19.6% under ($526.97)**.
+- **A death cross:** SMH's **50-day ($524.77) crossed under its 200-day** this week, both ~19% overhead, and the fund was **sold in the $460–474 band for a third week**.
+- **Shelf tests that held:** XLF tested its **50-day ($56.03) to the cent** Thursday and held twice; XLRE's low close was 44 cents over its 200-day; XLB's Wednesday low close was 66 cents over its 200-day.
+- **Near the highs:** XLP six cents under its $92.68 52-week closing high; XLV two cents over its lost $185.36 line; XLB $1.31 under its $53.90 high; XLY $2.34 under $123.75.
 
-**The pattern underneath.** Last week's losers led (SMH +10.0%, XLB +7.88%, XLK +7.48%, XLC +7.45%) and last week's shelters lagged (XLU +2.44%, XLP +2.45%, XLE +1.92%), yet **XLP closed at a 52-week high and Duke made three**. Wednesday was the tell on five pages: an intraday flush (XLK $148.39, SMH $393.88 under last week's low, XLI $157.41, XLV $181.69, XLC $101.40) bought back to near the high on the week's heaviest volume. Higher lows on XLK ($148.09 → $148.39) and SMH's held close are the first buyers in three weeks.
+**Volume did not confirm.** XLK, XLI, SMH and XLE traded **under their 20-day volume every session**. Friday was the heaviest day for XLI and the second-heaviest for XLK, both down days. Rallies on light volume and selling on heavier volume is a correction tape, not a trend.
 
-**Correlations.** Ten of twelve rose again, now on the way up: XLK **0.946**, XLC **0.817** (+0.150), XLU **0.591** (+0.246). Only XLP (0.168) and XLE (0.113) are low. **What broke:** credit from equities (HY wider on a 5.6% rally), Treasuries from equities (TLT -0.22%, the bond rally was kept), and Bitcoin (+1.82%) and copper (+0.73%) from both.
+**Correlations breaking.**
+1. **Utilities rose with yields.** XLU +1.55% while the 10-year rose 8.6bp: "a defensive bid, not a rate trade." Its SPY correlation rose to 0.680 from 0.591.
+2. **Staples decoupled:** XLP's 30-day correlation with SPY fell to **0.074**, the one to watch for a flip negative.
+3. **Energy rejoined:** XLE went from **0.113 to 0.397** as the Gulf story left the tape; WTI was flat and refiners rose 4–8% against a crack that fell ~$9.
+4. **XLK 0.964 and XLI 0.963**: tech and industrials are one trade, which is why GE Vernova (-6.7%) and Eaton (-3.7%) fell with the chips on Friday.
+5. **Gold rose with the dollar at a 52-week high**, and **Bitcoin fell 24% while high yield tightened 29bp**: two pairs that usually move the other way.
 
-**Levels that matter now.** XLK **$148.09 / $160.69**; SMH **$418.41 / $469.35**; XLI **$155.81 / $167.44**; XLB **$50.91**; XLE **$59.38 / $63.01**; XLV **$181.30 / $177.69**; XLU **$43.91 / $42.09**; XLP **$91.10 / $87.03**; XLRE **$43.09**; XLY **$115.03 / $123.75**; XLC **$107.95 / $104.85**; XLF **$57.21 / $55.86**. The tightest: XLV 1.6% over $181.30, XLP 1.7% over $91.10, XLB and XLRE 2.4% over their 200-days.
+**Volatility:** VIX closed **under 20 three times** (19.26, 18.38, 18.46), the first since Nov 13, then **21.67** Friday; VIX/VIX3M **0.961**, contango every session; VVIX jumped 13 points Friday to 101.44. Canary's Marky: *"A reflex, not a regime ... the weakest yellow since this started."*
 
 ---
 
 ## 3. OPHELIA'S SYNTHESIS — Macro Lens
 
-**The data took the growth scare back; inflation gave nothing.** Q3 GDP revised to **4.3%** (consensus 3.5%), Conference Board confidence **103.3** (consensus 92.5, the best since January 2025), claims **189K**, core capital-goods orders **+1.2%**, new home sales **+14.2%**, and Richmond's beat ended the five-miss regional streak. The soft spots are real but small: real spending **0.0%**, an advance goods deficit of **-$149.5B** (the week's one trigger, a Q4 drag), GDPNow down to **2.9%**. Inflation: core PCE **+0.3%** on the month, in line, and **3.3%** on the year, hot. The calendar's verdict: "a slowing economy, not a breaking one," with a Fed that has no reason to wait.
+**The rotation story: a flat index hid a rotation.** Week: **XLI +3.07%**, **XLE +2.01%**, **XLU +1.55%**, **XLB +0.84%**, **XLV +0.64%**, **XLC +0.51%**, **XLRE +0.50%**, **XLK +0.41%**, **SMH +0.17%**, **XLY -0.02%**, **XLP -0.06%**, **XLF -1.24%**. Two rotations ran at once. Through Thursday, money went into industrials on the data (Chicago PMI 57.4, ISM 55.4 and 55.8) and into Alphabet, memory and cybersecurity. On Friday, money left the AI-capex complex (NVIDIA's 10-Q, a WSJ report that OpenAI missed its targets) and went to the shelters. **Financials were the only real loser**: KRE **-5.09%** to its lowest close since May, on a front end that rose 17bp (same-day basis) and a Morgan Stanley downgrade of the banks.
 
-**The Fed.** facts.json stance **Hike**, fund rate **3.75–4.00%**, decision **Dec 9**. December odds were last read at about **95%** (CME FedWatch via AP, Nov 18), later reports near 99%; Grid A's secondary coverage puts it at 97% with a January hike at 63%. Nothing this week argued against it.
+**The macro cross-currents.**
+- **Rates up, on real yields.** 10Y **5.022%** (+8.6bp), back over 5.00% on Tuesday's risk-on day and held there through a -6K payroll print (only -5.4bp on the day). 5Y **4.859%** (+11.3bp), 3M **4.218%**, a 52-week closing high. The 10Y breakeven fell to 2.11%, so the **real 10-year rose to ~2.91%**: not inflation fear, tighter money.
+- **The dollar at a one-year high.** DXY **104.90**, with **105.04 Thursday a 52-week closing high**; USD/JPY **160.935**, over 160 from Wednesday. Materials' commodity-long restriction stays ON; staples flag the overseas-sales headwind.
+- **Growth: the surveys and payrolls disagree.** Chicago 57.4, ISM manufacturing 55.4 (prices **70.2** from 75.2), ISM services 55.8 (new orders 61.9; prices **68.5** from 73.0), JOLTS 7.74M, claims 181K, GDPNow 3.1%, UMich 55.7. Then **payrolls -6K** against +90K, October revised to +144K, while **unemployment fell to 4.0%**. Soft details at the edges: Challenger cuts +71%, services employment 48.9, quits down. The calendar's Ophelia: *"I take the payroll flag seriously and the payroll number skeptically."*
+- **Inflation cooled at the margin** for the first time since October: both ISM price indexes down 4–5 points, AHE +0.2%, UMich 1-year expectations 3.5% from 3.7%.
+- **Credit calmer, crypto not.** HY OAS **348** (-29bp), IG 93, CCC 1,350, HY–IG **255** (thirteenth print over 250, five from clearing). **Bitcoin -24.23% to $45,358**, a new low on Canary's fetch, around the Thursday encryption warning. Canary: *"Either a crypto-specific event or the first sign of a deleveraging that has not reached credit yet."*
+- **Oil quiet.** OPEC+ held Q1 targets and deferred baselines to June 6; Iraq rejected its audit. **WTI $83.15**, flat on the same contract; Brent February +0.9%. Saudi Arabia cut January prices to Asia. Houthi claims continue under #238.
+- **China soft:** official manufacturing PMI **49.4**, a second month under 50, no stimulus.
 
-**Rates: the 5.00% clear held through a rally.** The 10-year closed **4.936%**, its second Friday under 5.00%, and did not give back last week's flight-to-quality gain while stocks rose 5.6%. 5Y **4.746%**, 3M **4.153%**, 10Y–3M **+78**. The breakeven sat at 2.15%, so the real 10-year is about 2.79% (Canary). Three desks named this as a condition: real estate goes back to normal size, the calendar starts **a third** of its duration add, and semis' Ophelia says it "buys duration, not semiconductors." The front end is contested (section 7).
+**Contradictions she flags.** The bond market priced a hike that the jobs report argued against; the shelters rallied on a week their carry got worse; the factory economy is "fine" (industrials) while store traffic, diesel demand and payrolls say otherwise (discretionary, energy, calendar).
 
-**The rotation story: losers first, then the ones with orders.** At the sector level the week reversed last week exactly. Inside the sectors the leadership sorted by what could be sourced: **defense and aerospace** (RTX/NOC $3.6B Navy contracts, Boeing's 50-jet China order, LMT up four days) beat **AI power** (GEV and ETN gave back more than half of Monday by Wednesday; CEG made a new 52-week closing low); **retail beats** beat **AI-hardware beats**; Meta (+12.2%) beat Alphabet (+3.7%, with its debt costs now in the conversation).
-
-**The cross-currents.**
-- **Credit vs equities.** HY OAS **377**, HY–IG **278** (eighth print over 250), CCC **1,417** and EM **202**, all wider in an up week. Canary moved to **HIGH CAUTION** from ELEVATED on exactly this: "equities repaired, credit did not."
-- **The dollar.** DXY **104.32** Monday, a 52-week closing high, **104.01** Friday. The materials restriction on new commodity longs stays on; healthcare and staples flag translation.
-- **The Gulf.** Houthi strikes on Rabigh, **Ras Tanura** (loadings reported suspended) and **Jazan** (operations halted, one killed). Brent's expiring January contract **+3.1% to $95.44**, its Jan–Feb spread nearly doubled to ~$4.60; **WTI flat at $83.08**; the U.S. diesel crack narrowed ~$7. A Red Sea export problem, not a global shortage. **OPEC+ meets Sunday** on 2027 quotas.
-- **China, both ways.** Beijing's market-support pledge (not stimulus) gave the CSI 300 its best day since October 2024 and lifted copper ~4% on Friday; the same week brought tariff proposals on 14 partners with a 20% China levy and a threat to double Beijing tariffs.
-- **Washington in the boardroom.** NVIDIA's board took government input; the President floated a pardon and a stake; Huang sits for House interviews **Tue Dec 1** and testifies before Senate Banking **Thu Dec 3**. Healthcare got Cycle-3 prices (13 drugs, ~45%, first Part B) and a second Medicare Advantage proposal (~$107B reported) on the same Monday.
-
-**Regime flags.** Two carried: **VIX > 22** (1.81 points from clearing; under 30 every close, so the freeze on new gross exposure lifts) and **CPI MoM > 0.3%**. **10Y > 5.00%** stays cleared. **NFP < 150K** is likely to raise Friday: the consensus (90K) is already under the line.
+**What the Economic Calendar revealed.** Three regime flags, up from two: **10Y > 5.00% re-raised**, **NFP < 150K raised** (first negative print on the page), **CPI MoM > 0.3% carried**; **VIX > 22 cleared** (under 22 all five closes). *"Fear left this week ... Two things came in its place. The ten-year went back over five, and payrolls printed minus six thousand."* The FOMC is priced for **+25bp to 4.00–4.25%** on Dec 9 (pre-payrolls FedWatch 91.5% / 8.5% for 50bp; ~87.5% reported after), CPI follows the next morning. Her posture: **bills first; keep the duration third, add nothing before CPI; no new gross equity exposure into the Fed; AI-capex underweight until NVIDIA files.**
 
 ---
 
 ## 4. CONSENSUS SYNTHESIS
 
 **Where all three agree.**
-1. **The bounce is real on the tape and unconfirmed by credit.** Marky's rules bought back eight positions; Cecil and Canary point at a 25 bp HY widening through a 5.6% rally. Nobody calls the all-clear, and every re-entry carries a stop at or near its 200-day.
-2. **NVIDIA got one answer of three.** Tech's Cecil does not start it, semis' Ophelia "stops cutting chips" but does not add before Thursday's hearing, semis' Marky adds nothing into Thursday. Three tests, one date: **Dec 3**.
-3. **Peaks are sold, troughs are paid.** ADI and Deere, HPE and Dick's, GEV and Lockheed. The desks write it four ways and mean the same thing: the market is paying for an earnings path that bends up, not for a high one.
-4. **The 10-year under 5% is now a usable signal.** Last week three desks got it and declined it as fear money. This week it held through a rally, and real estate, the calendar and semis all act on it, each in its own size.
-5. **Bills first.** 3M at **4.153%** with a hike priced. Cash stays high on the calendar's note.
+1. **Nothing new into Wednesday–Thursday.** Every desk with a pending add holds it: SMH ("nothing new into Wednesday"), XLK flat, XLF's second add, XLI's last third, XLRE back to half size, the calendar's duration and equity exposure, Cecil's whole list. Three dated binaries land in 18 hours: **the NVIDIA 10-Q extension (by Dec 9 by rule), the FOMC and Broadcom (Dec 9), CPI (Dec 10)**.
+2. **The AI trade now has an audit question and a customer question.** Tech: "who pays for the build-out." Semis: "the demand question is now about one customer's revenue, not about chips." Earnings: "the filing, not the earnings number, is now the open item." Calendar: "AI-capex names underweight until NVIDIA files its 10-Q." Industrials and utilities: the power names still trade as AI beta.
+3. **The shelter worked, and it isn't free.** XLV, XLP, XLU and XLRE all rose on Friday's -1.5% day; all four pages warn the money is "fickle" and the carry gaps widened.
+4. **Bills first.** 3M **4.218%**, a 52-week high, with a hike priced.
 
 **Where they disagree.**
-- **Size.** Marky's sector rules added back eight positions; Canary's Marky "takes the freeze off but does not add size" until a VIX close under 20 or SPY over $733; discretionary's Marky "doesn't add until VIX is under 20"; the calendar adds equity exposure only on a VIX close under 22. Same Monday, three thresholds.
-- **The curve for banks.** Financials' Ophelia stays neutral because 2s10s "went the wrong way, to +25bp" on Treasury par. On facts.json's +33 her +30 gate is crossed; on the same-day Wednesday basis (+24) it is not.
-- **AI demand.** Semis: Dell beat and raised, "AI demand remains firm," OpenAI–TensorWave 457MW. Industrials: "AI power boom reality check," GEV targets cut again. Utilities: CEG "not healed." Comm services and financials: who funds it (Alphabet CDS, SpaceX's $44B GPU financing, JPMorgan's $450B of AI bonds next year).
-- **The shelters.** Staples and utilities made new highs; utilities' own wild card and staples' 30% scenario both warn that a risk-on month pulls money out of them.
+- **What payrolls mean.** Calendar and Canary: one establishment-survey print against everything else. Discretionary: "the first soft one I've seen since the confidence spike." Industrials: the ISM "outranks" it. The bond market sided with the surveys.
+- **The 10-year back over 5%.** Real estate goes back to half size and the calendar stops duration; utilities and healthcare say their sectors rose through it; financials says the front end is where it hurts.
+- **Is credit clear?** Tech's Ophelia wants HY under **340** (8bp away); Canary's Cecil wants HY–IG under **250** (5bp away); financials calls 348 "better than I feared."
+- **Size.** Marky's sector rules are long eleven of twelve; Canary's Marky adds size only on a VIX close under 20 that holds or SPY back over its 200-day; the calendar keeps gross exposure flat under the 200-day.
 
-**The single biggest risk: payrolls into the FOMC with credit already wider.** The consensus (90K) is under the flag, so a weak print raises a growth flag, but the dangerous print is the other one: **over 150K with AHE ≥ +0.4%** puts 50 bp December odds over 25% and the 10-year back over **5.00%** in one session. That would break the one signal three desks just acted on, hit the rate-sensitive re-entries (XLRE, XLY's housing names, XLU's approach) at once, and land with HY at 377, five days before a hike. Huang's Thursday hearing is the second binary in the same week.
+**The single biggest risk: the Wednesday–Thursday stack hits the shelters and the AI complex together.** A **25bp hike with a 2027 median dot over 4.1%**, followed by **core CPI over +0.3%** (a fourth hot print), takes the 10-year through **5.10%**. That is the one outcome with no hiding place on this Grid: the defensives that carried Friday are the rate-sensitive ones (XLU -224bp carry, XLP -261bp, XLRE -172bp), the lenders are already squeezed at the front end, and the same night **Broadcom** reports with a straddle of ±10.8% while NVIDIA's 10-Q is due. If the filing slips past Dec 9 or touches prior periods, the chip complex (SMH stop $418.41) and the power names (XLI's $167.49) go first.
 
-**The single biggest opportunity: credit catching up.** Friday's HY–IG print posts Monday. If it tightens with stocks, the one missing confirmation arrives while the Grid is already positioned on its 200-days with tight stops, and Cecil's list (REGN, TXN, XOM after Sunday, ETN, SYY) has a reason to start. The quieter version is already paying: the duration third at 4.936% with a ~2.79% real yield, and a Council book up about 2.5% from Monday's open against SPY's 0.55%.
+**The single biggest opportunity: CPI clears the flag and the 10-year goes back under 5%.** Inflation inputs already cooled (ISM prices -5, services prices -4.5, AHE +0.2%, UMich 3.5%). **Core ≤ +0.2% on Thursday** plus a Fed that signals a pause after -6K would put the 10-year under 5.00% while breadth is already broad (64% over 50-day, RSP leading) and credit is 5bp from clearing. The Grid is positioned for it with stops close by: XLRE back to normal size, the calendar's duration add finished, XLI's last third over $172.43, XLF's second add over $57.01, and Cecil's list (XOM, ETN, SYY, CMCSA, TXN) with a reason to start.
 
 ---
 
 ## 5. MONDAY WATCHLIST
 
-*All fifteen wikis fresh. Levels are Friday Nov 27 closes from the sector pages; macro from facts.json. OPEC+ meets Sunday Nov 29; its outcome lands on Monday's open. Arena: week of Nov 30 is open on #229 (lock Mon 8:50 AM ET).*
+*All fifteen wikis fresh. Levels are Friday Dec 4 closes from the sector pages; macro from facts.json. Arena: week of Dec 7 is open on #247 (lock Mon 8:50 AM ET).*
 
 **Macro gates (these outrank every ticker line):**
 
 | Gate | Level now | Trigger | Action |
 |---|---|---|---|
-| **Credit, Mon** | HY OAS **377**, HY–IG **278**, CCC **1,417** (Thu 11/26) | Friday's HY–IG print: back toward 250 / through 290 | Tightening is the confirmation Cecil and Canary want; wider again keeps Canary at HIGH CAUTION and the re-entries on tight stops |
-| **OPEC+ (Sun)** | Brent Jan **$95.44** (expires Mon); WTI **$83.08** | Higher 2027 baselines / quotas held tight | Energy: no new size before it. Brent under $90 takes the oil input out of CPI; a Brent print near $91 Monday may be the roll, not a drop |
-| **VIX** | **23.81**; VIX/VIX3M **1.000** | Close **under 22** (flag clears) / **under 20** / over 30 | Under 22: calendar adds equity exposure. Under 20: Marky adds size. Over 30 on testimony day re-sizes the flag |
-| **10Y** | **4.936%** | Back **over 5.00%** / under **4.75%** | Over 5.00% undoes the duration third and XLRE's size; real estate turns defensive over **5.30%** |
-| **ISM Mfg, Tue 10:00** | cons **55.0**, prices 71 | **< 53**; prices **> 75** | Growth scare in national data tests XLI's $155.81 stop; hot prices keep the CPI flag into Dec 10 |
-| **Payrolls, Fri 8:30** | cons **90K**, UR 4.1%, AHE +0.3% | **< 50K** or UR ≥ 4.3% / **> 150K with AHE ≥ +0.4%** | Weak: 10Y under 4.75%. Hot: 50 bp odds > 25%, 10Y over 5.00%. Calendar's remaining duration waits for this |
-| **SPY** | **$728.32**; 200D **$733.34**, 50D $757.20 | Close over $733.34 | Canary's Marky adds size over $733; the calendar raises cash there if it needs to |
-| **DXY** | **104.01** (104.32 Mon) | Weekly close **< 99** / **> 105** | Under 99 lifts the materials restriction; over 105 is Canary's red line |
-| **NVIDIA** | $150.49 | Huang: House Tue, Senate Banking Thu | A new disclosure or China line is the bear case on two pages; S&P's watch can resolve within 90 days |
+| **Credit, Mon** | HY OAS **348**, HY–IG **255**, CCC 1,350 (Thu 12/3) | Friday's print: HY–IG **under 250** / back over 270 | Under 250 clears Canary's credit trigger and the strict criterion; wider on payrolls day says the Bitcoin fall is reaching credit |
+| **NY Fed expectations + 3Y auction, Mon** | 1-yr prior **3.9%**; 3Y prior **4.627%** | 1-yr **≥ 4.0%**; 3Y **over 4.75%** | Expectations re-accelerating into the FOMC; the front end pricing more than one hike |
+| **10Y auction + trade, Tue** | 10Y **5.022%**; auction prior 5.020%; trade cons -$120B | Stop **over 5.05%**; deficit wider than **-$130B** | A tail holds the 10Y flag through the Fed; a wide deficit drags GDPNow under 2.5% |
+| **FOMC, Wed 2:00 PM** | 3.75–4.00%; +25bp priced | **Hold** / **25bp with 2027 dot > 4.1%** / **50bp** | Hold: 10Y under 4.90%, dovish shock. Higher-for-longer dot: 10Y flag stays. 50bp: 10Y over 5.15% |
+| **NVDA 10-Q, by Wed (rule)** | $138.81; 10-Q delayed, material weakness | Filed clean / slips or touches prior periods | Clean: semis' first question answered. Slip: SMH toward $418.41 |
+| **CPI, Thu 8:30 AM** | cons headline 0.0%, core **+0.2%** | Core **> +0.3%** / **≤ +0.2%** | Hot: fourth straight, 10Y over 5.10%. Cool: CPI flag clears, duration add can finish on a weekly close under 5.00% |
+| **VIX** | **21.67**; VIX/VIX3M 0.961 | Close **over 22** / under 20 that holds | Over 22 re-raises the calendar flag; under 20 is Marky's size condition |
+| **SPY** | **$728.08**; 200D **$734.65** | Close over $734.65 | The calendar deploys cash over the 200-day, not under it |
+| **DXY** | **104.90**; 52W closing high 105.04 | Close **over 105.04** | Canary's red line (>105); materials restriction stays on until a weekly close under 99 |
 
-**Sector funds:**
+**Sector funds (Marky's rules, from each page):**
 
-| Ticker | Close | Position / trigger | Stop / invalidation |
+| Fund | Close | Position | Add / Entry | Stop |
+|---|---|---|---|---|
+| XLK | $160.81 | Flat | Close over $160.69 **and** a strong close on volume over 15.9M → a third | Under $148.09 for the new third; under $160 watch $148 |
+| SMH | $440.79 | Long half from $460.18 (-4.2%) | Close over **$473.93** | Close under **$418.41** |
+| XLC | $108.03 | Starter from $109.26 | Close over **$111.22** (200-day) | **$104.85** |
+| XLF | $56.45 | Core + first add | Full-session close over **$57.01** in the top half of the range | Close under **$56.03** (50-day); then $54.46 |
+| XLI | $170.65 | Two-thirds ($162.47, $170.02) | Close over **$172.43** on volume over 8.6M | Under $167.49 takes the second third; under **$155.81** all |
+| XLB | $52.59 | Long from $51.21 | — (restriction on new commodity longs) | Close under **$50.90**; overhead $53.90 |
+| XLE | $62.91 | Full, avg $62.38 | Close over **$64.40**, then $64.97 | Close under **$59.62**; two failures at the 50-day → half |
+| XLV | $185.38 | Full | Two more closes over $185.36 → $189.66 | Under **$181.30** (re-added half); under **$179.10** the rest |
+| XLU | $44.41 | Starter from $44.50 | Close over **$44.91** | **$42.82**; under $43.89 is a warning |
+| XLP | $92.62 | Half from $81.70 | Close over **$92.68** rebuys the half | Close under **$87.96** |
+| XLRE | $44.36 | Long from $43.46 (Ophelia: half size) | Normal size on a Friday close under 5.00% | Close under **$43.12**; defensive under $42.13 or 10Y over 5.30% |
+| XLY | $119.95 | Long from $116.93 | VIX under 20 before adding | Close under **$115.15** |
+
+**Names with dated triggers:**
+
+| Ticker | Close | Event | Line |
 |---|---|---|---|
-| **XLK** | $160.15 | Flat. Close over **$160.69** on a top-half close with volume over 17.1M starts a third | Close under **$148.09** breaks the double low; then $145.27 |
-| **SMH** | $440.06 | Long half from $460.18. Add on a close over **$469.35** | Close under **$418.41** is out (~-9%); then $393.88–400.06 |
-| **XLC** | $107.48 | Flat. Close over the 50-day **$107.95** buys a starter | Starter stop under **$104.85**; under it, back to the $99.90 short watch |
-| **XLF** | $57.16 | Core + first add. Second add on a full-session close over **$57.21** | That add stops under the 50-day **$55.86**; first add's line $54.46 |
-| **XLI** | $165.56 | Starter third from $162.47. Second third over the 50-day **$167.44**; full over the 200-day $172.51 | Close under **$155.81** |
-| **XLB** | $52.15 | Long from $51.21. Next $53.90. Commodity longs restricted (DXY) | Close under the 200-day **$50.91** |
-| **XLE** | $61.67 | Long half from $61.67. Second half over the 20-day **$63.01** | Close under the 200-day **$59.38** |
-| **XLV** | $184.20 | Full. Over **$185.36** opens $189.66 | Under **$181.30** takes the re-added half; under the 50-day **$177.69** the rest |
-| **XLU** | $43.73 | Flat. Close over the 200-day **$43.91** buys a starter | Starter stop $42.82; under the 50-day **$42.09** turns bearish |
-| **XLP** | $92.68 | Full (halves from $81.70 and $92.68) | New half under the 20-day **$91.10**; old half under the 50-day **$87.03** |
-| **XLRE** | $44.14 | Long from $43.46. Overhead $45.63 | Close under the 200-day **$43.09**; Ophelia defensive under $42.13 |
-| **XLY** | $119.97 | Long from $116.93. Overhead $123.75; no adds until VIX < 20 | Close under the 200-day **$115.03** |
+| **AVGO** | $317.18 | Wed Dec 9 AMC; whisper $3.89 vs $3.83; straddle ±10.8% | -7.8% Friday into the print; beat 8/8, "it has not been the number that moved the stock" |
+| **ADBE** | $218.60 | Wed Dec 9 AMC; whisper $6.36; straddle ±10.2% (wide quote) | 1.6x its norm |
+| **COST** | $1,105.04 | Thu Dec 10 AMC; whisper $4.95; ±3.7% | At a 52-week closing high, 44x |
+| **LULU** | $102.56 | Tue Dec 8 AMC; ±11.3% | Weak Black Friday traffic; EPS basis $1.01 vs $2.21 unreconciled |
+| **ORCL** | $97.52 | Mon Dec 14 AMC; whisper $1.97 (+4.8%); ±16.9% | Two-year closing low; debt headlines |
+| **MU** | $727.08 | Thu Dec 17 AMC; ±14.7% | Cecil: cycle trap |
+| **NVDA** | $138.81 | 10-Q by Dec 9 (rule) | 31% under its 200-day; no start until filed |
+| **CMCSA** | $24.45 | — | Cecil buys after one week without a lower close |
+| **XOM** | $162.30 | — | Cecil's first energy buy, not above the 50-day $168.14 |
+| **KRE** | $66.77 | — | 5.4% under its 200-day ($70.57); financials' warning if the slide reaches the money-centers |
+| **HYG** | $76.35 | — | 11 cents over its 52-week closing low ($76.24) |
+| **BTC** | $45,358 | — | Canary's "canary for the canary"; Saturday's bar $43,079 |
 
-**Single names and events:**
-
-| Ticker | Level | Trigger | Note |
-|---|---|---|---|
-| **MRVL** | $140.54 | Tue AMC; whisper $1.14 (+3.6%); straddle ±13.7% | Custom silicon after the Google TPU report; -37.6% since its last print |
-| **CRM** | $198.21 | Wed AMC; $3.45, whisper $3.65 (+6.4%); ±10.6% | The Council's one tracked print; tests whether software trades with retail or with hardware. SNOW the same night (whisper +11.7%) |
-| **AI** (C3.ai) | $10.22 | Wed (moved from Dec 9) | Mean target 13% under price; revenue has to stop shrinking |
-| **KR / DG** | $69.36 / $138.84 | Thu BMO; ±5.9% / ±8.8% | Grocer margin with food inflation; dollar stores after DLTR's +11% |
-| **AEO / BLBD** | $22.65 / $56.98 | Wed / Wed | AEO 18% over its target into the print; BLBD's margins and Ford project |
-| **REGN / TXN** | $992.14 / $281.85 | Cecil's next names | REGN 13.7x at a two-year high; TXN 5.4% over its 200-day |
-| **XOM** | $160.18 (12.8x) | After Sunday | First on the energy list |
-| **CEG / VST** | $238.10 / $122.65 | New 52-week closing low $235.28 (Wed) / Cecil's $112.89 line | The AI-power pair did not heal |
-| **UNH / ELV** | $351.41 / $393.22 | Any final word on either MA proposal | Held, no adds; UNH reports Jan 12 |
-| **MO** | $76.89 | Imperial decision reported by Dec 24 | Price and financing first |
-| **CHTR / NKE** | $153.87 / $37.32 | No sourced cause for +19.5% / +13.4% | Cecil: no |
-
-**The Council's own book (week of Nov 23, `portfolio/current.yaml`, 80% invested, 20% cash; closes from a fresh Yahoo pull this run; official scoring is Monday's tracker close).** **EIX** $63.53 (+0.9% from its $62.94 open; stop $59.80, week low $61.48), **TGT** $171.97 (+4.2%; stop $156.75), **ORLY** $96.28 (+4.0%; stop $87.95), **PG** $172.86 (+3.2%; stop $159.14), **SHW** $363.24 (+5.2%; stop $327.94). **No stop was touched.** Weighted, the book is about **+2.5%** from Monday's opens against **+0.55%** for SPY from its $724.33 open (provisional).
+**The Council book (week of Nov 30, provisional; the tracker scores it Monday).** From Monday's opens: ALL -1.8%, **ORLY -5.0%**, DUK +0.2%, PGR -3.1%, AAPL -3.7%; about **-2.1%** for the book against **-0.5%** for SPY from its $731.83 open, with ~19.8% cash. **ORLY closed $90.85 on Thursday, under its $91.04 CORE stop** (Friday $91.07, low $90.52); **ALL's Thursday low was $258.65, two cents over its $258.63 stop**. These are a fresh Yahoo pull, not the tracker's numbers; `tracker.py --close` decides how the stop is scored.
 
 ---
 
 ## 6. CROSS-SECTOR CONNECTIONS — The Hidden Wires
 
-**Wire 1 — The governance chain: one board decision, eight sectors, and the bill.** NVIDIA reinstates Huang Monday → NVDA +31.5%, SMH +15.0%, XLK +9.0% → the Dow's 1,400 points led by Caterpillar and Nvidia → GEV +8.2%, ETN +8.0%, PRIM +12.2% (industrials), MU +19.0% → then S&P's watch and BNP's Micron cut give half of it back by Wednesday, and the AI-power names fade fastest (GEV and ETN -5% Tuesday; CEG to a new 52-week closing low; EQIX and DLR recover less than a third of last week). The second half of the wire runs through credit: Goldman and Apollo price a **$44B GPU financing** for SpaceX, JPMorgan sees **$450B** of AI bonds in 2027, aggregators cite record Alphabet CDS on **$51.36B** of quarterly capex, and Canary shows CCC at 1,417. Comm services' and financials' wild cards say the same thing: the AI question is moving from "how much" to "who pays," and the underwriters are where it shows first.
+**Wire 1 — The OpenAI receivables chain.** A WSJ report that OpenAI missed its targets (Friday) → the companies owed money by OpenAI fell hardest: **ORCL -9.4%** (two-year low, "worst year since 2001"), **AMD -8.0%**, **CoreWeave -12.2%**, **ARM -10.2%** (semis, tech) → NVIDIA's 10-Q delay the same day → **XLK -3.76%, SMH -6.05%** → the AI-power names in other sectors: **GE Vernova -6.7%, Eaton -3.7%, Primoris -5.4%** (industrials), **Constellation -5.9%** after +10.7% through Thursday (utilities), Alphabet giving back most of Monday's +7.4% (comm services) → while names with clean numbers and other customers held: **MRVL +8.1%**, memory **+8–12%**, **Anthropic** to $1.7T and the Nasdaq-100. The trade is splitting by counterparty, not by sector.
 
-**Wire 2 — The rate chain, working this time.** 10-year **4.936%**, a second Friday under 5% → Freddie Mac's 30-year eases to **7.21%** from 7.28% → new home sales +14.2% → HD +6.8% and LOW +7.1% up every session (discretionary) → VMC +8.9%, MLM +8.4%, CRH +11.4% (materials) → XLRE back over its 200-day, SPG at a two-year high, O over its 200-day. But the front end did not follow: on Treasury par the 2-year rose 6 bps and 2s10s flattened, and the dealers that fell most last week rose least (GS +2.8%, MS +3.1%). Utilities caught 44% of the index bounce with its correlation to SPY up to 0.591: still not a rate trade.
+**Wire 2 — The encryption → crypto → gold loop.** Apple, Google and Microsoft joined the NSA in warning that AI threatens current encryption (Thursday) → **PANW +14.2%** that day (+27.2% on the week, into XLK's top ten), **CSCO +7.5%** → Bitcoin fell more than 10% Thursday and **24% on the week to $45,358** (Canary) → materials: "gold and silver rebounded as Bitcoin crashed," Reuters on investors chasing "quantum-safe" assets → **NEM +7.1%**, FCX +6.5% → financials: BLK -1.9% → and credit did not follow (HY -29bp). One security headline reached tech, crypto, metals and an asset manager in two sessions.
 
-**Wire 3 — The Gulf loop, and what it did not touch.** Houthi strikes at three Saudi sites → Brent's expiring contract +3.1% and its prompt spread nearly doubled → WTI flat, U.S. gas -7% on the January contract, the diesel crack -$7, MPC and VLO down in an up week (energy) → but the inflation input lands anyway: the calendar's ISM prices whisper is over 72 "with Brent and import prices both rising," and the CPI flag stays up into Dec 10. Add **sugar +10.2%** (tariff talk on Brazil, a weaker India crop) for HSY, MDLZ, KO and PEP, on top of a dollar at a 52-week high that already taxes their overseas sales (staples). OPEC+ on Sunday decides whether this wire stays live.
+**Wire 3 — The front-end squeeze, and the shelters that ignored it.** 2Y **4.86%** (+17bp same-day), 3M **4.218%** a 52-week high, money-market inflows at a 6½-year high (Reuters) → **KRE -5.09%**, BAC -4.0%, PNC -4.4%, SCHW -4.4%, Morgan Stanley's In-Line call on banks (financials) → mortgages stuck at **7.21%**, aggregates CRH -2.1%, VMC -1.0% (materials), HD -0.8% (discretionary) → carry gaps widen (XLU -224bp, XLP -261bp, XLRE -172bp) → **yet XLU, XLV, XLP and XLRE all rose Friday**. The rate chain worked on the lenders and broke on the defensives, because Friday's buyer was hiding from AI, not buying yield.
 
-**Wire 4 — China, pulling both ways in one week.** Beijing's market-support pledge → CSI 300's best day since October 2024 → LME copper +4.4% Friday, FCX +4.6% and NEM +5.4% on the day (materials), ACMR +7.8% (semis), and Boeing's largest Chinese airline order since 2017 (industrials). Against it: tariff proposals on 14 partners with a 20% China excess-capacity levy, a threat to double Beijing tariffs, the BIS diversion rule for Singapore and four others, Blackwell racks reported in Shanghai, and a truce that expires **Jan 10**. Industrials' wild card is exact: aerospace, machinery and ag exports "sit between those two headlines."
+**Wire 4 — The dollar wire.** DXY **105.04** Thursday (52-week closing high), USD/JPY over 160 → materials' restriction stays on and costs Newmont's and Nucor's 7% → staples: "more overseas-sales headwind for PG, KO, PM and MDLZ" → industrials: "a headwind for exporters" → energy: Saudi Arabia cut January prices to Asia, WTI flat at **$83.15** → healthcare: over its 102 translation line. Gold rose anyway, which is Wire 2 overriding Wire 4.
 
-**Wire 5 — The consumer triangle: confidence, retail beats, and a flat real wallet.** Conference Board **103.3**, claims **189K**, Redbook +11.3%, Adobe's Black Friday forecast over $13B → retail beats paid (DKS +14.6%, DLTR +11.2%, ANF +19.7%, KSS +19.5%) → XLY's round trip and Marky's re-entry → but real spending was **0.0%** in October, the goods deficit widened to **-$149.5B**, and Friday's payrolls consensus is **90K**. Discretionary's bear case notes the confidence survey closed Nov 17, before the worst of the prior selloff.
+**Wire 5 — The consumer split triangle.** Cyber Monday a record **$15.6B** (+9.5%), Cyber Week $48.6B (Adobe) → Amazon flat, restaurants and hotels held → but Black Friday store traffic weak → **Ross -8.6%**, Nike -5.9%, Lululemon -5.1%, American Eagle -7.5%, **Walmart -4.8%** (staples) → Kroger's identical sales near zero, EPS on buybacks → payrolls -6K with unemployment 4.0% and UMich up to 55.7 → the diesel crack down ~$9 for a third week (energy) and Dallas Fed 6.8. Clicks up, aisles and trucks down.
 
-**Wire 6 — Washington in the shelter, again.** CMS Cycle-3 (13 drugs, ~45%, first Part B; Trulicity -84% per secondary coverage) and a second Medicare Advantage proposal (~$107B reported) on the same Monday → ELV -3.8% that day, then the managed-care names rose with the tape → healthcare's "the drug-price risk is now a schedule; the insurer risk is not." The same administration took a hand in NVIDIA's board, proposed new tariffs and floated "TrumpCare." Policy is a weekly input on four pages.
+**Wire 6 — The refining disconnect.** EIA crude **+3.29M**, a diesel crack from ~$88 to ~$62 in three weeks (energy) → yet **VLO +8.2%, MPC +4.6%, PSX +4.0%** and pipelines TRGP +11.2%, WMB +8.9% → XLE +2.01% with WTI flat → Canary's XLE correlation 0.113 → 0.397. The energy bid is rotation inside a flat market, and the margin it is ignoring is the same demand signal discretionary sees in the stores.
 
 ---
 
@@ -170,61 +166,57 @@
 
 facts.json wins on every row; the sector pages' numbers are recorded here, not restated elsewhere.
 
-| Item | facts.json (gen. Nov 28) | What the pages say | Resolution |
+| Item | facts.json | Sector-page variant | Why they differ |
 |---|---|---|---|
-| **2Y** | **4.61%** (FRED, Wed Nov 25) | Grid A (tech, financials, industrials, healthcare): **4.69%** (Treasury par, Fri), **+6 bps** W/W. Canary: 4.61%, "-19 bps" vs Wed Nov 18 | Day and basis. Friday-to-Friday on par the 2Y **rose**; Canary's -19 compares Wednesday with the prior Wednesday (4.80%, pre-rally). facts.json stays the number of record |
-| **10Y–2Y** | **+33** (mixed-day) | Grid A: **+25** (par, Fri), "a bear flattener." Canary same-day Wed: **+24** | facts.json's +33 overstates the curve by pairing days. Financials' +30 gate: crossed on facts.json, missed on both same-day bases |
-| **3M / 10Y–3M** | **4.153% / +78** (^IRX, discount basis) | Grid A: 3M **4.35%**, 10s–3M **+59** (par) | Basis; FRED's constant-maturity 3M was 4.34% Wednesday (Canary) |
-| **10Y** | **4.936%**, +2.4 bps | Grid A 4.94% +2bp; Grid C, real estate +3bp | Rounding |
-| **HY OAS** | not in facts.json | Grid A: "not re-sourced, last 3.52% (Nov 19)." Canary: **377** (Thu 11/26), +25 bps | **Canary is current.** The sector pages' credit reads are a week old; the widening they could not see is the week's main divergence |
-| **WTI** | **$83.08** (CLF27), **-0.4%** | Energy: -$0.33 same-contract. Tech, financials, healthcare, industrials: "about -$0.90, provisional" | -$0.90 crossed the December expiry; energy was right |
-| **Gold** | **$3,639.60** (GCZ26), **+3.6%** | Tech $3,668.50, materials ~$3,669 (GC=F), "about +4.4%"; feed's Finviz check @GC $3,681.10 | The continuous symbol is a later contract |
-| **Copper** | **$5.517** (HG=F), +0.73% (Canary) | Tech, industrials, materials **$5.60**, "about +2.3%" | Materials flagged the Wednesday roll itself; Canary's figure stands |
-| **DXY** | **104.01** | All pages 104.01 (Fri evening) | Match |
-| **Sector closes / W/W** | 12 rows | All twelve pages | **12 of 12 match** |
+| 10-year | **5.022%** (Fri, ^TNX) | 5.08% Thu (Treasury par; tech, financials, healthcare, industrials) | Different day and source; the same pages also print 5.02% Friday |
+| 2-year, week change | 4.86% (Thu, FRED); **+25bp** vs Wed 11/25 | +17bp (Grid A par, Thu vs Fri 11/27) | Canary confirms Fri 11/27 posted 4.69%: **+17 is like-for-like** |
+| 10Y–2Y | **+16** (mixed-day) | +22 (Grid A, Canary same-day Thu) | Friday 10Y paired with Thursday 2Y |
+| 3-month | **4.218%** (^IRX, discount basis) | 4.34% Thu (par / DGS3MO) | ~12bp basis gap, noted by Canary |
+| DXY | **104.90** | 104.94 Fri evening (all Grid pages) | Evening read vs close |
+| Gold | **$3,756.40** (GCZ26), +3.2% | ~$3,820, +5.0% (materials, tech, GC=F); ~$3,783, +3.95% (calendar) | December gold is in delivery; continuous symbols read a later month |
+| Copper | **$5.578** (HG=F), +1.11% | $5.68, +2.9% (materials, industrials, tech; Fri evening) | Evening read; materials flags a tenfold volume jump as a contract switch |
+| WTI | **$83.15** (CLF27 settle) | $83.07 Fri evening (most pages); energy notes CNBC's $83.15 settle | Evening read |
+| Brent | — (not in facts.json) | $91.44 (tech) vs $91.63 (energy, semis, calendar) | Read time |
+| Bitcoin | **$45,358** (Fri UTC bar) | "below $48,000" (tech), "under $49,000" (materials) | Headlines from earlier in the slide |
+| Fed odds | next gate: pre-payrolls 91.5% / 8.5% | ~87.5% for 25bp post-payrolls (utilities, energy, XLC, via CNBC) | Before vs after the jobs print |
 
 ### B. Same factor, opposite reads
 
-1. **Equities vs credit on the same week.** Five sector pages opened price-trigger issues on moves over 5% (three more on policy, sugar and the Gulf), and Marky's rules bought back eight positions. Canary: "credit widened through a 5.6% equity rally, the opposite of what a durable bottom does," HIGH CAUTION. Financials' Ophelia stays neutral "because the widening I feared did not show up in HYG" — Canary shows it did show up in OAS. **Bull and bear on one factor: risk appetite.**
-2. **The front end: rising or drifting lower?** Financials: "the 2-year rose because the Fed is still coming," 2s10s "moving away from Ophelia's +30bp line." Canary: "the 2-year is drifting lower against a priced hike," 10Y–2Y "+33." The calendar reads the bond market as "pricing a hike that ends a cycle." Same curve, opposite direction, and a gate that flips on which basis you take.
-3. **AI demand.** Semis: "demand headlines still good; financing of that demand is the worry." Industrials: "AI Power Boom Reality Check" and target cuts. Utilities: the merchant pair "did not heal." Real estate: no leasing news; EQIX and DLR lagged. Earnings: the market is "fining AI-hardware earnings in the same week it bought NVDA back."
-4. **Half-session signals.** Marky took XLP's second half and XLE's half on Friday's half-day closes; XLF's Marky refuses a half-session close for an add; XLK's Marky does not count Friday's 7.0M print; XLV's Marky says the 5.3M print "tells me nothing." Same rulebook, two treatments of one session.
-5. **The shelters.** Staples: "a staples fund at a high with VIX still at 24 is doing its job." Utilities: "Duke and WEC at highs are the sector telling you what it is paid for," and in the same page's wild card, a risk-on month "could see them lag outright."
-6. **China.** Materials: a stock-market pledge, "not a stimulus package," no trigger. Industrials and semis: the China order book and the Beijing rally are real flows the same week tariffs were threatened. Nobody calls the net.
+1. **The 10-year back over 5%: bullish or bearish for rate-sensitive equities?** Utilities: "this was not a rates rally ... investors bought them anyway, as shelter"; healthcare: "usually hurts a sector at 32x ... XLV held"; staples: "the cost." Real estate: "half of that condition is gone ... back to half size." Financials: the front end is "a rates squeeze on bank earnings," KRE under its 200-day all week. **Same factor, four sectors up, one down.**
+2. **Growth.** Industrials: *"The data agrees"*, machinery upgraded to neutral on ISM 55.4. Discretionary: "the first soft one I've seen," "record clicks, empty aisles." Energy: diesel crack down a third week, "a demand signal." Materials: China PMI 49.4, metals up "on fear, not demand." Calendar: surveys say fine, payrolls say no, the bond market sided with the surveys.
+3. **AI demand.** Semis: "Demand is fine at the chip level; the worry is one big customer's revenue," memory +8–12%, Musk on rising large-cluster rents. Tech: "who pays for the build-out," the first hard report of an AI lab behind plan. Industrials: power "still trades as AI beta." Utilities: CEG "better, not healed." Real estate: no data-center leasing news, DLR out of XLRE's top ten. Comm services: Alphabet +7.4% on a social-media post.
+4. **Credit vs everything else.** Financials and tech: HY at 348, "better than I feared." Canary: "two stories, and they do not fit together": credit tightened 29bp while Bitcoin fell 24%, the dollar made a one-year high and real yields rose 12bp.
+5. **Energy stocks vs the barrel.** Energy: WTI flat, crack -$9, XLE +2.0%: "rotation, not oil." Canary: oil "stopped moving on its own" (correlation up). Calendar: energy neutral, the Gulf premium out of Brent.
 
 ### C. Counts, bases and dates the pages differ on
 
-- **When BNP cut Micron.** Tech: Tuesday (MU -11.0% that day on the downgrade). Semis: "BNP cut MU to Neutral Wednesday," MU -4.53% that day. Both cite #232; neither read the note.
-- **Brent.** Tech and industrials: **$90.84** (BZ=F, now February). Energy, semis, calendar: **$95.44** (January settle). Both right on their contract; the January contract expires Monday.
-- **Wednesday's Nasdaq.** Discretionary: "Wednesday's 4% Nasdaq drop... was erased Friday." Semis and the calendar: down as much as 4% intraday, **closed -0.62%**.
-- **XLU's 200-day.** Utilities: **$43.91**. Canary's rotation table: $44.33. Under either way.
-- **SPY's 200-day.** Discretionary: **$730.98**. Canary and calendar: **$733.34**.
-- **December hike odds.** ~95% (AP, Nov 18) and later ~99% (calendar, semis, facts.json); 97% with January at 63% (Grid A, secondary). Not re-pulled after PCE anywhere.
-- **UMich November.** Discretionary: "conflicting secondary figures" (71.8 vs 51.0). Calendar: final **51.5**, prelim 51.0 (Finviz). The calendar has the release.
-- **NVIDIA's multiple.** Tech 9.1x forward; semis 16.0x trailing. Basis, not conflict.
-- **NVDA's next report.** Feb 17 (Finviz, semis), Feb 24 (yfinance), Feb 16 (Earnings Whispers).
-- **CRWD and ZS.** Last week's earnings board: Dec 1–2. This week both feeds date them Nov 23; unreconciled on the earnings page.
-- **SMH 1-year.** Semis ~+29% (from the late-Nov 2025 close). Feed: +25.3% (d52w).
+- **NVIDIA multiple:** 14.9x trailing (semis) vs 8.4x forward (tech). **Micron:** 9.8x trailing (semis) vs 3.6x forward (tech); MU EPS estimate $38.19 (tech, Yahoo) / $38.21 (semis, Finviz) / $37.95 GAAP (EW).
+- **NVIDIA next report:** Feb 24 (tech, earnings; yfinance) vs Feb 17 (semis; Finviz) vs Feb 16 (EW, expected).
+- **Huang's next hearing:** "another Capitol Hill hot seat next week" (earnings, Stocktwits) vs "no date found" (semis).
+- **XLU 200-day:** $43.89 (utilities) vs $44.28 (Canary's rotation table). **XLI distance to 200-day:** $1.78 (industrials, $172.43) vs "$2.34 under" (Canary). Different MA windows or bases; the sector pages set the stops.
+- **SPY 200-day:** $734.65 (Canary, calendar) vs $732.42 (discretionary).
+- **Payroll figure:** -6K read first-hand on semis, calendar, Canary, utilities, energy, comm services; Grid A and Grid B pages carried Reuters' headline only ("figure not read first-hand").
+- **1-year returns:** XLV +21.5% (healthcare, 252 sessions) vs +22.5% (feed); XLE +40.9% vs +40.1%; SMH ~+21.9% vs +21.3%. The README scorecard uses the feed.
+- **LULU EPS:** $1.01 Finviz vs $2.21 yfinance (earnings) vs $1.03 Yahoo (discretionary). **JNJ** Q4 estimate $2.01 vs $2.92 last week (healthcare, unreconciled).
 
 ---
 
-## 8. MACRO CALENDAR IMPACT — Payrolls Week, Then the Fed
+## 8. MACRO CALENDAR IMPACT — Fed Week, With Three Flags Up
 
-**What this week's data did to the posture.** It moved the Council from "defensive and still" to "repaired on the tape, waiting on credit." The growth scare lost its data: GDP 4.3%, confidence 103.3, claims 189K, core capex +1.2%, Richmond's beat. Inflation did not give: core PCE 3.3% on the year, Brent +3.1%, sugar +10.2%, a dollar at a 52-week high. The 10-year held under 5.00% through a 5.6% rally, which three desks had named as a condition, and they acted on it: the calendar starts **a third** of its duration add (the rest after payrolls), real estate goes back to normal size, semis stops cutting. VIX closed under 30 every day, so the calendar lifts its freeze on new gross exposure, but adds equity only on a VIX close under 22. Two regime flags carried (VIX, CPI); the goods-deficit trigger hit.
+**What this week's data did to the posture.** It swapped the Council's fear for two harder problems. VIX cleared its 22 flag on every close and the term structure stayed in contango, so the fear posture of mid-November is over. In its place: **the 10-year back over 5.00%**, which held through a -6K payroll print, and **a growth flag** from that print. The calendar's verdict on the pair: *"The 10-year over 5.00% says the bond market expects tight policy, and a -6K payroll print says the economy may not take it."* The rest of the data argued the economy is fine (ISMs over 55, claims 181K, JOLTS 7.74M, GDPNow 3.1%, UMich 55.7), and the inflation inputs cooled for the first time since October. Net effect on the desks: positions held or added on their own rules early in the week (XLC, XLI, XLE, XLU), but no new size went in after Friday, and Ophelia stopped her duration add when the 10-year crossed back over 5%.
 
-**Next week's gauntlet, in order (wiki/economic-calendar.md):**
-- **Sun Nov 29 — OPEC+ ministerial** on 2027 quotas and baselines. Higher baselines into a forecast 2027 surplus is energy's bear case; tight quotas with Saudi sites under attack its bull case. Energy adds no size before it.
-- **Mon Nov 30 — Chicago PMI** (cons 54.6; **< 52** restarts the regional miss streak at national scale), **Dallas Fed** (cons 10.2; < 5 with Brent at $95), Friday's credit print, bill auctions (3M prior 4.180%). Brent January expires.
-- **Tue Dec 1 — ISM Manufacturing** (cons 55.0; **< 53** = growth scare; prices cons 71, **> 75** keeps the CPI flag), **JOLTS** (cons 7.46M; < 7.0M = labor demand cracking), Bowman testifies, Huang's closed-door House interviews, **Marvell** after the close. Industrials' Marky: an ISM that follows the regional surveys down tests his $155.81 stop.
-- **Wed Dec 2 — ADP** (cons 80K; < 50K puts NFP at risk; > 120K revives 50 bp talk), **CRM and SNOW** after the close, AEO, BLBD, C3.ai.
-- **Thu Dec 3 — ISM Services** (cons 54.5; prices > 73 = services inflation sticky), **claims** (cons 195K; > 215K = layoffs), **Huang before Senate Banking** (a VIX close over 30 that day re-sizes the flag), KR and DG before the open.
-- **Fri Dec 4 — November payrolls** (cons **90K**, UR 4.1%, AHE +0.3%): under 150K raises the NFP flag (the base case); **< 50K or UR ≥ 4.3%** is a hard-data growth scare and the 10-year under 4.75%; **> 150K with AHE ≥ +0.4%** pushes 50 bp odds over 25% and the 10-year over 5.00%. UMich prelim (cons 52.6; 1-year expectations ≥ 4.0% = re-acceleration).
-- **After it:** FOMC **Dec 8–9** with **Broadcom and Adobe** the same evening, November CPI **Dec 10** (core has run hot three months straight; one more makes a flag), Costco Dec 10, Oracle Dec 14, Micron and Nike Dec 17, the China truce Jan 10, Virginia's NEE–Dominion decision by Jan 11.
+**Next week's gauntlet.**
+- **Mon Dec 7:** NY Fed inflation expectations (prior 3.9%; ≥ 4.0% is a re-acceleration into the FOMC), 3-year auction (prior 4.627%; over 4.75% prices more than one hike), consumer credit. Friday's credit print posts. Arena lock 8:50 AM.
+- **Tue Dec 8:** trade balance (cons -$120B; wider than -$130B is a Q4 drag), final Q3 productivity/ULC (ULC > 0% keeps labor-cost inflation alive), **10-year auction** (prior 5.020%; a stop over 5.05% holds the 10Y flag through the Fed). Synopsys and **Lululemon** after the close.
+- **Wed Dec 9:** **FOMC 2:00 PM, SEP, press conference.** Consensus +25bp to 4.25%. Hold = 10Y under 4.90%; 50bp = 10Y over 5.15%; a 2027 median dot over 4.1% = higher-for-longer. Existing home sales (cons 3.68M; under 3.6M is a housing flag candidate). **Broadcom and Adobe** after the close; **NVIDIA's 10-Q extension ends by rule.**
+- **Thu Dec 10:** **November CPI 8:30 AM** (cons headline 0.0%, core +0.2%). Core over +0.3% is a fourth hot print and the 10-year over 5.10%; core at or under +0.2% ends the streak and clears the CPI flag. Claims (cons 189K; over 215K is layoffs joining payrolls). 30-year auction (prior 5.441%; over 5.45% is long-end supply stress). **Costco** and Ciena.
+- **Fri Dec 11:** Goolsbee, Waller, Cook, the first speakers after the meeting. Any of them ruling out January confirms a pause.
+- **Following week:** ORCL Dec 14, MU and NKE Dec 17, GIS Dec 17, retail sales and PPI mid-December; the US–China truce expires Jan 10.
 
-**The posture into Monday.** Bills first at 4.15%; a third of the duration add on, the rest after Friday; nine funds long at reduced or full size on stops that sit at or just under their 200-days, three flat by cents; no new size until credit confirms, a VIX close under 22, or SPY back over $733.34. Ophelia's sign-off is the summary: *"The Fed hikes on the ninth either way. Payrolls decide whether it's the last one."*
+**The posture into Monday.** Bills first at **4.218%**. Duration: the third bought on the 10-year's second close under 5% stays; the rest waits for a weekly close back under 5.00%. Equities: eleven sector funds long on stops at or near their 50- or 200-days, XLK flat; no new size before CPI; gross exposure is raised over SPY's 200-day ($734.65), not under it. AI-capex underweight until NVIDIA files. Materials restricted while DXY sits over 101. The Council's own book is about 80% invested with ~20% cash, provisionally down ~2.1% on its first week, with one CORE stop (ORLY) for the tracker to rule on. Ophelia's sign-off is the summary: *"The Fed hikes Wednesday; CPI on Thursday tells us whether it was the last one."*
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-11-28 (Synthesis Agent, single-agent sequential run, on schedule, Saturday ~20:29 ET; STEP 0a input guard passed 5 of 5 at first look, no wait; all market data as of Fri 2026-11-27 closes, a half session after Thanksgiving)*
+*Last updated by Saturday Research Crew: 2026-12-05 (Synthesis Agent, single-agent sequential run, on schedule, Saturday ~20:29 ET; STEP 0a input guard passed 5 of 5 at first look, no wait; all market data as of Fri 2026-12-04 closes)*
 *Next update: Every Saturday 8:26 PM ET*
-*Data sources: macro/facts.json (canonical macro, generated 2026-11-28), data/market_state.json (as_of 2026-11-27), the fifteen wikis in wiki/, portfolio/current.yaml, a Yahoo pull of the Council book's five names and SPY for the provisional mark*
+*Data sources: macro/facts.json (canonical macro, generated 2026-12-05), data/market_state.json (as_of 2026-12-04), the fifteen wikis in wiki/, portfolio/current.yaml, a Yahoo pull of the Council book's five names and SPY for the provisional mark*
