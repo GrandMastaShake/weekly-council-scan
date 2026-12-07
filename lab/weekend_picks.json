@@ -31,5 +31,38 @@
   ],
   "logged": "2026-11-29T22:24:18-05:00",
   "late": false
+ },
+ {
+  "friday": "2026-12-04",
+  "applies_to_week_of": "2026-12-07",
+  "names": [
+   {
+    "ticker": "XOM",
+    "desk": "Cecil",
+    "reason": "At 13.0x and about 14% under its mean target, Exxon is first on the energy list now that OPEC+ deferred its baselines to June, and at $162.30 it sits under the 50-day he will not pay above."
+   },
+   {
+    "ticker": "SRE",
+    "desk": "Cecil",
+    "reason": "Sempra at 14.8x with 18% to its target is two weeks off its low and back over its 50-day, the cheapest regulated name left on the utilities list while ED and EIX sit at or over their targets."
+   },
+   {
+    "ticker": "RTX",
+    "desk": "Ophelia",
+    "reason": "Industrials led the Grid at +3.07% on Chicago PMI 57.4 and ISMs over 55 with seventeen of eighteen large names up, and RTX rose 3.9% over its 50-day without the AI-power beta that sank GE Vernova and Eaton on Friday."
+   },
+   {
+    "ticker": "AMGN",
+    "desk": "Marky",
+    "reason": "Amgen made a record close at $485.35, up 2.4% on the week, in the fund that rose 1.57% on the day SPY fell 1.5%."
+   },
+   {
+    "ticker": "WMB",
+    "desk": "Marky",
+    "reason": "Williams rose 8.9% and closed back over its 200-day ($73.10 against $71.93) as pipelines led a fund that went to full size on its rules."
+   }
+  ],
+  "logged": "2026-12-06T22:20:42-05:00",
+  "late": false
  }
 ]
