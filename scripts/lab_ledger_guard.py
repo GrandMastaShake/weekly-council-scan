@@ -51,6 +51,7 @@ LEDGERS = {
     "lab/dartboard_ledger.json": "rows",
     "lab/sleeve_ledger.json": "rows",
     "lab/slow_ledger.json": "rows",
+    "lab/flags_ledger.json": "rows",
 }
 
 _GIT_ENV = ("GIT_DIR", "GIT_WORK_TREE", "GIT_INDEX_FILE", "GIT_OBJECT_DIRECTORY",
