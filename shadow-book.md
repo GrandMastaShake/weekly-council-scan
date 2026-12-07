@@ -18,6 +18,24 @@
 
 ## Entries
 
+### Week of 2026-12-07 -- the engine's own five, no trigger block; the top weight (BIIB) is uncovered and one session past an 18.7% day; Cecil's column, a fifth observation; no code change at STEP 00
+
+**Trigger:** no gate fired, so this entry is two measurements the Council asked for in its deliberation rather than a divergence the engine produced. (a) Ophelia's engine put BIIB first (macro score 106, confidence 83.5) and the consensus booked it at 21.1%, the top weight; BIIB is in no sector page and rose 18.7% on Thu 2026-12-03 on Phase 3 data (reports/2026-12-07-report.md, Dissonance #1). (b) Cecil's engine ranks ALL first again and his hand-run column fails it a twelfth time (Dissonance #3). Vote weights Cecil 35.1% / Ophelia 34.2% / Marky 30.6%.
+
+**Code update, recorded here because the spec asks for it:** STEP 00 compared 22 pipeline files with GitHub main (sha b40504a) and changed none. The scan ran once, on code equal to main; there is no other-code book.
+
+**Booked (official):** BIIB 21.1% / ALL 21.0% / TGT 18.7% / TROW 12.8% / REGN 11.4% / cash 15.0%.
+
+**Shadow A (Cecil's column, ALL -> VICI at the same weight):** BIIB 21.1% / VICI 21.0% / TGT 18.7% / TROW 12.8% / REGN 11.4% / cash 15.0%. By hand at a 5.022% 10-year: ALL 1.59% yield, 343 bps under, 9.5x forward over 6.1x trailing; VICI 7.31%, 229 bps over, 8.4x forward under 11.4x trailing; TROW (already booked) 4.97%, 5 bps under, 10.5x on both. The column's live record is 1-3.
+
+**Shadow N (BIIB's weight left in cash):** ALL 21.0% / TGT 18.7% / TROW 12.8% / REGN 11.4% / cash 36.1%. A measurement, not a bookable book: it would breach the owner's 20% cash cap, and no rule removes a name for lack of coverage. The difference from the official book is what the uncovered top weight adds or costs.
+
+**Overlap:** TGT, TROW, REGN (all three books); BIIB (official and Shadow A); ALL (official and Shadow N); VICI (Shadow A only).
+
+**Resolution:** to be computed 2026-12-14 (date-pinned Mon 2026-12-07 close -> Fri 2026-12-11 close; per-pick, both shadows, the official book on the same basis; XLF vs $56.03, XLV vs $181.30, XLP vs $87.96; Cecil's own levels, ALL $258.65 and TROW $102.24; the 10Y vs 5.00%; VIX vs 22; SPY vs its 200-day). **Three questions, written before the answers are known:** (1) Does XLF close under $56.03 in the week of the hike, and if it does, on which day, and how much of ALL's and TROW's week came after that close? (2) BIIB: does the -5% stop fire, and is the name's week better or worse than the cash it displaced? (3) The column's fifth observation: VICI against ALL, in a week the 10-year is back over 5.00%.
+
+---
+
 ### Week of 2026-11-30 -- RE-ENTRY BLOCK LIFTED on ALL and PGR (XLF back over $55.03 Monday, three closes over its 50-day); the book is the engine's own five; Cecil's column, a fourth observation; STEP 00 code update before the scan
 
 **Trigger:** STEP 2 check 7, read the other way. Last Monday ALL and PGR were blocked because the XLF line under them ($55.03) had fired on Fri 2026-11-20. XLF closed $55.65 on Mon Nov 23, back over that line, then $56.11 / $56.51 / $57.16, three closes over its 50-day ($55.86); the financials desk put its first add back and its page lists $55.03 as the old Council stop, "The close under it on Nov 20 was not followed through". The Council lifted the block and booked the engine's book unchanged, with a new and higher XLF line at the 50-day ($55.86). Vote weights Cecil 36.0% / Ophelia 32.4% / Marky 31.6%. See reports/2026-11-30-report.md, Data Integrity Note 4 and Dissonance #1.

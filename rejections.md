@@ -4,6 +4,22 @@
 
 ## Entries
 
+### Week of 2026-12-07
+
+Booked: BIIB 21.1% / ALL 21.0% / TGT 18.7% / TROW 12.8% / REGN 11.4% (15.0% cash -- the pipeline's 15% cash floor on a Tightening stance with 3 raised regime flags, 10Y > 5.00% re-raised, NFP < 150K raised and CPI carried, and the Canary at HIGH CAUTION; the engine's five came to 85.0% invested, inside the owner's 20% cash cap, so nothing was raised; no trigger block, no promotion; sector lines XLF 33.8% / XLV 32.5% / XLP 18.7%; see shadow-book.md). Ophelia's rejected candidates:
+
+| Ticker | Ophelia Score | Confidence | Reason for Exclusion |
+|---|---|---|---|
+| MRNA | 97 | 72.5 | Her #3 -- outranked, not blocked: the consensus took BIIB and REGN from her three and three names from the other two desks. Tied with REGN on the macro score (97) and carried the higher confidence of the two (72.5 against 67.6): her confidences do not follow her ranks a second week. $253.34, +10.8% on the week, 14.8% over its 50-day, no earnings and no P/E |
+
+Her first two names (BIIB, REGN) are booked, so there is one rejection this week.
+
+Also mirrored here (not Ophelia's, logged for the same counterfactual): **VICI** (Cecil #3, score 87, conf 70.4) -- outranked; the one name of his three that passes his hand-run column on both tests (7.31% yield, 229 bps over the 10-year; 8.4x forward under 11.4x trailing); Shadow A's name; $24.68; **PCAR** (Marky #2, score 88, conf 67.5) -- outranked; $113.69; **MSI** (Marky #3, score 88, conf 67.3) -- outranked; $566.97, a 52-week closing high, RSI 81.8. No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
+
+counterfactual: to be computed (Monday 2026-12-14, date-pinned Mon 2026-12-07 close -> Fri 2026-12-11 close; MRNA, and VICI / PCAR / MSI each, vs the official booked week).
+
+---
+
 ### Week of 2026-11-30
 
 Booked: ALL 21.2% / ORLY 19.8% / DUK 15.3% / PGR 12.8% / AAPL 11.1% (19.8% cash -- the pipeline's 15% cash floor on a Tightening stance with 2 carried regime flags, VIX > 22 and CPI, and the Canary at HIGH CAUTION; the engine's five came to 80.2% invested, inside the owner's 20% cash cap, so nothing was raised; no trigger block, no promotion; the re-entry block on ALL and PGR was lifted after XLF closed back over $55.03 on Monday and over its 50-day three times; sector lines XLF 34.0% / XLY 19.8% / XLU 15.3% / XLK 11.1%; see shadow-book.md). Ophelia's rejected candidates:

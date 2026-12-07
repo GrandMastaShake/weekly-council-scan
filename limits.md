@@ -32,6 +32,8 @@
 
 **2026-11-30 review:** No active resting limits to re-bless -- the ledger is empty for a sixteenth straight week, so no `blessings` counters incremented and no AUTO-CANCEL CANDIDATE flags raised. Recorded rather than skipped. Regime context: after a +5.58% week the desks are back in on closes and their levels are stops under the market, not bids -- XLY a close under the 200-day ($115.03), XLF's next add stopped under the 50-day ($55.86), XLU bearish under $42.09 (wiki/synthesis.md Section 5). The pages that name buys name them above the market (XLK over $160.69, XLU over $43.91, XLF over $57.21) or name lists without prices (Cecil: REGN, TXN, XOM, ETN, SYY). None was voted. If the owner rests a bid, it belongs here with its blessing counter.
 
+**2026-12-07 review:** No active resting limits to re-bless -- the ledger is empty for a seventeenth straight week, so no `blessings` counters incremented and no AUTO-CANCEL CANDIDATE flags raised. Recorded rather than skipped. Regime context: a flat week for the index with the FOMC on Wednesday and CPI on Thursday; the desks' levels are stops under the market and adds over it, not bids -- XLF's first add stopped under the 50-day ($56.03) with its second add over $57.01, XLV's re-added half under $181.30, XLP's half under $87.96 with a rebuy over $92.68 (wiki/synthesis.md Section 5). Cecil's list (XOM, ETN, SYY, CMCSA, TXN) carries one price, XOM not above its 50-day ($168.14), which is above the market. None was voted. If the owner rests a bid, it belongs here with its blessing counter.
+
 ## Filled / Cancelled
 
 *None.*

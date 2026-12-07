@@ -242,6 +242,7 @@ The Synthesis Agent reads all 15 wikis and produces the Council's weekly cross-s
 
 | Date | Report | VIX | SPY | Top Pick |
 |---|---|---|---|---|
+| 2026-12-07 | [View](reports/2026-12-07-report.md) | 21.67 | -0.03% | BIIB (Ophelia) |
 | 2026-11-30 | [View](reports/2026-11-30-report.md) | 23.81 | +5.58% | ALL (Cecil) |
 | 2026-11-23 | [View](reports/2026-11-23-report.md) | 35.89 | -8.56% | EIX (Ophelia) |
 | 2026-11-16 | [View](reports/2026-11-16-report.md) | 19.30 | +2.59% | ALL (Cecil) |
