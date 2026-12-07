@@ -4,12 +4,12 @@ The official book's percentile among 2,000 random books at its own weights and c
 (Pass 34 A; the first sixteen rows are Pass 33's). `lab/forward_dartboard.py` regenerates this page each
 Monday from `lab/dartboard_ledger.json`, which is append-only; edits by hand are overwritten.
 
-Weeks: 18 (2026-07-20 .. 2026-11-23).
+Weeks: 19 (2026-07-20 .. 2026-11-30).
 
 | | Mean percentile | z | Weeks |
 |---|---|---|---|
-| Against the frozen universe | 48 | -0.29 | 18 |
-| Sector-matched | 49 | -0.10 | 18 |
+| Against the frozen universe | 46 | -0.66 | 19 |
+| Sector-matched | 47 | -0.41 | 19 |
 
 z at or above +1.64 over at least 40 weeks would be the first evidence of selection skill; at or below
 -1.64, worse than chance; anything between is a dartboard. Under 40 weeks this page shows direction, not proof.
@@ -34,3 +34,4 @@ z at or above +1.64 over at least 40 weeks would be the first evidence of select
 | 2026-11-09 | +0.91% | +1.67% | 84% | +0.85% | 50 | +1.18% | 37 |
 | 2026-11-16 | -1.80% | -7.98% | 83% | -5.43% | 99 | -4.18% | 96 |
 | 2026-11-23 | +2.47% | +0.55% | 80% | +1.96% | 62 | +2.42% | 49 |
+| 2026-11-30 | -2.14% | -0.51% | 80% | +0.99% | 4 | -0.45% | 11 |

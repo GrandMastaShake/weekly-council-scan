@@ -1,4 +1,239 @@
 {
  "registered": "lab/README.md, Pass 68",
- "rows": []
+ "rows": [
+  {
+   "W": "2026-12-07",
+   "logged_at": "2026-12-07T12:19:32.339649-05:00",
+   "late": false,
+   "council": [
+    {
+     "t": "BIIB",
+     "w": 0.21100000000000002,
+     "beta": 0.4691982274299333,
+     "r5": 0.14133230360576365,
+     "vs200": 0.4337497400213357,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": true,
+     "reported": false
+    },
+    {
+     "t": "ALL",
+     "w": 0.21,
+     "beta": -0.20991525075810585,
+     "r5": -0.014884051638941131,
+     "vs200": 0.14210439493669802,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": true,
+     "reported": false
+    },
+    {
+     "t": "TGT",
+     "w": 0.187,
+     "beta": 0.35288477471483615,
+     "r5": 0.0283188642357306,
+     "vs200": 0.27307396973654874,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "TROW",
+     "w": 0.128,
+     "beta": 0.8132173127149384,
+     "r5": -0.020549896290490532,
+     "vs200": 0.013695967173537937,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "REGN",
+     "w": 0.114,
+     "beta": 0.10753269331951197,
+     "r5": 0.02691153648962774,
+     "vs200": 0.3424979006765909,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    }
+   ],
+   "arena": [
+    {
+     "t": "GKOS",
+     "w": 0.1,
+     "beta": 0.9813609191211554,
+     "r5": 0.008748002650727837,
+     "vs200": 0.6960213848175159,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "TGT",
+     "w": 0.1,
+     "beta": 0.35288477471483615,
+     "r5": 0.0283188642357306,
+     "vs200": 0.27307396973654874,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "VTRS",
+     "w": 0.1,
+     "beta": 0.33817628535496436,
+     "r5": 0.012871203550161026,
+     "vs200": 0.2490459531611715,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "R",
+     "w": 0.1,
+     "beta": 0.5573554103846025,
+     "r5": 0.06358442281891752,
+     "vs200": 0.2280606188790575,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "PAYC",
+     "w": 0.1,
+     "unpriced": true
+    },
+    {
+     "t": "BIIB",
+     "w": 0.05,
+     "beta": 0.4691982274299333,
+     "r5": 0.14133230360576365,
+     "vs200": 0.4337497400213357,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "AAPL",
+     "w": 0.05,
+     "beta": 0.4944242313461231,
+     "r5": -0.03533779529697012,
+     "vs200": 0.12805614111839336,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "BITI",
+     "w": 0.1,
+     "beta": -1.3847054308160065,
+     "r5": 0.17155847568863836,
+     "vs200": 0.3432454387295092,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "BTAL",
+     "w": 0.05,
+     "beta": -0.9283463826467315,
+     "r5": -0.0211524406306437,
+     "vs200": 0.06607352554910983,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "DUST",
+     "w": 0.1,
+     "beta": -2.6713691668302566,
+     "r5": -0.09154438102116591,
+     "vs200": -0.17631370398306656,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "META",
+     "w": 0.1,
+     "beta": 1.4006410855797158,
+     "r5": -0.005183174846948746,
+     "vs200": -0.0013239908198509065,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "SPCX",
+     "w": 0.05,
+     "beta": 1.7556844923488408,
+     "r5": -0.011827246608034692,
+     "vs200": null,
+     "reported_on": null,
+     "jumped": false,
+     "under200": null,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "TSLA",
+     "w": 0.1,
+     "beta": 2.1118326485071304,
+     "r5": 0.026624984741211,
+     "vs200": 0.07738362735324689,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "VIXY",
+     "w": 0.1,
+     "beta": -4.539414076299038,
+     "r5": -0.0870982297014613,
+     "vs200": -0.14416271743790898,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    }
+   ],
+   "council_beta": 0.23725861926612454,
+   "empty_price_tickers": [
+    "PAYC"
+   ]
+  }
+ ]
 }

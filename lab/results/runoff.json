@@ -23,10 +23,7 @@
      "exposure_source": "Talen Energy 10-K FY2025, Item 1: independent power producer whose fleet includes the Susquehanna nuclear plant; serves data center demand",
      "member": false,
      "bench": "IWM",
-     "runup": -0.04991711012072919,
-     "priced": false,
-     "signed_5": 0.03653911061266257,
-     "signed_20": null
+     "no_data": true
     },
     {
      "ticker": "LEU",
@@ -472,23 +469,1019 @@
      "no_data": true
     }
    ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "TSN",
+    "day": "2026-11-16",
+    "direction": "up",
+    "move_vs_spy": 0.1063,
+    "volume_x": 2.22,
+    "sector": "Consumer Staples",
+    "sub_industry": "Packaged Foods & Meats",
+    "also_triggered": []
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-23",
+   "lag": 5,
+   "links": [
+    {
+     "ticker": "PPC",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Tyson's results show chicken earning well while beef loses money; the other large chicken producer shares that"
+     ],
+     "expected": 1,
+     "exposure_source": "Pilgrim's Pride 10-K FY2025, Item 1: one of the largest chicken producers, fresh and prepared",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.0924823188831625,
+     "priced": true,
+     "signed_5": -0.002902905478816775,
+     "signed_20": null
+    },
+    {
+     "ticker": "TXRH",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "Tyson's beef unit loses money because cattle are scarce and dear",
+      "steakhouses pay more for the beef that is their largest food cost"
+     ],
+     "expected": -1,
+     "exposure_source": "Texas Roadhouse 10-K FY2025, Item 1A and Item 7: beef is the largest component of its commodity basket",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.03277367532252984,
+     "priced": false,
+     "signed_5": -0.017857688708861952,
+     "signed_20": null
+    },
+    {
+     "ticker": "ELAN",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Tyson's beef unit loses money because cattle are scarce and dear",
+      "ranchers are paid high prices and keep more heifers to rebuild herds",
+      "they buy more cattle vaccines, implants and feed additives"
+     ],
+     "expected": 1,
+     "exposure_source": "Elanco Animal Health 10-K FY2025, Item 1: Farm Animal products include cattle vaccines, implants and feed additives",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.03657764974375721,
+     "priced": true,
+     "signed_5": -0.03257715542870787,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "WSM",
+    "day": "2026-11-19",
+    "direction": "down",
+    "move_vs_spy": -0.132,
+    "volume_x": 4.46,
+    "sector": "Consumer Discretionary",
+    "sub_industry": "Homefurnishing Retail",
+    "also_triggered": []
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-23",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "ARHS",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Williams-Sonoma shows sales slowing at Pottery Barn; a premium furniture chain sells to the same shopper"
+     ],
+     "expected": -1,
+     "exposure_source": "Arhaus 10-K FY2025, Item 1: premium home furnishings sold through showrooms and online",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.008638333203813464,
+     "priced": false,
+     "signed_5": 0.0465436405858457,
+     "signed_20": null
+    },
+    {
+     "ticker": "LEG",
+     "type": "supplier",
+     "degree": 2,
+     "chain": [
+      "Williams-Sonoma shows demand for premium home furnishings slowing",
+      "upholstery makers build fewer sofas and chairs and buy fewer frames, mechanisms and fabrics"
+     ],
+     "expected": -1,
+     "exposure_source": "Leggett and Platt 10-K FY2025, Item 1: Furniture, Flooring and Textile Products segment sells components to upholstered furniture makers",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "HOFT",
+     "type": "supplier",
+     "degree": 2,
+     "chain": [
+      "Williams-Sonoma shows demand for premium home furnishings slowing",
+      "furniture retailers order less from the companies that design and import it"
+     ],
+     "expected": -1,
+     "exposure_source": "Hooker Furnishings 10-K FY2026 (January year), Item 1: designs, imports and makes residential furniture sold to retailers",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.008116653925921646,
+     "priced": false,
+     "signed_5": -0.025840901231915403,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-20",
+    "slug": "fear-came-back-vix-doubles",
+    "headline": "Fear Came Back: VIX 35.89 from 19.30. Gold -9.5%, Bitcoin -13.9%, copper -9.9% and oil -5.2% all fell with stocks. Only Treasury bonds rose.",
+    "source": "README Market Brief 2026-11-21"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-23",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "VIRT",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "the VIX nearly doubles and investors sell everything at once",
+      "trading volumes jump and bid-ask spreads widen, which is what market makers earn on"
+     ],
+     "expected": 1,
+     "exposure_source": "Virtu Financial 10-K FY2025, Item 1 and Item 1A: market making revenue depends on trading volumes and volatility",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.018850037460230173,
+     "priced": false,
+     "signed_5": -0.007876036350688898,
+     "signed_20": null
+    },
+    {
+     "ticker": "TW",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "investors sell stocks, gold and Bitcoin and buy Treasury bonds",
+      "Treasury trading volume on electronic bond platforms jumps"
+     ],
+     "expected": 1,
+     "exposure_source": "Tradeweb Markets 10-K FY2025, Item 1: electronic marketplaces for rates products including U.S. Treasuries, paid by volume",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.02580402432987361,
+     "priced": false,
+     "signed_5": -0.012253239787583858,
+     "signed_20": null
+    },
+    {
+     "ticker": "FHI",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "investors sell whatever they can to raise cash",
+      "the cash lands in money-market funds, whose managers are paid on the balances"
+     ],
+     "expected": 1,
+     "exposure_source": "Federated Hermes 10-K FY2025, Item 1: money market assets are the majority of its managed assets",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.006827521914958834,
+     "priced": false,
+     "signed_5": -0.002096516916892721,
+     "signed_20": null
+    },
+    {
+     "ticker": "EVR",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "the VIX closes near 36 and a record stock-market debut sinks",
+      "companies postpone share offerings and mergers, so advisory and underwriting fees slip"
+     ],
+     "expected": -1,
+     "exposure_source": "Evercore 10-K FY2025, Item 1: Investment Banking and Equities segment earns advisory and underwriting fees",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.019214118834891436,
+     "priced": false,
+     "signed_5": 0.016966368916345287,
+     "signed_20": null
+    },
+    {
+     "ticker": "CG",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "the VIX closes near 36 and a record stock-market debut sinks",
+      "the market for new listings and company sales freezes",
+      "buyout firms cannot sell holdings, so realized performance fees fall"
+     ],
+     "expected": -1,
+     "exposure_source": "Carlyle Group 10-K FY2025, Item 1 and Item 1A: performance allocations are realized when fund investments are sold",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.015530497475673144,
+     "priced": false,
+     "signed_5": -0.04458562337547467,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-20",
+    "slug": "fed-december-hike-factories-slow",
+    "headline": "The Fed Still Plans to Hike: Fed minutes said higher rates are needed in December and probably after; odds about 95%. Two factory surveys fell by more than half; import prices rose 1.1%.",
+    "source": "README Market Brief 2026-11-21"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-23",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "SNEX",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "the Fed says it will raise rates in December and probably after",
+      "brokers that hold client margin cash earn more interest on it"
+     ],
+     "expected": 1,
+     "exposure_source": "StoneX Group 10-K FY2025 (September year), Item 7: interest and fee income earned on client balances",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "KMT",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "two factory surveys fall by more than half as rates head higher",
+      "machine shops cut less metal and buy fewer cutting tools"
+     ],
+     "expected": -1,
+     "exposure_source": "Kennametal 10-K FY2026 (June year), Item 1: Metal Cutting segment sells tooling to general engineering and transportation customers",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "TBI",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "two factory surveys fall by more than half as rates head higher",
+      "manufacturers and warehouses drop temporary workers first"
+     ],
+     "expected": -1,
+     "exposure_source": "TrueBlue 10-K FY2025, Item 1: PeopleReady supplies on-demand industrial staffing to manufacturing and logistics clients",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "ARCB",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "two factory surveys fall by more than half as rates head higher",
+      "factories ship fewer pallets of parts and goods",
+      "less-than-truckload carriers haul less tonnage"
+     ],
+     "expected": -1,
+     "exposure_source": "ArcBest 10-K FY2025, Item 1: Asset-Based segment is less-than-truckload freight through ABF Freight",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "FIVE",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "import prices rise 1.1% in one month",
+      "retailers that import most goods and sell at fixed low price points pay more and cannot pass it all on"
+     ],
+     "expected": -1,
+     "exposure_source": "Five Below 10-K FY2025 (January year), Item 1 and Item 1A: much of its merchandise is imported; most price points are $5 and below",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-20",
+    "slug": "medicare-audits-hit-insurers",
+    "headline": "Health Care's Own Storm: Medicare proposed audits of insurers reaching back to 2018, worth about $9B a year. UnitedHealth -16.6%, CVS -9.5%. Health care fund -6.2%.",
+    "source": "README Market Brief 2026-11-21"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-23",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "ALHC",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Medicare proposes audits of Medicare Advantage insurers back to 2018; a plan that sells only that product is fully exposed"
+     ],
+     "expected": -1,
+     "exposure_source": "Alignment Healthcare 10-K FY2025, Item 1: its business is Medicare Advantage plans",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.008801798433301311,
+     "priced": false,
+     "signed_5": -0.05357683935319324,
+     "signed_20": null
+    },
+    {
+     "ticker": "AGL",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "Medicare proposes audits of Medicare Advantage insurers back to 2018",
+      "insurers code diagnoses more cautiously, so doctor groups paid a share of plan premium receive less"
+     ],
+     "expected": -1,
+     "exposure_source": "agilon health 10-K FY2025, Item 1: partners with physician groups in risk arrangements paid from Medicare Advantage plan premiums",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.03706994859568047,
+     "priced": false,
+     "signed_5": -0.0013094527370054454,
+     "signed_20": null
+    },
+    {
+     "ticker": "EHTH",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Medicare proposes audits of Medicare Advantage insurers back to 2018",
+      "insurers trim benefits, marketing budgets and the counties they serve",
+      "brokers that enroll seniors in those plans earn fewer commissions"
+     ],
+     "expected": -1,
+     "exposure_source": "eHealth 10-K FY2025, Item 1: most revenue is commissions from carriers on Medicare Advantage enrollments",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.05821355238686787,
+     "priced": false,
+     "signed_5": 0.085559572962427,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-20",
+    "slug": "nvidia-beat-then-probe-reports",
+    "headline": "NVIDIA Beat, Then Broke: sales $115.8B and forecast $130B, both above expectations; then press reports of an SEC probe of its disclosures and accounting (not confirmed by the SEC or NVIDIA). NVDA -22.9%, its seventh down week; chip fund -17.8%.",
+    "source": "README Market Brief 2026-11-21"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-23",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "FCN",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "press reports say the SEC is probing NVIDIA's disclosures and accounting",
+      "boards and law firms at NVIDIA and its partners hire forensic accountants for independent reviews"
+     ],
+     "expected": 1,
+     "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Forensic and Litigation Consulting segment does forensic accounting and regulatory investigations",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "SMCI",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "doubt over NVIDIA's numbers puts every AI spending plan built on them in question",
+      "buyers of GPU servers hold orders until the doubt clears"
+     ],
+     "expected": -1,
+     "exposure_source": "Super Micro Computer 10-K FY2026 (June year), Item 1: server and storage systems, including GPU-based AI platforms",
+     "member": true,
+     "bench": "SPY",
+     "no_data": true
+    },
+    {
+     "ticker": "STRL",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "doubt over NVIDIA's numbers puts every AI spending plan built on them in question",
+      "data-center developers slow the start of new campuses",
+      "site-preparation contractors book fewer large data-center jobs"
+     ],
+     "expected": -1,
+     "exposure_source": "Sterling Infrastructure 10-K FY2025, Item 1: E-Infrastructure Solutions segment does site development for data centers",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "MOD",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "doubt over NVIDIA's numbers puts every AI spending plan built on them in question",
+      "data-center developers slow the start of new campuses",
+      "orders for data-center cooling equipment get pushed out"
+     ],
+     "expected": -1,
+     "exposure_source": "Modine Manufacturing 10-K FY2026 (March year), Item 1: Climate Solutions segment sells data center cooling products",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "HPQ",
+     "type": "cost",
+     "degree": 3,
+     "chain": [
+      "doubt over the AI build-out spreads from NVIDIA to memory makers",
+      "memory makers lose the pricing power that AI server demand gave them",
+      "PC makers pay less for the memory chips in each machine"
+     ],
+     "expected": 1,
+     "exposure_source": "HP Inc 10-K FY2025 (October year), Item 1 and Item 1A: Personal Systems segment; component costs including memory affect margins",
+     "member": true,
+     "bench": "SPY",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-20",
+    "slug": "plain-beat-fancy-staples-hold",
+    "headline": "Plain Beat Fancy: household-goods stocks -2.1%, utilities -3.1%. Verizon, AT&T, Duke, Southern, General Mills and Campbell's all rose. Target rose 2.7% after earnings; Walmart was flat.",
+    "source": "README Market Brief 2026-11-21"
+   },
+   "model": "claude-fable-5-2",
+   "entry": "2026-11-23",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "SENEA",
+     "type": "competitor",
+     "degree": 2,
+     "chain": [
+      "soup and cereal makers rise while the market falls 8.6%",
+      "funds wanting the same shelter reach for smaller makers of the same pantry goods"
+     ],
+     "expected": 1,
+     "exposure_source": "Seneca Foods 10-K FY2026 (March year), Item 1: packaged vegetables and fruit, mostly canned, sold to grocers",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.0363228498413235,
+     "priced": true,
+     "signed_5": -0.02069805975671679,
+     "signed_20": null
+    },
+    {
+     "ticker": "NWN",
+     "type": "competitor",
+     "degree": 2,
+     "chain": [
+      "regulated power companies rise while the market falls 8.6%",
+      "funds wanting the same shelter reach for small regulated gas utilities"
+     ],
+     "expected": 1,
+     "exposure_source": "Northwest Natural Holding 10-K FY2025, Item 1: regulated natural gas distribution in Oregon and southwest Washington",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.032134534903278666,
+     "priced": true,
+     "signed_5": -0.02507947079036832,
+     "signed_20": null
+    },
+    {
+     "ticker": "SLGN",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "households and investors retreat to pantry basics",
+      "soup and vegetable canners run more volume",
+      "they buy more steel food cans"
+     ],
+     "expected": 1,
+     "exposure_source": "Silgan Holdings 10-K FY2025, Item 1: the largest maker of metal food containers in North America",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.023530780904526538,
+     "priced": false,
+     "signed_5": 0.0347463591685504,
+     "signed_20": null
+    },
+    {
+     "ticker": "MBUU",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "the exciting stocks lose 12 to 18 percent in a week",
+      "households that own them feel poorer and keep to necessities",
+      "big optional purchases such as powerboats get postponed"
+     ],
+     "expected": -1,
+     "exposure_source": "Malibu Boats 10-K FY2026 (June year), Item 1: designs and makes recreational powerboats sold through dealers",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.006744364183021934,
+     "priced": false,
+     "signed_5": -0.0062288933269016855,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "HPE",
+    "day": "2026-11-23",
+    "direction": "up",
+    "move_vs_spy": 0.1267,
+    "volume_x": 3.06,
+    "sector": "Information Technology",
+    "sub_industry": "Technology Hardware, Storage & Peripherals",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-11-30",
+   "lag": 4,
+   "links": [
+    {
+     "ticker": "SANM",
+     "type": "supplier",
+     "degree": 2,
+     "chain": [
+      "HPE rallies on demand for its AI servers and networking gear",
+      "contract manufacturers that assemble enterprise servers and network systems get more build work"
+     ],
+     "expected": 1,
+     "exposure_source": "Sanmina 10-K FY2025, Item 1: contract manufacturing of computing, storage and networking systems for OEMs",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.02781140682021288,
+     "priced": false,
+     "signed_5": 0.030996124282865134,
+     "signed_20": null
+    },
+    {
+     "ticker": "AAOI",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "HPE rallies on demand for its AI servers and networking gear",
+      "customers build out more AI data center networks",
+      "those networks need more high-speed optical transceivers"
+     ],
+     "expected": 1,
+     "exposure_source": "Applied Optoelectronics 10-K FY2025, Item 1: optical transceivers sold to data center operators",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.1750786399505866,
+     "priced": true,
+     "signed_5": -0.07048202745417564,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "ADI",
+    "day": "2026-11-24",
+    "direction": "down",
+    "move_vs_spy": -0.1689,
+    "volume_x": 2.38,
+    "sector": "Information Technology",
+    "sub_industry": "Semiconductors",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-11-30",
+   "lag": 3,
+   "links": [
+    {
+     "ticker": "VSH",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Analog Devices falls 17% as investors judge the industrial and auto chip upturn has peaked; a maker of discretes for the same end markets shares that cycle"
+     ],
+     "expected": -1,
+     "exposure_source": "Vishay Intertechnology 10-K FY2025, Item 1: discrete semiconductors and passive components for industrial and automotive markets",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.06415015979382133,
+     "priced": true,
+     "signed_5": -0.011775428341723293,
+     "signed_20": null
+    },
+    {
+     "ticker": "ACLS",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Analog Devices falls 17% as investors judge the industrial and auto chip upturn has peaked",
+      "analog and power chipmakers hold back fab spending",
+      "ion implant tool orders, which lean on power and mature-node fabs, slow"
+     ],
+     "expected": -1,
+     "exposure_source": "Axcelis Technologies 10-K FY2025, Item 1: ion implantation systems, with power and mature-process devices a large share of demand",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.005417215493269012,
+     "priced": false,
+     "signed_5": 0.006726931547551551,
+     "signed_20": null
+    },
+    {
+     "ticker": "COHU",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Analog Devices falls 17% as investors judge the industrial and auto chip upturn has peaked",
+      "analog and auto chipmakers add less test capacity",
+      "test handler and tester orders fall"
+     ],
+     "expected": -1,
+     "exposure_source": "Cohu 10-K FY2025, Item 1: semiconductor test and handling equipment, with automotive and industrial a major end market",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.09745176562381275,
+     "priced": true,
+     "signed_5": -0.1144202484802419,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-27",
+    "slug": "houthi-strikes-saudi-refineries",
+    "headline": "Saudi Refineries Hit: Houthi strikes on three Saudi sites; one export terminal paused. Global oil +3.1% to $95.44; U.S. oil flat at $83.08. OPEC+ meets Sunday.",
+    "source": "README Market Brief 2026-11-28"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-11-30",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "PBF",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Houthi strikes knock out three Saudi refineries and pause an export terminal",
+      "global fuel supply tightens while US crude stays cheap against Brent",
+      "US refiners earn a wider margin on the fuel they export"
+     ],
+     "expected": 1,
+     "exposure_source": "PBF Energy 10-K FY2025, Item 1: independent refiner with East Coast, Gulf Coast, Mid-Continent and West Coast refineries",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.0017614528020852838,
+     "priced": false,
+     "signed_5": 0.05508973948407636,
+     "signed_20": null
+    },
+    {
+     "ticker": "STNG",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Houthi strikes knock out three Saudi refineries and pause an export terminal",
+      "Asian and European buyers source diesel and jet fuel from farther away, so product tankers sail longer routes"
+     ],
+     "expected": 1,
+     "exposure_source": "Scorpio Tankers Form 20-F FY2025, Item 4: owns and operates a fleet of product tankers",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.015662664135853488,
+     "priced": false,
+     "signed_5": -0.03228825144668024,
+     "signed_20": null
+    },
+    {
+     "ticker": "JBLU",
+     "type": "cost",
+     "degree": 3,
+     "chain": [
+      "Houthi strikes knock out three Saudi refineries and pause an export terminal",
+      "global jet fuel prices rise with Brent",
+      "an airline with thin margins pays more for its largest variable cost"
+     ],
+     "expected": -1,
+     "exposure_source": "JetBlue Airways 10-K FY2025, Items 1 and 7: aircraft fuel is one of its largest operating expenses and is mostly unhedged",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.007716855817846424,
+     "priced": false,
+     "signed_5": -0.025052755487193323,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-27",
+    "slug": "junk-spreads-widen-in-rally",
+    "headline": "Lenders Didn't Join the Party: stocks +5.6%, but junk-bond spreads widened 25 points to 377; the riskiest bonds hit their worst level since early October.",
+    "source": "README Market Brief 2026-11-28"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-11-30",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "JEF",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "junk-bond spreads widen while stocks rally",
+      "fewer leveraged borrowers issue new bonds and loans, so underwriting fees shrink"
+     ],
+     "expected": -1,
+     "exposure_source": "Jefferies Financial Group 10-K FY2025, Item 1: investment banking including leveraged finance and debt underwriting",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "PJT",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "junk-bond spreads widen while stocks rally",
+      "weak borrowers cannot refinance maturing debt at a price they can carry",
+      "more companies hire advisers to restructure their debt"
+     ],
+     "expected": 1,
+     "exposure_source": "PJT Partners 10-K FY2025, Item 1: Restructuring and Special Situations advisory group",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "FCN",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "junk-bond spreads widen while stocks rally",
+      "weak borrowers cannot refinance maturing debt at a price they can carry",
+      "lenders and distressed companies hire turnaround and restructuring consultants"
+     ],
+     "expected": 1,
+     "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Corporate Finance and Restructuring segment",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-27",
+    "slug": "nvidia-rehires-huang-credit-watch",
+    "headline": "NVIDIA Rehired Its CEO: board reinstated Jensen Huang Monday; NVDA +31.5% that day, +19.9% on the week. S&P put its credit rating on watch Wednesday over how the board handled it. Huang testifies to Congress Dec 1 and Dec 3.",
+    "source": "README Market Brief 2026-11-28"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-11-30",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "AMKR",
+     "type": "supplier",
+     "degree": 2,
+     "chain": [
+      "NVIDIA's founder returns, keeping its accelerator roadmap and volume plans on schedule",
+      "more advanced packaging and test work is needed for each generation of AI chips"
+     ],
+     "expected": 1,
+     "exposure_source": "Amkor Technology 10-K FY2025, Item 1: outsourced semiconductor packaging and test, including advanced packaging for computing and AI devices",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.05384359646214798,
+     "priced": true,
+     "signed_5": -0.058661964358993623,
+     "signed_20": null
+    },
+    {
+     "ticker": "CRDO",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "NVIDIA's founder returns, keeping its accelerator roadmap and volume plans on schedule",
+      "hyperscalers keep building large GPU clusters",
+      "each cluster needs high-speed connections between servers and switches"
+     ],
+     "expected": 1,
+     "exposure_source": "Credo Technology 10-K FY2025, Item 1: active electrical cables and SerDes connectivity chips for data center networks",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.06386792741567837,
+     "priced": true,
+     "signed_5": -0.1481029081649453,
+     "signed_20": null
+    },
+    {
+     "ticker": "MOD",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "NVIDIA's founder returns, keeping its accelerator roadmap and volume plans on schedule",
+      "hyperscalers keep ordering dense, high-power GPU racks",
+      "those racks need liquid cooling and chillers in the data hall"
+     ],
+     "expected": 1,
+     "exposure_source": "Modine Manufacturing 10-K FY2025, Item 1: Climate Solutions segment sells data center cooling systems",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.014780283165636288,
+     "priced": false,
+     "signed_5": -0.006761806908760271,
+     "signed_20": null
+    },
+    {
+     "ticker": "ACMR",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Huang testifies to Congress on the open export-rule questions",
+      "the hearings raise the odds of tighter US chip rules toward China",
+      "equipment makers selling mostly to Chinese fabs face more restriction"
+     ],
+     "expected": -1,
+     "exposure_source": "ACM Research 10-K FY2025, Item 1: wafer cleaning and processing tools sold mainly to chipmakers in mainland China",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.059655450583229186,
+     "priced": false,
+     "signed_5": 0.0973383628691018,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-27",
+    "slug": "retail-beats-rewarded-chip-beats-sold",
+    "headline": "Shoppers Paid, Chip Makers Didn't: Dick's +14.6% and Dollar Tree +11.2% on strong reports; Analog Devices (-17.4%) and HPE (-16.3%) beat too, and fell.",
+    "source": "README Market Brief 2026-11-28"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-11-30",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "YETI",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "Dick's reports strong sales and a better outlook",
+      "a large sporting-goods retailer reorders more drinkware and coolers from its key brands"
+     ],
+     "expected": 1,
+     "exposure_source": "YETI Holdings 10-K FY2025, Item 1: sells through wholesale partners, with Dick's Sporting Goods named as a major customer",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "AVT",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Analog Devices beats but investors judge its analog upturn has peaked",
+      "electronic component distributors see industrial and auto chip orders level off"
+     ],
+     "expected": -1,
+     "exposure_source": "Avnet 10-K FY2025, Item 1: distributes semiconductors and electronic components to industrial and automotive makers",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "KLIC",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Analog Devices beats but investors judge its analog upturn has peaked",
+      "analog and power chipmakers slow capacity additions",
+      "fewer wire bonders and assembly tools are ordered"
+     ],
+     "expected": -1,
+     "exposure_source": "Kulicke and Soffa 10-K FY2025, Item 1: semiconductor assembly equipment including ball and wedge bonders",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-11-27",
+    "slug": "strong-economy-hot-core-fed-hike",
+    "headline": "The Economy Looked Better; Prices Didn't: growth revised up to 4.3%, consumer confidence 103.3, jobless claims 189K. Core inflation rose to 3.3% over the year; a Fed hike on Dec 9 is about 95% expected.",
+    "source": "README Market Brief 2026-11-28"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-11-30",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "IBKR",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "hot core inflation makes a Dec 9 Fed hike near certain",
+      "short-term rates rise, so brokers earn more on client cash and margin loans"
+     ],
+     "expected": 1,
+     "exposure_source": "Interactive Brokers 10-K FY2025, Item 7: net interest income on client cash and margin loans is a major share of revenue",
+     "member": true,
+     "bench": "SPY",
+     "no_data": true
+    },
+    {
+     "ticker": "UPST",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "hot core inflation makes a Dec 9 Fed hike near certain",
+      "the banks and credit funds that buy its personal loans demand higher yields, so loan volume on the platform falls"
+     ],
+     "expected": -1,
+     "exposure_source": "Upstart Holdings 10-K FY2025, Item 1: AI lending marketplace funded by bank, credit union and capital-market partners",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "LGIH",
+     "type": "demand",
+     "degree": 4,
+     "chain": [
+      "hot core inflation makes a Dec 9 Fed hike near certain",
+      "mortgage rates stay near 7%",
+      "first-time buyers who need low monthly payments are priced out",
+      "entry-level homebuilders close fewer sales"
+     ],
+     "expected": -1,
+     "exposure_source": "LGI Homes 10-K FY2025, Item 1: builds entry-level homes for first-time buyers",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
   }
  ],
  "pending": [
-  "2026-11-16_TSN",
-  "2026-11-19_WSM",
-  "2026-11-20_fear-came-back-vix-doubles",
-  "2026-11-20_fed-december-hike-factories-slow",
-  "2026-11-20_medicare-audits-hit-insurers",
-  "2026-11-20_nvidia-beat-then-probe-reports",
-  "2026-11-20_plain-beat-fancy-staples-hold",
-  "2026-11-23_HPE",
-  "2026-11-24_ADI",
-  "2026-11-27_houthi-strikes-saudi-refineries",
-  "2026-11-27_junk-spreads-widen-in-rally",
-  "2026-11-27_nvidia-rehires-huang-credit-watch",
-  "2026-11-27_retail-beats-rewarded-chip-beats-sold",
-  "2026-11-27_strong-economy-hot-core-fed-hike"
+  "2026-12-03_BIIB",
+  "2026-12-03_DXCM",
+  "2026-12-04_ai-encryption-scare-bitcoin-gold",
+  "2026-12-04_cyber-monday-record-empty-aisles",
+  "2026-12-04_jobs-fell-surveys-strong-yields-5",
+  "2026-12-04_nvidia-late-filing-control-weakness",
+  "2026-12-04_openai-revenue-miss-ai-bills"
  ],
  "late": []
 }

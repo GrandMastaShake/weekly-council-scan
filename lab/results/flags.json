@@ -1,0 +1,144 @@
+{
+ "generated": "2026-12-07T12:19:32.339649-05:00",
+ "latest": "2026-12-07",
+ "scored_weeks": 0,
+ "waiting": [
+  "2026-12-07"
+ ],
+ "late": [],
+ "reads": [
+  {
+   "flag": "jumped",
+   "pool": "council",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "under200",
+   "pool": "all",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "heavy",
+   "pool": "all",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "reported",
+   "pool": "all",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  }
+ ],
+ "others": [
+  {
+   "flag": "jumped",
+   "pool": "arena",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "jumped",
+   "pool": "all",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "under200",
+   "pool": "council",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "under200",
+   "pool": "arena",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "heavy",
+   "pool": "council",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "heavy",
+   "pool": "arena",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "reported",
+   "pool": "council",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  },
+  {
+   "flag": "reported",
+   "pool": "arena",
+   "split_weeks": 0,
+   "mean": null,
+   "nw_t": null,
+   "on": 0,
+   "off": 0,
+   "status": "too early (0 of 40 scored weeks)"
+  }
+ ],
+ "exposure": {
+  "weeks": 0,
+  "up_weeks": 0,
+  "alpha_up": null,
+  "down_weeks": 0,
+  "alpha_down": null,
+  "mean_beta": null,
+  "beta_adjusted": null,
+  "beta_adjusted_t": null
+ },
+ "weeks": []
+}

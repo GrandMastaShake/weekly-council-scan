@@ -4,7 +4,7 @@ Cecil's engine picks on the frozen S&P 500 list, equal weight, bought Monday and
 no exits (Pass 35). `lab/forward_slow.py` regenerates this page each Monday from `lab/slow_ledger.json`,
 which is append-only; edits by hand are overwritten.
 
-Last run: 2026-11-30 12:41. Prices through 2026-11-30.
+Last run: 2026-12-07 12:17. Prices through 2026-12-07.
 
 **Status: too early (0 closed cohorts; 12 across three quarters are needed).** Closed cohorts: 0. Mean edge per week of holding: --.
 
@@ -13,9 +13,10 @@ quarters; rejected at zero or below with 12, or t at -1 or lower with 8. Before 
 
 | Monday | Picks | Status | Exit | Picks | Pool | SPY | Edge / wk | First week's edge |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-16 (late) | AES, EG, VTRS | open | 2026-12-11 | -1.36% | -1.36% | -2.24% | +0.002% | +3.59% |
-| 2026-11-23 (late) | EG, PRU, ACGL | open | 2026-12-18 | +2.38% | +2.64% | +1.18% | -0.065% | +0.65% |
-| 2026-11-30 (late) | EG, PRU, EIX | open | 2026-12-25 | -1.38% | -0.26% | +0.14% | -0.280% | -1.12% |
+| 2026-11-16 (late) | AES, EG, VTRS | open | 2026-12-11 | -1.94% | -1.28% | -3.74% | -0.165% | -- |
+| 2026-11-23 (late) | EG, PRU, ACGL | open | 2026-12-18 | -0.58% | +2.66% | -0.37% | -0.809% | +0.67% |
+| 2026-11-30 (late) | EG, PRU, EIX | open | 2026-12-25 | -2.44% | -0.23% | -1.39% | -0.553% | -2.50% |
+| 2026-12-07 (late) | PRU, EG, EIX | open | 2027-01-01 | -1.63% | -0.73% | -0.45% | -0.224% | -0.90% |
 
 Open cohorts are marked to the latest close. "Late" means the row was logged after that Monday's open, which is how this
 job runs; the picks use only data from before the Monday.

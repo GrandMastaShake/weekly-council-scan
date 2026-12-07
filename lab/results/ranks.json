@@ -490,10 +490,491 @@
      ]
     }
    }
+  },
+  {
+   "week": "2026-11-30",
+   "model": "claude-fable-5-2",
+   "spy": -0.005124140732723714,
+   "desks": {
+    "Cecil": {
+     "n": 10,
+     "missing": [],
+     "ic": -0.709090909090909,
+     "brier": 0.25725000000000003,
+     "skill": -0.029000000000000137,
+     "hit": 0.5,
+     "mean_p": 0.511,
+     "mean_excess": 0.0006429919113696503,
+     "top5": -0.007343073003800038,
+     "bottom5": 0.008629056826539338,
+     "engine": -0.017395642270809253,
+     "added": 0.008373835132303466,
+     "rows": [
+      {
+       "ticker": "ALL",
+       "rank": 1,
+       "p": 53,
+       "engine": true,
+       "excess": -0.012690933319262854
+      },
+      {
+       "ticker": "PGR",
+       "rank": 2,
+       "p": 52,
+       "engine": true,
+       "excess": -0.025542920253249224
+      },
+      {
+       "ticker": "TROW",
+       "rank": 3,
+       "p": 52,
+       "engine": true,
+       "excess": -0.013953073239915681
+      },
+      {
+       "ticker": "TRV",
+       "rank": 4,
+       "p": 52,
+       "engine": false,
+       "excess": 0.00936059694135205
+      },
+      {
+       "ticker": "XOM",
+       "rank": 5,
+       "p": 51,
+       "engine": false,
+       "excess": 0.006110964852075518
+      },
+      {
+       "ticker": "CB",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": -0.003468430831943703
+      },
+      {
+       "ticker": "HIG",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": -0.024880613495547377
+      },
+      {
+       "ticker": "EIX",
+       "rank": 8,
+       "p": 50,
+       "engine": false,
+       "excess": 0.014532989478393099
+      },
+      {
+       "ticker": "MO",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": 0.03473451448982601
+      },
+      {
+       "ticker": "KMB",
+       "rank": 10,
+       "p": 49,
+       "engine": false,
+       "excess": 0.022226824491968666
+      }
+     ]
+    },
+    "Marky": {
+     "n": 9,
+     "missing": [
+      "MA"
+     ],
+     "ic": -0.09999999999999999,
+     "brier": 0.2504,
+     "skill": -0.0016000000000000458,
+     "hit": 0.5555555555555556,
+     "mean_p": 0.5155555555555557,
+     "mean_excess": -0.012500066820957747,
+     "top5": -0.02129445977825506,
+     "bottom5": -0.0015070756243361072,
+     "engine": -0.01590878843474978,
+     "added": -0.010795706014061731,
+     "rows": [
+      {
+       "ticker": "ORLY",
+       "rank": 1,
+       "p": 54,
+       "engine": true,
+       "excess": -0.04464627689385303
+      },
+      {
+       "ticker": "TGT",
+       "rank": 2,
+       "p": 53,
+       "engine": true,
+       "excess": 0.02850373109605686
+      },
+      {
+       "ticker": "AAPL",
+       "rank": 3,
+       "p": 52,
+       "engine": true,
+       "excess": -0.03158381950645317
+      },
+      {
+       "ticker": "DUK",
+       "rank": 4,
+       "p": 52,
+       "engine": false,
+       "excess": 0.006639613540121103
+      },
+      {
+       "ticker": "AZO",
+       "rank": 5,
+       "p": 51,
+       "engine": false,
+       "excess": -0.06538554712714706
+      },
+      {
+       "ticker": "PG",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0168008661168354
+      },
+      {
+       "ticker": "V",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0050545379965361015
+      },
+      {
+       "ticker": "WMT",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": -0.04157811562181535
+      },
+      {
+       "ticker": "COST",
+       "rank": 10,
+       "p": 50,
+       "engine": false,
+       "excess": 0.013694409011099418
+      }
+     ]
+    },
+    "Ophelia": {
+     "n": 10,
+     "missing": [],
+     "ic": -0.04242424242424241,
+     "brier": 0.24624000000000001,
+     "skill": 0.015039999999999942,
+     "hit": 0.7,
+     "mean_p": 0.51,
+     "mean_excess": 0.0027296658590116652,
+     "top5": 0.0075059637166440705,
+     "bottom5": -0.0020466319986207405,
+     "engine": 0.006259311326427208,
+     "added": 0.001216960658690718,
+     "rows": [
+      {
+       "ticker": "DUK",
+       "rank": 1,
+       "p": 53,
+       "engine": true,
+       "excess": 0.006639613540121103
+      },
+      {
+       "ticker": "SO",
+       "rank": 2,
+       "p": 52,
+       "engine": false,
+       "excess": 0.011108389497282434
+      },
+      {
+       "ticker": "WEC",
+       "rank": 3,
+       "p": 52,
+       "engine": false,
+       "excess": 0.005375618468213994
+      },
+      {
+       "ticker": "CMS",
+       "rank": 4,
+       "p": 52,
+       "engine": true,
+       "excess": -0.0023946690392325776
+      },
+      {
+       "ticker": "PG",
+       "rank": 5,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0168008661168354
+      },
+      {
+       "ticker": "KO",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": -0.006665176349097246
+      },
+      {
+       "ticker": "EIX",
+       "rank": 7,
+       "p": 50,
+       "engine": true,
+       "excess": 0.014532989478393099
+      },
+      {
+       "ticker": "O",
+       "rank": 8,
+       "p": 50,
+       "engine": false,
+       "excess": 0.005788497419911498
+      },
+      {
+       "ticker": "WMT",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": -0.04157811562181535
+      },
+      {
+       "ticker": "ED",
+       "rank": 10,
+       "p": 49,
+       "engine": false,
+       "excess": 0.017688645079504295
+      }
+     ]
+    },
+    "pooled": {
+     "n": 29,
+     "missing": [
+      "MA"
+     ],
+     "ic": -0.29795314365791925,
+     "brier": 0.25132758620689655,
+     "skill": -0.005310344827586189,
+     "hit": 0.5862068965517241,
+     "mean_p": 0.5120689655172413,
+     "mean_excess": -0.002716345644303675,
+     "top5": -0.007043856355137009,
+     "bottom5": 0.001920272974446326,
+     "engine": -0.009015039793043942,
+     "added": 0.00011806672262944518,
+     "rows": [
+      {
+       "ticker": "ALL",
+       "rank": 1,
+       "p": 53,
+       "engine": true,
+       "excess": -0.012690933319262854
+      },
+      {
+       "ticker": "PGR",
+       "rank": 2,
+       "p": 52,
+       "engine": true,
+       "excess": -0.025542920253249224
+      },
+      {
+       "ticker": "TROW",
+       "rank": 3,
+       "p": 52,
+       "engine": true,
+       "excess": -0.013953073239915681
+      },
+      {
+       "ticker": "TRV",
+       "rank": 4,
+       "p": 52,
+       "engine": false,
+       "excess": 0.00936059694135205
+      },
+      {
+       "ticker": "XOM",
+       "rank": 5,
+       "p": 51,
+       "engine": false,
+       "excess": 0.006110964852075518
+      },
+      {
+       "ticker": "CB",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": -0.003468430831943703
+      },
+      {
+       "ticker": "HIG",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": -0.024880613495547377
+      },
+      {
+       "ticker": "EIX",
+       "rank": 8,
+       "p": 50,
+       "engine": false,
+       "excess": 0.014532989478393099
+      },
+      {
+       "ticker": "MO",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": 0.03473451448982601
+      },
+      {
+       "ticker": "KMB",
+       "rank": 10,
+       "p": 49,
+       "engine": false,
+       "excess": 0.022226824491968666
+      },
+      {
+       "ticker": "ORLY",
+       "rank": 1,
+       "p": 54,
+       "engine": true,
+       "excess": -0.04464627689385303
+      },
+      {
+       "ticker": "TGT",
+       "rank": 2,
+       "p": 53,
+       "engine": true,
+       "excess": 0.02850373109605686
+      },
+      {
+       "ticker": "AAPL",
+       "rank": 3,
+       "p": 52,
+       "engine": true,
+       "excess": -0.03158381950645317
+      },
+      {
+       "ticker": "DUK",
+       "rank": 4,
+       "p": 52,
+       "engine": false,
+       "excess": 0.006639613540121103
+      },
+      {
+       "ticker": "AZO",
+       "rank": 5,
+       "p": 51,
+       "engine": false,
+       "excess": -0.06538554712714706
+      },
+      {
+       "ticker": "PG",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0168008661168354
+      },
+      {
+       "ticker": "V",
+       "rank": 7,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0050545379965361015
+      },
+      {
+       "ticker": "WMT",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": -0.04157811562181535
+      },
+      {
+       "ticker": "COST",
+       "rank": 10,
+       "p": 50,
+       "engine": false,
+       "excess": 0.013694409011099418
+      },
+      {
+       "ticker": "DUK",
+       "rank": 1,
+       "p": 53,
+       "engine": true,
+       "excess": 0.006639613540121103
+      },
+      {
+       "ticker": "SO",
+       "rank": 2,
+       "p": 52,
+       "engine": false,
+       "excess": 0.011108389497282434
+      },
+      {
+       "ticker": "WEC",
+       "rank": 3,
+       "p": 52,
+       "engine": false,
+       "excess": 0.005375618468213994
+      },
+      {
+       "ticker": "CMS",
+       "rank": 4,
+       "p": 52,
+       "engine": true,
+       "excess": -0.0023946690392325776
+      },
+      {
+       "ticker": "PG",
+       "rank": 5,
+       "p": 51,
+       "engine": false,
+       "excess": 0.0168008661168354
+      },
+      {
+       "ticker": "KO",
+       "rank": 6,
+       "p": 51,
+       "engine": false,
+       "excess": -0.006665176349097246
+      },
+      {
+       "ticker": "EIX",
+       "rank": 7,
+       "p": 50,
+       "engine": true,
+       "excess": 0.014532989478393099
+      },
+      {
+       "ticker": "O",
+       "rank": 8,
+       "p": 50,
+       "engine": false,
+       "excess": 0.005788497419911498
+      },
+      {
+       "ticker": "WMT",
+       "rank": 9,
+       "p": 50,
+       "engine": false,
+       "excess": -0.04157811562181535
+      },
+      {
+       "ticker": "ED",
+       "rank": 10,
+       "p": 49,
+       "engine": false,
+       "excess": 0.017688645079504295
+      }
+     ]
+    }
+   }
   }
  ],
  "late": [],
  "pending": [
-  "2026-11-30"
+  "2026-12-07"
  ]
 }
