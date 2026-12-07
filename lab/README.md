@@ -8528,3 +8528,101 @@ The Part A gap edge is positive and under t 2: about 60%. (4) Neither
 line holds at 40 weeks: about 70%.
 
     lab/weekend_picks.json     # the picks, append-only (the runner and the Sunday step are committed before the first pick)
+
+## Pass 68 -- four flags on every booked pick, and the book's market exposure (registered 2026-12-07 before any row)
+
+The owner asked on 2026-12-06 for a review of every book and for
+variables nobody was watching. One unregistered look was run on
+2026-12-07 and is declared here as seen data, not a finding: 265 booked
+positions over 19 weeks (the Council's book and the Arena's entries),
+about twenty facts known before each Monday's open, each tried against
+the position's week over SPY. With that many looks some will stand out
+by chance. Four did, and one thing about the books themselves:
+
+- Council names up more than 5% in the week before they were booked:
+  -2.70 points against SPY (22 positions, t -2.1); the rest +0.68. The
+  same sign inside weeks. It agrees with Pass 25 (last week's sector
+  winners give some back).
+- Arena positions under their 200-day average at entry: -3.34 (16);
+  over it +1.39 (78).
+- Positions of 20% or more of a book: -1.20 (74); smaller ones +0.22
+  (191); the same sign in every book.
+- Names that reported earnings in the ten days before entry: +1.52
+  after market exposure (31, t 1.7); the rest -0.58. Pass 29's sleeve,
+  built on the same idea, is behind after three cohorts.
+- The Council's book moved 0.22 of SPY's week. Its alpha was +0.91 a
+  week when SPY fell and -1.00 when SPY rose, over a stretch in which
+  SPY lost about 10%.
+
+None of those weeks is used below. This pass is forward only, changes
+nothing in any book, and no desk reads it.
+
+**The row.** Each Monday W, after the Council's week is booked and the
+Arena file for W is written, `lab/forward_flags.py` appends one row to
+`lab/flags_ledger.json`: every booked position (the Council's from
+`portfolio/current.yaml`, the Arena's from `arena/W.yaml`, the Arena's
+kept as one pool with no player's name), its booked weight, and the
+numbers behind four flags, from dividend-adjusted daily bars dated
+before W:
+
+- *jumped*: the last close before W is more than 5% over the close five
+  sessions earlier.
+- *under200*: the last close before W is under the mean of the last 200
+  closes. A name with fewer than 200 sessions has no flag and is left
+  out of this flag's count on both sides.
+- *heavy*: the booked weight is 20% of its book or more.
+- *reported*: an earnings report dated in the ten calendar days before
+  W. A fund has none.
+
+Beside them the row keeps each position's beta to SPY over the 60
+sessions before W, and the Council book's beta (weights times betas,
+cash at zero). The ledger is append-only. A row written after the close
+of W's Friday is marked late and is not scored. A week whose Arena file
+is not on file yet is not logged until it is.
+
+**The measure: positions only.** Each position's return from W's open
+to Friday's close, dividends in, no stops, less SPY on the same clock.
+For a flag in a week, the *difference* is the mean of the flagged
+positions less the mean of the unflagged ones, in the weeks where both
+exist (a *split week*). Positions are counted as booked: a name in two
+books counts twice.
+
+**Four reads, at 40 scored weeks** (the lab's bar; about the week
+ending 2027-09-10 if no week is skipped). Nothing is read before it.
+
+1. *jumped* on the Council's positions.
+2. *under200* on all positions.
+3. *heavy* on all positions.
+4. *reported* on all positions.
+
+**Lines (fixed).** A flag *holds* if it has at least 15 split weeks and
+its mean weekly difference has a Newey-West t of -2.24 or lower (reads
+1 to 3) or +2.24 or higher (read 4): four reads are four looks, the
+same allowance as Pass 34 B's four rows. With fewer than 15 split weeks
+it *cannot be read*. Otherwise it *does not hold*. Every flag on every
+pool is shown beside the four and is not judged.
+
+**The exposure, shown and not judged.** For the Council's scored weeks:
+the names-and-weights return less SPY in the weeks SPY rose and the
+weeks it fell, and the mean of the book's return less its logged beta
+times SPY's week.
+
+**What follows.** If a flag holds, the proposal to the owner is a
+shadow book that leaves the flagged names out (or, for *heavy*, weighs
+them equally), scored forward on its own. No rule of the Council's is
+changed on this pass.
+
+**Limits.** The four were chosen because they stood out among about
+twenty on seen data, so the honest prior is that most of it was chance.
+A flag splits a five-name book in perhaps one week of three; 40 weeks
+may leave a read with too few split weeks. The Arena's entries are two
+people's picks and say nothing about the Council's engines. The
+earnings dates are the provider's and a late-filed date is missed.
+
+**Predictions.** (1) *jumped* holds: about 25%. (2) *under200* holds:
+about 15%. (3) *heavy* holds: about 15%. (4) *reported* holds: about
+10%. (5) None of the four holds: about 55%. (6) At least one cannot be
+read: about 50%.
+
+    lab/flags_ledger.json      # the rows, append-only (the script and its tests are committed before the first row)
+    lab/FLAGS.md               # the page lab/forward_flags.py rewrites
