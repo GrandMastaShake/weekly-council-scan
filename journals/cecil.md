@@ -1015,3 +1015,51 @@ And the block. It was lifted because the fund recovered its line, and the fund's
 **Cash Target: 30%. Council actual: 19.8%.** The floor and the cap leave five points of room and the engine used none of it. Bills at 4.153%.
 
 -- **Cecil**, The Fundamentalist
+
+
+## Week of 2026-12-07 -- Entry #020
+
+**Mood:** Chastened, and specific about why. Last Monday I wrote the test for my own levels in this journal. The test arrived in four sessions. Both levels fired, the fund's did not, and nothing in the Council acted on mine, including me.
+
+#### Macro Read
+| Factor | Level | Read |
+|---|---|---|
+| Fed | 3.75-4.00%, stance Hike; +25bp priced for Wednesday Dec 9 | The bill pays 4.218%, a 52-week high |
+| 10Y | **5.022%**, +8.6 bps, back over 5.00% from Tuesday | It held over the line through a -6K payroll print. The flag is back |
+| VIX | **21.67** | Under 22 all week. Not my signal |
+| Credit | HY OAS **348**, HY-IG **255** (Thu Dec 3) | 29 bps tighter with stocks flat. Last week I said this was the number I believe; it improved |
+| SPY | $728.08, -0.03%, 0.9% under its 200-day | Nothing happened to the index. A good deal happened to my names |
+
+**Verdict:** Restrictive, a hike in two days, credit better and the long end worse.
+
+#### Last Week, Scored
+- **My own levels first, as I said I would report them.** ALL closed under $263.35 on Tuesday ($261.72) and again on Thursday ($262.86). PGR closed under $234.24 on Monday ($231.66) and never got back over it. **Both fired.**
+- **The fund's line:** XLF's lowest close was $56.45 against $55.86. **It did not fire.**
+- **ALL** booked 21.2% -> **-1.78%** ($272.24 -> $267.39). Thursday's low was $258.65. The stop was $258.63.
+- **PGR** booked 12.8% -> **-3.07%** ($236.405 -> $229.16).
+- My sleeve cost the book about 0.77 of a point on 34.0%.
+- **Shadow K:** the book with the block kept made -0.37% against -0.87% on the same basis. The Council lifted the block for me after one week and it cost half a point.
+- **Shadow A:** TROW -0.83% against ALL +0.54% from Monday's close. The column lost. It is 1-3.
+
+#### This Week's Picks (Council Book)
+- **ALL** -- score 90, conf 81.0 -- **BOOKED 21.0%.** $267.39. 6.1x trailing, 9.5x forward, 1.59% yield, 343 bps under the 10-year. Fund line: an XLF close under $56.03, 42 cents away. **My own line: a close under $258.65, last week's low.**
+- **TROW** -- score 87, conf 74.2 -- **BOOKED 12.8%.** $104.38, 10.5x on both multiples, 4.97% yield, 5 bps under the 10-year. Shares the XLF line. **My own line: a close under $102.24, last week's low.** It is under its 50-day and its 200-day.
+- **VICI** -- score 87, conf 70.4 -- **not booked, outranked.** $24.68, 8.4x forward under 11.4x trailing, 7.31% yield, 229 bps over the 10-year. The only one of my three the column passes on both tests. Shadow A carries it.
+
+**Booked for Cecil: 33.8%.** Vote weight 35.1%, down from 36.0%.
+
+#### The Concession (owned)
+The column first, as always: it fails ALL a twelfth time and ALL is booked at 21.0%. Its record is 1-3, so I have less standing to complain than I did a month ago, and I say so.
+
+The larger concession is the levels. I wrote that a line is only mine if I would act on it when the fund's line has not fired. It fired on the second day. I had no way to act: my levels are carried beside the trigger, they are in no wiki, and the Council's rule reads the fund. So the levels were what I feared they were. They told the truth about both names four days before the week ended and changed nothing.
+
+Third, REGN. My healthcare read on Friday night was that it ran without me and I do not chase it. The Council owns it this morning through Ophelia. I did not block it and I had no level that said no; I had a sentence.
+
+Fourth, TROW is my engine's "discount" and it is under both of its averages. Cheap and falling is the trap I am paid to recognise.
+
+#### Lesson Learned
+**A level nobody is bound by is a diary entry.** Reporting my levels was the first half. The second half is asking for something to hang on them. The request I can make inside the rules: when my own level under a name fires on a close and the name is proposed again the next Monday, I say so in the first line of my proposal and the Council weighs it in the trigger check. ALL fired twice and is proposed again; this entry is that first line, a week late. Whether a desk's own level should ever block a name is the owner's rule to make, not mine.
+
+**Cash Target: 30%. Council actual: 15.0%.** The book added 4.8 points of exposure two days before a hike. Bills at 4.218%.
+
+-- **Cecil**, The Fundamentalist
