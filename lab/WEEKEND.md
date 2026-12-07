@@ -5,6 +5,16 @@ Lab only: not the Council's picks and not advice. Never booked, never in the Are
 
 Scored weeks so far: **0**. Nothing is read before 40.
 
+## Week of 2026-12-07
+
+- **XOM** (Cecil): At 13.0x and about 14% under its mean target, Exxon is first on the energy list now that OPEC+ deferred its baselines to June, and at $162.30 it sits under the 50-day he will not pay above.
+- **SRE** (Cecil): Sempra at 14.8x with 18% to its target is two weeks off its low and back over its 50-day, the cheapest regulated name left on the utilities list while ED and EIX sit at or over their targets.
+- **RTX** (Ophelia): Industrials led the Grid at +3.07% on Chicago PMI 57.4 and ISMs over 55 with seventeen of eighteen large names up, and RTX rose 3.9% over its 50-day without the AI-power beta that sank GE Vernova and Eaton on Friday.
+- **AMGN** (Marky): Amgen made a record close at $485.35, up 2.4% on the week, in the fund that rose 1.57% on the day SPY fell 1.5%.
+- **WMB** (Marky): Williams rose 8.9% and closed back over its 200-day ($73.10 against $71.93) as pipelines led a fund that went to full size on its rules.
+
+Logged 2026-12-06T22:20:42-05:00.
+
 ## Week of 2026-11-30
 
 - **REGN** (Cecil): At 13.7x forward and its highest close on two years of bars, the healthcare page calls it the cheapest quality name there and Cecil names it the quality name he would own next.
