@@ -17,7 +17,7 @@ Her first name (DUK) is booked, so there is no third rejection this week.
 
 Also mirrored here (not Ophelia's, logged for the same counterfactual): **TROW** (Cecil #3, score 89, conf 71.4) -- outranked; the name his hand-run column would take in place of ALL (Shadow A); $106.57, 10.8x / 10.8x forward, 4.84% yield; **TGT** (Marky #3, score 94, conf 74.2) -- outranked at his third slot despite the second-highest confidence on his list; $171.97, +4.22% in last week's book. No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
 
-counterfactual: to be computed (Monday 2026-12-07, date-pinned Mon 2026-11-30 close -> Fri 2026-12-04 close; EIX and CMS each and equal-weighted, and TROW / TGT each, vs the official booked week).
+counterfactual (computed 2026-12-07, date-pinned Mon 2026-11-30 close -> Fri 2026-12-04 close, five sessions): **EIX +2.52%** ($62.79 -> $64.37) and **CMS +0.64%** ($70.83 -> $71.28), equal-weighted **+1.58%**, vs the official booked week **-0.87%** on the same hold-to-Friday basis (Tracker-measured from validated Monday opens: -2.14% vs SPY -0.51%, alpha -1.63%, ORLY stopped Thursday) -- **delta +2.44pp: both of her rejections beat the book.** Mirrored names: **TROW -0.83%** ($105.25 -> $104.38), delta +0.04pp, level with the book; **TGT +3.42%** ($170.99 -> $176.84), delta +4.29pp, the best name on last Monday's board. SPY -0.66% on the same basis.
 
 ---
 
