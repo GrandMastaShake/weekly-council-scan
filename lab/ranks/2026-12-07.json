@@ -1,0 +1,193 @@
+{
+ "week": "2026-12-07",
+ "recorded_at": "2026-12-07T08:50:37-05:00",
+ "model": "claude-fable-5-2",
+ "desks": {
+  "Cecil": [
+   {
+    "rank": 1,
+    "ticker": "ALL",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "VICI",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "TROW",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 4,
+    "ticker": "EIX",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "TRV",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "CB",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "HIG",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "PGR",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "MO",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "XOM",
+    "p": 49,
+    "engine": false
+   }
+  ],
+  "Marky": [
+   {
+    "rank": 1,
+    "ticker": "TGT",
+    "p": 54,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "MSI",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "PCAR",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 4,
+    "ticker": "REGN",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "AMGN",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "BMY",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "PG",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "MO",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "DUK",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "WMT",
+    "p": 49,
+    "engine": false
+   }
+  ],
+  "Ophelia": [
+   {
+    "rank": 1,
+    "ticker": "BIIB",
+    "p": 53,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "REGN",
+    "p": 53,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "AMGN",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "BMY",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "MRNA",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 6,
+    "ticker": "LLY",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "JNJ",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "GILD",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "DUK",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "PG",
+    "p": 50,
+    "engine": false
+   }
+  ]
+ }
+}
