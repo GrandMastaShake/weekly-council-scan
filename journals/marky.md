@@ -1135,3 +1135,50 @@ On ORLY I concede nothing about the fund for the first time since October. My de
 - [ ] Cash rule -- 19.8% cash. The floor set it; the cap did not have to.
 
 -- **Marky**, The Technician
+
+
+## WEEK OF 2026-12-07
+
+### Tape Read
+| Factor | Level | Signal |
+|--------|-------|--------|
+| SPY | $728.08, **-0.03% W/W**, 0.9% under its 200D ($734.65), 3.4% under its 50D; RSI 44.7 | Three closes over the 200D, then Friday took it back |
+| VIX | **21.67**; 19.26 / 18.38 / 18.46 midweek | Under 20 for three closes and it did not hold. My size condition is a close under 20 that holds |
+| XLP | $92.62, -0.06%, six cents under its high | Half from $81.70, stop a close under the 50D ($87.96). The other half stopped Tuesday at $90.52 |
+| XLV | $185.38, +0.64% | Full again. $181.30 takes the re-added half, $179.10 the rest |
+| XLF | $56.45, -1.24% | Core and first add. Stop a close under the 50D ($56.03). Thursday's low was $56.03 |
+
+### Last Week, Scored
+- **ORLY** booked 19.8% -> **stopped Thursday, -5.00%** ($95.835 -> $91.04; low $90.63). Friday's close was $91.07, three cents over the stop.
+- **AAPL** booked 11.1% -> **-3.67%** ($359.05 -> $345.87). Low $343.72, stop $341.10.
+- My sleeve cost the book about 1.40 points on 30.9%. Zero for two.
+- **Rule 1 on ORLY:** it failed the ratio clause at booking, and the name fell. One observation of the rule saying no and being right.
+- **XLY $115.03**, the line under ORLY: lowest close $119.95. Never near. The fund was flat and the name lost 5%.
+- **XLK $148.09**, the line under AAPL: lowest close $160.81. I said last Monday the stop would speak before the line. Neither spoke; the name just fell.
+- **The ORLY stop cost three cents against holding.** First time a stop on this log did not help. I do not read anything into three cents.
+
+### Picks (Booked)
+1. **TGT** -- 82.5 -- **BOOKED 18.7%.** "Strong momentum breaking above the 12-week MA" -- above it 22 sessions running, a level, not a crossing. $176.84, a 52-week closing high, 10.7% over its 50D, RSI 66.4, 2.4% over its mean target. **Rule 1: Wednesday +2.9% on 122% of the 20-day. Pass, ratio and sign.** Trigger: an XLP close under $87.96, 5.3% away. My desk holds a half in the fund.
+2. **PCAR** -- 67.5 -- **not booked, outranked.** $113.69, 3.6% under its 200D.
+3. **MSI** -- 67.3 -- **not booked, outranked.** "Technical breakout with volume rising": 178% / 111% / 90% / 65% / 86%. Volume fell all week. RSI 81.8.
+
+**Booked for Marky: 18.7%.** Vote weight 30.6%, down from 31.6%.
+
+### The Concession (owned)
+Both names I gave the Council last week lost, and the lines I gave under them were useless in the same way. XLY was 4% away and never moved; XLK was 7.5% away and never moved. ORLY lost 5% on a flat fund. I wrote two weeks ago that the line under two names is worth more than the stop under each. Last week the line under each name was worth nothing and the stop was the only thing that worked. A fund line tells you about the fund.
+
+The trigger under TGT has the same fault. XLP $87.96 is 5.3% away and the stop on TGT is 5%. I conceded this about AAPL last Monday and here it is again on my only name. The honest level is on the stock: Wednesday's low, $168.39, which is where the breakout day started. No page carries it, so it is carried in this journal and nowhere else.
+
+On the fund I concede nothing: my desk is long XLP at half size and TGT is in it.
+
+### Lesson Learned
+**A fund line that is further away than the stop is not a second opinion, it is no opinion.** Two weeks running the Council has booked one of my names on a line the stop makes irrelevant. From now on, when the fund's line is further than 5% away I write the stock's own level beside it on Monday and score that level the next Monday, the way Cecil scores his. The sign clause gets its fifth observation with TGT; I report it next week and take it out if it is 0 for 5.
+
+### Golden Rules Check
+- [x] DXY > 101 + 10Y > 4.5% -- DXY **104.90**, 10Y 5.022%. Both lit, eleventh week. No commodity name of mine.
+- [ ] "Good news = sell" -- mixed: BIIB's data was bought +18.7%; NVIDIA's delayed 10-Q was sold.
+- [x] 3+ canaries/regime flags -- **3 flags raised** (10Y > 5.00%, NFP, CPI); Canary HIGH CAUTION, two of four strict criteria. Lit.
+- [ ] VIX < 16 + bad breadth -- no: VIX 21.67, 64% over the 50-day.
+- [ ] Cash rule -- 15.0% cash. The floor set it. With three flags lit I would hold more.
+
+-- **Marky**, The Technician
