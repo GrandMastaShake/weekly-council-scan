@@ -1,6 +1,5 @@
 source,target,kind,sureness,found_by
 gemini/post-bell/2026-09-11,repo:data/market_state.json,feeds,INFERRED,links line 16
-gemini/post-bell/2026-09-11,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-11,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-11,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-09-11,repo:wiki/financials.md,covers,INFERRED,links line 14
@@ -8,7 +7,6 @@ gemini/post-bell/2026-09-11,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-09-11,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-14,gemini/pre-bell/2026-09-14,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-09-14,repo:data/market_state.json,feeds,INFERRED,links line 16
-gemini/post-bell/2026-09-14,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-14,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-14,repo:wiki/financials.md,covers,INFERRED,links line 14
 gemini/post-bell/2026-09-14,repo:wiki/semiconductors.md,covers,INFERRED,links line 13
@@ -16,7 +14,6 @@ gemini/post-bell/2026-09-14,repo:wiki/tech.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-09-14,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-15,gemini/pre-bell/2026-09-15,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-09-15,repo:data/market_state.json,feeds,INFERRED,links line 16
-gemini/post-bell/2026-09-15,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-15,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-15,repo:wiki/economic-calendar.md,covers,INFERRED,links line 13
 gemini/post-bell/2026-09-15,repo:wiki/energy.md,covers,INFERRED,links line 14
@@ -24,7 +21,6 @@ gemini/post-bell/2026-09-15,repo:wiki/financials.md,covers,INFERRED,links line 1
 gemini/post-bell/2026-09-15,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-16,gemini/pre-bell/2026-09-16,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-09-16,repo:data/market_state.json,feeds,INFERRED,links line 16
-gemini/post-bell/2026-09-16,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-16,repo:wiki/canary-watch.md,covers,INFERRED,links line 13
 gemini/post-bell/2026-09-16,repo:wiki/economic-calendar.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-16,repo:wiki/financials.md,covers,INFERRED,links line 14
@@ -32,7 +28,6 @@ gemini/post-bell/2026-09-16,repo:wiki/materials.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-09-16,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-17,gemini/pre-bell/2026-09-17,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-09-17,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-09-17,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-17,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-17,repo:wiki/energy.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-09-17,repo:wiki/financials.md,covers,INFERRED,links line 15
@@ -41,7 +36,6 @@ gemini/post-bell/2026-09-17,repo:wiki/tech.md,covers,INFERRED,links line 14
 gemini/post-bell/2026-09-17,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-18,gemini/pre-bell/2026-09-18,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-09-18,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-09-18,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-18,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-18,repo:wiki/energy.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-09-18,repo:wiki/materials.md,covers,INFERRED,links line 14
@@ -50,7 +44,6 @@ gemini/post-bell/2026-09-18,repo:wiki/synthesis.md,feeds,INFERRED,links line 16
 gemini/post-bell/2026-09-18,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-21,gemini/pre-bell/2026-09-21,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-09-21,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-09-21,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-21,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-21,repo:wiki/energy.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-09-21,repo:wiki/financials.md,covers,INFERRED,links line 16
@@ -59,7 +52,6 @@ gemini/post-bell/2026-09-21,repo:wiki/tech.md,covers,INFERRED,links line 14
 gemini/post-bell/2026-09-21,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-22,gemini/pre-bell/2026-09-22,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-09-22,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-09-22,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-22,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-22,repo:wiki/energy.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-09-22,repo:wiki/financials.md,covers,INFERRED,links line 14
@@ -68,7 +60,6 @@ gemini/post-bell/2026-09-22,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-09-22,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-23,gemini/pre-bell/2026-09-23,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-09-23,repo:data/market_state.json,feeds,INFERRED,links line 16
-gemini/post-bell/2026-09-23,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-23,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-23,repo:wiki/financials.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-09-23,repo:wiki/materials.md,covers,INFERRED,links line 14
@@ -76,7 +67,6 @@ gemini/post-bell/2026-09-23,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-09-23,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-24,gemini/pre-bell/2026-09-24,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-09-24,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-09-24,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-24,repo:portfolio/history/2026-09-21.yaml,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-24,repo:reports/2026-09-21-report.md,builds-on,INFERRED,links line 13
 gemini/post-bell/2026-09-24,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
@@ -85,7 +75,6 @@ gemini/post-bell/2026-09-24,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-09-24,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-25,gemini/pre-bell/2026-09-25,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-09-25,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-09-25,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-25,repo:portfolio/history/2026-09-21.yaml,covers,INFERRED,links line 12
 gemini/post-bell/2026-09-25,repo:wiki/canary-watch.md,covers,INFERRED,links line 13
 gemini/post-bell/2026-09-25,repo:wiki/economic-calendar.md,covers,INFERRED,links line 14
@@ -94,7 +83,6 @@ gemini/post-bell/2026-09-25,repo:wiki/synthesis.md,feeds,INFERRED,links line 16
 gemini/post-bell/2026-09-25,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-28,gemini/pre-bell/2026-09-28,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-09-28,repo:data/market_state.json,feeds,INFERRED,links line 19
-gemini/post-bell/2026-09-28,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-28,repo:portfolio/history/2026-09-28.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-09-28,repo:reports/2026-09-28-report.md,builds-on,EXTRACTED,links line 12
 gemini/post-bell/2026-09-28,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
@@ -105,7 +93,6 @@ gemini/post-bell/2026-09-28,repo:wiki/tech.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-09-28,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-29,gemini/pre-bell/2026-09-29,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-09-29,repo:data/market_state.json,feeds,INFERRED,links line 18
-gemini/post-bell/2026-09-29,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-29,repo:portfolio/history/2026-09-28.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-09-29,repo:reports/2026-09-28-report.md,builds-on,EXTRACTED,links line 12
 gemini/post-bell/2026-09-29,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
@@ -115,7 +102,6 @@ gemini/post-bell/2026-09-29,repo:wiki/tech.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-09-29,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-09-30,gemini/pre-bell/2026-09-30,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-09-30,repo:data/market_state.json,feeds,INFERRED,links line 19
-gemini/post-bell/2026-09-30,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-09-30,repo:portfolio/history/2026-09-28.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-09-30,repo:reports/2026-09-28-report.md,builds-on,EXTRACTED,links line 12
 gemini/post-bell/2026-09-30,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
@@ -126,7 +112,6 @@ gemini/post-bell/2026-09-30,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-09-30,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-01,gemini/pre-bell/2026-10-01,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-10-01,repo:data/market_state.json,feeds,INFERRED,links line 19
-gemini/post-bell/2026-10-01,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-01,repo:portfolio/history/2026-09-28.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-10-01,repo:reports/2026-09-28-report.md,builds-on,EXTRACTED,links line 12
 gemini/post-bell/2026-10-01,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
@@ -137,7 +122,6 @@ gemini/post-bell/2026-10-01,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-10-01,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-02,gemini/pre-bell/2026-10-02,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-10-02,repo:data/market_state.json,feeds,INFERRED,links line 18
-gemini/post-bell/2026-10-02,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-02,repo:portfolio/history/2026-09-28.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-10-02,repo:reports/2026-09-28-report.md,builds-on,EXTRACTED,links line 12
 gemini/post-bell/2026-10-02,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
@@ -147,7 +131,6 @@ gemini/post-bell/2026-10-02,repo:wiki/synthesis.md,feeds,INFERRED,links line 17
 gemini/post-bell/2026-10-02,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-05,gemini/pre-bell/2026-10-05,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-10-05,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-10-05,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-05,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-10-05,repo:wiki/communication-services.md,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-05,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -156,7 +139,6 @@ gemini/post-bell/2026-10-05,repo:wiki/tech.md,covers,INFERRED,links line 13
 gemini/post-bell/2026-10-05,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-06,gemini/pre-bell/2026-10-06,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-10-06,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-10-06,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-06,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-10-06,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-10-06,repo:wiki/semiconductors.md,covers,INFERRED,links line 13
@@ -165,7 +147,6 @@ gemini/post-bell/2026-10-06,repo:wiki/utilities.md,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-06,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-07,gemini/pre-bell/2026-10-07,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-10-07,repo:data/market_state.json,feeds,INFERRED,links line 16
-gemini/post-bell/2026-10-07,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-07,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-10-07,repo:wiki/economic-calendar.md,covers,INFERRED,links line 13
 gemini/post-bell/2026-10-07,repo:wiki/industrials.md,covers,INFERRED,links line 14
@@ -173,7 +154,6 @@ gemini/post-bell/2026-10-07,repo:wiki/tech.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-07,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-08,gemini/pre-bell/2026-10-08,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-10-08,repo:data/market_state.json,feeds,INFERRED,links line 16
-gemini/post-bell/2026-10-08,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-08,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-10-08,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-08,repo:wiki/energy.md,covers,INFERRED,links line 14
@@ -181,7 +161,6 @@ gemini/post-bell/2026-10-08,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-10-08,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-09,gemini/pre-bell/2026-10-09,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-10-09,repo:data/market_state.json,feeds,INFERRED,links line 17
-gemini/post-bell/2026-10-09,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-09,repo:wiki/canary-watch.md,covers,INFERRED,links line 12
 gemini/post-bell/2026-10-09,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-09,repo:wiki/economic-calendar.md,covers,INFERRED,links line 14
@@ -190,7 +169,6 @@ gemini/post-bell/2026-10-09,repo:wiki/synthesis.md,feeds,INFERRED,links line 16
 gemini/post-bell/2026-10-09,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-12,gemini/pre-bell/2026-10-12,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-10-12,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-12,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-12,repo:portfolio/history/2026-10-05.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-12,repo:wiki/canary-watch.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-12,repo:wiki/economic-calendar.md,covers,INFERRED,links line 18
@@ -200,7 +178,6 @@ gemini/post-bell/2026-10-12,repo:wiki/synthesis.md,builds-on,EXTRACTED,links lin
 gemini/post-bell/2026-10-12,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-13,gemini/pre-bell/2026-10-13,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-10-13,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-13,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-13,repo:portfolio/history/2026-10-12.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-13,repo:reports/2026-10-12-report.md,builds-on,INFERRED,links line 15
 gemini/post-bell/2026-10-13,repo:wiki/canary-watch.md,covers,INFERRED,links line 16
@@ -211,7 +188,6 @@ gemini/post-bell/2026-10-13,repo:wiki/synthesis.md,builds-on,EXTRACTED,links lin
 gemini/post-bell/2026-10-13,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-14,gemini/pre-bell/2026-10-14,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-10-14,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-14,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-14,repo:portfolio/history/2026-10-12.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-14,repo:wiki/canary-watch.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-14,repo:wiki/consumer-staples.md,covers,INFERRED,links line 18
@@ -222,7 +198,6 @@ gemini/post-bell/2026-10-14,repo:wiki/synthesis.md,builds-on,EXTRACTED,links lin
 gemini/post-bell/2026-10-14,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-16,gemini/pre-bell/2026-10-16,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-10-16,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-16,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-16,repo:portfolio/history/2026-10-12.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-16,repo:wiki/canary-watch.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-16,repo:wiki/economic-calendar.md,covers,INFERRED,links line 19
@@ -233,7 +208,6 @@ gemini/post-bell/2026-10-16,repo:wiki/tech.md,covers,INFERRED,links line 18
 gemini/post-bell/2026-10-16,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-19,gemini/pre-bell/2026-10-19,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-10-19,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-19,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-19,repo:portfolio/history/2026-10-12.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-19,repo:wiki/canary-watch.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-19,repo:wiki/consumer-discretionary.md,covers,INFERRED,links line 17
@@ -245,7 +219,6 @@ gemini/post-bell/2026-10-19,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-10-21,gemini/pre-bell/2026-10-21,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-10-21,repo:arena/2026-10-19.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-21,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-21,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-21,repo:wiki/canary-watch.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-21,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 18
 gemini/post-bell/2026-10-21,repo:wiki/energy.md,covers,INFERRED,links line 17
@@ -255,7 +228,6 @@ gemini/post-bell/2026-10-21,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-10-22,gemini/pre-bell/2026-10-22,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-10-22,repo:arena/2026-10-19.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-10-22,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-22,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-22,repo:wiki/canary-watch.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-22,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 18
 gemini/post-bell/2026-10-22,repo:wiki/semiconductors.md,covers,INFERRED,links line 16
@@ -265,7 +237,6 @@ gemini/post-bell/2026-10-22,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-10-23,gemini/pre-bell/2026-10-23,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-10-23,repo:arena/2026-10-19.yaml,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-23,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-10-23,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-23,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-10-23,repo:wiki/earnings-surveillance.md,feeds,INFERRED,links line 19
 gemini/post-bell/2026-10-23,repo:wiki/economic-calendar.md,feeds,INFERRED,links line 18
@@ -275,7 +246,6 @@ gemini/post-bell/2026-10-23,repo:wiki/synthesis.md,builds-on,EXTRACTED,links lin
 gemini/post-bell/2026-10-23,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-10-26,gemini/pre-bell/2026-10-26,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-10-26,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-10-26,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-26,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-10-26,repo:wiki/energy.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-10-26,repo:wiki/semiconductors.md,covers,INFERRED,links line 15
@@ -284,7 +254,6 @@ gemini/post-bell/2026-10-26,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-10-27,gemini/post-bell/2026-10-26,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-10-27,gemini/pre-bell/2026-10-27,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-10-27,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-10-27,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-27,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-10-27,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-10-27,repo:wiki/semiconductors.md,covers,INFERRED,links line 15
@@ -293,7 +262,6 @@ gemini/post-bell/2026-10-27,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-10-28,gemini/post-bell/2026-10-27,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-10-28,gemini/pre-bell/2026-10-28,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-10-28,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-10-28,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-28,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-10-28,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-28,repo:wiki/energy.md,covers,INFERRED,links line 17
@@ -303,7 +271,6 @@ gemini/post-bell/2026-10-28,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-10-29,gemini/post-bell/2026-10-28,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-10-29,gemini/pre-bell/2026-10-29,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-10-29,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-10-29,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-29,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-10-29,repo:wiki/communication-services.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-10-29,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -313,7 +280,6 @@ gemini/post-bell/2026-10-29,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-10-30,gemini/post-bell/2026-10-29,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-10-30,gemini/pre-bell/2026-10-30,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-10-30,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-10-30,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-10-30,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-10-30,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
 gemini/post-bell/2026-10-30,repo:wiki/semiconductors.md,covers,INFERRED,links line 15
@@ -323,7 +289,6 @@ gemini/post-bell/2026-10-30,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-02,gemini/post-bell/2026-10-30,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-02,gemini/pre-bell/2026-11-02,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-02,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-02,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-02,repo:portfolio/history/2026-11-02.yaml,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-02,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-02,repo:wiki/financials.md,covers,INFERRED,links line 17
@@ -333,7 +298,6 @@ gemini/post-bell/2026-11-02,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-03,gemini/post-bell/2026-11-02,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-03,gemini/pre-bell/2026-11-03,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-03,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-11-03,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-03,repo:portfolio/history/2026-11-02.yaml,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-03,repo:wiki/canary-watch.md,feeds,INFERRED,links line 14
 gemini/post-bell/2026-11-03,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -343,7 +307,6 @@ gemini/post-bell/2026-11-03,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-04,gemini/post-bell/2026-11-03,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-04,gemini/pre-bell/2026-11-04,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-11-04,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-04,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-04,repo:portfolio/history/2026-11-02.yaml,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-04,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-04,repo:wiki/energy.md,covers,INFERRED,links line 17
@@ -354,7 +317,6 @@ gemini/post-bell/2026-11-04,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-05,gemini/post-bell/2026-11-04,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-05,gemini/pre-bell/2026-11-05,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-05,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-05,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-05,repo:portfolio/history/2026-11-02.yaml,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-05,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-05,repo:wiki/semiconductors.md,covers,INFERRED,links line 16
@@ -364,7 +326,6 @@ gemini/post-bell/2026-11-05,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-06,gemini/post-bell/2026-11-05,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-06,gemini/pre-bell/2026-11-06,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-11-06,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-06,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-06,repo:portfolio/history/2026-11-02.yaml,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-06,repo:wiki/canary-watch.md,feeds,INFERRED,links line 14
 gemini/post-bell/2026-11-06,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -375,7 +336,6 @@ gemini/post-bell/2026-11-06,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-09,gemini/post-bell/2026-11-06,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-09,gemini/pre-bell/2026-11-09,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-09,repo:data/market_state.json,covers,EXTRACTED,links line 11
-gemini/post-bell/2026-11-09,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/post-bell/2026-11-09,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-09,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/post-bell/2026-11-09,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -385,7 +345,6 @@ gemini/post-bell/2026-11-09,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-10,gemini/post-bell/2026-11-09,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-10,gemini/pre-bell/2026-11-10,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-10,repo:data/market_state.json,covers,EXTRACTED,links line 11
-gemini/post-bell/2026-11-10,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-11-10,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-10,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
 gemini/post-bell/2026-11-10,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -395,7 +354,6 @@ gemini/post-bell/2026-11-10,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-11,gemini/post-bell/2026-11-10,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-11,gemini/pre-bell/2026-11-11,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-11,repo:data/market_state.json,covers,EXTRACTED,links line 11
-gemini/post-bell/2026-11-11,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-11,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-11-11,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
 gemini/post-bell/2026-11-11,repo:wiki/semiconductors.md,covers,INFERRED,links line 16
@@ -405,7 +363,6 @@ gemini/post-bell/2026-11-11,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-12,gemini/post-bell/2026-11-11,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-12,gemini/pre-bell/2026-11-12,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-12,repo:data/market_state.json,covers,EXTRACTED,links line 11
-gemini/post-bell/2026-11-12,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-12,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-11-12,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
 gemini/post-bell/2026-11-12,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -415,7 +372,6 @@ gemini/post-bell/2026-11-12,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-13,gemini/post-bell/2026-11-12,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-13,gemini/pre-bell/2026-11-13,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-13,repo:data/market_state.json,covers,EXTRACTED,links line 11
-gemini/post-bell/2026-11-13,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-13,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-11-13,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
 gemini/post-bell/2026-11-13,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -425,7 +381,6 @@ gemini/post-bell/2026-11-13,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-16,gemini/post-bell/2026-11-13,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-16,gemini/pre-bell/2026-11-16,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-11-16,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/post-bell/2026-11-16,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-11-16,repo:portfolio/history/2026-11-16.yaml,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-16,repo:scorecards/2026-11-09-scorecard.md,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-16,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 11
@@ -435,7 +390,6 @@ gemini/post-bell/2026-11-16,repo:wiki/synthesis.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-11-16,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-11-17,gemini/post-bell/2026-11-16,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-17,gemini/pre-bell/2026-11-17,builds-on,INFERRED,links line 20
-gemini/post-bell/2026-11-17,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-11-17,repo:portfolio/history/2026-11-16.yaml,covers,INFERRED,links line 14
 gemini/post-bell/2026-11-17,repo:scorecards/2026-11-09-scorecard.md,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-17,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 11
@@ -446,7 +400,6 @@ gemini/post-bell/2026-11-17,repo:wiki/synthesis.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-17,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-11-18,gemini/post-bell/2026-11-17,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-18,gemini/pre-bell/2026-11-18,builds-on,INFERRED,links line 19
-gemini/post-bell/2026-11-18,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-18,repo:portfolio/history/2026-11-16.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-11-18,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-18,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
@@ -456,7 +409,6 @@ gemini/post-bell/2026-11-18,repo:wiki/synthesis.md,covers,INFERRED,links line 14
 gemini/post-bell/2026-11-18,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-11-19,gemini/post-bell/2026-11-18,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-19,gemini/pre-bell/2026-11-19,builds-on,INFERRED,links line 19
-gemini/post-bell/2026-11-19,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-19,repo:portfolio/history/2026-11-16.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-11-19,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-19,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
@@ -466,7 +418,6 @@ gemini/post-bell/2026-11-19,repo:wiki/synthesis.md,covers,INFERRED,links line 14
 gemini/post-bell/2026-11-19,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/post-bell/2026-11-20,gemini/post-bell/2026-11-19,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-20,gemini/pre-bell/2026-11-20,builds-on,INFERRED,links line 19
-gemini/post-bell/2026-11-20,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/post-bell/2026-11-20,repo:portfolio/history/2026-11-16.yaml,covers,INFERRED,links line 13
 gemini/post-bell/2026-11-20,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-11-20,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
@@ -477,7 +428,6 @@ gemini/post-bell/2026-11-20,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-23,gemini/post-bell/2026-11-20,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-11-23,gemini/pre-bell/2026-11-23,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-23,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-23,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-11-23,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-23,repo:wiki/energy.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-11-23,repo:wiki/semiconductors.md,covers,INFERRED,links line 15
@@ -486,7 +436,6 @@ gemini/post-bell/2026-11-23,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-24,gemini/post-bell/2026-11-23,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-24,gemini/pre-bell/2026-11-24,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-24,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-24,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-11-24,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-24,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
 gemini/post-bell/2026-11-24,repo:wiki/healthcare.md,covers,INFERRED,links line 16
@@ -496,7 +445,6 @@ gemini/post-bell/2026-11-24,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-25,gemini/post-bell/2026-11-24,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-25,gemini/pre-bell/2026-11-25,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-25,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-25,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-11-25,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-25,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-25,repo:wiki/energy.md,covers,INFERRED,links line 17
@@ -506,7 +454,6 @@ gemini/post-bell/2026-11-25,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-26,gemini/post-bell/2026-11-25,builds-on,INFERRED,links line 16
 gemini/post-bell/2026-11-26,gemini/pre-bell/2026-11-26,builds-on,INFERRED,links line 17
 gemini/post-bell/2026-11-26,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-26,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-11-26,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-26,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/post-bell/2026-11-26,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
@@ -514,7 +461,6 @@ gemini/post-bell/2026-11-26,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-27,gemini/post-bell/2026-11-26,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-27,gemini/pre-bell/2026-11-27,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-27,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-27,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-11-27,repo:portfolio/history/2026-11-23.yaml,covers,INFERRED,links line 16
 gemini/post-bell/2026-11-27,repo:scorecards/2026-11-23-council-scorecard.md,feeds,INFERRED,links line 15
 gemini/post-bell/2026-11-27,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
@@ -524,7 +470,6 @@ gemini/post-bell/2026-11-27,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-11-30,gemini/post-bell/2026-11-27,builds-on,INFERRED,links line 18
 gemini/post-bell/2026-11-30,gemini/pre-bell/2026-11-30,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-11-30,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/post-bell/2026-11-30,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/post-bell/2026-11-30,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 12
 gemini/post-bell/2026-11-30,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
 gemini/post-bell/2026-11-30,repo:wiki/semiconductors.md,covers,INFERRED,links line 15
@@ -534,7 +479,6 @@ gemini/post-bell/2026-11-30,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-12-01,gemini/post-bell/2026-11-30,builds-on,INFERRED,links line 19
 gemini/post-bell/2026-12-01,gemini/pre-bell/2026-12-01,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-12-01,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-12-01,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-12-01,repo:scorecards/2026-11-30-council-scorecard.md,feeds,INFERRED,links line 18
 gemini/post-bell/2026-12-01,repo:wiki/canary-watch.md,feeds,INFERRED,links line 14
 gemini/post-bell/2026-12-01,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -545,7 +489,6 @@ gemini/post-bell/2026-12-01,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-12-02,gemini/post-bell/2026-12-01,builds-on,INFERRED,links line 21
 gemini/post-bell/2026-12-02,gemini/pre-bell/2026-12-02,builds-on,INFERRED,links line 22
 gemini/post-bell/2026-12-02,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-12-02,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-12-02,repo:scorecards/2026-11-30-council-scorecard.md,feeds,INFERRED,links line 20
 gemini/post-bell/2026-12-02,repo:wiki/canary-watch.md,feeds,INFERRED,links line 14
 gemini/post-bell/2026-12-02,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 19
@@ -558,7 +501,6 @@ gemini/post-bell/2026-12-02,stream:post-bell,in-stream,EXTRACTED,front matter st
 gemini/post-bell/2026-12-03,gemini/post-bell/2026-12-02,builds-on,INFERRED,links line 20
 gemini/post-bell/2026-12-03,gemini/pre-bell/2026-12-03,builds-on,INFERRED,links line 21
 gemini/post-bell/2026-12-03,repo:data/market_state.json,covers,EXTRACTED,links line 12
-gemini/post-bell/2026-12-03,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/post-bell/2026-12-03,repo:scorecards/2026-11-30-council-scorecard.md,feeds,INFERRED,links line 19
 gemini/post-bell/2026-12-03,repo:wiki/canary-watch.md,feeds,INFERRED,links line 14
 gemini/post-bell/2026-12-03,repo:wiki/economic-calendar.md,covers,INFERRED,links line 18
@@ -567,8 +509,19 @@ gemini/post-bell/2026-12-03,repo:wiki/semiconductors.md,covers,INFERRED,links li
 gemini/post-bell/2026-12-03,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/post-bell/2026-12-03,repo:wiki/tech.md,covers,INFERRED,links line 16
 gemini/post-bell/2026-12-03,stream:post-bell,in-stream,EXTRACTED,front matter stream
+gemini/post-bell/2026-12-04,gemini/post-bell/2026-12-03,builds-on,INFERRED,links line 20
+gemini/post-bell/2026-12-04,gemini/pre-bell/2026-12-04,builds-on,INFERRED,links line 21
+gemini/post-bell/2026-12-04,repo:data/market_state.json,covers,EXTRACTED,links line 12
+gemini/post-bell/2026-12-04,repo:scorecards/2026-11-30-council-scorecard.md,feeds,INFERRED,links line 19
+gemini/post-bell/2026-12-04,repo:wiki/canary-watch.md,feeds,INFERRED,links line 13
+gemini/post-bell/2026-12-04,repo:wiki/economic-calendar.md,covers,INFERRED,links line 18
+gemini/post-bell/2026-12-04,repo:wiki/healthcare.md,covers,INFERRED,links line 16
+gemini/post-bell/2026-12-04,repo:wiki/real-estate.md,covers,INFERRED,links line 17
+gemini/post-bell/2026-12-04,repo:wiki/semiconductors.md,covers,INFERRED,links line 14
+gemini/post-bell/2026-12-04,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
+gemini/post-bell/2026-12-04,repo:wiki/tech.md,covers,INFERRED,links line 15
+gemini/post-bell/2026-12-04,stream:post-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-14,repo:data/daily/2026-09-14.json,covers,INFERRED,links line 18
-gemini/pre-bell/2026-09-14,repo:portfolio/current.yaml,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-09-14,repo:reports/2026-09-14-report.md,covers,INFERRED,links line 12
 gemini/pre-bell/2026-09-14,repo:wiki/canary-watch.md,feeds,INFERRED,links line 15
 gemini/pre-bell/2026-09-14,repo:wiki/economic-calendar.md,covers,INFERRED,links line 13
@@ -578,7 +531,6 @@ gemini/pre-bell/2026-09-14,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-14,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-15,gemini/pre-bell/2026-09-14,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-15,repo:data/daily/2026-09-15.json,covers,INFERRED,links line 18
-gemini/pre-bell/2026-09-15,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-15,repo:reports/2026-09-14-report.md,covers,INFERRED,links line 13
 gemini/pre-bell/2026-09-15,repo:wiki/canary-watch.md,feeds,INFERRED,links line 16
 gemini/pre-bell/2026-09-15,repo:wiki/economic-calendar.md,covers,INFERRED,links line 14
@@ -587,7 +539,6 @@ gemini/pre-bell/2026-09-15,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-15,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-16,gemini/pre-bell/2026-09-15,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-16,repo:data/daily/2026-09-16.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-09-16,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-16,repo:reports/2026-09-14-report.md,covers,INFERRED,links line 13
 gemini/pre-bell/2026-09-16,repo:wiki/canary-watch.md,feeds,INFERRED,links line 16
 gemini/pre-bell/2026-09-16,repo:wiki/economic-calendar.md,covers,INFERRED,links line 14
@@ -597,7 +548,6 @@ gemini/pre-bell/2026-09-16,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-16,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-17,gemini/pre-bell/2026-09-16,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-17,repo:data/daily/2026-09-17.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-09-17,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-17,repo:reports/2026-09-14-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-09-17,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-17,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -607,7 +557,6 @@ gemini/pre-bell/2026-09-17,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-17,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-18,gemini/pre-bell/2026-09-17,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-18,repo:data/daily/2026-09-18.json,covers,INFERRED,links line 18
-gemini/pre-bell/2026-09-18,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-18,repo:reports/2026-09-14-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-09-18,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-18,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -616,7 +565,6 @@ gemini/pre-bell/2026-09-18,repo:wiki/materials.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-09-18,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-21,gemini/pre-bell/2026-09-18,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-21,repo:data/daily/2026-09-21.json,covers,INFERRED,links line 18
-gemini/pre-bell/2026-09-21,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-21,repo:reports/2026-09-21-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-09-21,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-21,repo:wiki/energy.md,covers,INFERRED,links line 16
@@ -625,7 +573,6 @@ gemini/pre-bell/2026-09-21,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-21,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-22,gemini/pre-bell/2026-09-21,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-22,repo:data/daily/2026-09-22.json,covers,INFERRED,links line 18
-gemini/pre-bell/2026-09-22,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-22,repo:reports/2026-09-21-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-09-22,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-22,repo:wiki/financials.md,covers,INFERRED,links line 16
@@ -634,7 +581,6 @@ gemini/pre-bell/2026-09-22,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-22,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-23,gemini/pre-bell/2026-09-22,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-23,repo:data/daily/2026-09-23.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-09-23,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-23,repo:reports/2026-09-21-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-09-23,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-23,repo:wiki/energy.md,covers,INFERRED,links line 16
@@ -644,7 +590,6 @@ gemini/pre-bell/2026-09-23,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-23,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-24,gemini/pre-bell/2026-09-23,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-24,repo:data/daily/2026-09-24.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-09-24,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-24,repo:reports/2026-09-21-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-09-24,repo:scorecards/2026-09-21-council-scorecard.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-09-24,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
@@ -654,7 +599,6 @@ gemini/pre-bell/2026-09-24,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-24,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-25,gemini/pre-bell/2026-09-24,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-25,repo:data/daily/2026-09-25.json,covers,INFERRED,links line 18
-gemini/pre-bell/2026-09-25,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-25,repo:reports/2026-09-21-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-09-25,repo:scorecards/2026-09-21-council-scorecard.md,feeds,INFERRED,links line 15
 gemini/pre-bell/2026-09-25,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
@@ -663,7 +607,6 @@ gemini/pre-bell/2026-09-25,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-09-25,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-28,gemini/pre-bell/2026-09-25,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-28,repo:data/daily/2026-09-28.json,covers,INFERRED,links line 21
-gemini/pre-bell/2026-09-28,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-09-28,repo:reports/2026-09-28-report.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-28,repo:scorecards/2026-09-28-council-scorecard.md,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-28,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
@@ -675,7 +618,6 @@ gemini/pre-bell/2026-09-28,repo:wiki/tech.md,covers,INFERRED,links line 18
 gemini/pre-bell/2026-09-28,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-29,gemini/pre-bell/2026-09-28,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-29,repo:data/daily/2026-09-29.json,covers,INFERRED,links line 20
-gemini/pre-bell/2026-09-29,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-29,repo:reports/2026-09-28-report.md,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-29,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 14
 gemini/pre-bell/2026-09-29,repo:wiki/communication-services.md,covers,INFERRED,links line 18
@@ -686,7 +628,6 @@ gemini/pre-bell/2026-09-29,repo:wiki/tech.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-09-29,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-09-30,gemini/pre-bell/2026-09-29,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-09-30,repo:data/daily/2026-09-30.json,covers,INFERRED,links line 20
-gemini/pre-bell/2026-09-30,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-09-30,repo:reports/2026-09-28-report.md,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-09-30,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 14
 gemini/pre-bell/2026-09-30,repo:wiki/communication-services.md,covers,INFERRED,links line 19
@@ -697,7 +638,6 @@ gemini/pre-bell/2026-09-30,repo:wiki/tech.md,covers,INFERRED,links line 18
 gemini/pre-bell/2026-09-30,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-01,gemini/pre-bell/2026-09-30,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-01,repo:data/daily/2026-10-01.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-10-01,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-01,repo:reports/2026-09-28-report.md,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-01,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 14
 gemini/pre-bell/2026-10-01,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 15
@@ -707,7 +647,6 @@ gemini/pre-bell/2026-10-01,repo:wiki/tech.md,covers,INFERRED,links line 18
 gemini/pre-bell/2026-10-01,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-02,gemini/pre-bell/2026-10-01,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-02,repo:data/daily/2026-10-02.json,covers,INFERRED,links line 18
-gemini/pre-bell/2026-10-02,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-02,repo:reports/2026-09-28-report.md,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-02,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 14
 gemini/pre-bell/2026-10-02,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -716,7 +655,6 @@ gemini/pre-bell/2026-10-02,repo:wiki/tech.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-10-02,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-05,gemini/pre-bell/2026-10-02,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-05,repo:data/daily/2026-10-05.json,covers,INFERRED,links line 20
-gemini/pre-bell/2026-10-05,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-05,repo:reports/2026-10-05-report.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-10-05,repo:screen/reports/screen_2026-10-05.html,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-05,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 14
@@ -727,7 +665,6 @@ gemini/pre-bell/2026-10-05,repo:wiki/tech.md,covers,INFERRED,links line 19
 gemini/pre-bell/2026-10-05,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-06,gemini/pre-bell/2026-10-05,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-06,repo:data/daily/2026-10-06.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-10-06,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-06,repo:reports/2026-10-05-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-10-06,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-06,repo:wiki/communication-services.md,covers,INFERRED,links line 18
@@ -737,7 +674,6 @@ gemini/pre-bell/2026-10-06,repo:wiki/tech.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-10-06,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-07,gemini/pre-bell/2026-10-06,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-07,repo:data/daily/2026-10-07.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-10-07,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-07,repo:reports/2026-10-05-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-10-07,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-07,repo:wiki/communication-services.md,covers,INFERRED,links line 18
@@ -747,7 +683,6 @@ gemini/pre-bell/2026-10-07,repo:wiki/tech.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-10-07,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-08,gemini/pre-bell/2026-10-07,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-08,repo:data/daily/2026-10-08.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-10-08,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-08,repo:reports/2026-10-05-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-10-08,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-08,repo:wiki/communication-services.md,covers,INFERRED,links line 18
@@ -757,7 +692,6 @@ gemini/pre-bell/2026-10-08,repo:wiki/tech.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-10-08,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-09,gemini/pre-bell/2026-10-08,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-09,repo:data/daily/2026-10-09.json,covers,INFERRED,links line 19
-gemini/pre-bell/2026-10-09,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-09,repo:reports/2026-10-05-report.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-10-09,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-09,repo:wiki/communication-services.md,covers,INFERRED,links line 18
@@ -768,7 +702,6 @@ gemini/pre-bell/2026-10-09,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-12,gemini/pre-bell/2026-10-09,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-12,repo:data/daily/2026-10-12.json,covers,INFERRED,links line 22
 gemini/pre-bell/2026-10-12,repo:macro/facts.json,covers,EXTRACTED,links line 12
-gemini/pre-bell/2026-10-12,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-12,repo:reports/2026-10-12-report.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-10-12,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 14
 gemini/pre-bell/2026-10-12,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 18
@@ -781,7 +714,6 @@ gemini/pre-bell/2026-10-12,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-13,gemini/pre-bell/2026-10-12,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-13,repo:data/daily/2026-10-13.json,covers,INFERRED,links line 22
 gemini/pre-bell/2026-10-13,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-13,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-13,repo:reports/2026-10-12-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-13,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-13,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 18
@@ -794,7 +726,6 @@ gemini/pre-bell/2026-10-13,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-14,gemini/pre-bell/2026-10-13,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-14,repo:data/daily/2026-10-14.json,covers,INFERRED,links line 21
 gemini/pre-bell/2026-10-14,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-14,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-14,repo:reports/2026-10-12-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-14,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-14,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -806,7 +737,6 @@ gemini/pre-bell/2026-10-14,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-15,gemini/pre-bell/2026-10-14,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-15,repo:data/daily/2026-10-15.json,covers,INFERRED,links line 22
 gemini/pre-bell/2026-10-15,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-15,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-15,repo:reports/2026-10-12-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-15,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-15,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 17
@@ -819,7 +749,6 @@ gemini/pre-bell/2026-10-15,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-16,gemini/pre-bell/2026-10-15,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-16,repo:data/daily/2026-10-16.json,covers,INFERRED,links line 22
 gemini/pre-bell/2026-10-16,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-16,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-16,repo:reports/2026-10-12-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-16,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-16,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -832,7 +761,6 @@ gemini/pre-bell/2026-10-16,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-19,gemini/pre-bell/2026-10-16,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-19,repo:data/daily/2026-10-19.json,covers,INFERRED,links line 21
 gemini/pre-bell/2026-10-19,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-19,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-19,repo:reports/2026-10-19-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-19,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-19,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 18
@@ -844,7 +772,6 @@ gemini/pre-bell/2026-10-19,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-20,gemini/pre-bell/2026-10-19,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-20,repo:data/daily/2026-10-20.json,covers,INFERRED,links line 22
 gemini/pre-bell/2026-10-20,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-20,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-20,repo:reports/2026-10-19-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-20,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-20,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 20
@@ -857,7 +784,6 @@ gemini/pre-bell/2026-10-20,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-21,gemini/pre-bell/2026-10-20,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-21,repo:data/daily/2026-10-21.json,covers,INFERRED,links line 21
 gemini/pre-bell/2026-10-21,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-21,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-21,repo:reports/2026-10-19-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-21,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-21,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 18
@@ -869,7 +795,6 @@ gemini/pre-bell/2026-10-21,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-22,gemini/pre-bell/2026-10-21,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-22,repo:data/daily/2026-10-22.json,covers,INFERRED,links line 22
 gemini/pre-bell/2026-10-22,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-22,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-22,repo:reports/2026-10-19-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-22,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
 gemini/pre-bell/2026-10-22,repo:wiki/communication-services.md,covers,INFERRED,links line 20
@@ -882,7 +807,6 @@ gemini/pre-bell/2026-10-22,stream:pre-bell,in-stream,EXTRACTED,front matter stre
 gemini/pre-bell/2026-10-23,gemini/pre-bell/2026-10-22,builds-on,INFERRED,links line 11
 gemini/pre-bell/2026-10-23,repo:data/daily/2026-10-23.json,covers,INFERRED,links line 22
 gemini/pre-bell/2026-10-23,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-10-23,repo:portfolio/current.yaml,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-23,repo:reports/2026-10-19-report.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-23,repo:scorecards/2026-10-19-council-scorecard.md,feeds,INFERRED,links line 17
 gemini/pre-bell/2026-10-23,repo:wiki/canary-watch.md,feeds,EXTRACTED,links line 15
@@ -893,14 +817,12 @@ gemini/pre-bell/2026-10-23,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-10-23,repo:wiki/synthesis.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-10-23,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-26,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-10-26,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-26,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-10-26,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-26,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-10-26,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-26,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-27,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-10-27,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-27,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-10-27,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-27,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -908,7 +830,6 @@ gemini/pre-bell/2026-10-27,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-10-27,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-27,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-28,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-10-28,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-28,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-10-28,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-28,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -916,7 +837,6 @@ gemini/pre-bell/2026-10-28,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-10-28,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-28,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-29,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-10-29,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-29,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-10-29,repo:wiki/communication-services.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-10-29,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 15
@@ -924,7 +844,6 @@ gemini/pre-bell/2026-10-29,repo:wiki/economic-calendar.md,covers,INFERRED,links 
 gemini/pre-bell/2026-10-29,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-29,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-10-30,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-10-30,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-10-30,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-10-30,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-10-30,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -932,7 +851,6 @@ gemini/pre-bell/2026-10-30,repo:wiki/energy.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-10-30,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-10-30,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-02,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-02,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-02,repo:scorecards/2026-10-26-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-02,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-02,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -940,7 +858,6 @@ gemini/pre-bell/2026-11-02,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-02,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-02,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-03,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-11-03,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-03,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-03,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-03,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -948,7 +865,6 @@ gemini/pre-bell/2026-11-03,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-03,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-03,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-04,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-11-04,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-04,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-04,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-04,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -957,7 +873,6 @@ gemini/pre-bell/2026-11-04,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-04,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-04,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-05,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-11-05,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-05,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-05,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-05,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -965,7 +880,6 @@ gemini/pre-bell/2026-11-05,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-05,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-05,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-06,repo:data/market_state.json,covers,EXTRACTED,links line 14
-gemini/pre-bell/2026-11-06,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-06,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-06,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-11-06,repo:wiki/energy.md,covers,INFERRED,links line 17
@@ -973,7 +887,6 @@ gemini/pre-bell/2026-11-06,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-06,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-06,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-09,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-09,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-09,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-09,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-09,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -981,7 +894,6 @@ gemini/pre-bell/2026-11-09,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-09,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-09,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-10,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-10,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-10,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-10,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-10,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -989,7 +901,6 @@ gemini/pre-bell/2026-11-10,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-10,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-10,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-11,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-11,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-11,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-11,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-11,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
@@ -997,14 +908,12 @@ gemini/pre-bell/2026-11-11,repo:wiki/energy.md,covers,INFERRED,links line 18
 gemini/pre-bell/2026-11-11,repo:wiki/semiconductors.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-11-11,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-11,stream:pre-bell,in-stream,EXTRACTED,front matter stream
-gemini/pre-bell/2026-11-12,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-12,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-12,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-11-12,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-12,repo:wiki/semiconductors.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-11-12,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-12,stream:pre-bell,in-stream,EXTRACTED,front matter stream
-gemini/pre-bell/2026-11-13,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-13,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-13,repo:wiki/canary-watch.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-11-13,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 17
@@ -1013,14 +922,12 @@ gemini/pre-bell/2026-11-13,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-13,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-13,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-16,repo:data/market_state.json,covers,EXTRACTED,links line 11
-gemini/pre-bell/2026-11-16,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-16,repo:scorecards/2026-11-02-scorecard.md,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-16,repo:wiki/canary-watch.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-11-16,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-11-16,repo:wiki/semiconductors.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-16,repo:wiki/synthesis.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-16,stream:pre-bell,in-stream,EXTRACTED,front matter stream
-gemini/pre-bell/2026-11-17,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-17,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-17,repo:wiki/canary-watch.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-11-17,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 15
@@ -1028,7 +935,6 @@ gemini/pre-bell/2026-11-17,repo:wiki/economic-calendar.md,covers,INFERRED,links 
 gemini/pre-bell/2026-11-17,repo:wiki/semiconductors.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-11-17,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-17,stream:pre-bell,in-stream,EXTRACTED,front matter stream
-gemini/pre-bell/2026-11-18,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-18,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-18,repo:wiki/consumer-discretionary.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-18,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 15
@@ -1036,14 +942,12 @@ gemini/pre-bell/2026-11-18,repo:wiki/economic-calendar.md,covers,INFERRED,links 
 gemini/pre-bell/2026-11-18,repo:wiki/semiconductors.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-11-18,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-18,stream:pre-bell,in-stream,EXTRACTED,front matter stream
-gemini/pre-bell/2026-11-19,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-19,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-19,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-19,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-11-19,repo:wiki/semiconductors.md,covers,INFERRED,links line 14
 gemini/pre-bell/2026-11-19,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-19,stream:pre-bell,in-stream,EXTRACTED,front matter stream
-gemini/pre-bell/2026-11-20,repo:portfolio/current.yaml,covers,EXTRACTED,links line 13
 gemini/pre-bell/2026-11-20,repo:scorecards/2026-11-16-council-scorecard.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-20,repo:wiki/consumer-staples.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-11-20,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -1051,7 +955,6 @@ gemini/pre-bell/2026-11-20,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-20,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-20,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-23,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-23,repo:portfolio/current.yaml,covers,EXTRACTED,links line 16
 gemini/pre-bell/2026-11-23,repo:scorecards/2026-11-16-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-23,repo:scorecards/2026-11-23-council-scorecard.md,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-23,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
@@ -1060,7 +963,6 @@ gemini/pre-bell/2026-11-23,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-23,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-23,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-24,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-24,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-24,repo:scorecards/2026-11-23-council-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-24,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-24,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -1068,7 +970,6 @@ gemini/pre-bell/2026-11-24,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-24,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-24,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-25,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-25,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-25,repo:scorecards/2026-11-23-council-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-25,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-25,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
@@ -1076,14 +977,12 @@ gemini/pre-bell/2026-11-25,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-25,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-25,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-26,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-26,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-26,repo:scorecards/2026-11-23-council-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-26,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-26,repo:wiki/economic-calendar.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-26,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-26,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-27,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-27,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-11-27,repo:scorecards/2026-11-23-council-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-27,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-27,repo:wiki/economic-calendar.md,covers,INFERRED,links line 17
@@ -1091,14 +990,12 @@ gemini/pre-bell/2026-11-27,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-11-27,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-27,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-11-30,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-11-30,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-11-30,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-11-30,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-11-30,repo:wiki/semiconductors.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-11-30,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-11-30,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-12-01,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-12-01,repo:portfolio/current.yaml,covers,EXTRACTED,links line 15
 gemini/pre-bell/2026-12-01,repo:scorecards/2026-11-30-council-scorecard.md,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-12-01,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-12-01,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 18
@@ -1107,7 +1004,6 @@ gemini/pre-bell/2026-12-01,repo:wiki/semiconductors.md,covers,INFERRED,links lin
 gemini/pre-bell/2026-12-01,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-12-01,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-12-02,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-12-02,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-12-02,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-12-02,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-12-02,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -1117,7 +1013,6 @@ gemini/pre-bell/2026-12-02,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-12-02,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-12-03,gemini/pre-bell/2026-12-02,builds-on,INFERRED,links line 19
 gemini/pre-bell/2026-12-03,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-12-03,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-12-03,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-12-03,repo:wiki/earnings-surveillance.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-12-03,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
@@ -1127,10 +1022,17 @@ gemini/pre-bell/2026-12-03,repo:wiki/tech.md,covers,INFERRED,links line 18
 gemini/pre-bell/2026-12-03,stream:pre-bell,in-stream,EXTRACTED,front matter stream
 gemini/pre-bell/2026-12-04,gemini/post-bell/2026-12-03,builds-on,INFERRED,links line 18
 gemini/pre-bell/2026-12-04,repo:data/market_state.json,covers,EXTRACTED,links line 13
-gemini/pre-bell/2026-12-04,repo:portfolio/current.yaml,covers,EXTRACTED,links line 14
 gemini/pre-bell/2026-12-04,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
 gemini/pre-bell/2026-12-04,repo:wiki/economic-calendar.md,covers,INFERRED,links line 15
 gemini/pre-bell/2026-12-04,repo:wiki/semiconductors.md,covers,INFERRED,links line 16
 gemini/pre-bell/2026-12-04,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
 gemini/pre-bell/2026-12-04,repo:wiki/tech.md,covers,INFERRED,links line 17
 gemini/pre-bell/2026-12-04,stream:pre-bell,in-stream,EXTRACTED,front matter stream
+gemini/pre-bell/2026-12-07,gemini/post-bell/2026-12-04,builds-on,INFERRED,links line 17
+gemini/pre-bell/2026-12-07,repo:data/market_state.json,covers,EXTRACTED,links line 13
+gemini/pre-bell/2026-12-07,repo:wiki/canary-watch.md,covers,EXTRACTED,links line 12
+gemini/pre-bell/2026-12-07,repo:wiki/economic-calendar.md,covers,INFERRED,links line 14
+gemini/pre-bell/2026-12-07,repo:wiki/semiconductors.md,covers,INFERRED,links line 15
+gemini/pre-bell/2026-12-07,repo:wiki/synthesis.md,covers,EXTRACTED,links line 11
+gemini/pre-bell/2026-12-07,repo:wiki/tech.md,covers,INFERRED,links line 16
+gemini/pre-bell/2026-12-07,stream:pre-bell,in-stream,EXTRACTED,front matter stream
