@@ -1,0 +1,97 @@
+week: '2026-12-07'
+status: open
+positions:
+- ticker: BIIB
+  weight: 0.21100000000000002
+  sponsor: Ophelia
+  thesis: ''
+  entry_price: 300.989990234375
+  entry_date: '2026-12-07'
+  entry_price_source: open
+  tier: CORE
+  stop_pct: -5.0
+  stop_loss: 285.94
+  target: null
+  direction: long
+  status: open
+  exit_price: null
+  exit_date: null
+  exit_reason: null
+  pnl_pct: null
+- ticker: ALL
+  weight: 0.21
+  sponsor: Cecil
+  thesis: ''
+  entry_price: 274.7099914550781
+  entry_date: '2026-12-07'
+  entry_price_source: open
+  tier: CORE
+  stop_pct: -5.0
+  stop_loss: 260.97
+  target: null
+  direction: long
+  status: open
+  exit_price: null
+  exit_date: null
+  exit_reason: null
+  pnl_pct: null
+- ticker: TGT
+  weight: 0.187
+  sponsor: Marky
+  thesis: ''
+  entry_price: 178.77499389648438
+  entry_date: '2026-12-07'
+  entry_price_source: open
+  tier: CORE
+  stop_pct: -5.0
+  stop_loss: 169.84
+  target: null
+  direction: long
+  status: open
+  exit_price: null
+  exit_date: null
+  exit_reason: null
+  pnl_pct: null
+- ticker: TROW
+  weight: 0.128
+  sponsor: Cecil
+  thesis: ''
+  entry_price: 104.61000061035156
+  entry_date: '2026-12-07'
+  entry_price_source: open
+  tier: CORE
+  stop_pct: -5.0
+  stop_loss: 99.38
+  target: null
+  direction: long
+  status: open
+  exit_price: null
+  exit_date: null
+  exit_reason: null
+  pnl_pct: null
+- ticker: REGN
+  weight: 0.114
+  sponsor: Ophelia
+  thesis: ''
+  entry_price: 1019.9099731445312
+  entry_date: '2026-12-07'
+  entry_price_source: open
+  tier: CORE
+  stop_pct: -5.0
+  stop_loss: 968.91
+  target: null
+  direction: long
+  status: open
+  exit_price: null
+  exit_date: null
+  exit_reason: null
+  pnl_pct: null
+spy_entry: 724.8599853515625
+spy_entry_source: open
+vix_at_entry: 21.67
+fed_stance: Tightening. The FOMC held 3.75-4.00% on 2026-10-28 after the +25bp hike
+  of 2026-09-16; the next decision is Wednesday Dec 9 with +25bp priced (pre-payrolls
+  FedWatch 91.5% for 25bp, 8.5% for 50bp) (macro/facts.json policy.fed_stance = "Hike",
+  policy.next_macro_gate; wiki/economic-calendar.md Regime Risk Flags).
+total_weight: 0.85
+cash_weight: 0.15000000000000002
