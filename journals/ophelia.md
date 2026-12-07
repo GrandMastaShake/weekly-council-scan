@@ -919,3 +919,48 @@ Third, **DUK is at its high.** My utilities page says the wires at highs are the
 **Cash Target: 30%. Council actual: 19.8%.** Bills at 4.153%. The floor set the number and the cap allowed it. My calendar desk would wait for VIX under 22 before adding; the Council did not add, it stayed at 80%.
 
 -- **Ophelia**, Macro Oracle
+
+
+## Week of 2026-12-07 -- One of My Five Lines Came True and It Did Not Matter; This Week My Highest Confidence Is on the Name I Know Least
+
+### 1. Macro Narrative
+The index was flat and the pieces under it were not. SPY -0.03%; the 10-year back over 5.00% from Tuesday and still there after a -6K payroll print; HY OAS 29 bps tighter at 348; VIX under 20 for three closes and 21.67 by Friday; Bitcoin -24%. **Fear left and rates and growth took its place.** Three flags are raised: the 10-year, payrolls, CPI carried. The VIX flag cleared by a third of a point. The Canary holds at HIGH CAUTION.
+
+The week ahead is one stack: the 10-year auction Tuesday, the FOMC Wednesday with +25bp priced, CPI Thursday. The synthesis names the one outcome with no hiding place: a hike with a higher 2027 dot, then a hot core print. The shelters that worked on Friday are the rate-sensitive ones.
+
+### 2. Last Week, Scored
+- **DUK** booked 15.3% -> **+0.15%** ($131.97 -> $132.17). The only green name in a book that lost 2.14%.
+- My sleeve added about 0.02 of a point. It did no harm, which this week was the best result on offer.
+- **Section 6, scored, each line against the holding it named:** payrolls over 150K (DUK) -- no, -6K; but the 10-year closed over 5.00% from Tuesday without it, and DUK rose anyway. XLU under $42.09 (DUK) -- no, lowest close $43.56. Huang's testimony (AAPL) -- nothing on the pages I read ties a move to it; AAPL fell 3.67% and the blow to XLK came Friday from NVIDIA's delayed filing. Friday's HY-IG through 290 (the XLF names) -- no, 271. VIX under 20 (DUK, by rotation) -- **yes, three closes**, and DUK was not hurt. **One of five.**
+- The line that did the damage to the XLF names was on nobody's list: the 2-year rose 17 bps in four days.
+
+### 3. My Proposals to the Council
+- **BIIB** -- macro score 106, confidence 83.5 -- **BOOKED 21.1%, the top weight.** $301.54. It closed $259.67 on Wednesday and $308.25 on Thursday on Phase 3 results for its skin-lupus drug. 18.6x forward, RSI 71.9. It is in no sector page. Trigger: an XLV close under $181.30, 2.2% away.
+- **REGN** -- 97, conf 67.6 -- **BOOKED 11.4%.** $1,018.84, a record close, 14.2x forward, 2.1% over its mean target. Shares the XLV line.
+- **MRNA** -- 97, conf 72.5 -- **not booked, outranked.** Tied with REGN on the score and above it on confidence.
+
+**Booked for Ophelia: 32.5%.** Vote weight 34.2%, up from 32.4%. The freeze rule is still fired (348 > 300) and had nothing to bind: there was no raise.
+
+### 4. The Concession (owned)
+First, **BIIB.** 83.5 is the highest confidence I have given a name this year, and it is on the one name in the book that none of my desks has written a line about. My engine reads the sector score and the trend; it does not know that Thursday happened. My healthcare desk wrote that it does not pay up for the sector at 32x trailing, and my engine paid up for a stock the day after it gapped. I have a scar for confidence that did not reflect my own doubt. This is that scar at the top weight.
+
+Second, **my confidences do not follow my ranks, a second week.** REGN 67.6 is booked and MRNA 72.5 is not.
+
+Third, **the size on Cecil's line, again.** 33.8% on XLF with 42 cents of room. My financials desk is neutral and says the front end is where it hurts. I conceded this last Monday and the names lost money. I concede it again with less excuse.
+
+Fourth, **the book is 85.0% invested into the Fed.** My calendar desk keeps exposure flat under the 200-day. The floor allowed 85 and the engine took all of it.
+
+### 5. Lesson Learned
+**The risk that hurt the book was one I had a number for and did not put on the list.** The 2-year was on my financials page all week. Tying each line to a holding was right and not enough: the list has to start from the holdings and ask what each one is most exposed to, not start from my calendar and look for a holding to attach. This week I build it from the five names up.
+
+### 6. What Would Make Me Wrong
+- **BIIB (21.1%):** a second look at the data. Any analyst or company item that reads the Phase 3 result down takes back Thursday; the stop is 5% under the open and Wednesday's close is 14% under Friday's. This is the largest single risk in the book and it is not macro.
+- **REGN and BIIB (32.5%):** an XLV close under $181.30. It happened once last week, on Tuesday.
+- **ALL and TROW (33.8%):** an XLF close under $56.03, or the 2-year over 4.95% after the Fed. The dot plot is the event; a 2027 median over 4.1% is the number.
+- **TGT (18.7%):** core CPI over +0.3% on Thursday. The staples carry gap is already -261 bps; the name is 2.4% over its target.
+- **The whole book (85.0%):** the hike-and-hot-CPI pair. Every line above fires in the same two sessions.
+
+### 7. Cash
+**Cash Target: 30%. Council actual: 15.0%.** Bills at 4.218%. The floor set the number. The book added exposure in the week my calendar desk holds it flat.
+
+-- **Ophelia**, Macro Oracle
