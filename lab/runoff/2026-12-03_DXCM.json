@@ -1,0 +1,38 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "DXCM",
+  "day": "2026-12-03",
+  "direction": "down",
+  "move_vs_spy": -0.1597,
+  "volume_x": 4.59,
+  "sector": "Health Care",
+  "sub_industry": "Health Care Equipment",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-06T22:16:51-05:00",
+ "links": [
+  {
+   "ticker": "SENS",
+   "type": "competitor",
+   "degree": 1,
+   "chain": [
+    "Medicare's draft glucose-monitor coverage is narrower than expected, shrinking the market every CGM maker sells into"
+   ],
+   "expected": -1,
+   "exposure_source": "Senseonics 10-K FY2025, Item 1: Eversense implantable continuous glucose monitor"
+  },
+  {
+   "ticker": "AHCO",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "Medicare's draft glucose-monitor coverage is narrower than expected",
+    "fewer new Medicare patients get CGMs from home medical suppliers"
+   ],
+   "expected": -1,
+   "exposure_source": "AdaptHealth 10-K FY2025, Item 1: diabetes supplies including CGMs sold to Medicare and insured patients"
+  }
+ ]
+}

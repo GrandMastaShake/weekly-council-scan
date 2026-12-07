@@ -1,0 +1,59 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-04",
+  "slug": "ai-encryption-scare-bitcoin-gold",
+  "headline": "The Encryption Scare: Apple, Google and Microsoft joined the NSA in warning that AI threatens current encryption. Cybersecurity stocks jumped (Palo Alto +27% on the week); Bitcoin fell 24% to $45,358; gold rose.",
+  "source": "README Market Brief 2026-12-05"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-06T22:16:51-05:00",
+ "links": [
+  {
+   "ticker": "LAES",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+    "companies speed up replacing keys and chips with post-quantum secure hardware"
+   ],
+   "expected": 1,
+   "exposure_source": "SEALSQ Corp Form 20-F FY2025, Item 4: secure semiconductors and post-quantum cryptography chips"
+  },
+  {
+   "ticker": "RMBS",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+    "chip designers license quantum-safe security IP blocks for new silicon"
+   ],
+   "expected": 1,
+   "exposure_source": "Rambus 10-K FY2025, Item 1: silicon IP including security IP and quantum-safe cryptography cores"
+  },
+  {
+   "ticker": "CLSK",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+    "bitcoin falls 24% as trust in its cryptography is questioned",
+    "a bitcoin miner earns less per coin mined against fixed power costs"
+   ],
+   "expected": -1,
+   "exposure_source": "CleanSpark 10-K FY2025 (Sept FY), Item 1: bitcoin mining operations in the US"
+  },
+  {
+   "ticker": "CDE",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+    "investors move money from digital stores of value into gold",
+    "a higher gold price widens a gold miner's margin per ounce"
+   ],
+   "expected": 1,
+   "exposure_source": "Coeur Mining 10-K FY2025, Item 1: gold and silver mines in the US, Mexico and Canada"
+  }
+ ]
+}

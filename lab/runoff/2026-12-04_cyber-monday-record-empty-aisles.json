@@ -1,0 +1,46 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-04",
+  "slug": "cyber-monday-record-empty-aisles",
+  "headline": "Record Clicks, Empty Aisles: Cyber Monday set a record ($15.6B online, +9.5%), but store traffic was weak: Ross -8.6%, Nike -5.9%, Walmart -4.8%.",
+  "source": "README Market Brief 2026-12-05"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-06T22:16:51-05:00",
+ "links": [
+  {
+   "ticker": "PACK",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "Cyber Monday sets an online record while store traffic is weak",
+    "more parcels are shipped, each needing protective paper packaging"
+   ],
+   "expected": 1,
+   "exposure_source": "Ranpak Holdings 10-K FY2025, Item 1: paper-based protective packaging systems for e-commerce shippers"
+  },
+  {
+   "ticker": "GXO",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "Cyber Monday sets an online record while store traffic is weak",
+    "retailers send more holiday orders through outsourced e-commerce fulfillment and returns centers"
+   ],
+   "expected": 1,
+   "exposure_source": "GXO Logistics 10-K FY2025, Item 1: contract logistics, e-commerce fulfillment and reverse logistics"
+  },
+  {
+   "ticker": "MAC",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "Cyber Monday sets an online record while store traffic is weak",
+    "mall tenants sell less in stores and push back on rents and new leases"
+   ],
+   "expected": -1,
+   "exposure_source": "Macerich 10-K FY2025, Item 1: owner and operator of regional malls in the US"
+  }
+ ]
+}

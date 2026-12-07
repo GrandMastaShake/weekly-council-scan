@@ -1,0 +1,47 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-04",
+  "slug": "jobs-fell-surveys-strong-yields-5",
+  "headline": "Jobs Fell, Surveys Didn't: Payrolls -6,000 vs +90,000 expected; unemployment fell to 4.0%; factory (55.4) and services (55.8) surveys stayed strong; jobless claims only 181K; 10-year stayed at 5.02%.",
+  "source": "README Market Brief 2026-12-05"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-06T22:16:51-05:00",
+ "links": [
+  {
+   "ticker": "KFRC",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "November payrolls fall 6,000 while surveys stay strong and the 10-year holds above 5%",
+    "employers hold back hiring and trim the temporary and contract staff they add first and cut first"
+   ],
+   "expected": -1,
+   "exposure_source": "Kforce 10-K FY2025, Item 1: technology and finance temporary staffing and professional services"
+  },
+  {
+   "ticker": "MSM",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "the factory survey holds at 55.4 even as payrolls fall",
+    "factories run more shifts and order more cutting tools and maintenance supplies"
+   ],
+   "expected": 1,
+   "exposure_source": "MSC Industrial Direct 10-K FY2025 (Aug FY), Item 1: distributor of metalworking and MRO supplies to manufacturers"
+  },
+  {
+   "ticker": "STC",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "November payrolls fall 6,000 while surveys stay strong and the 10-year holds above 5%",
+    "mortgage rates stay high with the 10-year over 5% and a Fed hike priced",
+    "fewer home sales and refinances mean fewer title insurance orders"
+   ],
+   "expected": -1,
+   "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services"
+  }
+ ]
+}

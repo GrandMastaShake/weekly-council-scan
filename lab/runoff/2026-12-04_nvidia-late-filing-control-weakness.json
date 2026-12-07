@@ -1,0 +1,57 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-04",
+  "slug": "nvidia-late-filing-control-weakness",
+  "headline": "NVIDIA's Paperwork Problem: NVIDIA delayed its quarterly filing and admitted material weaknesses in internal controls; stock -7.8% Friday; deadline about Dec 9. CEO Huang told the Senate chips are being smuggled into China.",
+  "source": "README Market Brief 2026-12-05"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-06T22:16:51-05:00",
+ "links": [
+  {
+   "ticker": "WK",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+    "audit committees across tech widen and re-test their SOX control work, buying more controls software"
+   ],
+   "expected": 1,
+   "exposure_source": "Workiva 10-K FY2025, Item 1: cloud platform for financial reporting, SOX and internal-controls compliance"
+  },
+  {
+   "ticker": "DFIN",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+    "more issuers face late filings, amendments and added disclosure work that run through filing agents"
+   ],
+   "expected": 1,
+   "exposure_source": "Donnelley Financial Solutions 10-K FY2025, Item 1: SEC filing software and services for public companies"
+  },
+  {
+   "ticker": "FCN",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+    "boards and audit committees hire outside forensic accountants to investigate control failures"
+   ],
+   "expected": 1,
+   "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Forensic and Litigation Consulting segment, accounting investigations"
+  },
+  {
+   "ticker": "SMCI",
+   "type": "customer",
+   "degree": 2,
+   "chain": [
+    "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+    "investors re-check the accounting of AI server builders that live on NVIDIA allocations, one of which has its own control history"
+   ],
+   "expected": -1,
+   "exposure_source": "Super Micro Computer 10-K FY2025, Item 1: AI server systems built on NVIDIA GPUs; Item 9A control disclosures"
+  }
+ ]
+}

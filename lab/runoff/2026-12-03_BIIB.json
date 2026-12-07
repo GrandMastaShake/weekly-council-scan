@@ -1,0 +1,49 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "BIIB",
+  "day": "2026-12-03",
+  "direction": "up",
+  "move_vs_spy": 0.1867,
+  "volume_x": 5.29,
+  "sector": "Health Care",
+  "sub_industry": "Biotechnology",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-06T22:16:51-05:00",
+ "links": [
+  {
+   "ticker": "AZN",
+   "type": "competitor",
+   "degree": 1,
+   "chain": [
+    "Biogen's litifilimab wins a Phase 3 in cutaneous lupus, a rival to an approved lupus antibody seeking the same use"
+   ],
+   "expected": -1,
+   "exposure_source": "AstraZeneca Form 20-F FY2025, Item 4: Saphnelo (anifrolumab) approved in systemic lupus, in trials for cutaneous lupus"
+  },
+  {
+   "ticker": "CABA",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "litifilimab misses both Phase 3 trials in systemic lupus while winning in skin lupus",
+    "systemic lupus keeps few effective drugs, raising the value of cell therapies aimed at it"
+   ],
+   "expected": 1,
+   "exposure_source": "Cabaletta Bio 10-K FY2025, Item 1: rese-cel CAR-T in systemic lupus and lupus nephritis"
+  },
+  {
+   "ticker": "KYTX",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "litifilimab misses both Phase 3 trials in systemic lupus while winning in skin lupus",
+    "systemic lupus keeps few effective drugs, raising the value of cell therapies aimed at it"
+   ],
+   "expected": 1,
+   "exposure_source": "Kyverna Therapeutics 10-K FY2025, Item 1: KYV-101 CAR-T in lupus nephritis and other autoimmune disease"
+  }
+ ]
+}

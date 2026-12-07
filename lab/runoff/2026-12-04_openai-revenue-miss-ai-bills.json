@@ -1,0 +1,58 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-04",
+  "slug": "openai-revenue-miss-ai-bills",
+  "headline": "Who Pays for AI?: A WSJ report said OpenAI missed its revenue targets. Companies owed money by OpenAI fell hardest: Oracle -9.4%, AMD -8.0%. Memory makers still rose 8-12% on the week.",
+  "source": "README Market Brief 2026-12-05"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-06T22:16:51-05:00",
+ "links": [
+  {
+   "ticker": "CRWV",
+   "type": "customer",
+   "degree": 1,
+   "chain": [
+    "a WSJ report says OpenAI missed its revenue targets; it is the largest contracted customer of a GPU cloud provider"
+   ],
+   "expected": -1,
+   "exposure_source": "CoreWeave 10-K FY2025, Item 1 and risk factors: multi-year compute contracts with OpenAI, a major customer"
+  },
+  {
+   "ticker": "APLD",
+   "type": "customer",
+   "degree": 3,
+   "chain": [
+    "a WSJ report says OpenAI missed its revenue targets",
+    "CoreWeave, which counts OpenAI as a large customer, faces questions on its own cash flows",
+    "a developer that leases its AI data center campus to CoreWeave carries that tenant risk"
+   ],
+   "expected": -1,
+   "exposure_source": "Applied Digital 10-K FY2025 (May FY), Item 1: Polaris Forge HPC campus leased to CoreWeave"
+  },
+  {
+   "ticker": "OWL",
+   "type": "customer",
+   "degree": 2,
+   "chain": [
+    "a WSJ report says OpenAI missed its revenue targets",
+    "lenders and equity backers of OpenAI-linked data center projects face higher risk and slower new deals"
+   ],
+   "expected": -1,
+   "exposure_source": "Blue Owl Capital 10-K FY2025, Item 1: real assets and digital infrastructure platform financing data center development"
+  },
+  {
+   "ticker": "POWL",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "a WSJ report says OpenAI missed its revenue targets",
+    "OpenAI-linked buildouts at Oracle and its partners get questioned and slowed",
+    "fewer new data center halls order medium-voltage switchgear and power distribution gear"
+   ],
+   "expected": -1,
+   "exposure_source": "Powell Industries 10-K FY2025 (Sept FY), Item 1: custom electrical power distribution equipment, including for data centers"
+  }
+ ]
+}
