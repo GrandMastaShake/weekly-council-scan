@@ -1,0 +1,76 @@
+week: '2026-12-07'
+lock: 2026-12-07 08:50 ET
+entry_date: '2026-12-07'
+exit_date: '2026-12-11'
+status: open
+benchmark:
+  ticker: SPY
+  entry_price: 724.86
+  entry_price_source: open
+players:
+- player: GrandMastaShake
+  valid: true
+  total_weight: 0.55
+  cash_weight: 0.45
+  picks:
+  - ticker: GKOS
+    weight: 0.1
+    entry_price: 268.79
+    entry_price_source: open
+  - ticker: TGT
+    weight: 0.1
+    entry_price: 178.775
+    entry_price_source: open
+  - ticker: VTRS
+    weight: 0.1
+    entry_price: 20.44
+    entry_price_source: open
+  - ticker: R
+    weight: 0.1
+    entry_price: 302.05
+    entry_price_source: open
+  - ticker: PAYC
+    weight: 0.1
+    entry_price: 260.5
+    entry_price_source: open
+  - ticker: BIIB
+    weight: 0.05
+    entry_price: 300.99
+    entry_price_source: open
+- player: Umassalum
+  valid: true
+  total_weight: 0.65
+  cash_weight: 0.35
+  picks:
+  - ticker: AAPL
+    weight: 0.05
+    entry_price: 348.82
+    entry_price_source: open
+  - ticker: BITI
+    weight: 0.1
+    entry_price: 59.34
+    entry_price_source: open
+  - ticker: BTAL
+    weight: 0.05
+    entry_price: 13.655
+    entry_price_source: open
+  - ticker: DUST
+    weight: 0.1
+    entry_price: 40.0
+    entry_price_source: open
+  - ticker: META
+    weight: 0.1
+    entry_price: 638.055
+    entry_price_source: open
+  - ticker: SPCX
+    weight: 0.05
+    entry_price: 131.645
+    entry_price_source: open
+  - ticker: TSLA
+    weight: 0.1
+    entry_price: 370.61
+    entry_price_source: open
+  - ticker: VIXY
+    weight: 0.1
+    entry_price: 19.73
+    entry_price_source: open
