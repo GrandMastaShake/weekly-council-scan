@@ -1,5 +1,5 @@
 week: '2026-11-30'
-status: open
+status: closed
 positions:
 - ticker: ALL
   weight: 0.212
@@ -13,11 +13,13 @@ positions:
   stop_loss: 258.63
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 267.3900146484375
+  exit_date: '2026-12-04'
+  exit_reason: week_end
+  pnl_pct: -1.78
+  entry_price_adjusted: 272.239990234375
+  return_basis: total_return_same_snapshot
 - ticker: ORLY
   weight: 0.198
   sponsor: Marky
@@ -30,11 +32,14 @@ positions:
   stop_loss: 91.04
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 91.0479965209961
+  exit_date: '2026-12-03'
+  exit_reason: stop_loss
+  pnl_pct: -5.0
+  entry_price_adjusted: 95.83999633789062
+  stop_fill: stop_level
+  return_basis: total_return_same_snapshot
 - ticker: DUK
   weight: 0.153
   sponsor: Ophelia
@@ -47,11 +52,13 @@ positions:
   stop_loss: 125.37
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 132.1699981689453
+  exit_date: '2026-12-04'
+  exit_reason: week_end
+  pnl_pct: 0.15
+  entry_price_adjusted: 131.97000122070312
+  return_basis: total_return_same_snapshot
 - ticker: PGR
   weight: 0.128
   sponsor: Cecil
@@ -64,11 +71,13 @@ positions:
   stop_loss: 224.58
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 229.16000366210938
+  exit_date: '2026-12-04'
+  exit_reason: week_end
+  pnl_pct: -3.07
+  entry_price_adjusted: 236.41000366210938
+  return_basis: total_return_same_snapshot
 - ticker: AAPL
   weight: 0.111
   sponsor: Marky
@@ -81,11 +90,13 @@ positions:
   stop_loss: 341.1
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 345.8699951171875
+  exit_date: '2026-12-04'
+  exit_reason: week_end
+  pnl_pct: -3.67
+  entry_price_adjusted: 359.04998779296875
+  return_basis: total_return_same_snapshot
 spy_entry: 731.8300170898438
 spy_entry_source: open
 vix_at_entry: 23.81
@@ -95,3 +106,13 @@ fed_stance: Tightening. The FOMC held 3.75-4.00% on 2026-10-28 after the +25bp h
   Regime Risk Flags).
 total_weight: 0.802
 cash_weight: 0.19799999999999995
+spy_entry_adjusted: 731.8300170898438
+spy_return_basis: total_return_same_snapshot
+stops_fired:
+- ORLY
+weighted_return: -2.14
+spy_return: -0.51
+alpha: -1.63
+spy_exit: 728.0800170898438
+close_date: '2026-12-04'
+hit_rate: 0.2
