@@ -3978,6 +3978,90 @@
       "target": "stream:post-bell"
     },
     {
+      "found_by": "links line 20",
+      "kind": "builds-on",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "gemini/post-bell/2026-12-03"
+    },
+    {
+      "found_by": "links line 21",
+      "kind": "builds-on",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "gemini/pre-bell/2026-12-04"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "EXTRACTED",
+      "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 19",
+      "kind": "feeds",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "repo:scorecards/2026-11-30-council-scorecard.md"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "feeds",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/canary-watch.md"
+    },
+    {
+      "found_by": "links line 18",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/economic-calendar.md"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/healthcare.md"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/real-estate.md"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/semiconductors.md"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "EXTRACTED",
+      "target": "repo:wiki/synthesis.md"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/tech.md"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/post-bell/2026-12-04",
+      "sureness": "EXTRACTED",
+      "target": "stream:post-bell"
+    },
+    {
       "found_by": "links line 18",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-14",
@@ -7945,6 +8029,62 @@
       "source": "gemini/pre-bell/2026-12-04",
       "sureness": "EXTRACTED",
       "target": "stream:pre-bell"
+    },
+    {
+      "found_by": "links line 17",
+      "kind": "builds-on",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "INFERRED",
+      "target": "gemini/post-bell/2026-12-04"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "EXTRACTED",
+      "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "EXTRACTED",
+      "target": "repo:wiki/canary-watch.md"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/economic-calendar.md"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/semiconductors.md"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "EXTRACTED",
+      "target": "repo:wiki/synthesis.md"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "INFERRED",
+      "target": "repo:wiki/tech.md"
+    },
+    {
+      "found_by": "front matter stream",
+      "kind": "in-stream",
+      "source": "gemini/pre-bell/2026-12-07",
+      "sureness": "EXTRACTED",
+      "target": "stream:pre-bell"
     }
   ],
   "graph": {
@@ -8648,6 +8788,18 @@
       "status": "summarized",
       "stream": "post-bell",
       "title": "Post-Bell Market Recap - Dec 3, 2026"
+    },
+    {
+      "brief": "post-bell v9",
+      "date": "2026-12-04",
+      "drive": "https://docs.google.com/document/d/1PYFuggHjfOrUynScLH_UUuSZcaZrCH_HCo5H958nVxE",
+      "id": "gemini/post-bell/2026-12-04",
+      "kind": "source",
+      "path": "sources/gemini/post-bell/2026-12-04.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "post-bell",
+      "title": "Post-Bell Market Recap - Dec 4, 2026"
     },
     {
       "brief": "unknown",
@@ -9370,6 +9522,18 @@
       "title": "Pre-Bell Market Brief - Dec 4, 2026"
     },
     {
+      "brief": "pre-bell v9",
+      "date": "2026-12-07",
+      "drive": "https://docs.google.com/document/d/1iKX_zeroav66sYbymxQYfagQ2vJoUMeLDVJWsxUIMPA",
+      "id": "gemini/pre-bell/2026-12-07",
+      "kind": "source",
+      "path": "sources/gemini/pre-bell/2026-12-07.md",
+      "runner": "gemini-spark",
+      "status": "summarized",
+      "stream": "pre-bell",
+      "title": "Pre-Bell Market Brief - Dec 7, 2026"
+    },
+    {
       "id": "repo:arena/2026-10-19.yaml",
       "kind": "repo-path",
       "path": "arena/2026-10-19.yaml"
@@ -9713,6 +9877,11 @@
       "id": "repo:wiki/materials.md",
       "kind": "repo-path",
       "path": "wiki/materials.md"
+    },
+    {
+      "id": "repo:wiki/real-estate.md",
+      "kind": "repo-path",
+      "path": "wiki/real-estate.md"
     },
     {
       "id": "repo:wiki/semiconductors.md",
