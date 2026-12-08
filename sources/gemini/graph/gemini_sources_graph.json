@@ -9,6 +9,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-11",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-11",
@@ -56,6 +63,13 @@
       "source": "gemini/post-bell/2026-09-14",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -107,6 +121,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-15",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-15",
@@ -156,6 +177,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-16",
@@ -203,6 +231,13 @@
       "source": "gemini/post-bell/2026-09-17",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -261,6 +296,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-18",
@@ -315,6 +357,13 @@
       "source": "gemini/post-bell/2026-09-21",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -373,6 +422,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-22",
@@ -429,6 +485,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-23",
@@ -476,6 +539,13 @@
       "source": "gemini/post-bell/2026-09-24",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -534,6 +604,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-25",
@@ -588,6 +665,13 @@
       "source": "gemini/post-bell/2026-09-28",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 13",
@@ -660,6 +744,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-09-29",
@@ -721,6 +812,13 @@
       "source": "gemini/post-bell/2026-09-30",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-09-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 13",
@@ -793,6 +891,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-01",
@@ -863,6 +968,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-02",
@@ -926,6 +1038,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-05",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-05",
@@ -980,6 +1099,13 @@
       "source": "gemini/post-bell/2026-10-06",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-06",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -1038,6 +1164,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-07",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-07",
@@ -1087,6 +1220,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-08",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-08",
@@ -1134,6 +1274,13 @@
       "source": "gemini/post-bell/2026-10-09",
       "sureness": "INFERRED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -1190,6 +1337,13 @@
       "source": "gemini/post-bell/2026-10-12",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-12",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -1253,6 +1407,13 @@
       "source": "gemini/post-bell/2026-10-13",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -1325,6 +1486,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-14",
@@ -1395,6 +1563,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-16",
@@ -1463,6 +1638,13 @@
       "source": "gemini/post-bell/2026-10-19",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -1542,6 +1724,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 15",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-21",
@@ -1603,6 +1792,13 @@
       "source": "gemini/post-bell/2026-10-22",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 15",
@@ -1668,6 +1864,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/post-bell/2026-10-23",
@@ -1731,6 +1934,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "feeds",
       "source": "gemini/post-bell/2026-10-26",
@@ -1787,6 +1997,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "feeds",
       "source": "gemini/post-bell/2026-10-27",
@@ -1841,6 +2058,13 @@
       "source": "gemini/post-bell/2026-10-28",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -1906,6 +2130,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "feeds",
       "source": "gemini/post-bell/2026-10-29",
@@ -1967,6 +2198,13 @@
       "source": "gemini/post-bell/2026-10-30",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -2032,6 +2270,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 15",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-02",
@@ -2095,6 +2340,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-03",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 15",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-03",
@@ -2156,6 +2408,13 @@
       "source": "gemini/post-bell/2026-11-04",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-04",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 15",
@@ -2228,6 +2487,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-05",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 15",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-05",
@@ -2289,6 +2555,13 @@
       "source": "gemini/post-bell/2026-11-06",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-06",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 15",
@@ -2361,6 +2634,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-09",
@@ -2422,6 +2702,13 @@
       "source": "gemini/post-bell/2026-11-10",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-10",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -2487,6 +2774,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-11",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-11",
@@ -2548,6 +2842,13 @@
       "source": "gemini/post-bell/2026-11-12",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-12",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 13",
@@ -2613,6 +2914,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-13",
@@ -2676,6 +2984,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 15",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-16",
@@ -2737,6 +3052,13 @@
       "source": "gemini/post-bell/2026-11-17",
       "sureness": "INFERRED",
       "target": "gemini/pre-bell/2026-11-17"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -2809,6 +3131,13 @@
       "target": "gemini/pre-bell/2026-11-18"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-18",
@@ -2872,6 +3201,13 @@
       "target": "gemini/pre-bell/2026-11-19"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/post-bell/2026-11-19",
@@ -2933,6 +3269,13 @@
       "source": "gemini/post-bell/2026-11-20",
       "sureness": "INFERRED",
       "target": "gemini/pre-bell/2026-11-20"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 13",
@@ -3005,6 +3348,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "feeds",
       "source": "gemini/post-bell/2026-11-23",
@@ -3059,6 +3409,13 @@
       "source": "gemini/post-bell/2026-11-24",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -3124,6 +3481,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "feeds",
       "source": "gemini/post-bell/2026-11-25",
@@ -3187,6 +3551,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "feeds",
       "source": "gemini/post-bell/2026-11-26",
@@ -3234,6 +3605,13 @@
       "source": "gemini/post-bell/2026-11-27",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 16",
@@ -3299,6 +3677,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-11-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "feeds",
       "source": "gemini/post-bell/2026-11-30",
@@ -3360,6 +3745,13 @@
       "source": "gemini/post-bell/2026-12-01",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 18",
@@ -3430,6 +3822,13 @@
       "source": "gemini/post-bell/2026-12-02",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 20",
@@ -3514,6 +3913,13 @@
       "source": "gemini/post-bell/2026-12-03",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/post-bell/2026-12-03",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 19",
@@ -3663,6 +4069,13 @@
       "target": "repo:data/daily/2026-09-14.json"
     },
     {
+      "found_by": "links line 11",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-14",
@@ -3726,6 +4139,13 @@
       "target": "repo:data/daily/2026-09-15.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-15",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-15",
@@ -3780,6 +4200,13 @@
       "source": "gemini/pre-bell/2026-09-16",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-09-16.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 13",
@@ -3845,6 +4272,13 @@
       "target": "repo:data/daily/2026-09-17.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-17",
@@ -3908,6 +4342,13 @@
       "target": "repo:data/daily/2026-09-18.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-18",
@@ -3962,6 +4403,13 @@
       "source": "gemini/pre-bell/2026-09-21",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-09-21.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -4020,6 +4468,13 @@
       "target": "repo:data/daily/2026-09-22.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-22",
@@ -4074,6 +4529,13 @@
       "source": "gemini/pre-bell/2026-09-23",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-09-23.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -4139,6 +4601,13 @@
       "target": "repo:data/daily/2026-09-24.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-24",
@@ -4202,6 +4671,13 @@
       "target": "repo:data/daily/2026-09-25.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-25",
@@ -4256,6 +4732,13 @@
       "source": "gemini/pre-bell/2026-09-28",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-09-28.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -4335,6 +4818,13 @@
       "target": "repo:data/daily/2026-09-29.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-09-29",
@@ -4403,6 +4893,13 @@
       "source": "gemini/pre-bell/2026-09-30",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-09-30.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-09-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 13",
@@ -4475,6 +4972,13 @@
       "target": "repo:data/daily/2026-10-01.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-01",
@@ -4538,6 +5042,13 @@
       "target": "repo:data/daily/2026-10-02.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-02",
@@ -4592,6 +5103,13 @@
       "source": "gemini/pre-bell/2026-10-05",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-10-05.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-05",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 15",
@@ -4664,6 +5182,13 @@
       "target": "repo:data/daily/2026-10-06.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-06",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-06",
@@ -4725,6 +5250,13 @@
       "source": "gemini/pre-bell/2026-10-07",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-10-07.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-07",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -4790,6 +5322,13 @@
       "target": "repo:data/daily/2026-10-08.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-08",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-08",
@@ -4851,6 +5390,13 @@
       "source": "gemini/pre-bell/2026-10-09",
       "sureness": "INFERRED",
       "target": "repo:data/daily/2026-10-09.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -4921,6 +5467,13 @@
       "source": "gemini/pre-bell/2026-10-12",
       "sureness": "EXTRACTED",
       "target": "repo:macro/facts.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-12",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 15",
@@ -5007,6 +5560,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 16",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-13",
@@ -5091,6 +5651,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-14",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 16",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-14",
@@ -5166,6 +5733,13 @@
       "source": "gemini/pre-bell/2026-10-15",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-15",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 16",
@@ -5252,6 +5826,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 16",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-16",
@@ -5336,6 +5917,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 16",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-19",
@@ -5411,6 +5999,13 @@
       "source": "gemini/pre-bell/2026-10-20",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 16",
@@ -5497,6 +6092,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-21",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 16",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-21",
@@ -5572,6 +6174,13 @@
       "source": "gemini/pre-bell/2026-10-22",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-22",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 16",
@@ -5658,6 +6267,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 12",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 16",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-23",
@@ -5728,6 +6344,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 11",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-26",
@@ -5768,6 +6391,13 @@
       "source": "gemini/pre-bell/2026-10-27",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 11",
@@ -5817,6 +6447,13 @@
       "source": "gemini/pre-bell/2026-10-28",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-28",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 11",
@@ -5866,6 +6503,13 @@
       "source": "gemini/pre-bell/2026-10-29",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-29",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 11",
@@ -5917,6 +6561,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-10-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 11",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-10-30",
@@ -5964,6 +6615,13 @@
       "source": "gemini/pre-bell/2026-11-02",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -6015,6 +6673,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-03",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 11",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-11-03",
@@ -6062,6 +6727,13 @@
       "source": "gemini/pre-bell/2026-11-04",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-04",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 11",
@@ -6120,6 +6792,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-05",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 11",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-11-05",
@@ -6167,6 +6846,13 @@
       "source": "gemini/pre-bell/2026-11-06",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-06",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 11",
@@ -6218,6 +6904,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-09",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-11-09",
@@ -6265,6 +6958,13 @@
       "source": "gemini/pre-bell/2026-11-10",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-10",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -6314,6 +7014,13 @@
       "source": "gemini/pre-bell/2026-11-11",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-11",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -6365,6 +7072,13 @@
       "target": "stream:pre-bell"
     },
     {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-12",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-11-12",
@@ -6405,6 +7119,13 @@
       "source": "gemini/pre-bell/2026-11-12",
       "sureness": "EXTRACTED",
       "target": "stream:pre-bell"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-13",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -6463,6 +7184,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-16",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 13",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-11-16",
@@ -6503,6 +7231,13 @@
       "source": "gemini/pre-bell/2026-11-16",
       "sureness": "EXTRACTED",
       "target": "stream:pre-bell"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-17",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -6552,6 +7287,13 @@
       "source": "gemini/pre-bell/2026-11-17",
       "sureness": "EXTRACTED",
       "target": "stream:pre-bell"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-18",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -6603,6 +7345,13 @@
       "target": "stream:pre-bell"
     },
     {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-19",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-11-19",
@@ -6643,6 +7392,13 @@
       "source": "gemini/pre-bell/2026-11-19",
       "sureness": "EXTRACTED",
       "target": "stream:pre-bell"
+    },
+    {
+      "found_by": "links line 13",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-20",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -6692,6 +7448,13 @@
       "source": "gemini/pre-bell/2026-11-23",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 16",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-23",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -6750,6 +7513,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-24",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 14",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-11-24",
@@ -6797,6 +7567,13 @@
       "source": "gemini/pre-bell/2026-11-25",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-25",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -6846,6 +7623,13 @@
       "source": "gemini/pre-bell/2026-11-26",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-26",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -6888,6 +7672,13 @@
       "source": "gemini/pre-bell/2026-11-27",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-27",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -6937,6 +7728,13 @@
       "source": "gemini/pre-bell/2026-11-30",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-11-30",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -6979,6 +7777,13 @@
       "source": "gemini/pre-bell/2026-12-01",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 15",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-01",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 14",
@@ -7035,6 +7840,13 @@
       "source": "gemini/pre-bell/2026-12-02",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-02",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -7100,6 +7912,13 @@
       "target": "repo:data/market_state.json"
     },
     {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-03",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
+    },
+    {
       "found_by": "links line 12",
       "kind": "covers",
       "source": "gemini/pre-bell/2026-12-03",
@@ -7161,6 +7980,13 @@
       "source": "gemini/pre-bell/2026-12-04",
       "sureness": "EXTRACTED",
       "target": "repo:data/market_state.json"
+    },
+    {
+      "found_by": "links line 14",
+      "kind": "covers",
+      "source": "gemini/pre-bell/2026-12-04",
+      "sureness": "EXTRACTED",
+      "target": "repo:portfolio/current.yaml"
     },
     {
       "found_by": "links line 12",
@@ -8871,6 +9697,11 @@
       "id": "repo:macro/facts.json",
       "kind": "repo-path",
       "path": "macro/facts.json"
+    },
+    {
+      "id": "repo:portfolio/current.yaml",
+      "kind": "repo-path",
+      "path": "portfolio/current.yaml"
     },
     {
       "id": "repo:portfolio/history/2026-09-21.yaml",
