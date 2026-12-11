@@ -6,6 +6,14 @@
 # volume 0). Neither is a rename, so neither goes in RENAMED: the acquirer is
 # another company, and KMB is in the feed under its own symbol. Every week
 # already committed keeps their bars and `missing` entries as written.
+#
+# Taken out 2026-12-11: AES, taken private by a GIP and EQT consortium at $15
+# a share (closing reported for 2026-12-02). Its last traded bar is
+# 2026-12-01; the provider then served 2026-12-03 and 2026-12-04 as copies of
+# that print (same 74,496,917 volume) and nothing from 2026-12-07. Those two
+# rows kept it waited for, so the daily job declined every evening attempt
+# before 02:00 ET, and 2026-12-08 was lost when its morning attempt started
+# past the next close. Not a rename. Committed files keep it as written.
 AVAILABLE_TICKERS = [
     # Tech & Comm Services
     "AAPL", "ACN", "ADBE", "ADSK", "AKAM", "AMAT", "AMD", "ANET", "APH", "AVGO",
@@ -42,7 +50,7 @@ AVAILABLE_TICKERS = [
     "MAA", "O", "DOC", "PLD", "PSA", "REG", "SBAC", "SPG", "UDR", "VICI",
     "VTR", "WELL", "WY",
     # Utilities
-    "AEP", "AES", "ATO", "AWK", "CMS", "CNP", "D", "DUK", "ED", "EIX", "ES",
+    "AEP", "ATO", "AWK", "CMS", "CNP", "D", "DUK", "ED", "EIX", "ES",
     "ETR", "EVRG", "EXC", "FE", "LNT", "NEE", "NI", "NRG", "PEG", "PPL", "SO",
     "SRE", "WEC", "XEL",
 ]
