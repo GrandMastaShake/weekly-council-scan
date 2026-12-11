@@ -11,7 +11,10 @@ name: Butterfly Net
 # started at 17:00 UTC, mid-session, and screened intraday prices. After the
 # close a delay of hours changes nothing; only one past the next 9:30 open
 # would, and the script refuses to run while the session is open (exit 1, so
-# GitHub reports the failure). Two attempts, both off the hour:
+# GitHub reports the failure) unless that session's report is already on
+# file, when there is nothing to do and it exits 0 (2026-12-11: the 23:17
+# attempt of 2026-12-09 started at 15:56 UTC the next day and went red over a
+# report written the evening before). Two attempts, both off the hour:
 #   23:17 UTC   7:17 PM EDT / 6:17 PM EST
 #   01:43 UTC   9:43 PM EDT / 8:43 PM EST, the same ET evening (UTC Tue-Sat)
 # A report that already exists is not redone, so the retry is a no-op when the

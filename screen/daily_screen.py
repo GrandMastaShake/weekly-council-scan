@@ -13,6 +13,8 @@
 # before it. Run before the open, it is the list for that day's session; it
 # refuses to run while the session is open (the listing's volume is partial,
 # and the day's bar is not a close), and it drops any bar that has not closed.
+# A start inside a session whose report is already on file exits clean: that
+# is a late schedule with nothing to do, not a refusal (2026-12-11).
 # .github/workflows/daily-screen.yml runs it and commits screen/reports/, so
 # every report is a point-in-time record the Testing Room can score later.
 #
@@ -57,6 +59,17 @@ def next_weekday(d):
     while d.weekday() >= 5:
         d += datetime.timedelta(days=1)
     return d
+
+def report_for_open_session(et, out=None):
+    """The file name of the report for the session open at et, when it is on file, else None.
+
+    GitHub starts the evening schedules hours late (the 23:17 UTC attempt of
+    2026-12-09 began at 15:56 UTC on 2026-12-10, mid-session). When the
+    report for that session was already written the evening before, a start
+    inside the session has nothing to do and is not a failure. When it was
+    not, the refusal below stays red, because that is a missed report."""
+    name = "screen_%s.csv" % et.date().isoformat()
+    return name if os.path.exists(os.path.join(out or OUT, name)) else None
 
 def session_for(et):
     """The session a run at US Eastern time et is for: today's before the open, the next weekday's after it."""
@@ -276,6 +289,11 @@ def main():
     now_et = eastern(now_utc)
     force = "--force" in sys.argv
     if in_session(now_et) and not force:
+        on_file = report_for_open_session(now_et)
+        if on_file:
+            print("The US session is open (%s ET) and its report, %s, is already on file: "
+                  "a late start of the schedule, nothing to do." % (now_et.strftime("%H:%M"), on_file))
+            return
         print("ERROR: the US session is open (%s ET). %s runs after the close for the next session." %
               (now_et.strftime("%H:%M"), NAME)); sys.exit(1)
     stamp = session_for(now_et)
