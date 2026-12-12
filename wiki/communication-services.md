@@ -2,7 +2,7 @@
 
 > **Sector:** Communication Services | **ETF:** Communication Services Select Sector SPDR (XLC) | **Expense Ratio:** 0.08%
 >
-> *"Monday did what Marky asked for: Alphabet +7.4% on an Elon Musk post that Google wants more SpaceX compute, and XLC closed $109.26, over its 50-day. Then the week leaked. The fund touched its 200-day intraday Wednesday, fell Thursday and Friday with the rest of the AI complex (Grid A's #250: Nvidia's delayed 10-Q, then a Friday OpenAI revenue report), and finished $108.03, +0.5%. Alphabet kept +3.8% and Meta lost 0.5%; the two Alphabet classes added more to the fund than the fund gained. Comcast fell five straight days, -6.3%, with no news found. Disney made three more 52-week closing highs. Yahoo's holdings refreshed: AppLovin is in the top ten, Netflix is out. No platform print, no ruling, no ad-budget cut."* — Ophelia
+> *"The index lost 3.1% and XLC gained 2.7%. Meta did most of it: +9.9%, +5.9% on Friday alone, to its highest close since Oct 21, as the sector led Friday's bounce. Cable did the rest. Comcast +8.5% and Charter +11.5% on Tuesday, after a Wolfe upgrade of Comcast and AT&T's warning that its fiber revenue per customer would fall again. Alphabet went the other way, -5.7% to its lowest close since Nov 20, and T-Mobile -5.9%. The fund closed over its 200-day Tuesday and Wednesday, so Marky's second half is on, then slipped 13 cents under it Friday. WPP Media's 2027 forecast cuts growth, not budgets. No platform print, no ruling."* — Ophelia
 
 ---
 
@@ -10,21 +10,21 @@
 
 | Metric | Current | Prior Week | Change |
 |---|---|---|---|
-| Price | **$108.03** | $107.48 | **+0.51% W/W** — over the 50-day, under the 200-day |
+| Price | **$110.98** | $108.03 | **+2.73% W/W** — over the 20-day and 50-day, 13 cents under the 200-day |
 | 52W Range | $99.90 – $119.00 (closing, adjusted bars) | $99.90 – $119.00 | Unchanged |
-| AUM | $22.5B (Yahoo totalAssets) | $21.4B | Field changed; not a flow measure |
-| YTD Return | **-7.4%** (price basis, adjusted bars) | -7.9% | — |
-| 1Y Return | -6.6% (adjusted bars) | -5.7% | Base date rolled to Dec 4, 2025 |
-| P/E Ratio | 17.2 (trailing, Yahoo) | 17.1 | Price |
-| Dividend Yield | 1.26% (Yahoo) | 1.38% | Field changed |
+| AUM | $22.5B (Yahoo totalAssets) | $22.5B | Unchanged field; not a flow measure |
+| YTD Return | **-4.9%** (price basis, adjusted bars) | -7.4% | — |
+| 1Y Return | -3.8% (adjusted bars) | -6.6% | — |
+| P/E Ratio | 17.6 (trailing, Yahoo) | 17.2 | Price |
+| Dividend Yield | 1.26% (Yahoo) | 1.26% | Unchanged field |
 | Beta | not returned this week | not returned | — |
-| Avg Daily Volume | **5.4M this week** (20D 6.4M) | 6.1M | Mon 5.1M, Tue 7.9M, Wed 3.9M, Thu 4.2M, Fri 5.8M |
+| Avg Daily Volume | **7.7M this week** (20D 6.8M) | 5.4M | Mon 7.6M, Tue 7.4M, Wed 6.6M, Thu 6.6M, Fri 10.1M |
 
-Week path: Mon **$109.26**, Tue $110.89, Wed $110.57, Thu $108.63, Fri **$108.03**. High $111.35 (Wednesday, intraday), low $107.23. Five sessions.
+Week path: Mon $109.91, Tue **$111.77**, Wed $111.34, Thu $109.53, Fri **$110.98**. High $112.21 (Wednesday, intraday), low $109.14 (Thursday). Five sessions.
 
-**Marky Tape Read:** The trigger came Monday. XLC closed **$109.26** over the 50-day, so the starter is on at $109.26, stop under **$104.85** as written. Tuesday added to $110.89; Wednesday's intraday high of **$111.35** tagged the 200-day ($111.2) and was sold. Thursday -1.8%, Friday -0.6%: the position is **-1.1%**, $3.18 above the stop. The fund is over the 20-day ($106.68) and the 50-day ($107.59), and under the 200-day ($111.22). RSI **52.9** from 54.2. Support: $107.59 (50-day), $107.23 (week low), $106.68 (20-day). Resistance: $111.22 (200-day), $111.35. Bias: **long a starter, no add.** A close over the 200-day adds the second half. Two closes under the 50-day and I tighten the stop to the 20-day.
+**Marky Tape Read:** The add came Tuesday. XLC closed **$111.77** over a 200-day of **$111.18**, so the second half filled at $111.77; I am full from $109.26 and $111.77, average **$110.52**. Wednesday held over the line ($111.34 vs $111.16). Thursday fell 1.6% with the index to $109.53 but held the week's low at $109.14, over the 50-day. Friday's bounce closed **$110.98**, 13 cents under the 200-day ($111.11), on 10.1M, the week's heaviest volume. The position is **+0.4%**. RSI **57.7** from 52.9. Support: $109.14 (week low), $107.55 (20-day), $107.53 (50-day). Resistance: $111.11 (200-day), $112.21, then $119.00. Bias: **long full.** The stop stays **$104.85**; two closes under the 50-day and I tighten it to the 20-day, as written.
 
-**Ophelia Macro Read:** SPY **-0.03%**; VIX **21.67** from 23.81. The AI complex drove both halves of the week: Monday's rotation into the mega-caps (Alphabet +7.35%, tied by GuruFocus, Trefis and others to Musk's Saturday post; neither company commented), then Grid A's sourcing of Nvidia's delayed 10-Q and a Friday OpenAI revenue report (#250; not re-sourced here). The 10-year closed **5.02%** (+8bp), back over 5% Tuesday; Verizon's 6.0% yield is about 95bp over it. November payrolls -6,000; a Dec 9 hike about 87.5% priced (CNBC). DXY 104.94 Fri evening (provisional). **Ad budgets:** no advertiser-side cut found; forecasters' latest public 2027 outlooks (Dentsu, Madison and Wall, mid-2026) show slower growth, not cuts. **Antitrust:** the Google ad-tech final judgment is still **not found as entered**. **Streaming:** Netflix -4.8%, $1.25 over its 52-week closing low; Disney at highs. **Gaming:** correction below: Take-Two did publish a launch figure (Nov 20).
+**Ophelia Macro Read:** SPY **-3.13%**; VIX **23.25** from 21.67 (26.23 Thursday). The Fed hiked 25bp Wednesday to 4.00–4.25% with two 2027 hikes in its projections (Central Banking); Thursday the S&P lost 2.9% with about 95% of members down (AP, CNBC). Friday, reports had communication services leading the S&P's sectors as tech bounced. The 10-year closed **4.88%** (-14bp); Verizon's 5.9% yield is about 100bp over it. DXY 105.51 Fri evening (provisional). **Ad budgets:** WPP Media (Dec 7) sees global ad growth slowing to 8.5% in 2027 from 11% in 2026, U.S. to 10.4% from 14.8% ex-political; Madison and Wall 6.9%; the WFA's net share of marketers planning to raise budgets fell to 15% (MediaPost, Digiday, Adweek). Slower growth, **no announced cut**. **Antitrust:** the Google ad-tech final judgment is still **not found as entered**. **Streaming:** Netflix +6.7%, back off its low; Disney a 52-week closing high Wednesday.
 
 ---
 
@@ -32,32 +32,34 @@ Week path: Mon **$109.26**, Tue $110.89, Wed $110.57, Thu $108.63, Fri **$108.03
 
 | Rank | Ticker | Name | Weight | Price | Change † | Fwd P/E | Yield | Mean Target (Implied) | Signal |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | META | Meta Platforms | 20.5% | $625.70 | -0.52% | 17.6 | 0.3% | $844.26 (+34.9%) | ⚡ |
-| 2 | GOOGL | Alphabet (Class A) | 10.6% | $285.39 | +3.79% | 18.7 | 0.3% | $394.39 (+38.2%) | ⚠️ |
-| 3 | GOOG | Alphabet (Class C) | 8.5% | $281.75 | +3.42% | 18.4 | 0.3% | $389.20 (+38.1%) | ⚠️ |
-| 4 | APP | AppLovin (**new to top 10**) | 6.3% | $387.49 | -2.94% | 18.5 | — | $462.11 (+19.3%) | ⚠️ |
-| 5 | DIS | Walt Disney | 5.8% | $130.03 | +2.19% | 15.2 | 1.5% | $131.34 (+1.0%) | 🔥 |
-| 6 | TTWO | Take-Two Interactive | 5.3% | $232.38 | +0.94% | 22.2 | — | $287.64 (+23.8%) | ⚡ |
-| 7 | CMCSA | Comcast | 4.9% | $24.45 | **-6.25%** | 6.9 | 5.3% | $27.98 (+14.4%) | 🔴 |
-| 8 | TMUS | T-Mobile US | 4.5% | $168.17 | -1.19% | 11.8 | 2.8% | $222.00 (+32.0%) | ⚡ |
-| 9 | VZ | Verizon | 4.5% | $48.45 | +1.91% | 9.1 | 6.0% | $50.23 (+3.7%) | ⚡ |
-| 10 | T | AT&T | 4.3% | $22.90 | -1.34% | 8.8 | 4.9% | $27.43 (+19.8%) | ⚡ |
-| — | NFLX | Netflix (**left top 10**) | (outside top 10) | $57.98 | **-4.84%** | 15.4 | — | $84.55 (+45.8%) | 🔴 |
-| — | SKYD | Paramount Skydance (WBD's successor slot) | (outside top 10) | $6.41 | -3.17% | n/m | 3.1% | $8.92 (+39.1%) | 🔴 |
-| — | CHTR | Charter Communications | (outside top 10) | $150.29 | -2.33% | 3.3 | — | $157.50 (+4.8%) | ⚠️ |
+| 1 | META | Meta Platforms | 20.5% | $687.34 | **+9.85%** | 19.3 | 0.3% | $842.92 (+22.6%) | 🔥 |
+| 2 | GOOGL | Alphabet (Class A) | 10.6% | $268.85 | **-5.72%** | 17.4 | 0.3% | $392.16 (+45.9%) | 🔴 |
+| 3 | GOOG | Alphabet (Class C) | 8.5% | $264.80 | **-5.94%** | 17.2 | 0.3% | $388.63 (+46.8%) | 🔴 |
+| 4 | APP | AppLovin | 6.3% | $448.53 | **+15.75%** | 21.4 | — | $470.22 (+4.8%) | 🔥 |
+| 5 | DIS | Walt Disney | 5.8% | $131.70 | +1.28% | 15.3 | 1.5% | $135.21 (+2.7%) | 🔥 |
+| 6 | TTWO | Take-Two Interactive | 5.3% | $231.96 | -0.18% | 22.1 | — | $290.14 (+25.1%) | ⚡ |
+| 7 | CMCSA | Comcast | 4.9% | $26.38 | **+7.89%** | 7.5 | 5.0% | $28.37 (+7.5%) | 🔥 |
+| 8 | TMUS | T-Mobile US | 4.5% | $158.27 | **-5.89%** | 11.0 | 2.9% | $221.20 (+39.8%) | ⚠️ |
+| 9 | VZ | Verizon | 4.5% | $47.93 | -1.07% | 9.0 | 5.9% | $50.00 (+4.3%) | ⚡ |
+| 10 | T | AT&T | 4.3% | $22.53 | -1.62% | 8.7 | 4.9% | $27.22 (+20.8%) | ⚡ |
+| — | NFLX | Netflix | (outside top 10) | $61.89 | +6.74% | 16.5 | — | $83.99 (+35.7%) | ⚠️ |
+| — | SKYD | Paramount Skydance (WBD's successor slot) | (outside top 10) | $7.06 | +10.14% | n/m | 2.9% | $8.86 (+25.6%) | ⚠️ |
+| — | CHTR | Charter Communications | (outside top 10) | $175.76 | **+16.95%** | 3.9 | — | $157.50 (-10.4%) | 🔥 |
 
 > 🔥 = New high / strong momentum | ⚡ = Neutral / stable | ⚠️ = Pullback / caution | 🔴 = Breakdown / new lows
-> † Weekly change vs settled Fri 11/27 close (adjusted bars; no restatements this week); prices are Fri 12/4 closes (last bar verified as Dec 4 on every name, no repair pull needed); forward P/E, yields, targets from the Dec 4 evening Yahoo pull. Weights: Yahoo funds_data **refreshed for the first time in five weeks**: **APP enters at 6.32%, NFLX leaves.** **Meta plus both Alphabet classes 39.5%** (from 42.0% on the stale snapshot; about 35% on Oct 3). SKYD forward P/E (Yahoo 121x) is not meaningful.
+> † Weekly change vs settled Fri 12/4 close (adjusted bars); prices are Fri 12/11 closes (last bar verified as Dec 11 on every name, no repair pull needed); forward P/E, yields, targets from the Dec 11 evening Yahoo pull. **Restated prior closes (dividend adjustments in the bars): GOOGL $285.17 (page $285.39), GOOG $281.53 (page $281.75).** Weights: Yahoo funds_data returned the **same ten names and weights as Dec 4**. **Meta plus both Alphabet classes 39.5%**, unchanged (about 35% on Oct 3). SKYD forward P/E (Yahoo 134x) is not meaningful.
 
-**Five of thirteen rose.** **DIS made new 52-week closing highs Monday ($128.59), Tuesday ($130.98) and Wednesday ($131.35)** and is now 1.0% from its mean target. **META slipped back under its 200-day** ($625.70 vs $626.53) by 83 cents; **TTWO** stayed over its own ($232.38 vs $219.81). GOOGL, GOOG, NFLX, CHTR, TMUS, T, SKYD and APP are under theirs.
+**Seven of thirteen rose.** On the fund's weights, **Meta added about 2.0 points** of the +2.73%, AppLovin about 1.0 and Comcast about 0.4; the two Alphabet classes took about 1.1 back and T-Mobile about 0.3.
 
-**Where the half point came from.** On the new weights, the two Alphabet classes added about **0.7 points**, more than the fund's +0.51% gain. Comcast took about 0.3 back, AppLovin about 0.2, Meta about 0.1. Alphabet's week was all Monday: **+7.35% to $295.16**; it added to $299.98 Tuesday, then gave back 4.9% by Friday. Reports tied Monday to Musk's post that Google wants to rent more SpaceX compute; no company filing or comment was found.
+**Meta +9.9%, highest close since Oct 21.** Monday +4.0%, Friday **+5.9%** on 22.2M shares (20-day 15.3M). It is back over its 200-day ($626.85) and 50-day ($654.50). Friday's reports disagree on a cause: one cites a JPMorgan note naming Meta a top 2027 internet pick, others the tech bounce after Thursday; several say no Meta announcement was made. Treat the analyst note as reported, not confirmed.
 
-**Comcast -6.3%, five straight lower closes, without news.** From $26.08 to $24.45; a search found no company announcement or analyst action dated this week. It is back under its 20-day ($25.10) and 200-day ($24.93), over its 50-day ($23.24).
+**Cable's Tuesday.** **Comcast +8.5% to $27.31** on 52.8M shares after Wolfe Research upgraded it, and as AT&T said its revenue per fiber customer would fall again in the fourth quarter; Comcast's CFO also spoke of record wireless line adds and narrower broadband losses at a UBS conference (Motley Fool, 24/7 Wall St, GuruFocus). **Charter +11.5%** the same day, its largest one-day gain in the two years of bars, and +17.0% on the week; it now trades 10% over its mean target. Last week's five lower Comcast closes ended Monday.
 
-**Netflix -4.8%** to $57.98, -3.0% on Friday alone, $1.25 over its Nov 20 52-week closing low ($56.73). No company news dated this week found. **Charter -2.3%** after last week's +19.5%; still under its 200-day ($155.57).
+**Alphabet -5.7% / -5.9%**, down every day after Monday, to its lowest close since Nov 20, $3.76 over its 52-week closing low; under its 20-day, 50-day and 200-day ($334.56). No company news dated this week was found.
 
-**Cecil Fundamental Read:** Meta at 17.6x: no add; the platform half fell with the AI complex late in the week. Alphabet at 18.7x: a 7% day on a social-media post is not a reason; no add until the capex funding is known. T-Mobile from $146.54 is $168.17, **+14.8%**; keep. Verizon from $41.65 is $48.45, **+16.3%**; hold. Netflix half from $71.15 is $57.98, **-18.5%**: held to January, no second half, and it is now out of the fund's top ten. Comcast at 6.9x and 5.3% after a 6% week with no news is the name I would buy first; I want one week that does not make a lower close. Disney at 1% from target is fully priced. Charter: no. Skydance: stay away.
+**AppLovin +15.8%**, +11.4% Tuesday with no earnings or index change (Trefis); no catalyst found. It is now 4.8% from its mean target. **T-Mobile -5.9%** to its lowest close since Nov 4; no dated item found this week (a Wells Fargo downgrade to $156 is undated in the source). **Disney** made a 52-week closing high Wednesday ($133.17). **Netflix +6.7%**, Friday +3.2% on 60.7M shares; no news found. **Skydance +10.1%**, +7.4% Thursday on 32.8M; no news found.
+
+**Cecil Fundamental Read:** Meta at 19.3x after a 10% week: no add. Alphabet at 17.4x is now cheaper than Meta on forward P/E (last week it was 18.7x to Meta's 17.6x); still no add until the capex funding is known. T-Mobile from $146.54 is $158.27, **+8.0%**; keep. Verizon from $41.65 is $47.93, **+15.1%**; hold. Netflix half from $71.15 is $61.89, **-13.0%**: held to January, no second half. Comcast: the week did not close lower, my condition, but I do not buy the day of an upgrade; at 7.5x and 5.0% it is first on the list for a starter near its 20-day ($25.54). Charter 10% over its target: no. Skydance: stay away.
 
 ---
 ## SMALL/MID-CAP WATCH
@@ -66,23 +68,23 @@ Week path: Mon **$109.26**, Tue $110.89, Wed $110.57, Thu $108.63, Fri **$108.03
 
 | Ticker | Name | Price | Cap (verified) | Weekly | Sector Niche | Signal |
 |---|---|---|---|---|---|---|
-| MGNI | Magnite | $28.86 | $4.14B | **+6.57%** | Sell-side ad-tech / CTV programmatic | ⚠️ |
-| ZD | Ziff Davis | $52.38 | $1.73B | +3.89% | Digital media / net-cash cannibal | ⚠️ |
-| CCOI | Cogent Communications | $2.65 | $0.14B | **-10.17%** | Fiber ISP / alt-telecom (distressed) | 🔴 |
-| PPLI | People Inc (fka IAC) | $43.33 | $3.25B | -2.30% | Digital media rollup / MGM option | ⚡ |
-| CARG | CarGurus | $32.64 | $2.92B | -1.21% | Auto marketplace / ad-tech | ⚡ |
+| MGNI | Magnite | $31.15 | $4.47B | **+7.93%** | Sell-side ad-tech / CTV programmatic | 🔥 |
+| ZD | Ziff Davis | $50.01 | $1.66B | -4.52% | Digital media / net-cash cannibal | ⚠️ |
+| CCOI | Cogent Communications | $2.85 | $0.15B | +7.55% | Fiber ISP / alt-telecom (distressed) | 🔴 |
+| PPLI | People Inc (fka IAC) | $42.43 | $3.18B | -2.08% | Digital media rollup / MGM option | ⚡ |
+| CARG | CarGurus | $33.47 | $2.99B | +2.56% | Auto marketplace / ad-tech | ⚡ |
 
-> **Cap verification (Fri 12/4 quotes):** all five confirmed UNDER $5B — MGNI $4.14B, PPLI $3.25B, CARG $2.92B, ZD $1.73B, CCOI $0.14B. MGNI kept per the 9/8 rotation rule while under $5B; it is now **$0.86B from the line**, the closest yet. No rotations.
+> **Cap verification (Fri 12/11 quotes):** all five confirmed UNDER $5B — MGNI $4.47B, PPLI $3.18B, CARG $2.99B, ZD $1.66B, CCOI $0.15B. MGNI kept per the 9/8 rotation rule while under $5B; it is now **$0.53B from the line**, the closest yet. No rotations.
 
-**MGNI (+6.57%, $4.14B cap):** $28.86, over all three averages; intraday $29.75 Friday topped the Nov 12 closing high ($29.34) but the close did not. No company item found; the Google ad-tech judgment is still not found as entered. **Council Read:** another 7% week puts it one good month from graduating out of this list. If it closes a week over about $35 (roughly $5B), it rotates out under the cap rule.
+**MGNI (+7.93%, $4.47B cap):** $31.15, a **52-week closing high Wednesday ($31.16)**, over all three averages; RSI 70.3; Monday's 6.1M shares were more than double its 20-day average. No company item found; the Google ad-tech judgment is still not found as entered. **Council Read:** at about $34.85 the cap crosses $5B; a weekly close there rotates it out under the cap rule. Overbought; no add.
 
-**ZD (+3.89%, $1.73B cap):** $52.38, up four straight days, over its 20-day ($50.61) and 200-day ($49.30), under its 50-day ($53.97). No new item. **Council Read:** a better week than the market; the search-referral problem has not changed.
+**ZD (-4.52%, $1.66B cap):** $50.01, back under its 20-day ($50.55) and 50-day ($53.45), 16 cents over its 200-day ($49.85). No new item. **Council Read:** gave back last week's gain; the search-referral problem has not changed.
 
-**CCOI (-10.17%, $0.14B cap):** $2.65, **a new low on the two-year bars Friday** after a three-day bounce to $3.37 Wednesday. No item dated this week was found; the $750M of unsecured notes due June 2027 remain unrefinanced on what this page can find, and the November dividend suspension stands (not re-sourced). **Council Read:** the distressed marker keeps marking. Kept.
+**CCOI (+7.55%, $0.15B cap):** $2.85, after a **new intraday low of $2.56** early in the week; a 52-week closing low remains last Friday's $2.65. No item dated this week was found; the $750M of unsecured notes due June 2027 remain unrefinanced on what this page can find (not re-sourced). **Council Read:** a dead-cat week in a distressed name; kept as the marker.
 
-**PPLI (-2.30%, $3.25B cap):** $43.33, over its three averages. No new item. **Council Read:** gave back a third of last week's gain with the market; held.
+**PPLI (-2.08%, $3.18B cap):** $42.43, under its 20-day, over its 50-day and 200-day. No new item. **Council Read:** held.
 
-**CARG (-1.21%, $2.92B cap):** $32.64, under its 20-day and 200-day ($33.18), over its 50-day. No item found. **Council Read:** failed at the 200-day; $26.96 remains the line below.
+**CARG (+2.56%, $2.99B cap):** $33.47, **back over its 200-day ($33.27)** and its 20-day and 50-day. No item found. **Council Read:** a second try at the 200-day; $26.96 remains the line below.
 
 ---
 
@@ -91,20 +93,21 @@ Week path: Mon **$109.26**, Tue $110.89, Wed $110.57, Thu $108.63, Fri **$108.03
 | Level | Price | Significance |
 |---|---|---|
 | 52W High | $119.00 (adjusted) | Resistance |
-| Week High | $111.35 (intraday Wed) | Tagged the 200-day and failed |
-| **200-Day MA** | **$111.22** | Falling; the add trigger |
-| Marky entry | $109.26 | Monday close |
-| **Current Price** | **$108.03** | Fri 12/4 close; +0.51% W/W |
-| **50-Day MA** | **$107.59** | Reclaimed Monday; first support |
-| Week Low | $107.23 | Friday intraday |
-| 20-Day MA | $106.68 | Second support |
-| Stop | $104.85 | Under last week's 20-day |
+| Week High | $112.21 (intraday Wed) | First resistance |
+| Marky add | $111.77 | Tuesday close, over the 200-day |
+| **200-Day MA** | **$111.11** | Falling; closed over it Tue–Wed, 13 cents under Fri |
+| **Current Price** | **$110.98** | Fri 12/11 close; +2.73% W/W |
+| Marky average | $110.52 | Full size |
+| Week Low | $109.14 | Thursday intraday |
+| 20-Day MA | $107.55 | Rising; support |
+| **50-Day MA** | **$107.53** | Flat; support |
+| Stop | $104.85 | Unchanged |
 | 52W Closing Low | $99.90 | Oct 30 |
-| RSI (14) | 52.9 | From 54.2 |
+| RSI (14) | 57.7 | From 52.9 |
 
-**Marky Setup Assessment:** Long a starter from $109.26, stop $104.85. The double bottom at $99.90–100.03 confirmed Monday; the 200-day turned it back Wednesday. A close over **$111.22** adds the second half. Inside: Disney at highs, Alphabet giving back its Monday, Meta back under its 200-day, Comcast five lower closes, Netflix near its low.
+**Marky Setup Assessment:** Long full from an average of $110.52, stop $104.85. Tuesday was the fund's first close over the 200-day since Sep 24, and it is fighting to stay there. A weekly close over $112.21 makes the 200-day support; $119.00 is the target after that. Inside: Meta and cable carry it, Alphabet and T-Mobile drag. With 39.5% of the fund in two issuers moving opposite ways, the fund's line can hide a lot.
 
-**The relative strength story:** XLC **+0.51% vs SPY -0.03%**, a fifth straight week ahead of the index, by half a point. YTD XLC -7.4% vs SPY +7.6%: the gap is 15.0 points (from 15.5).
+**The relative strength story:** XLC **+2.73% vs SPY -3.13%**, a sixth straight week ahead of the index, by 5.9 points, the widest gap since the Nov 6 week (7.6). YTD XLC -4.9% vs SPY +4.2%: the gap is 9.1 points (from 15.0).
 
 ---
 
@@ -112,113 +115,112 @@ Week path: Mon **$109.26**, Tue $110.89, Wed $110.57, Thu $108.63, Fri **$108.03
 
 | Factor | Level | Implication for XLC |
 |---|---|---|
-| **Equity risk** | SPY -0.03%; VIX 21.67 (from 23.81) | Flat tape, rotation inside it |
-| **AI trade** | Alphabet +7.35% Monday on Musk's SpaceX-compute post; Nvidia 10-Q delay and a Friday OpenAI revenue report (Grid A, #250; not re-sourced) | The platforms gave back Thursday–Friday |
-| **Alphabet credit** | Last week's CDS and capex commentary (aggregators) not re-sourced | Still the open question |
-| **Rates / Fed** | 10Y **5.02%** (+8bp); payrolls -6,000; Dec 9 hike ~87.5% (CNBC) | VZ's 6.0% is ~95bp over the 10-year |
+| **Equity risk** | SPY -3.13%; VIX 23.25 (26.23 Thu); S&P -2.9% Thursday, ~95% of names down | XLC the shelter of the week |
+| **Fed / Rates** | +25bp Dec 9 to 4.00–4.25%, two 2027 hikes projected (Central Banking); 10Y **4.88%** (-14bp) | VZ's 5.9% is ~100bp over the 10-year |
+| **AI trade** | Nvidia -5.5% Thursday (AP); Meta +5.9% Friday; Alphabet down four straight days | The platforms split |
 | **Platform earnings** | **No platform print this week** | **No major platform miss — no earnings trigger** |
-| Consumer / Ad Budgets | **No advertiser-side cut found**; latest public outlooks show slower 2027 growth, not cuts | No trigger |
-| **Google Ad-Tech Remedy** | Final judgment **still not found as entered**; Sep 2 remedies decision (no AdX divestiture; behavioral remedies; six years of oversight) stands | No ruling — no trigger |
-| **Wireless** | VZ +1.9%, TMUS -1.2%, T -1.3%; no SpaceX tower update found | Carriers mixed |
-| **Broadband / Cable** | Comcast -6.3% (five lower closes, no news found); Charter -2.3% | Cable weak again |
-| **Streaming** | Netflix -4.8% near its low and out of the top ten; Disney three 52-week closing highs; Skydance -3.2% | Disney alone |
-| **Gaming** | Take-Two reported about $3.79B in day-one retail sales (Nov 20) and 32.5M pre-orders | TTWO +0.9%, over its 200-day |
-| DXY | 104.94 Fri evening (provisional) | — |
+| **Consumer / Ad Budgets** | WPP Media (Dec 7): 2027 global ad growth 8.5% (from 11%), U.S. 10.4% (from 14.8%) ex-political; Madison and Wall 6.9%; WFA net budget-raisers 15% | **Slower growth, no announced cut — no trigger** |
+| **Google Ad-Tech Remedy** | Final judgment **still not found as entered**; the Sep 2 remedies decision (no AdX divestiture; behavioral remedies; six years) stands | No ruling — no trigger |
+| **Wireless** | TMUS -5.9% (lowest close since Nov 4), VZ -1.1%, T -1.6%; Comcast's CFO cites record wireless line adds (reported) | Cable taking share is the carriers' risk |
+| **Broadband / Cable** | AT&T: fiber revenue per customer to fall again in Q4; Comcast +7.9% (Wolfe upgrade), Charter +17.0% | Cable rallies on a rival's warning |
+| **Streaming** | Netflix +6.7% off its low; Disney 52-week closing high Wed; Skydance +10.1% (no news found) | Bounce, not a turn |
+| **Gaming** | TTWO -0.2%; over its 200-day | Quiet |
+| DXY | 105.51 Fri evening (provisional) | — |
 
-**Ophelia Verdict:** **Platforms: underweight, unchanged. Telecom yield: positive. Broadband: underweight. Entertainment: market-weight Disney; underweight Skydance.** The week's gain came from one day and one post. The 200-day turned the fund back, and the platforms gave up their Monday as the AI-complex news turned. The refreshed holdings make the barbell a little less lopsided (39.5% in two issuers, from 42%) and add a third AI-sensitive name in AppLovin. No trigger: XLC +0.51%, no platform miss, no ruling, no ad-budget cut.
+**Ophelia Verdict:** **Platforms: underweight, unchanged. Telecom yield: positive, but watch T-Mobile. Broadband: lifted to market-weight on the cable move, with Charter now over its target. Entertainment: market-weight Disney; underweight Skydance.** The fund held up as a shelter in a 3% down week, which is not what a growth-heavy fund usually does; Meta and cable did the work. Alphabet's slide is the open risk in a fund where it is 19%. No trigger: XLC +2.73%, no platform miss, no ruling, no ad-budget cut.
 
 ---
 ## THE WEEKLY NARRATIVE — What's Actually Moving XLC
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### Week of November 30 – December 4, 2026: One Good Day
+### Week of December 7 – 11, 2026: The Shelter Was Meta
 
-XLC rose **0.5% to $108.03**; the S&P 500 was flat.
+XLC rose **2.7% to $110.98** in a week when the S&P 500 fell 3.1%.
 
-**Alphabet's Monday.** Google's parent jumped more than 7% on Monday after Elon Musk posted that Google wants to rent more computing power from SpaceX. Neither company commented. The fund rose above its 50-day average that day, a sign the October low may be behind it.
+**A hard week for markets.** The Federal Reserve raised interest rates on Wednesday and signaled more increases next year. On Thursday the S&P 500 lost 2.9%, with nearly every stock in it falling, on worries that inflation is not coming down.
 
-**Then the AI trade cooled.** By Wednesday the fund had reached its 200-day average, a long-term trend line, and turned back. On Thursday and Friday, investors sold AI-linked stocks again after news about Nvidia's delayed quarterly filing and a report on OpenAI's revenue. Alphabet ended the week up about 4%; Meta fell slightly.
+**Meta carried the fund.** Facebook's parent rose almost 10% for the week, including about 6% on Friday, to its highest level since late October. Reports gave different reasons, including a bullish analyst note and a broad rebound in technology stocks. Meta alone added about two points to the fund's gain.
 
-**Comcast slid all week.** The cable company fell five days in a row, about 6% in all, with no company news found. Charter, which rose almost 20% the week before, fell 2%.
+**Cable companies jumped on a rival's warning.** On Tuesday, AT&T said the revenue it earns from each fiber internet customer would fall again. The same day, an analyst firm upgraded Comcast. Comcast rose 8.5% that day and Charter 11.5%, Charter's biggest one-day gain in at least two years.
 
-**Disney kept climbing.** It closed at a one-year high three times. Netflix fell about 5% and is near its low for the year. In the fund's updated holdings list, AppLovin, an app-advertising company, joined the top ten and Netflix dropped out.
+**Google's parent fell.** Alphabet lost about 6% and is back near its low for the year. No company news explained it. Because Alphabet is about a fifth of the fund, its drop offset much of Meta's gain.
 
-**Phone companies were mixed.** Verizon rose 2%; AT&T and T-Mobile fell about 1%.
+**Phone companies slipped.** T-Mobile fell about 6%; Verizon and AT&T fell about 1% to 2%.
 
-**What did not happen.** No final judgment was found in the Google ad-tech case, and no advertiser announced a budget cut.
+**Advertising is slowing, not shrinking.** Media agency WPP forecast that global ad spending will grow 8.5% next year, down from 11% this year. No major advertiser announced a budget cut.
 
-**The Bottom Line:** The fund cleared one trend line and stalled at the next. Its direction still rests on how investors treat the big AI spenders.
+**What did not happen.** No final judgment was found in the Google ad-tech case, and no major platform reported earnings.
+
+**The Bottom Line:** The fund climbed above its 200-day average for the first time since September and held up as a shelter in a falling market. Its next move depends on whether Meta's rally and Alphabet's slide continue to cancel out.
 
 ---
 
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
 
-Company dates are Yahoo Finance calendar dates pulled Dec 4 (not company-confirmed); EPS is the Yahoo consensus mean.
+Company dates are Yahoo Finance calendar dates pulled Dec 11 (not company-confirmed). Consensus EPS was not re-pulled this week.
 
-| Company | Ticker | Date | EPS Est. | Key Metric to Watch |
-|---|---|---|---|---|
-| FOMC | — | Dec 8–9 | — | 25bp hike priced |
-| **Netflix** | NFLX | Jan 19, 2027 | $0.68 | Q4; ad-revenue forecast |
-| **Meta / AT&T** | META / T | Jan 27, 2027 | $8.72 / $0.54 | 2027 capex guide; wireless adds |
-| **Verizon / Comcast** | VZ / CMCSA | Jan 28, 2027 | $1.15 / $0.61 | Wireless adds; broadband losses |
-| **Charter** | CHTR | Jan 29, 2027 | $8.71 | Leverage after the tenders |
-| **Disney FQ1** | DIS | Feb 1, 2027 | $2.06 | First quarter without the extra week |
-| **Alphabet** | GOOGL | Feb 3, 2027 | $3.25 | Capex and how it is funded |
-| **Take-Two FQ3** | TTWO | Feb 9, 2027 | $5.05 | GTA VI's first quarter (net bookings) |
-| T-Mobile / AppLovin | TMUS / APP | Feb 10, 2027 | $2.59 / $5.15 | — |
-| Google ad-tech final judgment | GOOGL | Not found as entered | — | Entry starts the clock and the appeal |
-| ~~EA~~ | — | — | — | Delisted 8/4 (take-private); stale quote ignored |
+| Company | Ticker | Date | Key Metric to Watch |
+|---|---|---|---|
+| **Netflix** | NFLX | Jan 19, 2027 | Q4; ad-revenue forecast |
+| **Meta / AT&T** | META / T | Jan 27, 2027 | 2027 capex guide; fiber revenue per customer |
+| **Verizon / Comcast / T-Mobile** | VZ / CMCSA / TMUS | Jan 28, 2027 | Wireless adds; broadband losses (TMUS moved from Feb 10 on Yahoo) |
+| **Charter** | CHTR | Jan 29, 2027 | Broadband losses after the rally |
+| **Disney FQ1** | DIS | Feb 1, 2027 | First quarter without the extra week |
+| **Alphabet** | GOOGL | Feb 3, 2027 | Capex and how it is funded |
+| **Take-Two FQ3** | TTWO | Feb 9, 2027 | GTA VI's first quarter (net bookings) |
+| AppLovin | APP | Feb 10, 2027 | — |
+| Google ad-tech final judgment | GOOGL | Not found as entered | Entry starts the clock and the appeal |
+| ~~EA~~ | — | — | Delisted 8/4 (take-private); stale quote ignored |
 
-**Marky's Binary Event Read:** No platform reports until late January. The chart's lines: $111.22 above, $104.85 below.
+**Marky's Binary Event Read:** No platform reports until late January. The chart's lines: $111.11 (200-day) and $112.21 above, $104.85 below.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- **A close over the 200-day ($111.22)** → the second half; $119.00 next
-- **Alphabet holds its Monday** and Meta follows → 39.5% of the fund turns together
-- **Comcast stops falling** at 6.9x with a 5.3% yield
-- **The carriers keep their bid** if the Fed signals a last hike
+- **A weekly close over $112.21** → the 200-day becomes support; $119.00 next
+- **Alphabet stabilizes** while Meta holds its breakout → 39.5% of the fund turns together
+- **Cable keeps re-rating** on AT&T's fiber weakness and Comcast's wireless growth
+- **The fund keeps acting as a shelter** if the index stays weak
 
 ### 🔴 Bear Case
 - **A close under $104.85** → Marky stopped; back toward $99.90
-- **The AI-funding worry grows** (Nvidia's filing, OpenAI's revenue) → the platform half is repriced again
-- **Netflix breaks its $56.73 low**
-- **Cogent's refinancing fails** → a small-cap credit event in alt-telecom
+- **Alphabet breaks its $265.09 52-week closing low** → the second-largest weight in a new leg down
+- **Meta's Friday reverses** without a confirmed catalyst
+- **T-Mobile keeps sliding** as cable takes wireless share; **Cogent's refinancing fails**
 
 ### ⚠️ The Wild Card
-**Social-media news flow.** The week's best day came from a post with no company confirmation. A fund this concentrated in three AI-exposed issuers can move two points on a headline, in either direction, before any earnings or ruling.
+**The two-issuer split.** Meta and Alphabet are 39.5% of the fund and moved 15 points apart this week. If both move the same way, in either direction, the fund moves several points with them.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Platforms underweight, broadband underweight, Disney market-weight, Skydance underweight, telecom yield positive. XLC +0.51%; no platform miss, no ruling, no ad-budget cut: no trigger."*
+**Ophelia:** *"Platforms underweight, broadband market-weight, Disney market-weight, Skydance underweight, telecom yield positive. XLC +2.73% against SPY -3.13%; no platform miss, no ruling, no ad-budget cut: no trigger."*
 
-**Marky:** *"Starter on at $109.26 Monday, stop $104.85. The 200-day turned it back Wednesday; a close over $111.22 adds."*
+**Marky:** *"Second half added Tuesday at $111.77; full, average $110.52, stop $104.85. Friday 13 cents under the 200-day; a weekly close over $112.21 settles it."*
 
-**Cecil:** *"No Meta or Alphabet add. T-Mobile +14.8%, keep. Verizon +16.3%, hold. Netflix half -18.5%, hold to January. Comcast at 6.9x is first on my list after one week without a lower close. Charter: no."*
+**Cecil:** *"No Meta or Alphabet add. T-Mobile +8.0%, keep. Verizon +15.1%, hold. Netflix half -13.0%, hold to January. Comcast first on the list for a starter near $25.54; not on the upgrade day. Charter over target: no."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 4, 2026, ~00:30 ET Sat): XLC, thirteen large caps (incl. SKYD, APP, CHTR) and five small caps, daily bars through the Fri 12/4 close (auto-adjusted; last bar verified as Dec 4); weekly changes vs settled Fri 11/27 closes; 20D/50D/200D MAs, Wilder RSI(14); forward P/E, yields, mean targets, market caps; XLC top-10 via funds_data; Yahoo calendar dates and consensus EPS. WBD and EA ignored
-- GuruFocus, Gotrade, Trefis (Nov 30 – Dec 1, 2026): Alphabet +7.35% Monday, Musk's SpaceX-compute post, no company comment
-- CNBC (Dec 4, 2026): payrolls, 10-year, Fed hike odds. Grid A issue #250: Nvidia 10-Q delay and the Friday OpenAI revenue report — carried by reference, not re-sourced here
-- GV Wire (Nov 20, 2026), TweakTown, Game Developer: Take-Two's GTA VI day-one retail sales (~$3.79B) and 32.5M pre-orders
-- Search Engine Land, Courthouse News, Computerworld: Google ad-tech remedies decision; no final judgment found as entered
-- Dentsu, MediaPost (mid-2026): 2027 ad-spend outlooks (growth, not cuts)
-- Yahoo Finance coverage of Cogent's 2027 notes (refinancing status not confirmed)
-- **Not verified or not sourced this week:** a company-specific cause for the Comcast, Netflix, Meta, AppLovin, Skydance, Charter, MGNI or Cogent moves; the Alphabet CDS story at a primary source; any SpaceX tower update; a dated advertiser-side ad-budget cut; Cogent's refinancing status
-- **Cross-references: #239 (last week's XLC +7.5% trigger), #221, #250 (Tech: Nvidia 10-Q delay), #232. No new issue this run: XLC +0.51% (inside ±5%); no major platform earnings miss; no antitrust ruling; no ad-budget cut announcement.**
+- Yahoo Finance / yfinance 1.6.0 (pulled Sat Dec 12, 2026, ~00:15 ET): XLC, thirteen large caps (incl. SKYD, APP, CHTR) and five small caps, daily bars through the Fri 12/11 close (auto-adjusted; last bar verified as Dec 11); weekly changes vs settled Fri 12/4 closes; 20D/50D/200D MAs, Wilder RSI(14); forward P/E, yields, mean targets, market caps; XLC top-10 via funds_data; Yahoo calendar dates. WBD and EA ignored
+- Motley Fool (Dec 8, 2026), 24/7 Wall St (Dec 9), GuruFocus, Trefis (Dec 9): Comcast's Wolfe upgrade, AT&T's fiber warning, Comcast CFO at UBS, Charter's move. Trefis (Dec 9): AppLovin +11.4% Tuesday, no catalyst
+- Motley Fool, Investing.com, TradingKey and others (Dec 11, 2026): Meta's Friday gain; causes disputed (JPMorgan note reported; sector bounce)
+- Adweek, Digiday, MediaPost (Dec 7, 2026): WPP Media and Madison and Wall 2027 forecasts; WFA budget sentiment
+- Central Banking (Dec 2026): Fed hike. AP / CNBC (Dec 10–11, 2026): Thursday's selloff and breadth
+- TechCrunch, Courthouse News, National Law Review (Sep 2026): Google ad-tech remedies; no final judgment found as entered. TradingKey (Dec 3, 2026): T-Mobile pressure, undated Wells Fargo downgrade
+- **Not verified or not sourced this week:** a confirmed cause for the Meta, Alphabet, T-Mobile, AppLovin, Netflix, Skydance, MGNI or Cogent moves; the JPMorgan Meta note at a primary source; any SpaceX wireless update; Cogent's refinancing status; consensus EPS for the calendar
+- **Cross-references: #239, #221 (prior XLC triggers), #250 (Tech: Nvidia 10-Q delay). No new issue this run: XLC +2.73% (inside ±5%); no major platform earnings miss; no antitrust ruling; no ad-budget cut announcement (WPP's forecast slows growth, it does not cut).**
 
 ---
 
-> **Corrections to last week's page, logged here.** (1) Last week's page said no official Take-Two GTA VI sales figure was found; Take-Two reported about $3.79B in day-one retail sales and 32.5M pre-order copies on Nov 20 (company estimate of what players paid, not net bookings). (2) No restated prior closes this week. (3) Take-Two's FQ3 consensus EPS on Yahoo is now $5.05 (page $0.97).
+> **Corrections to last week's page, logged here.** (1) Restated prior closes from dividend adjustments in the bars: GOOGL $285.17 (page $285.39), GOOG $281.53 (page $281.75). (2) T-Mobile's Q4 date on Yahoo moved to Jan 28, 2027 (page Feb 10). (3) Consensus EPS figures are dropped from the calendar this week rather than carried stale.
 
-*Last updated by Saturday Research Crew: 2026-12-04 (run covers week ending 2026-12-04; DXY is a Fri-evening read; Grid C run, Fri night)*
+*Last updated by Saturday Research Crew: 2026-12-11 (run covers week ending 2026-12-11; DXY is a Fri-evening read; Grid C run, Fri night)*
 *Next update: Every Saturday 11:39 AM ET*
 *Data sources: yfinance, Yahoo Finance, StockAnalysis, MarketXLS, Morningstar, MarketWatch, MAGNA, GroupM, eMarketer, WARC, company filings, market data feeds*
