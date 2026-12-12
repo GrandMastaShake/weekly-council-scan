@@ -2,59 +2,59 @@
 
 > **Sector:** Industrials | **ETF:** Industrial Select Sector SPDR (XLI) | **Expense Ratio:** 0.08%
 >
-> *"The data showed up and it was good. The November ISM manufacturing index printed 55.4 on Dec 1, against 55.5 in October and its eleventh straight month of expansion (via search; ISM report not read first-hand), and XLI rose 3.07% to $170.65, its second straight gain. The fund rose four straight days, took back its 50D on Tuesday and closed Thursday at $172.30, fifteen cents under its 200D, before Friday's AI sell-off took 1.0% off. Seventeen of the eighteen large names tracked here rose; only Uber fell. GE Vernova rose 14.5% through Thursday and gave back 6.7% Friday. Blue Bird, on the small-cap list, halved its fiscal 2027 profit outlook and fell 24.5%. The twelfth straight Friday close under the 200D, by $1.78."*
+> *"The AI sell-off reached the factory floor. XLI fell 4.17% to $163.53, and the day was Thursday: -3.6% on 1.5x normal volume, as Caterpillar fell 7.8% on a report that Nscale paused its Monarch AI data center (Proactive) and led the Dow's 1,613-point drop (MarketWatch). MarketWatch's headline: AI pressures now extend far beyond tech. GE Vernova fell 12.8% to its lowest close since Jan 26. Seventeen of the eighteen large names tracked here fell; only GE Aerospace rose. Monday's close under the 50D took Marky's second third. A thirteenth straight Friday under the 200D."*
 
 ---
 
 ## ETF SNAPSHOT
 
-| Metric | Current | 1W Ago (Nov 27) | Change |
+| Metric | Current | 1W Ago (Dec 4) | Change |
 |---|---|---|---|
-| Price | $170.65 | $165.56 (settled) | **+3.07% W/W**; a twelfth straight weekly close below the 200D |
-| 52W Range | $145.48 – $187.69 (adjusted bars) | $145.48 – $187.69 | Price 8.3% under the high close ($186.01, Aug 14) |
-| AUM | ~$30.4B (Yahoo totalAssets) | ~$31.2B | Refreshed this week |
-| YTD Return | **+10.9%** (price basis, daily bars; Dec 31 base $153.89) | +7.6% | SPY about +7.6%: XLI now leads by about 3 pts |
-| 1Y Return | +11.9% | +10.2% | 252-session daily-bar basis |
-| P/E Ratio | ~26.9 (Yahoo trailing) | ~26.6 | Up with price |
+| Price | $163.53 | $170.65 (settled) | **-4.17% W/W**; a thirteenth straight weekly close below the 200D |
+| 52W Range | $151.64 – $187.69 | $151.64 – $187.69 | High close $186.01 (Aug 14) is 13.7% above |
+| AUM | ~$30.4B (Yahoo totalAssets) | ~$30.4B | Unchanged |
+| YTD Return | +6.3% (daily bars) | +10.9% | -4.6 pts |
+| 1Y Return | +6.0% | — | 252-session daily-bar basis |
+| P/E Ratio | ~25.8 (Yahoo trailing) | — | Yahoo figure |
 | Dividend Yield | ~1.13% | ~1.13% | Yahoo figure |
-| Beta | 0.97 (3Y) | 1.00 | Yahoo figure, refreshed |
+| Beta | 0.97 (3Y) | 0.97 | Yahoo figure |
 | Total Holdings | 78 | 78 | Carried |
-| Avg Daily Volume | ~7.9M this week (20D avg 8.6M) | ~9.5M | Every session under the 20D; Friday 8.8M the heaviest |
+| Avg Daily Volume | ~9.4M this week (20D avg 9.1M) | ~7.9M | **Thursday 14.0M**, the heaviest, on the down day |
 
-Week path: Mon $166.95 (+0.8%), Tue **$170.02** (+1.8%), Wed $170.88 (+0.5%), Thu **$172.30** (+0.8%; week high $173.04), Fri **$170.65** (-1.0%; O $172.18 / H $172.35 / L $170.38). Week range $165.57 – $173.04. Pulled Fri Dec 4 evening; every last bar dated Dec 4. **Restatements:** the adjusted Nov 27 bars read UNP **$296.49** (page $297.89) and LMT **$602.31** ($605.88), consistent with dividend adjustments; the bars are used.
+Week path: Mon $166.91 (-2.2%), Tue $166.77 (-0.1%), Wed **$168.58** (+1.1%; closed at 95% of its range), **Thu $162.46** (-3.6%; closed at 4% of its range), Fri **$163.53** (+0.7%). Week range $162.29 – $169.02. Pulled Fri Dec 11 evening; every last bar dated Dec 11. Every Dec 4 close on last week's page matches the bars.
 
-**Marky Tape Read:** I came in with a starter third from $162.47, stop a close under **$155.81**, and the second third waiting on a full-session close over the **50D ($167.44)**. **Monday** $166.95, under it. **Tuesday** $170.02, at 87% of its range, the day after the ISM: **the second third went on at $170.02**, with a close back under the 50D as its stop. **Wednesday** $170.88, **Thursday** $172.30, fifteen cents under the **200D ($172.45)**: the full position needs a close over it, and Thursday came within a quarter of a percent. **Friday** opened at $172.18, never got over $172.35, and closed **$170.65 at the bottom of its range** on the heaviest volume of the week. I am two-thirds on. The one thing I do not like: every session was on volume under the 20D. RSI **56.6**. Over the 20D ($166.28) and 50D ($167.49), under the 200D ($172.43).
+**Marky Tape Read:** I came in two-thirds on: $162.47 and $170.02, with the second third's stop a close under the 50D. **Monday took it**: $166.91 against a 50D of $167.41, on a day the fund opened down and closed in the bottom fifth of its range. **Wednesday** bounced to $168.58, a strong close back over the 50D but on 10.1M, barely over the 20D; one close is not my re-entry. **Thursday** was the real answer: $162.46, the bottom of the day, on **14.0M shares**, 1.5x the 20D. The starter from $162.47 is now flat on the trade. **Friday** held $162.29 and closed $163.53. RSI **44.6**. The fund is 1.3% under its 20D ($165.66), 2.2% under its 50D ($167.17) and **5.0% under its 200D ($172.20)**. My starter's stop is unchanged: a close under **$155.81**, the March closing low.
 
-**Ophelia Macro Read:** Last week I said the bounce had orders under it but not data. The data came: **ISM 55.4** in November (55.5 in October), the eleventh month of expansion, with employment up and the share of firms paying higher prices down to 44.3% from 53.1% (via search: ISM roundup, investingLive; the report itself not read). That does not fit the halved Empire and Philly surveys of mid-November, and the national number outranks them. The jobs report Friday, headlined by Reuters as an unexpected loss of jobs, is the other side. Rates: the 10Y par closed over 5% Tuesday through Thursday (5.06–5.08%) and the 2-year rose 17bp; ^TNX 5.02% Friday. Copper **$5.68 (Fri evening, HG=F)** from $5.52, provisional. Dollar **104.94** (Fri evening, DX-Y.NYB). HY OAS **3.48%** (FRED, Dec 3) from 3.68%.
+**Ophelia Macro Read:** Last week the ISM gave this sector a reason to rally. This week the AI-capex question gave it a reason to fall, and that question is bigger than one PMI. Wells Fargo flagged financing risks on the Monarch project and Barclays a possible hit to Caterpillar's backlog (Stocktwits); Morgan Stanley flagged power-generation demand risks at Cummins (Investing.com). The Fed hiked 25bp to 4.00–4.25%, and GDPNow cut Q4 growth to 1.5% from 3.1%. The 10-year fell to **4.88%** (Treasury par) and WTI to **$76.95 (Fri evening, CL=F)**: the bond and oil markets both priced slower growth. The dollar stayed strong at **105.49 (Fri evening)**.
 
 ---
 
 ## TOP HOLDINGS & MOMENTUM
 
-| Rank | Ticker | Name | Weight | Price | W/W Change | Mean Target | Implied | Signal |
+| Rank | Ticker | Name | Weight | Price | Weekly Change | Mean Target | Upside | Signal |
 |---|---|---|---|---|---|---|---|---|
-| 1 | GE | GE Aerospace | **6.49%** | $336.82 | +3.98% | $378.43 | +12.4% | ⚡ |
-| 2 | RTX | RTX Corp | 5.06% | $206.26 | +3.92% | $227.88 | +10.5% | ⚡ |
-| 3 | CAT | Caterpillar | 4.96% | $586.44 | +4.40% | $807.26 | +37.7% | 🔴 |
-| 4 | GEV | GE Vernova | 3.90% | $785.17 | **+6.78%** | $1,145.28 | +45.9% | 🔴 |
-| 5 | UNP | Union Pacific | 3.35% | $302.24 | +1.94% | $329.96 | +9.2% | ⚡ |
-| 6 | DE | Deere & Company | 3.12% | $670.16 | +2.43% | $701.36 | +4.7% | ⚡ |
-| 7 | BA | Boeing | 2.55% | $169.49 | +1.35% | $233.04 | +37.5% | 🔴 |
-| 8 | UBER | Uber Technologies | 2.54% | $64.56 | **-3.11%** | $98.16 | +52.0% | 🔴 |
-| 9 | ETN | Eaton Corp | 2.42% | $342.78 | **+5.17%** | $461.30 | +34.6% | 🔴 |
-| 10 | **ADP** 🆕 | Automatic Data Processing | 2.36% | $320.06 | +0.20% | $304.94 | -4.7% | 🔥 |
+| 1 | GE | GE Aerospace | **6.49%** | $346.19 | **+2.78%** | $377.36 | +9.0% | ⚡ |
+| 2 | RTX | RTX Corp | 5.06% | $206.04 | -0.11% | $227.67 | +10.5% | ⚡ |
+| 3 | CAT | Caterpillar | 4.96% | $530.00 | **-9.62%** | $798.22 | +50.6% | 🔴 |
+| 4 | GEV | GE Vernova | 3.90% | $684.93 | **-12.77%** | $1,121.49 | +63.7% | 🔴 |
+| 5 | UNP | Union Pacific | 3.35% | $286.60 | **-5.17%** | $332.79 | +16.1% | ⚠️ |
+| 6 | DE | Deere & Company | 3.12% | $629.22 | **-6.11%** | $703.32 | +11.8% | ⚠️ |
+| 7 | BA | Boeing | 2.55% | $159.87 | **-5.68%** | $233.07 | +45.8% | 🔴 |
+| 8 | UBER | Uber Technologies | 2.54% | $60.37 | **-6.49%** | $96.65 | +60.1% | 🔴 |
+| 9 | ETN | Eaton Corp | 2.42% | $320.37 | **-6.54%** | $456.85 | +42.6% | 🔴 |
+| 10 | ADP | Automatic Data Processing | 2.36% | $311.30 | -2.15% | $314.06 | +0.9% | ⚡ |
 
-> 🔥 = Record / strong momentum | ⚡ = Neutral, over its 50D | ⚠️ = Mixed | 🔴 = Below its 50D and 200D. Prices = Fri Dec 4 close; weekly change vs the settled Nov 27 daily bar. Targets = Yahoo mean (pulled Dec 4): GEV $1,148.46 → $1,145.28; the others within a dollar. **Weights refreshed this week** (Yahoo funds_data): GE 5.88% → 6.49%, CAT 5.38% → 4.96%, GEV 4.29% → 3.90%, ETN 2.70% → 2.42%. **ADP enters the top ten** at a record close on the two-year bars, 4.7% over its mean target; **LMT leaves**. Also tracked: **LMT $627.11 (+4.12%)**, PH $951.10 (+4.25%), HON $232.74 (+1.86%), **UPS $119.10 (+5.74%)**, FDX $324.28 (+4.07%), CSX $52.36 (+2.19%), MMM $192.04 (+0.42%), ITW $288.23 (+1.44%).
+> 🔥 = Record / strong momentum | ⚡ = Neutral, over its 50D | ⚠️ = Mixed | 🔴 = Below its 50D and 200D. Prices = Fri Dec 11 close; weekly change vs the settled Dec 4 daily bar. Targets = Yahoo mean (pulled Dec 11): GEV $1,145.28 → $1,121.49; CAT $807.26 → $798.22; ADP $304.94 → $314.06. **Weights:** Yahoo funds_data returned the same top ten as last week; carried. Also tracked: LMT $610.34 (-2.67%), PH $935.62 (-1.63%), HON $227.76 (-2.14%), MMM $186.55 (-2.86%), ITW $274.45 (-4.78%), **UPS $109.63 (-7.95%)**, **FDX $297.66 (-8.21%)**, **CSX $48.37 (-7.62%)**.
 
-**Concentration Risk:** Top 3 = 16.5%, top 10 = 36.8%: a broad fund. By weight × move, GE and GEV added about 0.26 points each, CAT 0.22, RTX 0.20, ETN 0.13; Uber cost 0.08. The top ten account for about 1.2 of the 3.07 points; the other 68 names about 1.9. **Seventeen of eighteen tracked large names rose**, the second broad week in a row.
+**Concentration Risk:** Top 3 = 16.5%, top 10 = 36.8%. By weight × move the top ten cost about **1.7 of the 4.17 points**: GEV -0.50, CAT -0.48, DE -0.19, UNP -0.17; GE added 0.18. The other 68 names cost about 2.5. **Seventeen of eighteen tracked large names fell**: last week's broad rally became a broad decline.
 
 **Sector Lanes:**
-- **AI power and electrical — up four days, down Friday.** **GEV +6.8%** (+5.6% Monday; MarketWatch noted it outperforming), **ETN +5.2%** (+6.3% Tuesday), then -6.7% and -3.7% Friday with the AI sell-off. The WSJ wrote that a bipartisan energy bill has many winners (Dec 2, headline). Both still under their 50D and 200D.
-- **Machinery.** **CAT +4.4%**: Investing.com explained why it made a Dec 1 picks list on highways and AI data centers; **PH +4.3%**; **DE +2.4%** (+3.1% Thursday). Jefferies named its 2027 machinery top picks Friday (Investing.com; names not read).
-- **Aerospace and defense.** **GE +4.0%**, **RTX +3.9%** (up all five days, highest close since Aug 31), **LMT +4.1%**: Stocktwits reported multi-billion-dollar contracts for Lockheed this week, and it unveiled a lower-cost JASSM variant for European partners (InvestorsHub). **BA +1.4%**: FedEx ordered 16 Boeing freighters (Investing.com, Dec 1) and Archer closed its purchase of Boeing's drone and VTOL units (IBD); then -2.4% Friday on Bloomberg's report that 737 factory delays in Kansas threaten the production ramp.
-- **Transports.** **UPS +5.7%** to $119.10, over its mean target ($116.04); its CEO pointed to drug and data-center logistics as the next growth drivers (WSJ, Reuters, Dec 2). **FDX +4.1%**, **UNP +1.9%**, **CSX +2.2%**. **UBER -3.1%**, the only decliner, down three of five days; no single headline.
+- **AI power and machinery — the epicenter.** **CAT -9.6%**: -3.9% Monday, then **-7.8% Thursday** as Proactive reported Nscale's Monarch data-center pause, Wells Fargo flagged the project's financing and Barclays its backlog impact (Stocktwits); MarketWatch had Caterpillar leading the Dow's 1,613-point fall. On Friday Nscale said it is not selling Monarch (Stocktwits). **GEV -12.8%** (-6.8% Monday, -6.7% Thursday) to its lowest close since Jan 26; **ETN -6.5%** (-4.3% Monday, -4.9% Thursday). **DE -6.1%**.
+- **Aerospace and defense — the one place that held.** **GE +2.8%**, IBD's Stock of the Day Friday (+3.3%) on defense demand and the commercial outlook, its highest close since Aug 26. **RTX -0.1%**, LMT -2.7%: L3Harris won a $544M Lockheed contract for Viper Shield (Stocktwits) and Lockheed booked a missile-defense test (Stocktwits). **BA -5.7%**: Boeing plans to cut about 2,500 commercial jobs, roughly 5% of that workforce, which could slow the 737 (IBD, InvestorsHub, Dec 9), and the WSJ reported it cannot build wings fast enough for MAX orders.
+- **Transports — downgrades.** **FDX -8.2%** (lowest close since Oct 19), **UPS -8.0%** after JPMorgan cut it to Underweight on 2027 labor costs (Investing.com, Stocktwits), **CSX -7.6%** after Jefferies cut it to Hold (Investing.com) and Deutsche Bank downgraded two transports, **UNP -5.2%**.
+- **Uber.** **-6.5%** to the lowest close on the 52-week bars; Arete cut it to Sell and Wells Fargo cut it on the robotaxi threat from Tesla and Waymo (Stocktwits, Investing.com).
 
-**Cecil Fundamental Read:** **GE, my small position from $285.64, is up 17.9%. LMT, my third from $567.08, is up 10.6%.** CAT rose 4.4% and I hold it without adding; at **18.2x** forward it is no longer the cheap name it was in October, and the margin question waits for Feb 2. **ETN is still first on my list at 20.8x and I still have not started it**: the targets stopped falling this week, but Friday showed it still trades with the AI names. The ISM at 55.4 is the first hard number that supports the machinery bounce; I note that the price got there before the data did. **DE at 29.3x** after a trough call is priced for the recovery; I watch. ADP at a record and over its target is a payroll processor, not a factory; I do not buy it as an industrial.
+**Cecil Fundamental Read:** **GE, my small position from $285.64, is up 21.2%. LMT, my third from $567.08, is up 7.6%.** Defense is doing what I bought it for. **CAT fell 9.6% and I hold it**; at **16.5x** forward it is cheaper than last week's 18.2x, but the reason is a customer's data center, and I want to know how much of the backlog is Monarch-type projects before I add. **ETN at 19.5x** is still first on my list and I still have not started it; Thursday showed again that it trades with the AI names. GEV at 25.8x after a 13% week is not cheap enough to call a bargain while the demand question is open.
 
 ---
 
@@ -62,13 +62,13 @@ Week path: Mon $166.95 (+0.8%), Tue **$170.02** (+1.8%), Wed $170.88 (+0.5%), Th
 
 | Ticker | Name | Market Cap | Price | W/W Change | Catalyst / Note | Council Read |
 |---|---|---|---|---|---|---|
-| AZZ | AZZ Inc | **$3.91B** ✓ | $130.73 | +2.3% | No fresh headline (Finviz feed checked); **reports Jan 6** (Yahoo) | ⚠️ Over its 20D ($128.76); under its 50D ($132.73) and 200D ($137.90). |
-| PRIM | Primoris Services | **$3.54B** ✓ | $67.30 | **+16.0%** | No company headline; +12.0% Tuesday and +6.2% Wednesday as GEV and ETN rose, and the WSJ's energy-bill piece tagged it (Dec 2, headline) | ⚠️ Back over its 20D ($64.80); under its 50D ($70.77) and far under its 200D ($102.79). -5.4% Friday with the AI-power names. |
-| TRN | Trinity Industries | **$2.41B** ✓ | $30.83 | +0.7% | No new headline | ⚡ Over its 20D and 50D ($27.96); 10 cents under its 200D ($30.93). |
-| BLBD | Blue Bird | **$1.46B** ✓ | $43.01 | **-24.5%** | **Dec 2 report:** a record year and a clean Q4 beat, then a **halved FY27 profit outlook** for an "investment year" (Earnings Whispers, Investing.com, InvestorsHub) | 🔴 -24.2% Thursday; lowest close since Jul 21, 2025; RSI 25.4. A guidance cut, not a corporate action. Next report Feb 10 (Yahoo). |
-| MATV | Mativ Holdings | **$0.61B** ✓ | $10.98 | -7.3% | No new headline | ⚠️ -8.8% Wednesday; back under its 20D and 50D ($11.49), over its 200D ($9.87). |
+| AZZ | AZZ Inc | **$3.70B** ✓ | $123.55 | -5.5% | No fresh headline (Finviz feed checked); **reports Jan 6** (Yahoo) | 🔴 -5.2% Thursday; back under its 20D ($127.52), 50D ($131.83) and 200D ($137.71). The first print on the list. |
+| PRIM | Primoris Services | **$3.37B** ✓ | $64.25 | -4.5% | No company headline; traded with GEV and ETN again (-4.7% Monday, -6.8% Thursday) | ⚠️ Just over its 20D ($63.52); far under its 50D ($69.89) and 200D ($100.46). Still AI-power beta. |
+| TRN | Trinity Industries | **$2.29B** ✓ | $29.30 | -5.0% | No new headline | ⚠️ Lost its 20D ($30.00) and 200D ($30.83); over its 50D ($28.29). |
+| BLBD | Blue Bird | **$1.34B** ✓ | $39.41 | **-8.4%** | No new headline; the Dec 2 halved FY27 outlook carried | 🔴 Its lowest close since Jun 4, 2025; RSI 26.3. The guide cut is still being priced. |
+| MATV | Mativ Holdings | **$0.55B** ✓ | $9.94 | **-9.5%** | No new headline | 🔴 -12.0% Thursday, +5.1% Friday; under its 20D ($10.90) and 50D ($11.35), just over its 200D ($9.86). |
 
-*Caps verified via Yahoo marketCap at the Dec 4 close — all five sub-$5B. No graduations, no swaps: BLBD's catalyst came as the page expected, and the guide cut is the reason to keep watching it into the next print, not to drop it. No move reached ±30%; BLBD's -24.5% was checked anyway and is the guidance.*
+*Caps verified via Yahoo marketCap at the Dec 11 close — all five sub-$5B. No graduations, no swaps. All five fell, each 4.5% or more on Thursday alone, with no company news: this week the small caps traded as a group with the sector. No move reached ±30%.*
 
 ---
 
@@ -77,18 +77,19 @@ Week path: Mon $166.95 (+0.8%), Tue **$170.02** (+1.8%), Wed $170.88 (+0.5%), Th
 | Level | Price | Significance |
 |---|---|---|
 | 52W High (adjusted) | $187.69 | Aug intraday; high close $186.01 (Aug 14) |
-| Week High | $173.04 | Thursday intraday |
-| 200-Day MA | $172.43 | **Thursday closed 15 cents under it**; a twelfth Friday under it |
-| Current Price | $170.65 | Friday close, bottom of the day's range |
-| Second-Third Entry | $170.02 | Tuesday's close |
-| 50-Day MA | $167.49 | **Retaken Tuesday**; the second third's stop |
-| 20-Day MA | $166.28 | Turned up Thursday and Friday |
-| Starter Entry | $162.47 | Nov 23 |
+| 200-Day MA | $172.20 | 5.0% above; a thirteenth Friday under it |
+| Second-Third Entry (closed) | $170.02 | Out at Monday's $166.91 |
+| Week High | $169.02 | Monday intraday |
+| 50-Day MA | $167.17 | **Lost Monday**; Wednesday's one close over it did not hold |
+| 20-Day MA | $165.66 | Price 1.3% under it |
+| Current Price | $163.53 | Friday close |
+| Starter Entry | $162.47 | Nov 23; Thursday closed one cent under it |
+| Week Low | $162.29 | Thursday intraday |
 | Stop / March Closing Low | $155.81 | A close under it ends the position |
-| 52W Low | $145.48 | Adjusted bars |
-| RSI (14) | 56.6 | From 49.7. UPS 72.2, RTX 64.7, MMM 64.6 the highest; UBER 39.8 the lowest |
+| 52W Low | $151.64 | Adjusted bars |
+| RSI (14) | 44.6 | From 56.6. RTX 61.8, GE 60.3 the highest; UBER 28.5 the lowest |
 
-**Marky Setup Assessment:** Two-thirds on: $162.47 and $170.02. **The last third needs a close over the 200D ($172.43)**; Thursday missed by 15 cents and Friday turned away at the open. Stops: a close under the **50D ($167.49)** takes the second third; a close under **$155.81** takes everything. Leadership is broad, seventeen of eighteen up, and the ISM supports it; volume does not yet. If the next try at the 200D comes on volume over 8.6M, I finish the position.
+**Marky Setup Assessment:** One-third on, the starter from $162.47. The second third came off at Monday's $166.91. **I re-add on two closes over the 50D ($167.17)**, not one: Wednesday's single close over it was gone the next day. The last third still needs a close over the 200D ($172.20). Stop on everything: a close under **$155.81**. Thursday's volume, 1.5x the 20D on a close at the low, is the first real distribution day since the November low; a second one under $162 would make me reconsider the starter before the stop.
 
 ---
 
@@ -96,22 +97,23 @@ Week path: Mon $166.95 (+0.8%), Tue **$170.02** (+1.8%), Wed $170.88 (+0.5%), Th
 
 | Factor | Level | Direction | Read |
 |---|---|---|---|
-| **ISM Manufacturing** | **55.4** (Nov), from 55.5; 11th month of expansion; prices-paid share 44.3% from 53.1% (via search; report not read) | ▶ | 🟢 Strong and steady; contradicts the halved regional surveys |
-| Regional Fed surveys | Empire 7.8, Philly 6.3 (November; carried) | ▼ | 🟡 Outranked by the national print |
-| Labor | **November payrolls fell; unemployment 4.0%** (Reuters, headline; figure not read) | ▼ | 🟡 Hiring stalled, layoffs low |
-| 10Y Treasury | **5.08% Thu** (par), **5.02% Fri** (^TNX) | ▲ | 🔴 Over 5% Tue–Thu, first since Nov 19 |
-| 2Y / Fed | **4.86% Thu** (par, +17bp); FOMC Dec 8–9; brokers forecast hikes (Reuters, Citi) | ▲ | 🔴 Hike risk for capex financing |
-| Copper | **$5.68 (Fri evening, HG=F)**, from $5.52 | ▲ (provisional) | 🟡 Firming |
-| WTI | **$83.07 (Fri evening, CL=F)** vs $83.08 settled (CLF27) | ▶ (provisional) | 🟡 Flat |
-| DXY | **104.94 (Fri evening, DX-Y.NYB)**, from 104.01 | ▲ | 🔴 Over the 101 line (standing issue); a headwind for exporters |
-| Credit | HY OAS **3.48%** (Dec 3, FRED), from 3.68% | ▼ | 🟢 Tighter |
-| China | U.S. warned companies of rising business risks in China ahead of a Trump–Xi summit (Investing.com, Nov 30) | ▶ | 🟡 Boeing's 50-jet order sits on this |
-| Defense | Multi-billion-dollar Lockheed and Amentum contracts (Stocktwits); no cancellations found | ▲ | 🟢 |
-| AI data-center power | Energy bill "has many winners" (WSJ); GEV/ETN/PRIM sold Friday with the AI trade | ▶ | 🟡 Still trades as AI beta |
-| Durable goods / freight | Not re-sourced this week | — | — |
-| VIX | **21.67** (23.81) | ▼ | 🟡 |
+| **AI data-center capex** | Nscale's Monarch pause (Proactive); Wells Fargo on Monarch financing, Barclays on CAT backlog (Stocktwits); Morgan Stanley on power-gen demand (Investing.com); Blue Owl shelved a $25B data-center sale (Bloomberg) | ▼ | 🔴 The doubt moved from chips to the equipment that powers the build-out |
+| ISM Manufacturing | 55.4 (Nov, carried; next print early January) | ▶ | 🟢 No new print this week |
+| Small business / trade | NFIB 95.2 vs 98.5 expected; October trade deficit -$120.3B (Finviz calendar) | ▼ | 🟡 |
+| Growth | Atlanta Fed GDPNow Q4 **1.5%** from 3.1% (Finviz calendar) | ▼ | 🔴 Halved in a week |
+| 10Y Treasury | **4.88%** (Treasury par, Fri), from 5.01% | ▼ | 🟡 Back under 5% — on growth worry |
+| 2Y / Fed | **Hiked 25bp to 4.00–4.25%** Dec 9; 2Y par 4.74%; 2027 median dot 4.6% | ▲ | 🔴 Higher cost of capex financing |
+| Copper | **$5.49 (Fri evening, HG=F)**, from $5.58 | ▼ (provisional) | 🟡 |
+| WTI | **$76.95 (Fri evening, CL=F)** vs $83.15 last week's bar | ▼ (provisional) | 🟡 About -7.5%; Bloomberg tied Friday's drop to growth worries. Good for airlines and transports' fuel bills |
+| DXY | **105.49 (Fri evening, DX-Y.NYB)**, from 104.90 | ▲ | 🔴 Over the 101 line (standing issue); Thursday's 105.67 the highest close on the 52-week bars |
+| Credit | HY OAS **not re-sourced** (FRED timed out) | — | — |
+| China | Not re-sourced this week | — | — |
+| Defense | L3Harris $544M Lockheed contract (Viper Shield); Lockheed missile-defense test (Stocktwits); no cancellations found | ▲ | 🟢 |
+| Freight / transports | JPMorgan cut UPS to Underweight; Jefferies cut CSX to Hold; Deutsche Bank downgraded two transports (Investing.com) | ▼ | 🔴 |
+| Durable goods | Not re-sourced this week | — | — |
+| VIX | **23.25** (21.67) | ▲ | 🔴 Thursday 26.23 |
 
-**Ophelia Verdict:** Is the price justified by the data? This week, yes, mostly: a 55.4 ISM with falling input prices justifies a machinery recovery better than two regional surveys argue against it. **Machinery from cautious to neutral.** **Power and electrical cautious**, unchanged: Friday showed GEV and ETN still fall with the chip stocks, whatever the energy bill does. **Defense neutral-positive**, unchanged. **Rails and parcels neutral.** Leadership is broad, not narrow: seventeen of eighteen large names rose for a second week. What keeps me short of positive is the 10-year over 5% and the 200D still overhead.
+**Ophelia Verdict:** Is the price justified by the data? This week the price fell on a question, not on data: no ISM, no durable goods, but one paused data center and two analysts asking who finances the rest. **Machinery back from neutral to cautious**: Caterpillar's backlog is now tied to AI financing in the market's mind. **Power and electrical stays cautious.** **Aerospace and defense neutral to positive**: the only lane that held. **Transports cautious** on three downgrades. Leadership was not narrow this week; it was absent.
 
 ---
 
@@ -119,82 +121,83 @@ Week path: Mon $166.95 (+0.8%), Tue **$170.02** (+1.8%), Wed $170.88 (+0.5%), Th
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### This Week's Story: The Data Agrees
+### This Week's Story: The AI Question Reaches the Machines
 
-XLI rose **3.07% to $170.65**; SPY -0.03%, XLK +0.41%. Industrials were the best of the four Grid A sectors.
+XLI fell **4.17% to $163.53**, worse than SPY (-3.1%) and XLK (-3.0%). Last week's ISM-backed rally is gone, and with it the fund's 50D.
 
-**Catalyst 1 — The ISM (Mon Dec 1):** November manufacturing printed 55.4, close to October's 55.5 and the eleventh month of expansion, with the prices-paid share falling (via search). Two weeks after the Empire and Philly Fed surveys halved, the national number said the factory economy is still expanding. XLI rose 1.8% Tuesday and took back its 50D.
+**Catalyst 1 — Monday's slide (Dec 7):** XLI -2.2%, led by GEV -6.8%, ETN -4.3% and CAT -3.9%. We found no single headline for Monday; the AI-power names fell the same day Nvidia fell 5.7%.
 
-**Catalyst 2 — Orders and contracts (Dec 1–4):** FedEx ordered 16 Boeing freighters; Lockheed and Amentum won large contracts and Lockheed unveiled a cheaper JASSM for Europe; UPS's CEO laid out a growth plan in drug and data-center logistics; Archer closed its purchase of Boeing's drone units. RTX rose every day.
+**Catalyst 2 — Downgrades and layoffs (Tue–Wed):** Jefferies cut CSX to Hold (Dec 8). Boeing prepared to cut about 2,500 commercial-aircraft jobs as 737 production struggles (InvestorsHub, IBD), and the WSJ reported it cannot build wings fast enough for MAX orders. Arete cut Uber to Sell. Wednesday the fund bounced 1.1% into the Fed's 25bp hike.
 
-**Catalyst 3 — Power runs, then trips (Mon–Fri):** GE Vernova rose 14.5% in four days and Eaton 9.2%, then fell 6.7% and 3.7% on Friday when a report that OpenAI missed its revenue plan and Nvidia's delayed 10-Q hit everything tied to AI spending.
+**Catalyst 3 — Monarch (Thu Dec 10):** Proactive reported Caterpillar sliding on Nscale's pause of its Monarch AI data center; Wells Fargo flagged the project's financing risks and Barclays a possible backlog impact (Stocktwits). CAT closed -7.8% and led the Dow's 1,613-point drop, with all 30 Dow stocks down at one point (MarketWatch). JPMorgan cut UPS to Underweight and Morgan Stanley flagged power-generation demand risks. XLI -3.6% on 14.0M shares.
 
-**Catalyst 4 — Small-cap warning (Dec 2):** Blue Bird closed a record year and halved its fiscal 2027 profit outlook for an "investment year"; the stock fell 24%.
+**Catalyst 4 — A partial bounce (Fri Dec 11):** Oil fell about 6% and the fund rose 0.7%. GE Aerospace rose 3.3% as IBD's Stock of the Day; Nscale said it is not selling Monarch. Wells Fargo cut Uber again on the robotaxi threat, and it closed at its lowest on the 52-week bars.
 
-**The Bottom Line:** Last week the bounce had orders and no data. This week it got the data: ISM held at 55.4, and leadership was broad, defense and transports alongside machinery. The fund came within 15 cents of its 200D on Thursday. What it lacks is volume, and the AI-power names still move with chips, which Friday showed.
+**The Bottom Line:** The industrials trade of 2026 has two engines: the factory cycle and the AI build-out. Last week the ISM said the first one was fine. This week one paused data center showed how much of Caterpillar, GE Vernova and Eaton's price rests on the second — and on whether the projects can be financed at a 4.25% fed funds rate. Defense was the only lane that held; the transports were downgraded on their own.
 
 ---
 
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
+
+Dates are Yahoo Finance calendar dates pulled Dec 11, not company-confirmed; EPS is the Yahoo consensus mean.
 
 | Company | Ticker | Date | EPS Est. | What to Watch |
 |---|---|---|---|---|
 | **AZZ** | AZZ | **Jan 6** (Yahoo) | $1.87 | Small-cap watch name; galvanizing volumes |
 | **3M** | MMM | Jan 19 | $2.03 | — |
 | **GE Aerospace** | GE | Jan 21 | $2.03 | Engine deliveries; Cecil's position |
-| **RTX / Union Pacific / Boeing / Lockheed / UPS** | RTX / UNP / BA / LMT / UPS | Jan 26 | $1.83 / $3.31 / -$0.76 / $8.34 / $2.77 | BA's 737 ramp after the Kansas delays |
-| **GE Vernova / ADP** | GEV / ADP | Jan 27 | $6.95 / $2.92 | GEV backlog vs the target cuts |
+| **RTX / Union Pacific / Boeing / Lockheed / UPS** | RTX / UNP / BA / LMT / UPS | Jan 26 | $1.83 / $3.31 / -$0.77 / $8.34 / $2.77 | BA's 737 ramp after the layoffs; UPS labor costs |
+| **GE Vernova / ADP** | GEV / ADP | Jan 27 | $7.02 / $2.92 | GEV orders after the Monarch pause |
 | **Parker / Honeywell / CSX** | PH / HON / CSX | Jan 28 | $8.87 / $2.45 / $0.52 | — |
-| **Caterpillar / Eaton / FedEx / ITW** | CAT / ETN / FDX / ITW | Feb 2 | $6.46 / $4.14 / $6.46 / $2.99 | CAT margins (Cecil); ETN data-center orders |
-| **Uber / Deere** | UBER / DE | Feb 3 / Feb 11 | $0.97 / $2.95 | DE's trough call |
+| **Caterpillar / Eaton / FedEx / ITW** | CAT / ETN / FDX / ITW | Feb 2 | $6.45 / $4.14 / $6.46 / $3.00 | CAT's data-center backlog (Cecil); ETN orders |
+| **Uber / Deere** | UBER / DE | Feb 3 / Feb 11 | $0.97 / $2.92 | Uber on robotaxi competition |
 
-> Dates are Yahoo Finance calendar dates (pulled Dec 4), not company-confirmed; EPS is the Yahoo consensus mean. **Resolved this week:** Blue Bird (Dec 2): record year, halved FY27 profit outlook. Estimate changes against last week's page were **not itemized** this run. Small caps: AZZ Jan 6, BLBD Feb 10, TRN Feb 11, MATV Feb 17, PRIM Feb 22 (Yahoo).
+> **Changes against last week's page:** GEV $6.95 → $7.02; DE $2.95 → $2.92; CAT $6.46 → $6.45; ITW $2.99 → $3.00; BA -$0.76 → -$0.77. Dates unchanged. Small caps: PRIM Feb 22, TRN Feb 11, BLBD Feb 10, MATV Feb 17 (Yahoo).
 
-**Marky's Binary Event Read:** The FOMC Dec 8–9 and CPI Dec 10 are the binaries. I hold two-thirds into them, stops at the 50D and $155.81.
+**Marky's Binary Event Read:** No large-cap industrial reports until January. The next data that matters is the December ISM in early January. Until then the binary is the AI-financing headline flow, and I hold one third into it.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- A close over the **200D ($172.43)** on volume over the 20D; then the $186.01 high close
-- ISM stays over 55 and the Fed holds after a weak jobs report
-- Defense and aerospace orders keep coming; the Trump–Xi summit protects Boeing's China order
+- Two closes over the **50D ($167.17)**; then the 200D at $172.20 on volume and the $186.01 high close
+- Nscale's Monarch resumes or finds a buyer; other data-center projects confirm financing
+- Lower oil and yields help transports and airlines; defense orders keep coming
 
 ### 🔴 Bear Case
-- A close under the **50D ($167.49)**; then $162.47 and the **$155.81** stop
-- A hike with the 10-year over 5%; the dollar over 105
-- The AI-capex doubts spread from chips to power equipment orders (GEV, ETN, PRIM)
-- Boeing's 737 ramp slips further
+- A second distribution day under **$162**; then the **$155.81** stop
+- More data-center pauses or shelved sales: the doubt moves from Caterpillar to GEV and ETN orders
+- The Fed signals a second hike; the dollar over 106
+- Boeing's layoffs slow the 737 ramp further
 
 ### ⚠️ The Wild Card
-**Two economies in one sector.** The ISM says factories are fine; Friday's sell-off says the AI build-out is in question. GE Vernova, Eaton and Primoris sit in both. If the AI doubt grows, the sector's best-performing lane this year becomes its weakest even while the ISM stays at 55.
+**Who finances the build-out, part two.** In tech the question was whether OpenAI can pay its suppliers. In industrials it is whether the developers building the data centers can borrow at today's rates. Monarch is one project; Blue Owl shelving a $25B data-center sale the same week says it may not be the only one.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-- **Ophelia (Macro):** *"ISM 55.4 with falling prices: the data finally backs the bounce. Machinery up to neutral; power stays cautious after Friday; defense neutral-positive. The 10-year over 5% keeps me short of positive."*
-- **Cecil (Value):** *"GE +17.9% on my small position, LMT +10.6% on my third, CAT held without adding. ETN still first on the list, still not started: it still trades with the chips."*
-- **Marky (Momentum):** *"Second third on at $170.02 when the 50D came back. Thursday missed the 200D by 15 cents. Last third on a close over $172.43 with volume; stops at the 50D and $155.81."*
+- **Ophelia (Macro):** *"No new data, one big question: who finances the data centers. Machinery back to cautious, power stays cautious, transports cautious after three downgrades. Defense is the only lane I like."*
+- **Cecil (Value):** *"GE +21.2% on my small position, LMT +7.6% on my third, CAT held without adding until I know how much of its backlog looks like Monarch. ETN still first on the list, still not started."*
+- **Marky (Momentum):** *"Second third off at Monday's $166.91. Thursday was a distribution day. One third on from $162.47; re-add on two closes over the 50D; everything off under $155.81."*
 
-**Consensus:** Marky two-thirds long; Cecil holds CAT, GE and his LMT third and starts nothing; Ophelia upgrades machinery to neutral. A close over $172.43 is the next step; a close under $167.49 is the first warning.
+**Consensus:** Marky one-third long; Cecil holds CAT, GE and his LMT third and starts nothing; Ophelia cuts machinery back to cautious. Two closes over $167.17 are the next step; a second heavy close under $162 is the warning.
 
 ---
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 4 evening): XLI, GE, RTX, CAT, GEV, UNP, DE, BA, UBER, ETN, ADP, LMT, PH, HON, UPS, FDX, CSX, MMM, ITW and small caps (AZZ, PRIM, TRN, BLBD, MATV) daily bars through Dec 4 (every last bar dated Dec 4); weekly changes vs settled Nov 27 closes (UNP and LMT restated by the adjusted bars); mean targets, forward P/E, caps; funds_data top-10 weights (**refreshed this week**); Yahoo earnings dates. CSVs in the workspace folder 2026-12-04/grid-a: ind_*.csv, bars_summary.json, info.json
-- ISM November manufacturing via search (ISM's "PMI Reports Roundup: November Manufacturing" blog, investingLive); the ISM report itself was not read
-- U.S. Treasury par curve (latest row Dec 3); FRED HY/IG OAS through Dec 3; data/market_state.json (settled WTI $83.08, CLF27)
-- Headlines read via the Finviz news feed (Nov 30–Dec 4), articles not read: Earnings Whispers, Investing.com, InvestorsHub (Blue Bird); Investing.com (FedEx–Boeing freighters; Boeing 737 bottlenecks; Caterpillar on the Dec 1 list; Jefferies machinery picks; China business-risk warning); Bloomberg (737 delays in Kansas); IBD (Archer–Boeing units); Stocktwits and InvestorsHub (Lockheed contracts, JASSM variant); WSJ and Reuters (UPS CEO; energy bill); MarketWatch (GEV, ETN)
-- Not re-sourced this week: durable goods and freight data; the payroll figure; Jefferies' named picks; any cause for Uber's decline and for MATV's Wednesday drop; catalysts for AZZ, TRN, MATV; estimate changes vs last week's calendar
-- **Corrections to last week's page:** UNP's Nov 27 close reads $296.49 on the adjusted bar (page: $297.89) and LMT $602.31 ($605.88). The weights the page called stale were refreshed; ADP replaces LMT in the top ten
-- **Trigger check:** XLI +3.07% (under 5%); no major industrial earnings miss (Blue Bird is a small-cap guide cut, not a miss); ISM 55.4 is not a shock; no defense cancellation found. **No issue opened.**
-- Repo cross-checks: prior revision of this page (Nov 27); data/market_state.json; open issues (#234 last week's industrials trigger)
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 11 evening): XLI, eighteen large names, small caps (AZZ, PRIM, TRN, BLBD, MATV) daily bars through Dec 11 (every last bar dated Dec 11); weekly changes vs settled Dec 4 closes (all equal last week's page); mean targets, forward P/E, caps; funds_data top-10 weights (unchanged); Yahoo earnings dates. CSVs in the workspace folder 2026-12-11-grid-a: bars/*.csv, data.json
+- U.S. Treasury daily par yield curve (latest row Dec 11); Federal Reserve press release Dec 9 (via search); Finviz economic calendar Dec 7–11 (NFIB, trade balance, GDPNow, FOMC)
+- Headlines read via the Finviz news feed (Dec 8–11), articles not read: Proactive (Caterpillar slides on Nscale pause), Stocktwits (Wells Fargo and Barclays on Monarch and CAT; Nscale not selling Monarch; JPMorgan cuts UPS; Arete cuts Uber; Uber near two-year low; L3Harris–Lockheed Viper Shield; Lockheed missile-defense test), MarketWatch (CAT leads the Dow's 1,613-point drop; all 30 Dow stocks down; AI pressures beyond tech), Investing.com (JPMorgan cuts UPS; Jefferies cuts CSX; Deutsche Bank transports; Wells Fargo cuts Uber and Lyft; Morgan Stanley on Cummins), IBD (Boeing to cut 5%; GE Stock of the Day), InvestorsHub (Boeing 2,500 jobs), WSJ (Boeing wings), Bloomberg (Blue Owl shelves data-center sale; oil)
+- Not re-sourced this week (carried or omitted): durable goods, freight volumes, China, HY OAS (FRED timed out), defense budget; a cause for Monday's GEV/ETN/CAT drop; catalysts for AZZ, PRIM, TRN, BLBD, MATV (no fresh headlines)
+- **Corrections to last week's page:** none needed; every Dec 4 close matches the bars
+- **Trigger check:** XLI -4.17% (under 5%); no major industrial earnings report this week; no ISM print; no defense contract cancellation found. The Monarch pause is an AI-capex catalyst, not on the trigger list. **No issue opened**
+- Repo cross-checks: prior revision of this page (Dec 4); open issues (#234, #217 earlier industrials triggers)
 
 ---
 
-*Last updated by Saturday Research Crew: **2026-12-04** (Friday-night run; covering week ended Fri Dec 4, 2026)*
+*Last updated by Saturday Research Crew: **2026-12-11** (Friday-night run; covering week ended Fri Dec 11, 2026)*
 *Next update: Every Saturday 10:00 AM ET*
 *Data sources: Yahoo Finance, ISM, Federal Reserve, U.S. Treasury / FRED, company IR, Bloomberg, Dow Jones Newswires, market data feeds*
