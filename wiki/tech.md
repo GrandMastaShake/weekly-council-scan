@@ -2,30 +2,30 @@
 
 > **Sector:** Information Technology | **ETF:** Technology Select Sector SPDR (XLK) | **Expense Ratio:** 0.08%
 >
-> *"XLK finished the week up 0.41% at $160.81, but the week was two different markets. Through Thursday the fund rose 4.3% to $167.09, led by a cybersecurity surge after Apple, Google and Microsoft joined the NSA in warning that AI threatens today's encryption (Reuters). Friday took almost all of it back: -3.76%, the worst day since Nov 20, after a report that OpenAI trailed its internal revenue target by nearly 20% and Nvidia delayed its 10-Q, admitting material weaknesses in its internal controls (WSJ, Reuters). NVDA fell 7.8% Friday and 7.6% on the week; MSFT fell 8.7%. PANW rose 27.2% and entered the top ten. The fund closed 12 cents over Marky's $160.69 line, on the day's low."*
+> *"XLK fell 2.95% to $156.07. Through Wednesday the fund climbed back to $160.87, a close over Marky's $160.69 line at the top of the day's range, as Broadcom beat after the bell and Nvidia filed its delayed 10-Q. Thursday erased it: -4.15%, the worst day since Nov 20, the morning after the Fed raised rates a quarter point to 4.00–4.25% and its dots moved toward more hikes; MarketWatch counted only 29 S&P 500 stocks up that day. Friday bounced 1.2% as oil fell. NVDA -8.1% gave back everything since Huang's return (MarketWatch); AVGO +10.6% was the best of the top ten. Microsoft closed under its 200-day."*
 
 ---
 
 ## ETF SNAPSHOT
 
-| Metric | Current | 1W Ago (Nov 27) | Change |
+| Metric | Current | 1W Ago (Dec 4) | Change |
 |---|---|---|---|
-| Price | $160.81 | $160.15 (settled) | **+0.41% W/W**; through Thursday +4.33%, Friday -3.76% |
-| 52W Range | $126.38 – $203.25 | $126.38 – $203.25 | Record close $202.00 (Oct 6); price is 20.4% under it |
-| AUM | ~$110.1B | ~$118.7B | Yahoo totalAssets **refreshed this week** after three stale weeks |
-| YTD Return | +12.0% (price basis*) | +11.5% | +0.5 pts |
-| 1Y Return | +11.5% | +14.8% | 252-session daily-bar basis |
-| P/E Ratio | ~24.7 (Yahoo trailing) | ~28.2 | The Yahoo figure was refreshed; the drop is mostly the data refresh, not the price |
-| Dividend Yield | ~0.52% | ~0.47% | Yahoo figure, refreshed |
-| Beta | 1.64 (3Y) | 1.56 | Yahoo figure, refreshed |
+| Price | $156.07 | $160.81 (settled) | **-2.95% W/W**; Thursday alone -4.15% |
+| 52W Range | $126.38 – $203.25 | $126.38 – $203.25 | Record close $202.00 (Oct 6); price is 22.7% under it |
+| AUM | ~$110.1B | ~$110.1B | Yahoo totalAssets unchanged from last week (not refreshed by Yahoo) |
+| YTD Return | +8.7% (price basis*) | +12.0% | -3.3 pts |
+| 1Y Return | +5.5% | +11.5% | 252-session daily-bar basis |
+| P/E Ratio | ~24.0 (Yahoo trailing) | ~24.7 | Moves with price |
+| Dividend Yield | ~0.52% | ~0.52% | Yahoo figure |
+| Beta | 1.64 (3Y) | 1.64 | Yahoo figure |
 | Total Holdings | 75 | 75 | Carried; not re-pulled |
-| Avg Daily Volume | ~13.3M this week (20D avg 15.9M) | ~16.9M | Every session under the 20D; Tuesday's 14.4M the heaviest |
+| Avg Daily Volume | ~12.7M this week (20D avg 15.5M) | ~13.3M | Only Thursday's 17.6M topped the 20D, on the down day |
 
-\* Price basis uses the Dec 31, 2025 close of $143.62 (carried basis; the adjusted bar gives +12.1%). Week path: Mon $161.85 (+1.1%), Tue $165.54 (+2.3%), Wed $164.07 (-0.9%), Thu **$167.09** (+1.8%; week high $168.36), Fri **$160.81** (-3.8%; O $162.48 / H $162.98 / L $160.15). Week range $160.15 – $168.36. Pulled Fri Dec 4 about 22:00 ET; every last bar is dated Dec 4, so no repair pull was needed.
+\* Price basis uses the Dec 31, 2025 close of $143.62 (carried basis; the adjusted bar gives +8.8%). Week path: Mon $157.23 (-2.2%), Tue $159.55 (+1.5%), Wed **$160.87** (+0.8%; closed at 97% of its range), Thu **$154.20** (-4.1%; H $162.10 / L $153.96), Fri **$156.07** (+1.2%). Week range $153.46 – $162.10. Pulled Fri Dec 11 about 22:00 ET; every last bar is dated Dec 11, so no repair pull was needed.
 
-**Marky Tape Read:** I was flat with two conditions: a close over **$160.69**, and a day that closes in the top half of its range on volume over the 20D. I got the first four times and the second never. **Tuesday** $165.54 closed at 85% of its range on 14.4M; **Thursday** $167.09 at 72% on 12.8M. Both strong closes, both on volume under the 15.9M 20D. Buyers were willing but small. **Friday** answered it: opened $162.48, never got back over $163, closed **$160.81 on its low-quarter**, and the day's low of $160.15 was last Friday's close to the cent. **I am still flat**, and glad of it. RSI **43.2**. The fund is 1.9% under its 20D ($163.96), 10.3% under its 50D ($179.29) and **6.5% under its 200D ($171.99)**. Friday's 13.97M was the week's second-heaviest volume, on a down day.
+**Marky Tape Read:** I asked for two things: a close over **$160.69** and a strong-close day on volume over the 20D. **Wednesday gave me the first and half the second**: $160.87, closed at 97% of its range, but on 12.2M shares against a 15.5M 20D. Not enough, and I stayed flat. **Thursday** is why: the fund opened near $162, sold off all day and closed $154.20 on 17.6M, the only session over the 20D, at the bottom 3% of its range. That is the volume signature I was waiting for, pointed the wrong way. Friday's bounce came on 13.1M. RSI **41.2**. The fund is 2.9% under its 20D ($160.72), 11.1% under its 50D ($175.48) and **9.5% under its 200D ($172.42)**. A close under $160 was my warning; Thursday delivered it.
 
-**Ophelia Macro Read:** Two things changed. **Credit improved**: HY OAS fell from 3.68% to **3.48%** by Thursday (FRED), IG from 0.97% to 0.93%. And **the jobs report broke**: Reuters reports the U.S. economy unexpectedly lost jobs in November, with unemployment falling to 4.0% (headline; the payroll figure was not read first-hand). Treasuries rallied Friday as traders pared Fed-hike bets (Bloomberg, headline). Before that the 10Y par yield had closed **5.06–5.08% Tuesday through Thursday** (Treasury), and CBOE's ^TNX still closed Friday at **5.02%**. My conditions were HY under 3.40% and the fund over its 200D: credit is 8bp short, the fund $11 short. Friday's selling was not a rates story; it was an AI-revenue and governance story.
+**Ophelia Macro Read:** The Fed hiked 25bp to **4.00–4.25%**, unanimously, and the median dot for end-2027 moved to **4.6% from 4.1%** (Fed release; Finviz calendar). November CPI landed on consensus the next morning (headline 3.7% y/y, core 2.9% per the Finviz calendar), and Chicago Fed's Goolsbee said he worries inflation is "getting worse" (CNBC). Yet the 10Y fell all week: Treasury par **4.88% Friday from 5.01%**, the 2Y 4.74% from 4.79%. Bonds are pricing growth risk — Atlanta Fed GDPNow cut Q4 to 1.5% from 3.1% — while the Fed prices inflation. My lines were HY under 3.40% and the fund over its 200D. FRED timed out tonight, so HY is not re-sourced; the fund is $16 short of the 200D.
 
 ---
 
@@ -33,24 +33,24 @@
 
 | Rank | Ticker | Name | Weight | Price | Avg Target | Upside | Bullish | Conviction |
 |---|---|---|---|---|---|---|---|---|
-| 1 | AAPL | Apple Inc | **17.38%** | $345.87 (-3.5% W/W) | $347.36 | +0.4% | rec 2.16 | ⚡ |
-| 2 | NVDA | NVIDIA Corp | **12.42%** | $138.81 (**-7.6%**) | $239.11 | +72.3% | rec 1.67 | 🔴 |
-| 3 | MSFT | Microsoft Corp | 12.17% | $450.00 (**-8.7%**) | $636.18 | +41.4% | rec 1.34 | ⚠️ |
-| 4 | AVGO | Broadcom Inc | 5.19% | $317.18 (+1.6%) | $519.17 | +63.7% | rec 1.28 | ⚠️ |
-| 5 | AMD | Advanced Micro Devices | 4.25% | $451.14 (**+6.3%**) | $646.82 | +43.4% | rec 1.33 | ⚠️ |
-| 6 | MU | Micron Technology | 3.48% | $727.08 (**+12.4%**) | $1,499.69 | +106.3% | rec 1.33 | ⚡ |
-| 7 | PLTR | Palantir Technologies | 2.64% | $177.92 (+3.3%) | $223.06 | +25.4% | rec 1.72 | ⚡ |
-| 8 | CSCO | Cisco Systems | 2.63% | $109.46 (**+12.8%**) | $129.04 | +17.9% | n/a | 🔥 |
-| 9 | **PANW** 🆕 | Palo Alto Networks | 2.24% | $466.61 (**+27.2%**) | $415.13 | -11.0% | rec 1.64 | ⚡ |
-| 10 | INTC | Intel Corp | 2.00% | $58.51 (+1.9%) | $89.21 | +52.5% | rec 2.51 | ⚠️ |
+| 1 | AAPL | Apple Inc | **17.38%** | $338.65 (-2.1% W/W) | $349.41 | +3.2% | rec 2.16 | ⚡ |
+| 2 | NVDA | NVIDIA Corp | **12.42%** | $127.53 (**-8.1%**) | $232.60 | +82.4% | rec 1.66 | 🔴 |
+| 3 | MSFT | Microsoft Corp | 12.17% | $439.91 (-2.2%) | $636.55 | +44.7% | rec 1.34 | ⚠️ |
+| 4 | AVGO | Broadcom Inc | 5.19% | $350.80 (**+10.6%**) | $503.88 | +43.6% | rec 1.28 | ⚡ |
+| 5 | AMD | Advanced Micro Devices | 4.25% | $420.28 (**-6.8%**) | $646.19 | +53.8% | rec 1.33 | ⚠️ |
+| 6 | MU | Micron Technology | 3.48% | $756.75 (+4.1%) | $1,431.69 | +89.2% | rec 1.37 | ⚡ |
+| 7 | PLTR | Palantir Technologies | 2.64% | $179.83 (+1.1%) | $223.06 | +24.0% | rec 1.72 | ⚡ |
+| 8 | CSCO | Cisco Systems | 2.63% | $117.58 (**+7.4%**) | $129.04 | +9.7% | rec 1.82 | 🔥 |
+| 9 | PANW | Palo Alto Networks | 2.24% | $439.82 (**-5.7%**) | $418.88 | -4.8% | rec 1.64 | ⚠️ |
+| 10 | INTC | Intel Corp | 2.00% | $54.65 (**-6.6%**) | $88.71 | +62.3% | rec 2.50 | ⚠️ |
 
-> 🔥 = Strong Buy consensus and holding trend | ⚡ = Buy / Mixed | ⚠️ = Caution / Under pressure | 🔴 = Breakdown. Prices = Fri Dec 4 close; weekly change vs the settled Nov 27 daily bar. **Two restatements:** NVDA's Nov 27 bar reads **$150.25** (the page carried $150.49) and LRCX's **$192.38** ($192.69); the weekly changes use the bars. Targets = Yahoo mean (pulled Fri Dec 4 evening): NVDA $242.43 → $239.11; MU $1,529.69 → $1,499.69; AVGO $523.28 → $519.17; AAPL $345.63 → $347.36. **Weights refreshed this week** for the first time in five weeks (State Street via Yahoo funds_data): AAPL 15.31% → 17.38%, NVDA 15.08% → 12.42%, MSFT 11.80% → 12.17%, AVGO 4.72% → 5.19%. **PANW enters the top ten; AMAT leaves** (AMAT $321.60, -0.1%). LRCX **$196.50 (+2.1%)**; ORCL **$97.52 (-9.0%)**, a two-year closing low. SMH **$440.79 (+0.2%)** after **-6.05% Friday**; still 16.4% under its 200D ($526.97).
+> 🔥 = Strong Buy consensus and holding trend | ⚡ = Buy / Mixed | ⚠️ = Caution / Under pressure | 🔴 = Breakdown. Prices = Fri Dec 11 close; weekly change vs the settled Dec 4 daily bar (every Dec 4 bar matches last week's page). Targets = Yahoo mean (pulled Fri Dec 11 evening): NVDA $239.11 → $232.60; MU $1,499.69 → $1,431.69; AVGO $519.17 → $503.88 (cut after the beat). **Weights:** Yahoo funds_data returned the same top-ten weights as last week; carried, no entries or exits. Outside the top ten: AMAT **$309.87 (-3.6%)**, LRCX **$182.15 (-7.3%)**, ORCL **$97.18 (-0.3%)** after a $94.80 close Monday, the lowest on the two-year bars. SMH **$427.03 (-3.1%)**, 19.0% under its 200D ($527.15).
 
-**Concentration Risk:** Top 3 = 42.0% and top 10 = 64.4% on the refreshed weights. By weight × move the top ten **cost about 0.8 points** (MSFT -1.06, NVDA -0.95, AAPL -0.61; PANW +0.61, MU +0.43, CSCO +0.34, AMD +0.27); the other 65 names added about 1.2. The three largest names fell while seven of the top ten rose: the breadth was better than the headline names.
+**Concentration Risk:** Top 3 = 42.0%, top 10 = 64.4%. By weight × move the top ten **cost about 1.3 points** of the fund's 2.95 (NVDA -1.01, AAPL -0.36, AMD -0.29, MSFT -0.27; AVGO +0.55, CSCO +0.20, MU +0.14). The other 65 names cost about 1.7: unlike last week, the breadth was worse than the headline names. **Four of ten rose** (AVGO, CSCO, MU, PLTR).
 
-**The week's swing:** **Seven of ten rose.** **NVDA -7.6%**: up Monday and Tuesday, then the Senate hearing Wednesday–Thursday; Huang said chips were likely smuggled into China (Proactive, headline) and said "I do not recall" more than 100 times in House testimony (MarketWatch, headline). Friday -7.8% on 342M shares after Nvidia **delayed its 10-Q and acknowledged material weaknesses in internal control over financial reporting**, while saying earlier reports had no issues (WSJ, Axios, Stocktwits). CNBC reported prediction-market odds that Huang departs again rose (headline). No split or corporate action. **MSFT -8.7%**, down four of five days, its lowest close since Jul 30; MarketWatch had NVDA and MSFT leading the Dow's Friday drop. **PANW +27.2%**: +10.1% Monday (no headline sourced), **+14.2% Thursday** when the encryption warning set off a cybersecurity rally (Proactive, MarketWatch); its highest close on the two-year bars, now 11% over its mean target. **CSCO +12.8%**, +7.5% Thursday in the same move, its highest close since Oct 28. **MU +12.4%** after Goldman upgraded it to Buy Thursday (MarketWatch, Investing.com), then -4.5% Friday. **AMD** +8.4% Tuesday and +7.1% Thursday, then -8.0% Friday on the OpenAI report (Proactive). **ORCL** -9.4% Friday; MarketWatch says it is headed for its worst year since 2001 on debt fears, and the WSJ flagged fresh warning signs in its debt.
+**The week's swing:** **NVDA -8.1%**: Nvidia filed its 10-Q with no retrospective change to prior periods (Stocktwits, headline) but flagged potential "material" fines (Investing.com, headline); Huang again frustrated Congress (MarketWatch); StoneX cut its target on a plan to rent out Vera Rubin systems that could shift about $31B of revenue (Stocktwits), and Dell fell 5% on the same supply-model change (Investing.com). Nvidia also announced new safeguards to block China's access to its chips (IBD). Thursday's $125.57 was 24 cents over the 52-week closing low; the stock is **36.1% under its 200D ($199.70)**. No split or corporate action. **AVGO +10.6%**: revenue up 97% with above-consensus guidance (InvestorsHub, Proactive); EPS $3.91 vs $3.83, a **2.1% surprise** (Yahoo); Citi named it its top 2027 chip pick (Investing.com); +8.7% Friday. Broadcom also said it won't pursue standalone neocloud deals unless its top five customers stand behind the demand (Stocktwits). **CSCO +7.4%**, led the Dow's Friday climb (MarketWatch). **MSFT -2.2%** to $439.91, **1.6% under its 200D ($447.12)**, after a +4.0% Tuesday to $476.88 that no headline we found explains. **PANW -5.7%**: Jefferies said cybersecurity faces less multiple expansion in 2027 (Stocktwits). **MU +4.1%** into its Dec 17 report, after reports that China's YMTC plans four new fabs (Stocktwits).
 
-**Cecil Fundamental Read:** My third of LRCX at $230.10 is down 14.6%; I hold it. Last week I said Huang's return answered the governance question and not the accounting one. This week Nvidia answered the accounting one in the worst way available: a delayed 10-Q and an admitted material weakness. It says the older reports are clean; until an auditor signs, I cannot read the "E". NVDA at **8.4x** forward stays a pass. MSFT at **18.6x** is cheaper than when I added and I hold the add, but I do not add again into a report that OpenAI, its largest AI partner, trails its revenue plan. PANW at **94.8x** forward, 11% over its mean target, is a story I do not pay for. MU at **3.6x** got a Goldman upgrade; MarketWatch's own headline asked whether Micron looks cheapest right before a bust. I still treat it as a cycle trap.
+**Cecil Fundamental Read:** Last week I said I could not read Nvidia's "E" until the 10-Q was filed. It is filed with no restatement, which answers half of it; a warning of material fines and a plan to rent rather than sell its newest systems make the other half murkier. At **7.7x** forward it stays a pass until I see what renting does to reported revenue. AVGO at **11.4x** forward with revenue nearly doubling is the cheapest quality growth in the fund, but I do not chase a +8.7% day. My LRCX third at $230.10 is down **20.8%**; I hold it and say plainly it was early. MSFT at **18.2x** is cheaper again; I hold, no add.
 
 ---
 
@@ -58,13 +58,13 @@
 
 | Ticker | Name | Market Cap | Price | Weekly Change | Fresh Catalyst | Council Read |
 |---|---|---|---|---|---|---|
-| ONDS | Ondas Holdings | ~$2.57B | $4.34 | +5.9% | No fresh headline this week (Finviz feed checked); the Nov 23 CEO comments carried | ⚠️ Up four of five days; still 5.7% under its 20D ($4.60) and far under its 200D ($8.29). RSI 40.8. |
-| SOUN | SoundHound AI | ~$1.46B | $2.98 | +7.2% | No fresh headline (Finviz feed checked) | 🔴 Second up week off the $2.38 low; -8.6% Friday with the AI names. Under its 20D ($3.21). On notice. |
-| AI | C3.ai | ~$1.08B | $6.73 | **-34.2%** | **Dec 2 report: withdrew its FY27 outlook**; -34.5% Thursday, its worst day on record (Stocktwits, Proactive); Dan Ives defended the move (Stocktwits, headline) | 🔴 Two-year closing low; RSI 25.7. Mean target $8.05. No split or corporate action: the move is the guidance. |
-| KD | Kyndryl | ~$3.84B | $17.61 | +4.5% | No fresh headline; next report Feb 8 (Yahoo) | ⚡ Still the strongest chart: over its 20D ($16.45), 50D ($14.40) and 200D ($13.06); RSI 65.6. Rose all five days. |
-| DGII | Digi International | ~$2.26B | $59.25 | +6.3% | No fresh headline; the Nov 11 FY27 guide carried | ⚠️ Back over its 20D ($57.56); under its 50D ($67.60) and 200D ($64.77). |
+| ONDS | Ondas Holdings | ~$2.39B | $4.00 | -7.8% | No fresh headline this week (Finviz feed checked) | ⚠️ Back under its 20D ($4.22); far under its 200D ($8.13). RSI 37.7. |
+| SOUN | SoundHound AI | ~$1.26B | $2.59 | **-13.1%** | No fresh headline (Finviz feed checked) | 🔴 Friday's close is the lowest on the 52-week bars; RSI 31.1. Off notice and onto the drop list if it breaks $2.38 intraday. |
+| AI | C3.ai | ~$0.81B | $4.98 | **-26.0%** | No new headline; the Dec 2 withdrawal of FY27 guidance carried | 🔴 Fell all five days to the lowest close on the two-year bars; RSI 20.2. Mean target $7.80. No split or corporate action: it is the guidance still being repriced. |
+| KD | Kyndryl | ~$3.54B | $16.24 | -7.8% | No fresh headline; next report Feb 8 (Yahoo) | ⚡ Down four of five days, but still over its 50D ($14.94) and 200D ($13.18), a hair under its 20D ($16.45). RSI 50.7. |
+| DGII | Digi International | ~$2.20B | $57.89 | -2.3% | No fresh headline; the Nov 11 FY27 guide carried | ⚠️ Over its 20D ($55.85); under its 50D ($65.68) and 200D ($64.97). |
 
-> **Promotion Watch / Rotation:** No rotation. All five verified under $5B at the Dec 4 close (Yahoo marketCap: ONDS $2.57B, SOUN $1.46B, AI $1.08B, KD $3.84B, DGII $2.26B). No graduations. C3.ai's print came Dec 2 as the page had it. Four of five rose; only AI had company news. BBAI (dropped three weeks ago) closed $1.89 (+11.2%).
+> **Promotion Watch / Rotation:** No rotation. All five verified under $5B at the Dec 11 close (Yahoo marketCap: ONDS $2.39B, SOUN $1.26B, AI $0.81B, KD $3.54B, DGII $2.20B). No graduations. All five fell; none had company news in the feed. BBAI (dropped four weeks ago) closed $1.71 (-9.5%).
 
 ---
 
@@ -73,20 +73,20 @@
 | Level | Price | Significance |
 |---|---|---|
 | 52W / All-Time High | $203.25 | Oct 6 intraday; record close $202.00 |
-| 50-Day MA | $179.29 | Falling; 11.5% above price |
-| 200-Day MA | $171.99 | Price is 6.5% under it (unchanged from last week) |
-| Week High | $168.36 | Thursday intraday |
-| Thursday Close | $167.09 | The week's best close; now resistance |
-| 20-Day MA | $163.96 | Price 1.9% under it; Friday closed back below |
-| Re-entry Line | $160.69 | Nov 19 close; Friday held it by 12 cents |
-| Current Price | $160.81 | Friday close, lower quarter of the day's range |
-| Week Low | $160.15 | Friday intraday; equal to the Nov 27 close |
+| 50-Day MA | $175.48 | Falling; 12.4% above price |
+| 200-Day MA | $172.42 | Price is 9.5% under it (6.5% last week) |
+| Week High | $162.10 | Thursday intraday, before the reversal |
+| Wednesday Close | $160.87 | The week's best close; a lower high than Dec 3's $167.09 |
+| 20-Day MA | $160.72 | Price 2.9% under it |
+| Re-entry Line | $160.69 | Nov 19 close; Wednesday closed 18 cents over it, Thursday broke it |
+| Current Price | $156.07 | Friday close, 68% of its range |
+| Week Low | $153.46 | Friday intraday |
 | Base Lows | $148.39 / $148.09 | Nov 25 and Nov 20 intraday lows; the double low |
 | Next Support | $145.27 / $141.36 – $142.28 | Apr 13 close, then the Apr 8–10 closes |
 | 52W Low | $126.38 | Intraday; the Mar 30 close was $127.20 |
-| RSI (14) | 43.2 | From 41.5. CSCO 62.5 the highest in the top ten; MSFT 27.2 the lowest |
+| RSI (14) | 41.2 | From 43.2. CSCO 65.9 the highest in the top ten; MSFT 31.9 the lowest |
 
-**Marky Setup Assessment:** I stay flat. The week proved my volume condition right: four closes over $160.69, none on volume over the 20D, and Friday took the fund straight back to the line. **Conditions unchanged: a close over $160.69 and a strong-close day on volume over the 20D (15.9M).** If I get it I start a third with the stop on a close under $148.09. A close under **$160** makes Thursday a lower high under the 20D, and the $148 base is next. NVDA is now **31.0% under its 200D ($201.22)** and MSFT **1.0% over its own ($445.56)**: Microsoft's 200D is the next level that matters for the fund's third-largest name.
+**Marky Setup Assessment:** Flat, and the setup is worse. Wednesday's close over $160.69 was a lower high under Dec 3's $167.09, and Thursday turned it into a failed breakout on the heaviest volume of the week. **Conditions unchanged: a close over $160.69 on a strong-close day with volume over the 20D (15.5M).** If I get it I start a third with the stop on a close under $148.09. Under **$153.46** the $148 double low is next, and under that $145. MSFT now sits **1.6% under its 200D**: the fund's third-largest name lost the level I flagged last week.
 
 ---
 
@@ -94,22 +94,21 @@
 
 | Factor | Level | Implication for XLK |
 |---|---|---|
-| Fed Funds Rate | **3.75–4.00%** (held Oct 28) | Next FOMC **Dec 8–9**. Traders pared hike bets after the jobs report (Bloomberg, headline); Reuters reports money-market fund inflows at a 6½-year high on expectations of Fed hikes (headline). FedWatch odds not re-sourced |
-| 10Y Treasury | **5.08% Thu** (Treasury par), **5.02% Fri** (^TNX) | Par closed over 5% Tue–Thu (5.06, 5.07, 5.08); Friday's par not yet published. 30Y par 5.42% Thu |
-| Curve Shape | 3M 4.34%, 2Y 4.86%, 5Y 4.92%, 10Y 5.08%, 30Y 5.42% (Treasury par, Thu) | 2s10s **+22bp** (+25 last Friday); 10s–3M +74bp. The 2Y rose 17bp Mon–Thu |
-| Labor / Growth | **Payrolls fell in November; unemployment 4.0%** (Reuters, headline); jobless claims at 1969 levels (Zacks, headline) | A mixed picture: firms not firing, hiring stalled. The figure was not read first-hand |
-| Inflation | October core PCE 3.3% (carried) | November CPI Dec 10, the day after the FOMC |
-| WTI Crude | **$83.07 (Fri evening, CL=F)** vs **$83.08 settled last week (CLF27)** | Flat, provisional. Brent **$91.44 (Fri evening, BZ=F)** |
-| DXY | **104.94 (Fri evening, DX-Y.NYB)** vs 104.01 | Above the 101 line (standing issue); the week's high 105.31 |
-| Commodities | Copper **$5.68**, gas **$3.55**, gold **$3,820.10**, silver **$46.50** (Fri evening, front month) | Gold vs $3,639.60 settled (GCZ26), silver vs $43.17 (SIZ26): up about 5% and 8%, provisional |
-| Credit | **HY OAS 3.48%** (Dec 3, FRED) from 3.68% Nov 27; IG 0.93% from 0.97% | Tightened 20bp; Ophelia's line is 3.40%. HYG $76.35 (-0.3%) |
-| AI Trade | **OpenAI trailed its internal revenue target by nearly 20%** (Benzinga, WSJ, headlines); **Anthropic** hit a $1.7T value and was fast-tracked into the Nasdaq-100 (Stocktwits, IBT) | The first hard report that an AI lab's revenue is behind plan; the market sold the lab's suppliers (ORCL, AMD, NVDA, CoreWeave) |
-| Encryption | Apple, Google, Microsoft and the NSA urged an encryption overhaul over AI threats (Reuters, Benzinga) | Cybersecurity rallied (PANW, CSCO); bitcoin fell below $48,000 (Bloomberg) |
-| Nvidia / Governance | 10-Q delayed; material weaknesses admitted; Senate and House testimony; Trump said he saw nothing criminal and wants the hearings to end (Stocktwits) | The accounting question is now formal |
-| Hyperscaler Capex | Not re-sourced this week | Morgan Stanley called itself bullish on 2027 enterprise AI spending (IBD, headline) |
-| VIX | **21.67** (23.81 last week) | Path: Mon 21.96, Tue 19.26, Wed 18.38, Thu 18.46, Fri 21.67. Week low 18.06 |
+| Fed Funds Rate | **4.00–4.25%** (hiked 25bp Dec 9, 12-0) | Median 2027 dot **4.6%** (from 4.1%); longer-run 3.4% (3.2%) per the Finviz calendar. Next FOMC Jan 27 (search result, not confirmed on the Fed calendar). Reserve-management bill buying restarted (Bloomberg) |
+| 10Y Treasury | **4.88%** (Treasury par, Fri) from 5.01% | ^TNX 4.88%. The 10-year auction cleared 4.977% Tue, the 30-year 5.30% Thu (Finviz calendar). Back under 5% |
+| Curve Shape | 3M 4.37%, 2Y 4.74%, 5Y 4.73%, 10Y 4.88%, 30Y 5.26% (Treasury par, Fri) | 2s10s **+14bp** (+22 last Friday); 10s–3M +51bp. A bull flattening after a hike |
+| Labor / Growth | Claims 193K; GDPNow Q4 **1.5%** (3.1% a week ago); NFIB 95.2 vs 98.5 expected | Growth estimates fell fast (Finviz calendar) |
+| Inflation | Nov CPI **-0.1% m/m, 3.7% y/y**; core **0.2% m/m, 2.9% y/y** — both on consensus | Goolsbee: inflation "getting worse" (CNBC). Figures from the Finviz calendar, not the BLS release |
+| WTI Crude | **$76.95 (Fri evening, CL=F)** vs $83.15 last week's bar | About -7.5%, provisional; Brent **$82.74 (Fri evening, BZ=F)**. Bloomberg tied Friday's drop to growth worries and algo selling in thin trade. Not a roll: Brent fell with it |
+| DXY | **105.49 (Fri evening, DX-Y.NYB)** vs 104.90 | Thursday's 105.67 was the highest close on the 52-week bars. Over the 101 line (standing issue) |
+| Commodities | Copper **$5.49**, gas **$4.00**, gold **$3,753.40**, silver **$43.88** (Fri evening, front month) | Gas +11.6% provisional; metals softer |
+| Credit | HY OAS **not re-sourced** (FRED timed out) | HYG $76.12 (-0.3%), LQD +0.5%. Bloomberg: a CMBS class took a 100% loss; TD sees an "AI credit bust" next year; MarketWatch asked whether the Fed went too far given cracks in AI debt |
+| AI Trade | AI financing doubts led Thursday's selloff (Reuters, MarketWatch); BofA's Hartnett flagged AI debt-crisis risk (Stocktwits) | Broadcom's beat helped the suppliers with diversified customers; the rest sold |
+| Nvidia / Governance | 10-Q filed, no restatement; "material" fines flagged; Bill Gates criticized Trump's push to reinstate Huang (Bloomberg) | The accounting question narrowed; the legal one opened |
+| Hyperscaler Capex | Not re-sourced this week | Microsoft launched a coding model at a 90% lower cost than OpenAI's (Benzinga, headline) |
+| VIX | **23.25** (21.67 last week) | Path: Mon 23.26, Tue 21.83, Wed 20.73, **Thu 26.23**, Fri 23.25 |
 
-**Ophelia Verdict:** **Posture: reduced, no adds — unchanged.** Credit moved my way by 20bp and the VIX dipped under 20 for three days; then one report about OpenAI's revenue and one filing delay took the fund down 3.8% in a session. A sector that drops that fast on one private company's sales figures is still priced for perfection on the AI build-out. The jobs report helps the Fed question and hurts the growth question. I want HY under 3.40% and the fund over $171.99.
+**Ophelia Verdict:** **Posture: reduced, no adds — unchanged.** The Fed hiked into a market already worried about who funds the AI build-out, and the market answered with a 4% day in tech. Falling yields would normally help a growth sector; this week they fell because growth estimates did, and tech fell with them. I want credit confirmed under 3.40% and the fund over $172.42.
 
 ---
 
@@ -117,17 +116,19 @@
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### This Week's Story: Four Days Up, One Day Down, Same Place
+### This Week's Story: The Good News Came First, Then the Fed
 
-XLK closed **$160.81, +0.41%**. SMH +0.2%, QQQ +0.5%, the Nasdaq Composite +0.2% and SPY flat (-0.03%) on the bars. MarketWatch's Friday close: stocks ended the week with sharp losses as the tech selloff accelerated, but the Nasdaq held a weekly gain.
+XLK closed **$156.07, -2.95%**. SMH -3.1%, QQQ -2.1%, the Nasdaq Composite -2.5% and SPY -3.1% on the bars. Investing.com's weekly wrap: Fed hikes and AI funding doubts dragged the indexes about 3% lower.
 
-**Catalyst 1 — The quiet climb (Mon–Wed):** No single story. MU rose 6.7% and 6.0% on Monday and Tuesday, AMD 8.4% Tuesday, and XLK reached $165.54 by Tuesday's close on light volume. Microsoft fell on three of the first four days without one headline we could source.
+**Catalyst 1 — Relief (Mon–Wed):** Nvidia filed the 10-Q it had delayed, with no retrospective change to earlier periods (Stocktwits), though it flagged potential "material" fines. After Wednesday's close Broadcom reported revenue up 97% and guided above consensus (InvestorsHub, Proactive). XLK closed Wednesday at $160.87, at the top of its range.
 
-**Catalyst 2 — Encryption and Huang (Thu Dec 3):** Apple, Google and Microsoft joined the NSA in warning that AI threatens current encryption and urging organizations to upgrade (Reuters, Benzinga). Cybersecurity stocks surged (PANW +14.2%, CSCO +7.5%) and bitcoin fell more than 10% (MarketWatch). The same day Goldman upgraded Micron to Buy, C3.ai fell 34.5% after withdrawing its FY27 outlook, and senators grilled Jensen Huang. XLK closed $167.09, the week's high.
+**Catalyst 2 — The hike (Wed Dec 9):** The Fed raised rates 25bp to 4.00–4.25%, unanimously, and lifted its 2027 median to 4.6%. Reuters' morning note called it a "lump of coal." Futures fell overnight (Stocktwits, WSJ).
 
-**Catalyst 3 — OpenAI and the 10-Q (Fri Dec 4):** A report that OpenAI trailed its internal revenue target by nearly 20% while Anthropic pulled ahead (Benzinga, WSJ) hit the companies that sell to OpenAI: ORCL -9.4%, AMD -8.0%. Then Semafor reported, and Nvidia later confirmed, that it would delay its quarterly filing, acknowledging material weaknesses in internal control over financial reporting (Investing.com, WSJ, Axios). NVDA -7.8% on its heaviest volume of the week. The November jobs report, which Reuters headlined as an unexpected loss of jobs, gave bonds a rally but did not help tech. XLK -3.8%.
+**Catalyst 3 — The rout (Thu Dec 10):** November CPI came in on consensus, but Reuters reported Wall Street tumbling almost 3% as AI fears jolted tech and more hikes were priced. MarketWatch: a "buyer's strike," with only 29 S&P 500 stocks up. XLK -4.15%, NVDA -5.5%, AMD -6.9%, AMAT -8.9%; AVGO still closed up 2.0%. Bloomberg reported a CMBS class wiped out and a TD strategist calling for an AI credit bust next year.
 
-**The Bottom Line:** Last week we wrote that the CEO came back and the questions stayed. This week the accounting question became a formal filing problem, and a second question arrived: whether the biggest AI customer can pay for what it ordered. The rest of tech did fine: seven of the top ten rose. But the three biggest names fell, and they are 42% of the fund.
+**Catalyst 4 — The bounce (Fri Dec 11):** Oil fell about 6% and Reuters reported tech rebounding on it; the Nasdaq rose about 1% (CNBC). AVGO +8.7%, MU +6.6%. Nvidia's plan to rent out its Vera Rubin systems rather than sell them drew a StoneX target cut and knocked Dell 5%.
+
+**The Bottom Line:** Last week's two questions were Nvidia's accounting and who pays for the build-out. The 10-Q answered the first well enough. The Fed made the second harder: higher rates raise the cost of the debt that funds AI data centers, and the market sold every supplier except the one whose customers are the biggest balance sheets. Broadcom's week shows the market is not selling AI; it is sorting it by customer credit.
 
 ---
 
@@ -135,62 +136,61 @@ XLK closed **$160.81, +0.41%**. SMH +0.2%, QQQ +0.5%, the Nasdaq Composite +0.2%
 
 | Company | Ticker | Date | Quarter | EPS Estimate | Key Metric to Watch |
 |---|---|---|---|---|---|
-| **Broadcom** | AVGO | **Dec 9, 2026** (Yahoo) | Q4 FY2026 | $3.83 | The Google TPU report; OpenAI exposure; FOMC day |
-| **Oracle** | ORCL | **Dec 14, 2026** (Yahoo) | Q2 FY2027 | $1.89 | OpenAI revenue shortfall vs its contract backlog; debt |
-| **Micron** | MU | **Dec 17, 2026** (Yahoo) | Q1 FY2027 | $38.19 | Goldman's upgrade vs BNP's oversupply call |
-| **Microsoft** | MSFT | Jan 27, 2027 (Yahoo) | Q2 FY2027 | $4.85 | OpenAI exposure; capex |
-| **Apple** | AAPL | Jan 28, 2027 (Yahoo) | Q1 FY2027 | $2.91 | Now 17.4% of the fund |
-| **NVIDIA** | NVDA | **10-Q (Q3) delayed**; next report Feb 24, 2027 (Yahoo) | Q4 FY2027 | $2.88 | When the 10-Q is filed, and the auditor's view of the control weakness |
+| **Oracle** | ORCL | **Dec 14, 2026** (Yahoo) | Q2 FY2027 | $1.89 | Customer concentration (OpenAI), debt; at a two-year low |
+| **Micron** | MU | **Dec 17, 2026** (Yahoo) | Q1 FY2027 | $38.29 | Earnings Whispers puts the whisper above guidance; China fab competition |
+| **Microsoft** | MSFT | Jan 27, 2027 (Yahoo) | Q2 FY2027 | $4.85 | Now under its 200D; OpenAI exposure; capex |
+| **Apple** | AAPL | Jan 28, 2027 (Yahoo) | Q1 FY2027 | $2.92 | 17.4% of the fund |
+| **NVIDIA** | NVDA | Feb 24, 2027 (Yahoo) | Q4 FY2027 | $2.87 | The size of the flagged fines; how rentals change reported revenue |
+| **Broadcom** | AVGO | Mar 3, 2027 (Yahoo) | Q1 FY2027 | $4.26 | **Reported Dec 9:** EPS $3.91 vs $3.83 (+2.1%), revenue +97% |
 
-> Dates are Yahoo Finance calendar dates (pulled Dec 4) and are not company-confirmed; EPS is the Yahoo consensus mean. **Changes against last week's page:** C3.ai reported Dec 2 (withdrew FY27 guidance) and now shows Mar 3; MU's estimate $38.25 → $38.19; NVDA's next-date field now reads **Feb 24** (it read Nov 17). AVGO, ORCL, MSFT and AAPL unchanged. Later dates: LRCX Jan 27 ($2.35), INTC Jan 28 ($0.25), PLTR Feb 1 ($0.52), AMD Feb 2 ($2.93), DGII Feb 3, KD Feb 8, CSCO Feb 10 ($1.35), AMAT Feb 11 ($4.37), **PANW Feb 16 ($1.01)**.
+> Dates are Yahoo Finance calendar dates (pulled Dec 11) and are not company-confirmed; EPS is the Yahoo consensus mean. **Changes against last week's page:** AVGO reported (next date Mar 3); MU's estimate $38.19 → $38.29; AAPL $2.91 → $2.92; NVDA $2.88 → $2.87; PANW $1.01 → $1.03. Later dates unchanged: LRCX Jan 27 ($2.35), INTC Jan 28 ($0.25), PLTR Feb 1 ($0.52), AMD Feb 2 ($2.93), DGII Feb 3, KD Feb 8, CSCO Feb 10 ($1.35), AMAT Feb 11 ($4.37), PANW Feb 16, AI Mar 3.
 
-**Marky's Binary Event Read:** Next week stacks the FOMC (Dec 8–9) with Broadcom the same evening and CPI the next morning. Add Nvidia's filing, which could land any day. I am flat into all of it.
+**Marky's Binary Event Read:** Oracle Monday and Micron Thursday are the two AI-funding tests left before year-end. Oracle is the name the market already treats as the weak link; Micron is the one priced at 3.7x forward. I stay flat through both.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- A close over **$160.69** on a strong-close day with volume over 15.9M; then $167.09 and the 200D at $171.99
-- Nvidia files its 10-Q with no restatement of prior periods, as it says
-- Broadcom on Dec 9 shows AI demand outside OpenAI; HY OAS under 3.40%
-- The Fed holds, or hikes once and signals a pause after the weak jobs report
+- A close over **$160.69** on a strong-close day with volume over 15.5M; then $167.09 and the 200D at $172.42
+- Oracle on Dec 14 shows its backlog is funded; Micron on Dec 17 beats and holds guidance
+- Falling yields and oil ease the growth scare; credit confirms under 3.40%
+- Nvidia sizes the fines and they are small
 
 ### 🔴 Bear Case
-- A close under **$160**, then the $148.09–$148.39 double low; under that $145.27 and $141–142
-- The 10-Q brings a restatement, an auditor change or an SEC action; Huang departs again
-- More reports of AI labs missing revenue plans; Oracle's debt worries spread to other AI suppliers
-- A hawkish hike with a hot CPI on Dec 10
+- A close under **$153.46**, then the $148.09–$148.39 double low; under that $145.27 and $141–142
+- Oracle disappoints and the AI-debt worry spreads to other suppliers
+- MSFT stays under its 200D and NVDA breaks the $123.88 52-week intraday low
+- A second hike priced for January on a firm December CPI
 
 ### ⚠️ The Wild Card
-**Who pays for the build-out.** For two years the risk was whether AI demand was real. This week's report on OpenAI's revenue, true or not, made the question who is paying, and the stocks that fell hardest Friday were the ones owed money by OpenAI. Anthropic's $1.7T value says the market believes in some labs; the market now has to decide which suppliers are exposed to which lab.
+**Rent versus sell.** If Nvidia rents out Vera Rubin systems instead of selling them, revenue is recognized over years instead of at shipment. StoneX's $31B estimate is one analyst's figure, but the change would make Nvidia's reported growth slower even if demand holds, and it moves balance-sheet risk from the buyers to Nvidia.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Reduced, no adds, unchanged. Credit tightened 20bp and I'm glad of it, but a 3.8% day on one private company's revenue report tells me how fragile this is. HY under 3.40% and the fund over $172, then I'll talk."*
+**Ophelia:** *"Reduced, no adds. The Fed hiked into an AI-credit scare and the 10-year fell anyway. That is a growth signal, not a relief signal. Credit under 3.40% and the fund over $172, then I'll talk."*
 
-**Marky:** *"Flat. Four closes over $160.69, none on real volume, and Friday ran it back to the line. My conditions stand: a strong close on volume over 15.9M. Under $160 I watch $148."*
+**Marky:** *"Flat. Wednesday cleared $160.69 on light volume and Thursday failed it on heavy volume. My conditions stand. Under $153.46 I watch $148."*
 
-**Cecil:** *"Nvidia told us its controls failed. I don't buy a company I can't read at any multiple. I hold MSFT and my LRCX third. Cybersecurity at 95 times earnings is not where I go hunting."*
+**Cecil:** *"The 10-Q is in and clean, the fines are not sized, and Nvidia wants to rent its chips. I still pass on NVDA. Broadcom at 11 times is what quality looks like here, but not after a 9% day. I hold MSFT and my LRCX third."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 4, ~22:00 ET): XLK, SMH, top ten, AMAT, LRCX, ORCL, PANW, small caps (ONDS, SOUN, AI, KD, DGII, BBAI) daily bars through the Fri Dec 4 close (every last bar dated Dec 4); weekly changes vs settled Nov 27 closes (NVDA and LRCX restated by the bars); mean targets, rec means, forward P/E, caps; funds_data top-10 weights (**refreshed this week**); Yahoo earnings dates; ^TNX/^TYX/^IRX/^FVX, DX-Y.NYB, CL=F, BZ=F, NG=F, HG=F, GC=F, SI=F, ^VIX, SPY, ^GSPC, ^IXIC, QQQ, HYG, LQD, TLT. CSVs in the workspace folder 2026-12-04/grid-a: tech_*.csv, macro_*.csv, bars_summary.json, info.json
-- U.S. Treasury daily par yield curve (fetched Dec 4; latest row Dec 3): treasury_par_2026.csv
-- FRED (fetched Dec 4): BAMLH0A0HYM2 and BAMLC0A0CM through Dec 3: fred_oas.csv
-- data/market_state.json (as of 2026-11-27): last week's settled WTI $83.08 (CLF27), gold $3,639.60 (GCZ26), silver $43.17 (SIZ26)
-- Headlines read via the Finviz news feed (Dec 3–4), articles not read: Reuters (Nvidia delays 10-Q; Huang falters before lawmakers; stocks slip; economy unexpectedly loses jobs in November; money-market inflows; Big Tech encryption alarm), WSJ (Nvidia delays quarterly report; OpenAI misses targets; Oracle debt warning signs; Huang comeback "running on fumes"), MarketWatch (Huang "I do not recall"; Oracle's worst year since 2001; Goldman's Micron upgrade; Micron "cheapest before a bust"; week close; bitcoin), Bloomberg (Treasuries rally on weak jobs; bitcoin under $48,000; markets wrap), CNBC (odds Huang departs again), Axios, Investing.com, Proactive (Nvidia -9% on smuggling remark; AMD, Intel, Oracle slides; C3.ai -27%; cybersecurity surge), Stocktwits (Anthropic $1.7T; Trump on Huang; C3.ai worst day), IBT (Anthropic Nasdaq-100), Benzinga (OpenAI revenue target), Zacks (jobless claims), IBD (Morgan Stanley 2027 AI spending)
-- Not re-sourced this week (carried or omitted): the November payroll figure and FedWatch odds (headlines only); the cause of PANW's Monday +10.1% and of Microsoft's Monday–Wednesday slide; hyperscaler capex; fund holdings count; Friday's Treasury par curve (not yet published); catalysts for ONDS, SOUN, KD, DGII (no fresh headlines)
-- **Corrections to last week's page:** NVDA's Nov 27 close reads $150.25 on the adjusted bar (page: $150.49); LRCX $192.38 ($192.69). The weights the page called stale were refreshed this week and changed materially (AAPL now first by 4.96 points)
-- **Trigger check:** XLK +0.41% (under 5%); no top-ten earnings this week. **New regulatory catalyst: Nvidia's delayed 10-Q and admitted material weakness. Issue opened.**
-- Repo cross-checks: prior revision of this page (Nov 27); data/market_state.json; open issues (#232 last week's tech trigger)
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 11, ~22:00 ET): XLK, SMH, QQQ, top ten, AMAT, LRCX, ORCL, small caps (ONDS, SOUN, AI, KD, DGII, BBAI) daily bars through the Fri Dec 11 close (every last bar dated Dec 11); weekly changes vs settled Dec 4 closes (all equal last week's page); mean targets, rec means, forward P/E, caps; funds_data top-10 weights (unchanged from last week); Yahoo earnings dates and AVGO's reported EPS; ^TNX/^TYX/^IRX/^FVX, DX-Y.NYB, CL=F, BZ=F, NG=F, HG=F, GC=F, SI=F, ^VIX, SPY, ^GSPC, ^IXIC, HYG, LQD, TLT. CSVs in the workspace folder 2026-12-11-grid-a: bars/*.csv, data.json
+- U.S. Treasury daily par yield curve (fetched Dec 11; latest row Dec 11): treasury_par_2026.csv
+- Federal Reserve press release Dec 9 (via search); Finviz economic calendar Dec 7–11 (FOMC, dots, CPI, claims, GDPNow, NFIB, auctions)
+- Headlines read via the Finviz news feed (Dec 9–11), articles not read: Reuters (Wall St tumbles almost 3%; Morning Bid "lump of coal"; oil slump powers AI recovery; equity fund outflows), MarketWatch (buyer's strike, 29 stocks up; Nvidia wipes out gains since Huang's return; Huang frustrates Congress; Cisco leads the Dow; Fed went too far?), WSJ (Nvidia gives up its "Huang premium"), Bloomberg (CMBS 100% loss; TD AI credit bust; Gates on Huang; oil and algo traders; reserve-management buying), CNBC (Nasdaq +1% Friday; Goolsbee), Investing.com (weekly drivers; Nvidia flags material fines; Citi top chip pick; Dell falls), InvestorsHub and Proactive (Broadcom revenue +97%), Stocktwits (Nvidia 10-Q no retrospective change; StoneX Vera Rubin; Broadcom neocloud; Jefferies cybersecurity; YMTC; Hartnett), IBD (Nvidia China safeguards; weekly review), Benzinga (Microsoft coding model), Earnings Whispers (Micron)
+- Not re-sourced this week (carried or omitted): HY/IG OAS (FRED timed out); FedWatch odds; hyperscaler capex; fund holdings count; the cause of MSFT's +4.0% Tuesday; catalysts for ONDS, SOUN, AI, KD, DGII (no fresh headlines); the BLS CPI release itself (calendar figures used)
+- **Corrections to last week's page:** none needed; every Dec 4 close on the page matches the bars
+- **Trigger check:** XLK -2.95% (under 5%); top-ten earnings: AVGO surprise +2.1% (under 10%). Regulatory: Nvidia's 10-Q filing and fines warning continue the story in standing issue #250; no new issue opened
+- Repo cross-checks: prior revision of this page (Dec 4); open issues (#250 last week's tech trigger)
 
 ---
 
-*Last updated by Saturday Research Crew: **2026-12-04** (Friday-night run; covering week ended Fri Dec 4, 2026)*
+*Last updated by Saturday Research Crew: **2026-12-11** (Friday-night run; covering week ended Fri Dec 11, 2026)*
 *Next update: Every Saturday 10:00 AM ET*
 *Data sources: Yahoo Finance, Federal Reserve, U.S. Treasury / FRED, company IR, Bloomberg, Dow Jones Newswires, market data feeds*
