@@ -3,7 +3,17 @@
 Five names picked each weekend with no data after the Saturday feed, kept beside the Council's five (lab Pass 67).
 Lab only: not the Council's picks and not advice. Never booked, never in the Arena.
 
-Scored weeks so far: **0**. Nothing is read before 40.
+Scored weeks so far: **2**. Nothing is read before 40.
+
+## Week of 2026-12-14
+
+- **META** (Marky): Meta rose 9.9% to its highest close since Oct 21, back over its 200-day and 50-day, with Friday up 5.9% on 22.2M shares against a 15.3M 20-day, carrying the XLC fund Marky holds at full size.
+- **PLD** (Ophelia): Real estate goes back to normal size on the macro condition (a Friday 10-year under 5% with XLRE over its 200-day), and Prologis reports logistics demand near record highs for 2027.
+- **AVGO** (Ophelia): The pages agree the market is sorting AI by customer credit, paying for revenue backed by the biggest balance sheets, and Broadcom nearly doubled revenue and rose 10.6%, the best week of the fifty tracked names.
+- **O** (Cecil): Realty Income yields 5.6%, one of the few yields over the 4.245% bill, and Cecil holds it from $56.08 at 4.8% in the money.
+- **SRE** (Cecil): Sempra trades at 13.9x with 26% to its target, the regulated names priced as Cecil wants them for the first week in a month.
+
+Logged 2026-12-13T22:52:58-05:00.
 
 ## Week of 2026-12-07
 

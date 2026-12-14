@@ -47,6 +47,21 @@
     "canary": "HIGH CAUTION",
     "posture": "Bills first at 4.218%."
    }
+  },
+  {
+   "friday": "2026-12-11",
+   "applies_to_week_of": "2026-12-14",
+   "flags_up": 2,
+   "call": "defensive",
+   "issue": 269,
+   "heading": "Regime flags (week 2026-12-11): 2 up",
+   "carried": false,
+   "logged": "2026-12-13T22:51:49",
+   "late": false,
+   "context_not_scored": {
+    "canary": "ELEVATED",
+    "posture": "Bills first at 4.245%."
+   }
   }
  ]
 }
