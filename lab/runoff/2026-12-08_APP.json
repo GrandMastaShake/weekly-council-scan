@@ -1,0 +1,51 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "APP",
+  "day": "2026-12-08",
+  "direction": "up",
+  "move_vs_spy": 0.1095,
+  "volume_x": 2.34,
+  "sector": "Communication Services",
+  "sub_industry": "Advertising",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-13T22:43:40-05:00",
+ "links": [
+  {
+   "ticker": "U",
+   "type": "competitor",
+   "degree": 2,
+   "chain": [
+    "AppLovin jumps 11% vs SPY on heavy volume, read as share gains in mobile performance ads",
+    "a rival mobile ad network competing for the same app-install budgets loses share"
+   ],
+   "expected": -1,
+   "exposure_source": "Unity Software 10-K FY2025, Item 1: Grow Solutions ad network and mediation, competes with AppLovin"
+  },
+  {
+   "ticker": "APPS",
+   "type": "competitor",
+   "degree": 2,
+   "chain": [
+    "AppLovin jumps 11% vs SPY on heavy volume, read as share gains in mobile performance ads",
+    "a smaller mobile app-distribution and ad platform competes for the same budgets"
+   ],
+   "expected": -1,
+   "exposure_source": "Digital Turbine 10-K FY2025 (March FY), Item 1: on-device app distribution and mobile ad platform"
+  },
+  {
+   "ticker": "PLTK",
+   "type": "cost",
+   "degree": 3,
+   "chain": [
+    "AppLovin jumps 11% vs SPY on heavy volume, read as pricing power in mobile performance ads",
+    "the ad network's take on app-install spend rises",
+    "mobile game publishers pay more to acquire each player"
+   ],
+   "expected": -1,
+   "exposure_source": "Playtika Holding 10-K FY2025, Item 7: performance marketing to acquire players is a major expense of its mobile games"
+  }
+ ]
+}

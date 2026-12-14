@@ -1,0 +1,58 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-11",
+  "slug": "oil-war-premium-came-out",
+  "headline": "Oil's War Premium Came Out: oil fell 7.2% to $77.20 on reports the Iran conflict may wind down, plus rising U.S. supplies. Energy stocks fell 6.5%.",
+  "source": "README Market Brief 2026-12-12"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-13T22:43:40-05:00",
+ "links": [
+  {
+   "ticker": "ULCC",
+   "type": "cost",
+   "degree": 2,
+   "chain": [
+    "oil falls 7.2% to $77 as the Iran war premium comes out",
+    "jet fuel costs fall for a low-fare airline where fuel is a top expense"
+   ],
+   "expected": 1,
+   "exposure_source": "Frontier Group 10-K FY2025, Item 7: aircraft fuel is one of its largest operating expenses; ultra low-cost carrier"
+  },
+  {
+   "ticker": "ARKO",
+   "type": "cost",
+   "degree": 2,
+   "chain": [
+    "oil falls 7.2% to $77 as the Iran war premium comes out",
+    "wholesale gasoline falls faster than pump prices, widening retail fuel margins"
+   ],
+   "expected": 1,
+   "exposure_source": "ARKO Corp 10-K FY2025, Item 1: operates convenience stores and fuel stations, retail fuel is its largest revenue line"
+  },
+  {
+   "ticker": "INSW",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "reports say the Iran conflict may wind down",
+    "fewer tankers are diverted or idled by war risk, so tanker supply loosens and day rates fall"
+   ],
+   "expected": -1,
+   "exposure_source": "International Seaways 10-K FY2025, Item 1: owns crude and product tankers, many trading in the spot market"
+  },
+  {
+   "ticker": "SND",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "oil falls 7.2% to $77 as the Iran war premium comes out",
+    "producers trim 2027 drilling and completion plans",
+    "fewer frac jobs need proppant sand"
+   ],
+   "expected": -1,
+   "exposure_source": "Smart Sand 10-K FY2025, Item 1: supplies frac sand to oil and gas well completions"
+  }
+ ]
+}

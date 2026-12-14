@@ -1,0 +1,46 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-11",
+  "slug": "tesla-ends-spacex-merger-talks",
+  "headline": "Tesla Walks Away: Tesla ended merger talks with SpaceX; the stock fell 15%, its worst week since July. Tesla is almost a fifth of the consumer stock fund, so it dragged the whole group.",
+  "source": "README Market Brief 2026-12-12"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-13T22:43:40-05:00",
+ "links": [
+  {
+   "ticker": "SATS",
+   "type": "complement",
+   "degree": 2,
+   "chain": [
+    "Tesla ends merger talks with SpaceX",
+    "no public-market price for SpaceX shares arrives, so value held in SpaceX stock stays unmarked"
+   ],
+   "expected": -1,
+   "exposure_source": "EchoStar 10-K FY2025, Item 1 and Note on spectrum sale: sold spectrum licenses to SpaceX for cash and SpaceX stock"
+  },
+  {
+   "ticker": "RKLB",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "Tesla ends merger talks with SpaceX",
+    "listed launch companies that traded as stand-ins for SpaceX lose the deal enthusiasm"
+   ],
+   "expected": -1,
+   "exposure_source": "Rocket Lab 10-K FY2025, Item 1: launch services and space systems, a listed competitor in SpaceX's launch market"
+  },
+  {
+   "ticker": "LUNR",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "Tesla ends merger talks with SpaceX",
+    "listed space companies that traded as stand-ins for SpaceX lose the deal enthusiasm"
+   ],
+   "expected": -1,
+   "exposure_source": "Intuitive Machines 10-K FY2025, Item 1: lunar landers, data transmission and space infrastructure services"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-11",
+  "slug": "ai-data-center-pause-who-pays",
+  "headline": "Who Pays for AI?: Nscale's Monarch AI data-center project was paused and a $25B data-center sale was shelved. Caterpillar -9.6%, GE Vernova -12.8%, NVIDIA -8.1%; Broadcom, selling to the richest tech giants, +10.6%.",
+  "source": "README Market Brief 2026-12-12"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-13T22:43:40-05:00",
+ "links": [
+  {
+   "ticker": "BE",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "a large debt-funded AI data center project is paused and a big data center sale is shelved",
+    "fewer loan-funded data centers order on-site power systems"
+   ],
+   "expected": -1,
+   "exposure_source": "Bloom Energy 10-K FY2025, Item 1: solid-oxide fuel cell on-site power, sold to data centers among others"
+  },
+  {
+   "ticker": "IESC",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "a large debt-funded AI data center project is paused and a big data center sale is shelved",
+    "developers slow or defer new data center halls",
+    "electrical contractors and builders of data center power gear see fewer new jobs"
+   ],
+   "expected": -1,
+   "exposure_source": "IES Holdings 10-K FY2025 (Sept FY), Item 1: electrical infrastructure and contracting work including data centers"
+  },
+  {
+   "ticker": "MOD",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "a large debt-funded AI data center project is paused and a big data center sale is shelved",
+    "developers slow or defer new data center halls",
+    "fewer halls order chillers and air handlers for server cooling"
+   ],
+   "expected": -1,
+   "exposure_source": "Modine Manufacturing 10-K FY2025 (March FY), Item 1: Climate Solutions segment sells data center cooling equipment"
+  },
+  {
+   "ticker": "CRDO",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "investors sort AI spending by whether the buyer pays cash or needs loans",
+    "cash-rich hyperscalers keep building their own AI clusters",
+    "a supplier of server connectivity cables sold mainly to hyperscalers keeps its orders"
+   ],
+   "expected": 1,
+   "exposure_source": "Credo Technology 10-K FY2025 (April FY), Item 1: active electrical cables and connectivity chips, large hyperscaler customers"
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "TSLA",
+  "day": "2026-12-07",
+  "direction": "down",
+  "move_vs_spy": -0.094,
+  "volume_x": 2.3,
+  "sector": "Consumer Discretionary",
+  "sub_industry": "Automobile Manufacturers",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-13T22:43:40-05:00",
+ "links": [
+  {
+   "ticker": "FLY",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "Tesla falls 9% vs SPY as it ends merger talks with SpaceX",
+    "newly listed launch companies bought as SpaceX stand-ins lose the deal enthusiasm"
+   ],
+   "expected": -1,
+   "exposure_source": "Firefly Aerospace 10-K FY2025, Item 1: small and medium launch vehicles and lunar landers"
+  },
+  {
+   "ticker": "RDW",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "Tesla falls 9% vs SPY as it ends merger talks with SpaceX",
+    "listed space-infrastructure names bought on SpaceX deal hopes lose that support"
+   ],
+   "expected": -1,
+   "exposure_source": "Redwire 10-K FY2025, Item 1: space infrastructure components and spacecraft for government and commercial customers"
+  }
+ ]
+}
