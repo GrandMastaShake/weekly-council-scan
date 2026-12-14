@@ -1,5 +1,5 @@
 week: '2026-12-07'
-status: open
+status: closed
 positions:
 - ticker: BIIB
   weight: 0.21100000000000002
@@ -13,11 +13,13 @@ positions:
   stop_loss: 285.94
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 301.8399963378906
+  exit_date: '2026-12-11'
+  exit_reason: week_end
+  pnl_pct: 0.44
+  entry_price_adjusted: 300.510009765625
+  return_basis: total_return_same_snapshot
 - ticker: ALL
   weight: 0.21
   sponsor: Cecil
@@ -30,11 +32,14 @@ positions:
   stop_loss: 260.97
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 260.97449188232423
+  exit_date: '2026-12-10'
+  exit_reason: stop_loss
+  pnl_pct: -5.0
+  entry_price_adjusted: 274.7099914550781
+  stop_fill: stop_level
+  return_basis: total_return_same_snapshot
 - ticker: TGT
   weight: 0.187
   sponsor: Marky
@@ -47,11 +52,14 @@ positions:
   stop_loss: 169.84
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 166.0
+  exit_date: '2026-12-10'
+  exit_reason: stop_loss
+  pnl_pct: -7.15
+  entry_price_adjusted: 178.77999877929688
+  stop_fill: gap_open
+  return_basis: total_return_same_snapshot
 - ticker: TROW
   weight: 0.128
   sponsor: Cecil
@@ -64,11 +72,14 @@ positions:
   stop_loss: 99.38
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 99.60749855041503
+  exit_date: '2026-12-10'
+  exit_reason: stop_loss
+  pnl_pct: -5.0
+  entry_price_adjusted: 104.8499984741211
+  stop_fill: stop_level
+  return_basis: total_return_same_snapshot
 - ticker: REGN
   weight: 0.114
   sponsor: Ophelia
@@ -81,11 +92,13 @@ positions:
   stop_loss: 968.91
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 1041.0999755859375
+  exit_date: '2026-12-11'
+  exit_reason: week_end
+  pnl_pct: 2.18
+  entry_price_adjusted: 1018.8599853515625
+  return_basis: total_return_same_snapshot
 spy_entry: 724.8599853515625
 spy_entry_source: open
 vix_at_entry: 21.67
@@ -95,3 +108,15 @@ fed_stance: Tightening. The FOMC held 3.75-4.00% on 2026-10-28 after the +25bp h
   policy.next_macro_gate; wiki/economic-calendar.md Regime Risk Flags).
 total_weight: 0.85
 cash_weight: 0.15000000000000002
+spy_entry_adjusted: 724.8599853515625
+spy_return_basis: total_return_same_snapshot
+stops_fired:
+- ALL
+- TGT
+- TROW
+weighted_return: -2.69
+spy_return: -2.7
+alpha: 0.01
+spy_exit: 705.2899780273438
+close_date: '2026-12-11'
+hit_rate: 0.4
