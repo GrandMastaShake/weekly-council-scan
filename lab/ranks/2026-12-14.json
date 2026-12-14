@@ -1,0 +1,193 @@
+{
+ "week": "2026-12-14",
+ "recorded_at": "2026-12-14T08:50:11-05:00",
+ "model": "claude-sonnet-5-5",
+ "desks": {
+  "Cecil": [
+   {
+    "rank": 1,
+    "ticker": "VICI",
+    "p": 55,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "GLPI",
+    "p": 53,
+    "engine": false
+   },
+   {
+    "rank": 3,
+    "ticker": "PRU",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "LYB",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "MO",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "HON",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 7,
+    "ticker": "UPS",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "YUM",
+    "p": 48,
+    "engine": true
+   },
+   {
+    "rank": 9,
+    "ticker": "PFE",
+    "p": 47,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "O",
+    "p": 46,
+    "engine": false
+   }
+  ],
+  "Marky": [
+   {
+    "rank": 1,
+    "ticker": "MSI",
+    "p": 55,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "YUM",
+    "p": 54,
+    "engine": false
+   },
+   {
+    "rank": 3,
+    "ticker": "V",
+    "p": 53,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "CSCO",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "DD",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 6,
+    "ticker": "MMM",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 7,
+    "ticker": "AMGN",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "RBLX",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "AVGO",
+    "p": 47,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "HON",
+    "p": 46,
+    "engine": false
+   }
+  ],
+  "Ophelia": [
+   {
+    "rank": 1,
+    "ticker": "RBLX",
+    "p": 54,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "META",
+    "p": 53,
+    "engine": false
+   },
+   {
+    "rank": 3,
+    "ticker": "CSCO",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 4,
+    "ticker": "AVGO",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 5,
+    "ticker": "GOOGL",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "NFLX",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "VICI",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "ADBE",
+    "p": 47,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "XOM",
+    "p": 46,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "ETN",
+    "p": 45,
+    "engine": false
+   }
+  ]
+ }
+}
