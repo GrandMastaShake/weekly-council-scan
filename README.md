@@ -3,85 +3,85 @@
 > Automated stock scan reports from the **Market Consciousness Orchestra** — a rule-based AI trinity (Cecil, Marky, and Ophelia) that analyzes live market data and debates weekly portfolio picks.
 
 <!-- MARKET BRIEF START -->
-## 🌡️ Market Brief — Week of 2026-12-05
+## 🌡️ Market Brief — Week of 2026-12-12
 
-> *Auto-updated by the Synthesis Agent every Saturday. Data as of Friday Dec 4 close. All fifteen research pages updated on time this week.*
+> *Auto-updated by the Synthesis Agent every Saturday. Data as of Friday Dec 11 close. This week's brief ran late (Sunday night, Dec 13) because the weekend jobs were interrupted; all fifteen research pages were updated before it was written.*
 
 ### The Headline
 
-The stock market ended the week exactly where it started (S&P 500 **-0.03%**), but two very different weeks happened inside it. For four days stocks climbed on strong factory and service-sector surveys; then on Friday NVIDIA said it would be late filing its quarterly report and admitted **"material weaknesses"** in its internal accounting controls, the same day a report said OpenAI fell short of its revenue targets, and chip stocks fell **6%** in a day. The counter-story is the jobs report: the economy **lost 6,000 jobs** in November (economists expected +90,000), yet unemployment fell to **4.0%** and the 10-year Treasury yield stayed above **5%**, because the bond market still expects the Fed to raise rates on Wednesday. The VIX fear gauge dipped under 20 for three days, its calmest stretch since mid-November, then jumped back to **21.67** on Friday. The other bombshells: Bitcoin fell **24%** in a week to **$45,358** after Apple, Google and Microsoft warned that AI threatens today's encryption, and Warren Buffett died at 96.
+The Fed raised interest rates a quarter point on Wednesday, to **4.00–4.25%**, and signaled more hikes next year, even though November inflation came in right on target the next morning (prices **-0.1%** for the month, **3.7%** over the year). Stocks fell **3.1%** on the week, almost all of it on Thursday, when the S&P 500 dropped **2.9%** and only **29** of its 500 stocks went up, as worries spread about who will pay for the AI data-center build-out at higher rates. The counter-story is the bond market: the 10-year Treasury yield *fell* to **4.88%**, back under 5%, because investors are now more worried about slowing growth (the Atlanta Fed's growth estimate halved to **1.5%**) than about inflation. The VIX fear gauge closed over 20 every day and hit **26.23** on Thursday before settling at **23.25**. The corporate bombshells: Tesla ended its merger talks with SpaceX and fell **15%**, NVIDIA fell **8%** after warning of possible "material" fines, and Broadcom jumped **10.6%** on revenue nearly doubling.
 
 ### Index Check
 
 | Index | Level | Move | Story |
 |-------|-------|------|-------|
-| S&P 500 | $728.08 (SPY) | -0.0% | Up four days, down 1.5% Friday; still just under its long-term average ($734.65) |
-| Nasdaq 100 | $654.41 (QQQ) | +0.5% | Held a small gain despite Friday's chip sell-off; NVIDIA -7.6%, Microsoft -8.7% on the week |
-| Dow Jones | $507.56 (DIA) | -0.0% | Amgen led a 460-point rally Wednesday; NVIDIA and Microsoft led Friday's drop |
-| Russell 2000 | $275.80 (IWM) | +0.7% | Smaller companies beat the giants for a second week |
-| VIX | 21.67 | -9.0% | Under 20 Tuesday through Thursday, back over 20 on Friday's jobs report and NVIDIA news |
+| S&P 500 | $705.29 (SPY) | -3.1% | Thursday's 2.9% drop did most of it; now 4.1% under its long-term average ($735.34) |
+| Nasdaq 100 | $640.57 (QQQ) | -2.1% | Held up better than the rest; Broadcom +10.6% and Meta +9.9% offset NVIDIA -8.1% |
+| Dow Jones | $490.21 (DIA) | -3.4% | Caterpillar led a 1,600-point drop Thursday after a big AI data-center project was paused |
+| Russell 2000 | $263.25 (IWM) | -4.6% | Smaller companies fell the most; they borrow more, so higher rates hurt them first |
+| VIX | 23.25 | +7.3% | Over 20 all five days; spiked to 26.23 Thursday, then eased |
 
-> **Dad Translation:** The big index went nowhere, but most stocks inside it actually went up a little; it was a handful of giant tech companies that dragged it down on Friday. Nerves calmed for most of the week and came back on Friday.
+> **Dad Translation:** Almost everything went down this week, and the small companies went down the most. Thursday was the scary day; Friday calmed a little but didn't win much back.
 
 ### What's Moving Markets — The Big Stories
 
 | Story | What Happened | Why It Matters | Dad Translation |
 |-------|---------------|----------------|-----------------|
-| 🖥️ **NVIDIA's Paperwork Problem** | NVIDIA delayed its quarterly filing and admitted material weaknesses in internal controls; the stock fell **7.8%** Friday. Under the filing rules it has until about **Dec 9**. CEO Huang also told the Senate that chips are being smuggled into China | The world's most important chip company has to sign its numbers under securities law before investors trust them again | The star student turned in the homework late and admitted the grading sheet had problems. Everyone wants to see the final paper before trusting the grade. |
-| 💸 **Who Pays for AI?** | A WSJ report said OpenAI missed its revenue targets. Companies owed money by OpenAI fell hardest: Oracle **-9.4%**, AMD **-8.0%**. Memory makers still rose **8–12%** on the week | The question moved from "is AI demand real?" to "can the biggest customers pay for what they ordered?" | The store is still busy, but people are starting to wonder whether the biggest customer can pay the bill. |
-| 👷 **Jobs Fell, Surveys Didn't** | Payrolls **-6,000** vs +90,000 expected; unemployment fell to **4.0%**; factory (**55.4**) and services (**55.8**) surveys stayed strong; layoffs claims only **181K** | One bad number against a lot of good ones. The bond market didn't buy the scare: the 10-year stayed at **5.02%** | One report card had a bad grade, but the rest of the subjects looked fine, so the teacher isn't panicking yet. |
-| 🔐 **The Encryption Scare** | Apple, Google and Microsoft joined the NSA in warning that AI threatens current encryption. Cybersecurity stocks jumped (Palo Alto **+27%** on the week); Bitcoin fell **24%** to **$45,358**; gold rose | A security warning reached tech, crypto and gold within two days | When people worry the locks might stop working, they buy better locks and move some money into gold. |
-| 🛍️ **Record Clicks, Empty Aisles** | Cyber Monday set a record (**$15.6B** online, +9.5%), but store traffic was weak: Ross **-8.6%**, Nike **-5.9%**, Walmart **-4.8%** | Shoppers are spending online and skipping the mall | People still shopped for the holidays; they just did it from the couch. |
+| 🏦 **The Fed Hiked and Promised More** | Rates up **0.25%** to 4.00–4.25%; the Fed's own forecast for the end of 2027 jumped to **4.6%** from 4.1%. Inflation came in on target the next day | Borrowing stays expensive longer, even though inflation is cooling | The Fed raised the price of borrowing money and said it may raise it again, even though prices are behaving. |
+| 🤖 **Who Pays for AI?** | A big AI data-center project (Nscale's "Monarch") was paused and a $25B data-center sale was shelved. Caterpillar fell **9.6%**, GE Vernova **12.8%**, NVIDIA **8.1%**. Broadcom, whose customers are the richest tech giants, rose **10.6%** | Investors are sorting AI companies by whether their customers can pay cash or need loans | Everybody still wants to build the AI factories; the question is who can afford the mortgage. Companies selling to rich customers did fine. |
+| 📉 **Bonds Smell a Slowdown** | The 10-year yield fell to **4.88%** from 5.02%; the growth estimate halved to **1.5%**; home sales fell to **3.49M**; junk-bond risk premiums widened to the widest of this run | When bond yields fall right after a rate hike, investors are betting the economy is cooling | The bond market is saying "the Fed is braking hard on a car that's already slowing down." |
+| ⛽ **Oil's War Premium Came Out** | Oil fell **7.2%** to **$77.20** on reports the Iran conflict may wind down, plus rising U.S. supplies. Energy stocks fell **6.5%** | Cheaper gas helps shoppers; energy stocks lost their best story | Gas could get cheaper, but oil company stocks took a hit. |
+| 🚗 **Tesla Walks Away** | Tesla ended merger talks with SpaceX; the stock fell **15%**, its worst week since July | Tesla is almost a fifth of the consumer stock fund, so it dragged the whole group | The big deal everyone was excited about fell apart, and the stock fell with it. |
 
 ### Sector Scorecard (1-Year Trend + Week)
 
 | Sector | Trend | 1Y Return | Week Return | Signal |
 |--------|-------|-----------|-------------|--------|
-| 🔥 Energy | Leading | +40.1% | +2.01% | Rose with oil flat; refiners and pipelines led even as diesel profits shrank a third week |
-| 🔥 Healthcare | Leading | +22.5% | +0.64% | The best sector on Friday's down day; Amgen and Regeneron at records |
-| 🔥 Semiconductors | Leading | +21.3% | +0.17% | Up four days, -6% Friday on NVIDIA; its 50-day average crossed under its 200-day |
-| 🔥 Materials | Leading | +20.9% | +0.84% | Gold and steel names led; stayed over its long-term average all week |
-| 🔥 Consumer Staples | Leading | +20.5% | -0.06% | Six cents under its one-year high; Costco, P&G, Altria and Target at highs, Walmart -4.8% |
-| 🟡 Industrials | Middling | +11.4% | +3.07% | The week's best; strong factory survey, 17 of 18 big names up; 15 cents shy of its long-term average Thursday |
-| 🟡 Real Estate | Middling | +11.1% | +0.50% | Rose even with the 10-year back over 5%; Welltower at a two-year high |
-| 🟡 Technology | Middling | +10.1% | +0.41% | Up 4.3% through Thursday, -3.8% Friday; still 6.5% under its long-term average |
-| 🟡 Financials | Middling | +6.4% | -1.24% | The week's only real loser; regional banks -5.1% as short-term rates rose; Buffett died |
-| ❄️ Utilities | Lagging | +4.7% | +1.55% | Back over its long-term average Wednesday; Duke and Con Ed at one-year highs |
-| ❄️ Consumer Discretionary | Lagging | +0.8% | -0.02% | Online strong, stores weak; Tesla +2.7% did the lifting |
-| ❄️ Communication Services | Lagging | -6.9% | +0.51% | Alphabet +7.4% Monday on an Elon Musk post, then faded; Comcast down five straight days |
+| 🔥 Energy | Leading | +32.1% | -6.50% | The week's worst; oil lost its war premium and the fund broke under its long-term average |
+| 🔥 Semiconductors | Leading | +21.0% | -3.12% | NVIDIA -8.1%, Broadcom +10.6%; fell 5.1% Thursday, got 3.3% back Friday |
+| 🔥 Healthcare | Leading | +18.0% | -3.19% | Great company news (Lilly's trial win and pill approval) and the stocks fell anyway |
+| 🔥 Consumer Staples | Leading | +14.7% | -3.61% | The "safe" groceries-and-soap group fell more than the market; Costco -5.1%, Target -7.1% |
+| 🔥 Materials | Leading | +11.9% | -5.19% | Steel and chemicals fell 8–13% with no company news; the strong dollar hurt |
+| 🟡 Real Estate | Middling | +9.8% | -1.78% | Held up best after communication services; lower bond yields helped |
+| 🟡 Technology | Middling | +9.0% | -2.95% | Failed to break out Wednesday, then fell 4.2% Thursday |
+| 🟡 Industrials | Middling | +5.2% | -4.17% | 17 of 18 big names fell; the AI data-center pause hit the machinery makers |
+| ❄️ Financials | Lagging | 0.0% | -3.79% | The big banks fell under their long-term averages; small banks -6.3% |
+| ❄️ Utilities | Lagging | -0.3% | -5.85% | Its worst week in two years, even with bond yields falling; all 23 tracked names down |
+| ❄️ Consumer Discretionary | Lagging | -3.9% | -3.90% | Tesla alone took 2.8 points of the 3.9 |
+| ❄️ Communication Services | Lagging | -3.9% | **+2.73%** | The only group up: Meta +9.9%, Comcast and Charter on a cable rally |
 
-*1Y returns are the 52-week price changes in the repo's data feed (data/market_state.json, as of Dec 4). Week returns are macro/facts.json.*
+*1Y returns are the 52-week price changes in the repo's data feed (data/market_state.json, as of Dec 11). Week returns are macro/facts.json.*
 
-> **Dad Translation:** Factories, oil and power companies had the best week, banks had the worst. On Friday, money ran out of the big tech names and into the "boring" groups like healthcare and groceries, which is what nervous money usually does.
+> **Dad Translation:** Eleven of twelve groups fell, and the groups that are supposed to be safe fell just as hard as the rest. The only winner was the one with Facebook's parent and the cable companies in it, and that was about a few stocks, not the economy.
 
 ### Market Breadth — The Grid's Own Tape
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Sector ETFs UP on the week | **9** | XLI (+3.07%), XLE (+2.01%), XLU (+1.55%), XLB (+0.84%), XLV (+0.64%), XLC (+0.51%), XLRE (+0.50%), XLK (+0.41%), SMH (+0.17%) |
-| Sector ETFs FLAT on the week | **2** | XLY (-0.02%), XLP (-0.06%), both within a tenth of a point |
-| Sector ETFs DOWN on the week | **1** | XLF (-1.24%). Was 0 a week ago |
-| Sectors above 50-day MA | **9** | XLC ($108.03 vs $107.59, retaken Mon), XLF ($56.45 vs $56.03), XLI ($170.65 vs $167.49, retaken Tue), XLB ($52.59 vs $51.00), XLV ($185.38 vs $179.10), XLU ($44.41 vs $42.49), XLP ($92.62 vs $87.96), XLRE ($44.36 vs $42.79), XLY ($119.95 vs $115.64). Up from 7 |
-| Sectors below 50-day MA | **3** | XLK ($160.81 vs $179.29), SMH ($440.79 vs $524.77), XLE ($62.91 vs $64.40, failed under it Wed) |
-| Sectors above 200-day MA | **8** | XLF ($53.95), XLB ($50.90), XLE ($59.62), XLV ($161.28), XLU ($43.89, **retaken Wed**), XLP ($84.49), XLRE ($43.12), XLY ($115.15). Up from 7 |
-| Sectors below 200-day MA | **4** | XLK ($171.99), SMH ($526.97; 50-day crossed under it), XLC ($111.22, tagged Wed and sold), XLI ($172.43, **15 cents short Thu**; twelfth Friday under) |
-| Leadership concentration | **Broad in the risers, concentrated in the fallers** | XLI 17 of 18 large names up (GE and GE Vernova ~0.26 pts each of 3.07); XLU 16 of 18; XLRE 10 of 13; XLB 12 of 19 (Newmont, Nucor). In tech, **seven of ten** top names rose and the other 65 names added ~1.2 pts, but **NVIDIA, Microsoft and Apple** cost ~2.6; in SMH, NVIDIA cost ~1.4 pts while the rest of the fund rose ~1.9%. **Alphabet** added ~0.7 to XLC's 0.51; **Lilly** ~0.38 of XLV's 0.64. In XLF, 11 of 17 large names fell |
+| Sector ETFs UP on the week | **1** | XLC (+2.73%). Was 9 a week ago |
+| Sector ETFs FLAT on the week | **0** | None within a tenth of a point |
+| Sector ETFs DOWN on the week | **11** | XLE (-6.50%), XLU (-5.85%), XLB (-5.19%), XLI (-4.17%), XLY (-3.90%), XLF (-3.79%), XLP (-3.61%), XLV (-3.19%), SMH (-3.12%), XLK (-2.95%), XLRE (-1.78%) |
+| Sectors above 50-day MA | **3** | XLC ($110.98 vs $107.53), XLP ($89.28 vs $88.92, 36 cents), XLRE ($43.57 vs $43.06). Down from 9 |
+| Sectors below 50-day MA | **9** | XLK ($175.48), SMH ($506.41), XLF ($56.19, lost Thu), XLI ($167.17, lost Mon), XLB ($51.18), XLE ($64.37), XLV ($180.42, lost Thu), XLU ($42.87, lost Fri), XLY ($116.33, lost Thu) |
+| Sectors above 200-day MA | **5** | XLF ($54.06, by 25 cents), XLV ($161.96), XLP ($84.59), XLRE ($43.16), XLY ($115.16, by 11 cents). Down from 8 |
+| Sectors below 200-day MA | **7** | XLK ($172.42), SMH ($527.15), XLC ($111.11, 13 cents short after closing over it Tue–Wed), XLI ($172.20, thirteenth Friday under), XLB ($50.86, lost Thu), XLE ($59.82, **lost Fri**), XLU ($43.82, **lost Tue**) |
+| Leadership concentration | **One green fund, carried by three names; the declines were broad** | In XLC, **Meta** added ~2.0 pts, **AppLovin** ~1.0 and **Comcast** ~0.4 of the +2.73, while Alphabet took ~1.1 back. In the fallers: **Tesla** ~2.8 of XLY's 3.9; **NVIDIA** ~1.4 of SMH's 3.1; in XLK the top ten cost ~1.3 and the other 65 names ~1.7. XLE 13 of 13 large names down, XLU 18 of 18, XLF 16 of 17, XLI 17 of 18, XLB 18 of 19, XLP 19 of 20, XLRE 12 of 13; in XLV only AbbVie, Abbott and Regeneron rose |
 
-> **Dad Translation:** Nine of twelve groups went up and most are above their recent trend, so the market underneath is healthier than the headline number. The trouble is concentrated in a few giant tech companies, and because they are so big, they can hold the whole index back by themselves.
+> **Dad Translation:** Last week most groups were healthy and only a few giants were sick. This week it flipped: nearly everything got sick at once, and the one healthy group was really just Facebook's parent and two cable companies having a good week.
 
 ### What to Watch This Week
 
 | Date | Event | What to Do |
 |------|-------|------------|
-| **Mon Dec 7** | NY Fed inflation expectations 11:00 AM (last 3.9%) · 3-year Treasury auction 1:00 PM (last 4.627%) · Friday's junk-bond spread posts · Arena picks lock 8:50 AM | **🟢 Watch.** Expectations at **4.0%+** say households expect more inflation going into the Fed. The junk-bond gap (**255**) under **250** clears the credit warning. |
-| **Tue Dec 8** | Trade balance (expected -$120B) · **10-year auction** 1:00 PM (last 5.020%) · Lululemon after the close (options price ±11.3%) | **🟡 Moderate.** A 10-year auction above **5.05%** means buyers want more to own bonds, and the 5% problem stays through the Fed. |
-| **Wed Dec 9** | **Fed decision 2:00 PM** (expected +0.25% to 4.00–4.25%) · **Broadcom** and Adobe after the close · NVIDIA's filing deadline by rule | **🔴 CRITICAL.** A hike with a "we're done" message is the good case. A half-point hike or higher future rate projections push the 10-year over **5.15%**. Broadcom's options price **±10.8%**; the chip fund's stop is **$418.41**. |
-| **Thu Dec 10** | **November inflation (CPI) 8:30 AM** (core expected +0.2%) · Jobless claims (expected 189K) · 30-year auction · **Costco** after the close | **🔴 CRITICAL.** Core over **+0.3%** is a fourth hot month in a row and sends the 10-year over **5.10%**. Core at or under **+0.2%** clears the inflation warning. Claims over **215K** would mean layoffs are joining the weak jobs number. |
-| **Fri Dec 11** | Fed speakers Goolsbee, Waller, Cook | **🟢 Watch.** Any of them ruling out a January hike confirms a pause. Next week: Oracle (Dec 14), Micron and Nike (Dec 17). |
+| **Mon Dec 14** | Fed's Musalem 8:30 AM · **Oracle** results after the close (options price ±15%) · Friday's junk-bond spread posts (last 279) | **🟢 Watch.** If Musalem backs a January hike, rate worries come back. Oracle is the first test of the AI-debt worry; a miss could push the VIX over **26**. The junk-bond gap over **300** is the next warning. |
+| **Tue Dec 15** | **November wholesale inflation (PPI)** 8:30 AM (core expected +0.2%) · Empire State factory survey (expected 10.3) | **🟡 Moderate.** Core over **+0.3%** puts a January hike back in play and pushes the 10-year back toward **4.95%**. Empire under **0** means factories are shrinking. |
+| **Wed Dec 16** | **November retail sales** 8:30 AM (expected 0.0%) · Industrial production · Homebuilder survey (expected 25) · Lennar results | **🟡 Moderate.** Under **-0.1%** raises the shopper warning; the "control group" over **+0.5%** would mean shoppers are fine. Homebuilder survey under **23** is a housing warning. |
+| **Thu Dec 17** | Housing starts (expected 1.255M) · Jobless claims (expected 190K) · General Mills before the open · **Micron and Nike** after the close | **🟡 Moderate.** Starts under **1.20M** raises the housing flag; claims over **215K** means layoffs are picking up. Micron (options ±11.5%) says whether memory chip prices have peaked. |
+| **Fri Dec 18** | University of Michigan sentiment, final (expected 55.7) | **🟢 Watch.** One-year inflation expectations at **3.8%** or higher would support another hike. |
 
 ### The Bottom Line
 
-The regime is **a correction with the Fed still hiking, where fear has eased but rates and the dollar have not**: the S&P is under its long-term average, the 10-year is back over 5%, the dollar hit a one-year high, and junk-bond spreads are calmer but not yet clear. The rotation ran in two directions: into factories, oil and power companies on strong surveys early in the week, then out of the AI giants and into healthcare, groceries and utilities on Friday's NVIDIA and OpenAI news. **The single most important thing is the 18 hours from Wednesday's Fed decision to Thursday's inflation report**, with NVIDIA's late filing and Broadcom's results landing the same night: a cool inflation number could bring the 10-year back under 5% and give the desks a reason to add, a hot one hurts both the tech names and the "safe" groups at once. The desks are long eleven of twelve sector funds with stops close by and are adding nothing new until after Thursday; new cash still goes to Treasury bills paying about **4.22%**. The Council's own book had a rough first week, provisionally about **-2.1%** from Monday's open against **-0.5%** for the S&P, with one stock (O'Reilly) closing under its stop on Thursday for Monday's scoring to rule on, and about **20% in cash**.
+The regime is **a correction getting broader under a Fed that is still hiking into a slowdown**: the S&P is 4.1% under its long-term average, fewer than half its stocks are above their recent trend, the dollar hit a one-year high, and junk-bond spreads are widening ahead of stocks. There was no rotation to hide in: eleven of twelve groups fell, the "safe" groups fell as hard as the rest, and only government bonds worked as a shelter. **The single most important thing this week is Tuesday's wholesale-inflation report and Wednesday's retail sales**: a hot inflation number with weak shopping would mean the Fed is tightening into weakness, the mistake the economic calendar is warning about. The desks went from owning eleven funds to five, most of them partial positions, as eight stops fired, and are adding nothing until the VIX spends a week under 22; new cash goes to Treasury bills paying about **4.25%**. The Council's own book had three of its five stocks (Allstate, Target, T. Rowe Price) hit their 5% stop-losses on Thursday, so it is provisionally about **-2.3%** for the week against **-2.7%** for the S&P (about -2.7% if Target's gap below its stop is scored at the open), and it starts Monday about two-thirds in cash.
 
 *[Full synthesis →](wiki/synthesis.md) · [Economic Calendar →](wiki/economic-calendar.md) · [Canary Watch →](wiki/canary-watch.md)*
 <!-- MARKET BRIEF END -->
