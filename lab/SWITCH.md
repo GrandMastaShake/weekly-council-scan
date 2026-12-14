@@ -4,17 +4,17 @@ Lab Pass 66, rules frozen on 2026-11-23. Lab only: not the Council's picks and n
 A line holds the Council's booked week in a defensive week and the trend-strength book in a trending one;
 a change of source costs 0.20%. Nothing is read from this page before the week ending 2027-11-19.
 
-After 2 week(s), to 2026-12-04:
+After 3 week(s), to 2026-12-11:
 
 | Line | Value (from 100) | Largest drawdown |
 |---|---|---|
-| on the Council's call | 102.47 | 0.0% |
-| on the 40-week rule | 102.47 | 0.0% |
-| the Council's book | 102.47 | 0.0% |
+| on the Council's call | 97.58 | -4.8% |
+| on the 40-week rule | 97.58 | -4.8% |
+| the Council's book | 97.58 | -4.8% |
 | the trend book | 100.00 | 0.0% |
-| SPY | 105.55 | -0.0% |
+| SPY | 102.24 | -3.2% |
 
-Defensive weeks on the Council's call: 2 of 2. Cold weeks on the 40-week rule: 2 of 2. Weeks with no Council book: 1.
+Defensive weeks on the Council's call: 3 of 3. Cold weeks on the 40-week rule: 3 of 3. Weeks with no Council book: 0.
 
 ## The calls
 
@@ -23,3 +23,4 @@ Defensive weeks on the Council's call: 2 of 2. Cold weeks on the 40-week rule: 2
 | 2026-11-20 | 2026-11-23 | 2 | defensive | #223 | 2026-11-23T07:40 | no |
 | 2026-11-27 | 2026-11-30 | 2 | defensive | #240 | 2026-11-29T22:23 | no |
 | 2026-12-04 | 2026-12-07 | 3 | defensive | #251 | 2026-12-06T22:20 | no |
+| 2026-12-11 | 2026-12-14 | 2 | defensive | #269 | 2026-12-13T22:51 | no |
