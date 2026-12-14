@@ -91,10 +91,9 @@
       "pctile_2y": 88
     },
     "US2Y": {
-      "d1w_bps": null,
-      "d1w_bps_reason": "no Treasury 2-year for 2026-12-04 (no treasury-sourced rates.US2Y in that week's file, and no us2y_treasury.json entry); the 2YY=F future is never substituted",
+      "d1w_bps": -5,
       "lvl": 4.74,
-      "pctile_2y": 93
+      "pctile_2y": 92
     },
     "curve_2s10s_bps": 14
   },
