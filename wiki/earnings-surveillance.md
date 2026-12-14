@@ -110,7 +110,7 @@ Nothing tracked between Dec 18 and the next season. The banks open it Jan 12–1
 
 | Company | Ticker | Report Date | Consensus EPS (EW) | Whisper EPS | Actual EPS | Surprise vs Consensus (yf) | vs. Whisper | Stock Reaction (day; W/W) | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| **Broadcom** | **AVGO** | **Dec 9 (AMC)** | $3.82 | $3.89 | **$3.91** | **+2.1%** | **+0.5%** | **+1.99%; +10.6% W/W** | 🟢 **"Beat Expectations, Sees Revenue Above Estimates" (EW). Revenue $35.44B vs. $34.89B (+1.6%). The only tracked name up on the week, by the most of the 50 after META** |
+| **Broadcom** | **AVGO** | **Dec 9 (AMC)** | $3.82 | $3.89 | **$3.91** | **+2.1%** | **+0.5%** | **+1.99%; +10.6% W/W** | 🟢 **"Beat Expectations, Sees Revenue Above Estimates" (EW). Revenue $35.44B vs. $34.89B (+1.6%). The only tracked name up on the week, and the best week of the 50 (META +9.9% next)** |
 | **Adobe** | **ADBE** | **Dec 9 (AMC)** | $6.32 | $6.36 | **$6.38** | **+0.8%** | **+0.3%** | **-1.96%; -4.9% W/W** | 🟡 **"Beat Expectations, Provides Mixed Guidance" (EW)** |
 | **Costco** | **COST** | **Dec 10 (AMC)** | $4.90 | $4.95 | **$5.66** | **+14.5% (Finviz +14.4%)** | **+14.3%** | **-1.64%; -5.1% W/W** | 🔴 **⚠️ EW headline: "Missed Expectations", although $5.66 tops every consensus on the page — basis flag, unresolved. "Costco Stock Falls As Investors Digest Earnings Beat, Surging Sales" (IBD)** |
 
