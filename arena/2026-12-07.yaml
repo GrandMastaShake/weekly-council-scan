@@ -2,11 +2,13 @@ week: '2026-12-07'
 lock: 2026-12-07 08:50 ET
 entry_date: '2026-12-07'
 exit_date: '2026-12-11'
-status: open
+status: closed
 benchmark:
   ticker: SPY
   entry_price: 724.86
   entry_price_source: open
+  exit_price: 705.29
+  return_pct: -2.7
 players:
 - player: GrandMastaShake
   valid: true
@@ -17,26 +19,40 @@ players:
     weight: 0.1
     entry_price: 268.79
     entry_price_source: open
+    exit_price: 255.85
+    return_pct: -4.81
   - ticker: TGT
     weight: 0.1
-    entry_price: 178.775
+    entry_price: 178.78
     entry_price_source: open
+    exit_price: 164.3
+    return_pct: -8.1
   - ticker: VTRS
     weight: 0.1
-    entry_price: 20.44
+    entry_price: 20.47
     entry_price_source: open
+    exit_price: 19.2
+    return_pct: -6.2
   - ticker: R
     weight: 0.1
     entry_price: 302.05
     entry_price_source: open
+    exit_price: 278.35
+    return_pct: -7.85
   - ticker: PAYC
     weight: 0.1
     entry_price: 260.5
     entry_price_source: open
+    exit_price: 244.16
+    return_pct: -6.27
   - ticker: BIIB
     weight: 0.05
-    entry_price: 300.99
+    entry_price: 300.51
     entry_price_source: open
+    exit_price: 301.84
+    return_pct: 0.44
+  weekly_return_pct: -3.3
+  alpha_vs_spy_pct: -0.6
 - player: Umassalum
   valid: true
   total_weight: 0.65
@@ -44,33 +60,51 @@ players:
   picks:
   - ticker: AAPL
     weight: 0.05
-    entry_price: 348.82
+    entry_price: 348.84
     entry_price_source: open
+    exit_price: 338.65
+    return_pct: -2.92
   - ticker: BITI
     weight: 0.1
     entry_price: 59.34
     entry_price_source: open
+    exit_price: 59.05
+    return_pct: -0.49
   - ticker: BTAL
     weight: 0.05
-    entry_price: 13.655
+    entry_price: 13.66
     entry_price_source: open
+    exit_price: 13.57
+    return_pct: -0.66
   - ticker: DUST
     weight: 0.1
     entry_price: 40.0
     entry_price_source: open
+    exit_price: 42.33
+    return_pct: 5.82
   - ticker: META
     weight: 0.1
-    entry_price: 638.055
+    entry_price: 638.06
     entry_price_source: open
+    exit_price: 687.34
+    return_pct: 7.72
   - ticker: SPCX
     weight: 0.05
-    entry_price: 131.645
+    entry_price: 131.66
     entry_price_source: open
+    exit_price: 144.76
+    return_pct: 9.95
   - ticker: TSLA
     weight: 0.1
-    entry_price: 370.61
+    entry_price: 370.81
     entry_price_source: open
+    exit_price: 349.17
+    return_pct: -5.84
   - ticker: VIXY
     weight: 0.1
     entry_price: 19.73
     entry_price_source: open
+    exit_price: 21.33
+    return_pct: 8.11
+  weekly_return_pct: 1.85
+  alpha_vs_spy_pct: 4.55

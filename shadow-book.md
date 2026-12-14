@@ -18,6 +18,24 @@
 
 ## Entries
 
+### Week of 2026-12-14 -- RE-ENTRY BLOCK on XLF and XLV (both fired Thursday, neither recovered); the book is the engine rerun without Financials and Healthcare; the top weight (RBLX) is uncovered after a 19.8% week; no code change at STEP 00
+
+**Trigger:** the Dec 7 report set the rule (a fired sector line blocks its names the next Monday). XLF closed under $56.03 on Thursday and Friday ($54.31) and XLV under $181.30 on Thursday and Friday ($179.46); neither fund is back over its line and the desks are flat or at core size. The engine's first run (RBLX, ALL, AMGN, CSCO, TROW) therefore holds three blocked names (ALL, TROW on XLF; AMGN on XLV), and the same rule blocks every promotion on either line. Vote weights Cecil 33.6% / Ophelia 36.4% / Marky 30.0%.
+
+**Code update, recorded here because the spec asks for it:** STEP 00 compared 22 pipeline files with GitHub main (sha 16c48d5) and changed none. The real scan ran once; the blocked book is a rerun of the same code on a copy of the state directory with Financials and Healthcare names passed over at ranking.
+
+**Booked (official):** RBLX 20.7% / VICI 19.7% / MSI 16.1% / CSCO 13.3% / HON 12.4% / cash 17.8%.
+
+**Shadow B (the engine's first book, block lifted):** RBLX 20.7% / ALL 20.0% / AMGN 16.9% / CSCO 13.3% / TROW 12.3% / cash 16.8%. A measurement of what the block costs or saves: ALL and TROW lost 6.3% and 6.4% (Monday close to Friday close) last week, AMGN 2.7% on the week; ALL at RSI 37.4 and TROW at 31.1 are oversold and the fund is 3.1% under its line.
+
+**Shadow R (RBLX's weight left in cash):** VICI 19.7% / MSI 16.1% / CSCO 13.3% / HON 12.4% / cash 38.5%. A measurement, not a bookable book: it would breach the owner's 20% cash cap, and no rule removes a name for lack of coverage. The difference from the official book is what the uncovered top weight adds or costs.
+
+**Overlap:** RBLX and CSCO (official and Shadow B); VICI, MSI, HON (official and Shadow R); ALL, AMGN, TROW (Shadow B only).
+
+**Resolution:** to be computed 2026-12-21 (date-pinned Mon 2026-12-14 close -> Fri 2026-12-18 close; per-pick, both shadows, the official book on the same basis; XLK vs $153.46, XLC vs $104.85, XLRE vs $43.16, XLI vs $155.81; XLF vs $56.03 and XLV vs $181.30 for the block; the 10Y vs 5.00%; VIX vs 22; SPY vs its 200-day). **Three questions, written before the answers are known:** (1) Do ALL, TROW and AMGN, the blocked names, beat the five that replaced them (Shadow B against the official book), and does XLF close back over $56.03 this week? (2) RBLX: does the -5% stop fire, and is the name's week better or worse than the cash it displaced (Shadow R)? (3) Does XLK close under $153.46 with two legs on it (CSCO and MSI), or does XLRE close under $43.16 with VICI alone on it?
+
+---
+
 ### Week of 2026-12-07 -- the engine's own five, no trigger block; the top weight (BIIB) is uncovered and one session past an 18.7% day; Cecil's column, a fifth observation; no code change at STEP 00
 
 **Trigger:** no gate fired, so this entry is two measurements the Council asked for in its deliberation rather than a divergence the engine produced. (a) Ophelia's engine put BIIB first (macro score 106, confidence 83.5) and the consensus booked it at 21.1%, the top weight; BIIB is in no sector page and rose 18.7% on Thu 2026-12-03 on Phase 3 data (reports/2026-12-07-report.md, Dissonance #1). (b) Cecil's engine ranks ALL first again and his hand-run column fails it a twelfth time (Dissonance #3). Vote weights Cecil 35.1% / Ophelia 34.2% / Marky 30.6%.
@@ -32,7 +50,11 @@
 
 **Overlap:** TGT, TROW, REGN (all three books); BIIB (official and Shadow A); ALL (official and Shadow N); VICI (Shadow A only).
 
-**Resolution:** to be computed 2026-12-14 (date-pinned Mon 2026-12-07 close -> Fri 2026-12-11 close; per-pick, both shadows, the official book on the same basis; XLF vs $56.03, XLV vs $181.30, XLP vs $87.96; Cecil's own levels, ALL $258.65 and TROW $102.24; the 10Y vs 5.00%; VIX vs 22; SPY vs its 200-day). **Three questions, written before the answers are known:** (1) Does XLF close under $56.03 in the week of the hike, and if it does, on which day, and how much of ALL's and TROW's week came after that close? (2) BIIB: does the -5% stop fire, and is the name's week better or worse than the cash it displaced? (3) The column's fifth observation: VICI against ALL, in a week the 10-year is back over 5.00%.
+**Resolution (scored 2026-12-14, date-pinned Mon 2026-12-07 close -> Fri 2026-12-11 close, five sessions):** per-pick BIIB +2.32% / ALL -6.29% / TGT -8.06% / TROW -6.38% / REGN +0.57%; Shadow A's VICI -2.57%. Sector lines: **XLF closed under $56.03 on Thursday ($54.67) and again on Friday ($54.31)**, closes $56.25 / $56.37 / $56.20 / $54.67 / $54.31; **XLV closed under $181.30 on Thursday ($179.64) and Friday ($179.46)**, closes $185.34 / $185.10 / $183.81 / $179.64 / $179.46; XLP held over $87.96 (lowest close $89.28), closes $92.45 / $91.98 / $91.39 / $89.91 / $89.28. The 10Y (^TNX) closed 5.00 / 5.00 / 4.94 / 4.93 / 4.88; VIX closed 23.26 / 21.83 / 20.73 / 26.23 / 23.25, over 22 on three closes; SPY -2.20% on this basis. Official book on the same hold-to-Friday basis **-3.09%**. Tracker-measured from validated Monday opens: -2.69% vs SPY -2.70%, alpha +0.01%, hit rate 40%; three CORE stops fired on Thursday Dec 10 (ALL -5.00% at the level, TROW -5.00% at the level, TGT -7.15% on a gap open at $166.00); BIIB +0.44%, REGN +2.18%. **Shadow A -2.31% (delta +0.78pp vs the official same-basis book)**. **Shadow N -3.58% on its own weights (delta -0.49pp; 36.1% cash earns nothing here)**.
+
+**Three questions, written before the answers were known:** (1) Does XLF close under $56.03 in the week of the hike, and if it does, on which day, and how much of ALL's and TROW's week came after that close? (2) BIIB: does the -5% stop fire, and is the name's week better or worse than the cash it displaced? (3) The column's fifth observation: VICI against ALL, in a week the 10-year is back over 5.00%.
+
+**Answers (written 2026-12-14, after the result):** (1) **XLF closed under $56.03 on Thursday, the day of the CPI print, and both names were already out:** ALL's stop filled at $260.97 and TROW's at $99.38 (booked at $99.61 on the adjusted snapshot) that same day. ALL made -6.29% and TROW -6.38% on the Monday-close basis; the stops, not the line, did the work: exiting at Thursday's close would have booked ALL -5.16% and TROW -6.85% from their opens, against -5.00% each at the stops. (2) **BIIB's stop did not fire** (lowest low $292.06, -2.97% from its open) and the name made +2.32% Monday close to Friday close, the better of the two healthcare names' week only against REGN's +0.57% by a small margin: the 21.1% in an uncovered name cost nothing this week. Shadow N, without it, would have booked -3.58%. (3) **The column's fifth observation: VICI -2.57% against ALL -6.29%** -- VICI won by 3.72 points in a week the 10-year closed under 5.00%. The column's record is now 2-3. XLF's and XLV's lines both fired on one close, under 66.3% of the book (BIIB, ALL, TROW, REGN), which is the book-level event the exit-shadow addendum describes.
 
 ---
 

@@ -6,14 +6,16 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 
 | Player | Weeks | Avg Weekly Return | Avg Alpha vs SPY | Head-to-Head vs Council | Best Week |
 |---|---|---|---|---|---|
-| GrandMastaShake | 17 | -0.13% | +0.47% | 8-9 | +3.40% (2026-09-21) |
-| Umassalum | 15 | -1.80% | -1.23% | 8-7 | +2.52% (2026-08-03) |
-| 🏛️ The Council | 18 | -0.56% | -0.14% | -- | +2.47% (2026-11-23) |
+| GrandMastaShake | 18 | -0.31% | +0.41% | 8-10 | +3.40% (2026-09-21) |
+| Umassalum | 16 | -1.57% | -0.87% | 9-7 | +2.52% (2026-08-03) |
+| 🏛️ The Council | 19 | -0.67% | -0.13% | -- | +2.47% (2026-11-23) |
 
 ## Weekly Results
 
 | Week | Player | Weekly Return | Alpha vs SPY | Council Return | Week Winner |
 |---|---|---|---|---|---|
+| 2026-12-07 | GrandMastaShake | -3.30% | -0.60% | -2.69% | 🏆 Umassalum |
+| 2026-12-07 | Umassalum | +1.85% | +4.55% | -2.69% | 🏆 Umassalum |
 | 2026-11-30 | GrandMastaShake | +1.26% | +1.77% | -2.14% | 🏆 GrandMastaShake |
 | 2026-11-30 | Umassalum | -1.65% | -1.14% | -2.14% | 🏆 GrandMastaShake |
 | 2026-11-23 | GrandMastaShake | +2.51% | +1.96% | +2.47% | 🏆 GrandMastaShake |
@@ -46,6 +48,8 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 | 2026-08-10 | GrandMastaShake | +1.83% | +1.35% | 0.00% (cash -- ENGINE ABORT) | 🏆 GrandMastaShake |
 | 2026-08-03 | Umassalum | +2.52% | -0.66% | -1.03% | 🏆 Umassalum |
 | 2026-07-27 | GrandMastaShake | +0.61% | +0.33% | -1.52% | 🏆 GrandMastaShake |
+
+**Basis note (2026-12-07, closed 2026-12-14):** every book is on the same basis -- validated Monday 2026-12-07 opens -> Friday 2026-12-11 close, five sessions (Arena SPY $724.86 -> $705.29, -2.70%; the Tracker's SPY window is identical). **Umassalum +1.85%, alpha +4.55%, wins the week** (META +7.72%, SPCX +9.95%, VIXY +8.11%, DUST +5.82% against TSLA -5.84%, AAPL -2.92%, BTAL -0.66%, BITI -0.49%; 65% invested; his record against the Council goes to 9-7). **The Council -2.69%, alpha +0.01%** (BIIB +0.44%, REGN +2.18%; ALL -5.00%, TROW -5.00% and TGT -7.15% all stopped Thursday; 85.0% invested; second of three, level with SPY). **GrandMastaShake -3.30%, alpha -0.60%** (BIIB +0.44%; GKOS -4.81%, VTRS -6.20%, PAYC -6.27%, R -7.85%, TGT -8.10%; 55% invested; his record against the Council goes to 8-10). Arena entry prices on the adjusted snapshot differ from the lock-time lines by cents (BIIB $300.99 -> $300.51, VTRS $20.44 -> $20.47). All-time averages are recomputed from the weekly rows: the Council's 19-week average return is -0.67%; its average alpha is -0.13% over the 18 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 
 **Basis note (2026-11-30, closed 2026-12-07):** every book is on the same basis -- validated Monday 2026-11-30 opens -> Friday 2026-12-04 close, five sessions (Arena SPY $731.83 -> $728.08, -0.51%; the Tracker's SPY window is identical). **GrandMastaShake +1.26%, alpha +1.77%, wins the week** (seven names at 10% each: BIIB +12.69%, TGT +2.34%, CPAY +1.16%, VTRS +1.04%, GKOS +0.39%; GILD -1.28%, AIZ -3.72%; 70% invested; nearly all of the week is BIIB's Phase 3 day on Thursday; his record against the Council goes to 8-9). **Umassalum -1.65%, alpha -1.14%** (XLV +0.46%, SPCX +0.43%; META -0.81%, AMZN -0.85%, TSLA -1.05%, BTAL -1.32%, AAPL -3.67%, VIXY -6.93%; 80% invested; he also beats the Council, and his record goes to 8-7). **The Council -2.14%, alpha -1.63%** (DUK +0.15%; ALL -1.78%, PGR -3.07%, AAPL -3.67%, ORLY stopped Thursday at -5.00%; one of five green; 80.2% invested; last of three). Four of Umassalum's entry prices moved by cents when the close re-read the settled Monday bars (AMZN $256.705 -> $256.69, META $630.915 -> $630.83, TSLA $415.23 -> $415.02, SPCX $131.435 -> $131.44). All-time averages are recomputed from the weekly rows: the Council's 18-week average return is -0.56%; its average alpha is -0.14% over the 17 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 

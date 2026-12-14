@@ -34,6 +34,8 @@
 
 **2026-12-07 review:** No active resting limits to re-bless -- the ledger is empty for a seventeenth straight week, so no `blessings` counters incremented and no AUTO-CANCEL CANDIDATE flags raised. Recorded rather than skipped. Regime context: a flat week for the index with the FOMC on Wednesday and CPI on Thursday; the desks' levels are stops under the market and adds over it, not bids -- XLF's first add stopped under the 50-day ($56.03) with its second add over $57.01, XLV's re-added half under $181.30, XLP's half under $87.96 with a rebuy over $92.68 (wiki/synthesis.md Section 5). Cecil's list (XOM, ETN, SYY, CMCSA, TXN) carries one price, XOM not above its 50-day ($168.14), which is above the market. None was voted. If the owner rests a bid, it belongs here with its blessing counter.
 
+**2026-12-14 review:** No active resting limits to re-bless -- the ledger is empty for an eighteenth straight week, so no `blessings` counters incremented and no AUTO-CANCEL CANDIDATE flags raised. Recorded rather than skipped. Regime context: a hike week that ended with the index 3.1% down and eleven of twelve sector funds lower; the desks' levels are stops under the market and adds over it, not bids -- XLF's core stopped under its 200-day ($54.06), XLV's re-entry two closes over $180.42, XLU's starter over $42.87 (wiki/synthesis.md Section 5). Cecil's one priced level is a Comcast starter near $25.54, 3.2% under the market, a plan and not a resting order. None was voted. If the owner rests a bid, it belongs here with its blessing counter.
+
 ## Filled / Cancelled
 
 *None.*

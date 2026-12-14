@@ -4,6 +4,22 @@
 
 ## Entries
 
+### Week of 2026-12-14
+
+Booked: RBLX 20.7% / VICI 19.7% / MSI 16.1% / CSCO 13.3% / HON 12.4% (17.8% cash -- the pipeline's 15% cash floor on a Tightening stance with 2 raised regime flags, VIX > 22 re-raised and NFP < 150K carried, and the Canary at ELEVATED; the book came to 82.2% invested, inside the owner's 20% cash cap, so nothing was raised; the XLF and XLV re-entry block removed ALL, TROW, PGR, V and AMGN from the engine's first book; sector lines XLK 29.4% / XLC 20.7% / XLRE 19.7% / XLI 12.4%; see shadow-book.md). Ophelia's rejected candidates:
+
+| Ticker | Ophelia Score | Confidence | Reason for Exclusion |
+|---|---|---|---|
+| AVGO | 98 | 73.0 | Her #3 -- outranked, not blocked: the consensus took RBLX and CSCO from her three and three names from the other two desks. $350.80, +10.6% on the week (the earnings print), 4.4% under its 200-day, 11.3x forward on 97% revenue growth, next print Mar 9 |
+
+Her first two names (RBLX, CSCO) are booked, so there is one rejection this week.
+
+Also mirrored here (not Ophelia's, logged for the same counterfactual): **YUM** (Cecil #3, score 78, conf 65.2) -- outranked; $169.13, a 52-week closing high; **MMM** (Marky #2, score 91, conf 64.5) -- outranked; $186.55; **DD** (Marky #3, score 91, conf 68.3) -- outranked; $154.78. Blocked by the re-entry rule (the engine's first run, shadow B): **ALL** (Cecil #1, 80.2), **TROW** (Cecil #2, 73.8), **PGR** (Cecil #3, 69.8), **AMGN** (Marky #1, 76.0), **V** (Marky #2, 69.0). No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
+
+counterfactual: to be computed (Monday 2026-12-21, date-pinned Mon 2026-12-14 close -> Fri 2026-12-18 close; AVGO, and YUM / MMM / DD each, vs the official booked week).
+
+---
+
 ### Week of 2026-12-07
 
 Booked: BIIB 21.1% / ALL 21.0% / TGT 18.7% / TROW 12.8% / REGN 11.4% (15.0% cash -- the pipeline's 15% cash floor on a Tightening stance with 3 raised regime flags, 10Y > 5.00% re-raised, NFP < 150K raised and CPI carried, and the Canary at HIGH CAUTION; the engine's five came to 85.0% invested, inside the owner's 20% cash cap, so nothing was raised; no trigger block, no promotion; sector lines XLF 33.8% / XLV 32.5% / XLP 18.7%; see shadow-book.md). Ophelia's rejected candidates:
@@ -16,7 +32,7 @@ Her first two names (BIIB, REGN) are booked, so there is one rejection this week
 
 Also mirrored here (not Ophelia's, logged for the same counterfactual): **VICI** (Cecil #3, score 87, conf 70.4) -- outranked; the one name of his three that passes his hand-run column on both tests (7.31% yield, 229 bps over the 10-year; 8.4x forward under 11.4x trailing); Shadow A's name; $24.68; **PCAR** (Marky #2, score 88, conf 67.5) -- outranked; $113.69; **MSI** (Marky #3, score 88, conf 67.3) -- outranked; $566.97, a 52-week closing high, RSI 81.8. No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
 
-counterfactual: to be computed (Monday 2026-12-14, date-pinned Mon 2026-12-07 close -> Fri 2026-12-11 close; MRNA, and VICI / PCAR / MSI each, vs the official booked week).
+counterfactual (computed 2026-12-14, date-pinned Mon 2026-12-07 close -> Fri 2026-12-11 close, five sessions): **MRNA -9.01%** ($258.39 -> $235.11), a one-name basket, vs the official booked week **-3.09%** on the same hold-to-Friday basis (Tracker-measured from validated Monday opens: -2.69% vs SPY -2.70%, alpha +0.01%, hit rate 40%; three CORE stops fired on Thursday Dec 10 (ALL -5.00% at the level, TROW -5.00% at the level, TGT -7.15% on a gap open at $166.00); BIIB +0.44%, REGN +2.18%) -- **delta -5.92pp**. Mirrored names: **VICI -2.57%**, delta +0.52pp; **PCAR -3.95%**, delta -0.86pp; **MSI -1.03%**, delta +2.06pp. SPY -2.20% on the same basis.
 
 ---
 
