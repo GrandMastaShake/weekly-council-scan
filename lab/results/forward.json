@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07 12:10",
+ "generated": "2026-12-14 12:10",
  "weeks": [
   "2026-09-21",
   "2026-09-28",
@@ -11,20 +11,21 @@
   "2026-11-09",
   "2026-11-16",
   "2026-11-23",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-07"
  ],
  "real_council": {
   "summary": {
-   "weeks": 11,
-   "mean_alpha": 0.0056505946238041985,
-   "alpha_t": 0.6840803695910184,
-   "mean_invested": 0.7863636363636364,
-   "mean_alpha_at_exposure": 0.003960685283314697,
-   "mean_vs_production": 0.0010450453943426279,
-   "weeks_differed": 11,
-   "weeks_better_than_production": 6,
-   "cumulative": -0.05191128130573286,
-   "max_drawdown": -0.07530884939816929
+   "weeks": 12,
+   "mean_alpha": 0.004064764151867393,
+   "alpha_t": 0.5275222589513769,
+   "mean_invested": 0.7916666666666666,
+   "mean_alpha_at_exposure": 0.002178201495173372,
+   "mean_vs_production": 0.0027120995881808004,
+   "weeks_differed": 12,
+   "weeks_better_than_production": 7,
+   "cumulative": -0.0901929218592965,
+   "max_drawdown": -0.09391220830915059
   },
   "weekly": [
    {
@@ -61,16 +62,16 @@
    },
    {
     "week": "2026-10-19",
-    "book_ret": 0.02076395839510249,
-    "alpha": 0.030226583618883987,
+    "book_ret": 0.020763948246205654,
+    "alpha": 0.03022657346998715,
     "invested": 0.837,
     "spy_ret": -0.009462625223781496,
     "differs": true
    },
    {
     "week": "2026-10-26",
-    "book_ret": 0.012452699332366125,
-    "alpha": 0.021019480961588767,
+    "book_ret": 0.012452711358917939,
+    "alpha": 0.02101949298814058,
     "invested": 0.824,
     "spy_ret": -0.008566781629222642,
     "differs": true
@@ -114,6 +115,14 @@
     "invested": 0.802,
     "spy_ret": -0.005124140732723714,
     "differs": true
+   },
+   {
+    "week": "2026-12-07",
+    "book_ret": -0.040377700483383946,
+    "alpha": -0.013379372917092444,
+    "invested": 0.85,
+    "spy_ret": -0.026998327566291502,
+    "differs": true
    }
   ]
  },
@@ -123,18 +132,18 @@
    "registered": "2026-09-21",
    "source": "engines as live",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.004605549229461573,
-    "alpha_t": 0.6898352248187158,
-    "mean_invested": 0.9584363636363636,
-    "mean_alpha_at_exposure": 0.004219316813343995,
+    "weeks": 12,
+    "mean_alpha": 0.001352664563686594,
+    "alpha_t": 0.1958010886734134,
+    "mean_invested": 0.9619,
+    "mean_alpha_at_exposure": 0.0009986181822454815,
     "mean_vs_production": 0.0,
     "weeks_differed": 0,
     "weeks_better_than_production": 0,
-    "mean_vs_random": -0.004050046328619405,
-    "mean_pctile_vs_random": 0.43772727272727274,
-    "cumulative": -0.06372841208963365,
-    "max_drawdown": -0.08301703667102156
+    "mean_vs_random": -0.005770424345791101,
+    "mean_pctile_vs_random": 0.40750000000000003,
+    "cumulative": -0.12124113625167388,
+    "max_drawdown": -0.12124113625167388
    },
    "weekly": [
     {
@@ -275,8 +284,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.007642965985273367,
-     "alpha": 0.017105591209054864,
+     "book_ret": 0.007642958253846785,
+     "alpha": 0.01710558347762828,
      "invested": 0.9709,
      "pctile_vs_random": 0.535,
      "book": [
@@ -312,8 +321,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": 0.00872657334765318,
-     "alpha": 0.01729335497687582,
+     "book_ret": 0.008726583608407229,
+     "alpha": 0.017293365237629872,
      "invested": 0.74,
      "pctile_vs_random": 0.595,
      "book": [
@@ -346,8 +355,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.01020456457581925,
-     "alpha": 0.04201710495550298,
+     "book_ret": 0.010204564021187822,
+     "alpha": 0.04201710440087155,
      "invested": 1.0,
      "pctile_vs_random": 0.76,
      "book": [
@@ -523,6 +532,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.06142739630082571,
+     "alpha": -0.034429068734534204,
+     "invested": 1.0,
+     "pctile_vs_random": 0.075,
+     "book": [
+      [
+       "TGT",
+       0.2552
+      ],
+      [
+       "BIIB",
+       0.2371
+      ],
+      [
+       "PRU",
+       0.2237
+      ],
+      [
+       "MRNA",
+       0.1429
+      ],
+      [
+       "PCAR",
+       0.1411
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -533,18 +576,18 @@
    "registered": "2026-09-21",
    "source": "Pass 3, H3",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.003125319999904815,
-    "alpha_t": 0.52018256220925,
-    "mean_invested": 0.9805818181818182,
-    "mean_alpha_at_exposure": 0.002898801013605727,
-    "mean_vs_production": -0.001480229229556757,
-    "weeks_differed": 2,
-    "weeks_better_than_production": 1,
-    "mean_vs_random": -0.005756561434460968,
-    "mean_pctile_vs_random": 0.4181818181818182,
-    "cumulative": -0.07882432545272422,
-    "max_drawdown": -0.0971421705117319
+    "weeks": 12,
+    "mean_alpha": 3.354932519234055e-05,
+    "alpha_t": 0.005328625860075689,
+    "mean_invested": 0.9819416666666667,
+    "mean_alpha_at_exposure": -0.00018106764686978143,
+    "mean_vs_production": -0.001319115238494253,
+    "weeks_differed": 3,
+    "weeks_better_than_production": 2,
+    "mean_vs_random": -0.007304192967711007,
+    "mean_pctile_vs_random": 0.39083333333333337,
+    "cumulative": -0.13499232671256634,
+    "max_drawdown": -0.13499232671256634
    },
    "weekly": [
     {
@@ -685,8 +728,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.007643000836384538,
-     "alpha": 0.017105626060166034,
+     "book_ret": 0.007642993110730711,
+     "alpha": 0.017105618334512206,
      "invested": 0.971,
      "pctile_vs_random": 0.535,
      "book": [
@@ -719,8 +762,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": 0.011506930628228875,
-     "alpha": 0.02007371225745152,
+     "book_ret": 0.01150694053821364,
+     "alpha": 0.020073722167436282,
      "invested": 0.9071,
      "pctile_vs_random": 0.595,
      "book": [
@@ -920,6 +963,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.060974257847267316,
+     "alpha": -0.03397593028097581,
+     "invested": 0.9969,
+     "pctile_vs_random": 0.09,
+     "book": [
+      [
+       "BIIB",
+       0.2496
+      ],
+      [
+       "TGT",
+       0.2362
+      ],
+      [
+       "PRU",
+       0.2217
+      ],
+      [
+       "MRNA",
+       0.1504
+      ],
+      [
+       "EIX",
+       0.139
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -930,18 +1007,18 @@
    "registered": "2026-09-21",
    "source": "Pass 3, H2",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.008822298698253397,
-    "alpha_t": 1.5279890823450821,
-    "mean_invested": 0.9737909090909092,
-    "mean_alpha_at_exposure": 0.008492690751781955,
-    "mean_vs_production": 0.0042167494687918245,
-    "weeks_differed": 10,
+    "weeks": 12,
+    "mean_alpha": 0.004411555225289507,
+    "alpha_t": 0.6418869500352242,
+    "mean_invested": 0.9747166666666667,
+    "mean_alpha_at_exposure": 0.004075441712169768,
+    "mean_vs_production": 0.003058890661602913,
+    "weeks_differed": 11,
     "weeks_better_than_production": 6,
-    "mean_vs_random": -5.9496250960475126e-05,
-    "mean_pctile_vs_random": 0.475,
-    "cumulative": -0.019084276817486034,
-    "max_drawdown": -0.06806749598968698
+    "mean_vs_random": -0.002965783334139709,
+    "mean_pctile_vs_random": 0.4366666666666667,
+    "cumulative": -0.08883224059875228,
+    "max_drawdown": -0.11429502574073158
    },
    "weekly": [
     {
@@ -1082,8 +1159,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.010133259811300631,
-     "alpha": 0.019595885035082125,
+     "book_ret": 0.01013325006293985,
+     "alpha": 0.019595875286721347,
      "invested": 0.9166,
      "pctile_vs_random": 0.59,
      "book": [
@@ -1119,8 +1196,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": -0.0013764547119500836,
-     "alpha": 0.007190326917272559,
+     "book_ret": -0.0013764458326154393,
+     "alpha": 0.007190335796607203,
      "invested": 0.938,
      "pctile_vs_random": 0.345,
      "book": [
@@ -1157,8 +1234,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.009897845095416543,
-     "alpha": 0.041710385475100274,
+     "book_ret": 0.009897844559031086,
+     "alpha": 0.04171038493871482,
      "invested": 0.9785,
      "pctile_vs_random": 0.76,
      "book": [
@@ -1335,6 +1412,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.0711049491381932,
+     "alpha": -0.04410662157190169,
+     "invested": 0.9849,
+     "pctile_vs_random": 0.015,
+     "book": [
+      [
+       "TGT",
+       0.2576
+      ],
+      [
+       "PRU",
+       0.2244
+      ],
+      [
+       "PANW",
+       0.2192
+      ],
+      [
+       "PCAR",
+       0.1424
+      ],
+      [
+       "AKAM",
+       0.1413
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -1345,18 +1456,18 @@
    "registered": "2026-09-21",
    "source": "Pass 3, H1",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.007525464059681624,
-    "alpha_t": 1.0991491194280447,
-    "mean_invested": 0.9674363636363636,
-    "mean_alpha_at_exposure": 0.007262552386733978,
-    "mean_vs_production": 0.002919914830220051,
-    "weeks_differed": 11,
-    "weeks_better_than_production": 7,
-    "mean_vs_random": -0.0012868126513101935,
-    "mean_pctile_vs_random": 0.46636363636363637,
-    "cumulative": -0.03195346139754207,
-    "max_drawdown": -0.0583784867378041
+    "weeks": 12,
+    "mean_alpha": 0.004299191815229121,
+    "alpha_t": 0.6112308240706056,
+    "mean_invested": 0.9689916666666667,
+    "mean_alpha_at_exposure": 0.004026916385596159,
+    "mean_vs_production": 0.0029465272515425273,
+    "weeks_differed": 12,
+    "weeks_better_than_production": 8,
+    "mean_vs_random": -0.003011230791300586,
+    "mean_pctile_vs_random": 0.4366666666666667,
+    "cumulative": -0.08828227896323715,
+    "max_drawdown": -0.08828227896323715
    },
    "weekly": [
     {
@@ -1574,8 +1685,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.0020016892521844075,
-     "alpha": 0.033814229631868135,
+     "book_ret": 0.0020016886922011494,
+     "alpha": 0.03381422907188488,
      "invested": 1.0,
      "pctile_vs_random": 0.68,
      "book": [
@@ -1652,8 +1763,8 @@
     },
     {
      "week": "2026-11-16",
-     "book_ret": -0.04374758937446862,
-     "alpha": 0.036088573325922337,
+     "book_ret": -0.04374757903758988,
+     "alpha": 0.03608858366280108,
      "invested": 0.9698,
      "pctile_vs_random": 0.83,
      "book": [
@@ -1686,8 +1797,8 @@
     },
     {
      "week": "2026-11-23",
-     "book_ret": 0.024304511845787073,
-     "alpha": 0.018795986532414426,
+     "book_ret": 0.02430450669311787,
+     "alpha": 0.01879598137974522,
      "invested": 0.9446,
      "pctile_vs_random": 0.55,
      "book": [
@@ -1720,8 +1831,8 @@
     },
     {
      "week": "2026-11-30",
-     "book_ret": -0.002914631283950145,
-     "alpha": 0.002209509448773569,
+     "book_ret": -0.0029146389496482587,
+     "alpha": 0.0022095017830754556,
      "invested": 0.8531,
      "pctile_vs_random": 0.265,
      "book": [
@@ -1751,6 +1862,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.058188127398568074,
+     "alpha": -0.03118979983227657,
+     "invested": 0.9861,
+     "pctile_vs_random": 0.11,
+     "book": [
+      [
+       "PRU",
+       0.2458
+      ],
+      [
+       "BIIB",
+       0.2496
+      ],
+      [
+       "CB",
+       0.1861
+      ],
+      [
+       "EIX",
+       0.1542
+      ],
+      [
+       "MRNA",
+       0.1504
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -1762,18 +1907,18 @@
    "registered": "2026-09-21",
    "source": "Pass 3",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.011846866525778415,
-    "alpha_t": 2.0247940857772377,
-    "mean_invested": 0.9841090909090909,
-    "mean_alpha_at_exposure": 0.011598888319297217,
-    "mean_vs_production": 0.007241317296316842,
-    "weeks_differed": 11,
+    "weeks": 12,
+    "mean_alpha": 0.007363491497578403,
+    "alpha_t": 1.055941400934937,
+    "mean_invested": 0.9834833333333334,
+    "mean_alpha_at_exposure": 0.007083531402883037,
+    "mean_vs_production": 0.006010826933891809,
+    "weeks_differed": 12,
     "weeks_better_than_production": 7,
-    "mean_vs_random": 0.002894390814232831,
-    "mean_pctile_vs_random": 0.5227272727272727,
-    "cumulative": 0.015268103119360443,
-    "max_drawdown": -0.05179601271541201
+    "mean_vs_random": -0.00010211543355840936,
+    "mean_pctile_vs_random": 0.48041666666666666,
+    "cumulative": -0.05473662299519633,
+    "max_drawdown": -0.09620845249162036
    },
    "weekly": [
     {
@@ -1991,8 +2136,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.001641921278877519,
-     "alpha": 0.033454461658561245,
+     "book_ret": 0.0016419207342096857,
+     "alpha": 0.03345446111389341,
      "invested": 0.9699,
      "pctile_vs_random": 0.67,
      "book": [
@@ -2070,8 +2215,8 @@
     },
     {
      "week": "2026-11-16",
-     "book_ret": -0.051796012715411954,
-     "alpha": 0.028040149984979,
+     "book_ret": -0.05179600146984336,
+     "alpha": 0.028040161230547596,
      "invested": 0.9727,
      "pctile_vs_random": 0.73,
      "book": [
@@ -2104,8 +2249,8 @@
     },
     {
      "week": "2026-11-23",
-     "book_ret": 0.02480635711458599,
-     "alpha": 0.019297831801213344,
+     "book_ret": 0.024806351577351955,
+     "alpha": 0.019297826263979308,
      "invested": 0.9497,
      "pctile_vs_random": 0.56,
      "book": [
@@ -2138,8 +2283,8 @@
     },
     {
      "week": "2026-11-30",
-     "book_ret": -0.0010296526338770256,
-     "alpha": 0.004094488098846689,
+     "book_ret": -0.001029660952561483,
+     "alpha": 0.0040944797801622315,
      "invested": 0.995,
      "pctile_vs_random": 0.315,
      "book": [
@@ -2169,6 +2314,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.0689519582238955,
+     "alpha": -0.04195363065760399,
+     "invested": 0.9766,
+     "pctile_vs_random": 0.015,
+     "book": [
+      [
+       "PRU",
+       0.2458
+      ],
+      [
+       "PANW",
+       0.2256
+      ],
+      [
+       "CB",
+       0.2055
+      ],
+      [
+       "EIX",
+       0.1542
+      ],
+      [
+       "AKAM",
+       0.1455
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -2179,18 +2358,18 @@
    "registered": "2026-09-21",
    "source": "Pass 2",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.007192146928980469,
-    "alpha_t": 0.8941970168807039,
-    "mean_invested": 0.9696181818181819,
-    "mean_alpha_at_exposure": 0.0071318431786535855,
-    "mean_vs_production": 0.0025865976995188967,
-    "weeks_differed": 10,
+    "weeks": 12,
+    "mean_alpha": 0.003433397028216397,
+    "alpha_t": 0.4162436266779422,
+    "mean_invested": 0.9715083333333333,
+    "mean_alpha_at_exposure": 0.003360794663561718,
+    "mean_vs_production": 0.002080732464529803,
+    "weeks_differed": 11,
     "weeks_better_than_production": 6,
-    "mean_vs_random": -0.0015013952215411528,
-    "mean_pctile_vs_random": 0.44909090909090904,
-    "cumulative": -0.03823121366748905,
-    "max_drawdown": -0.07381952048493856
+    "mean_vs_random": -0.003748485630934096,
+    "mean_pctile_vs_random": 0.41583333333333333,
+    "cumulative": -0.10066075965404131,
+    "max_drawdown": -0.11510773874636526
    },
    "weekly": [
     {
@@ -2331,8 +2510,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.027050180564748935,
-     "alpha": 0.03651280578853043,
+     "book_ret": 0.027050172266718332,
+     "alpha": 0.03651279749049983,
      "invested": 0.9569,
      "pctile_vs_random": 0.83,
      "book": [
@@ -2368,8 +2547,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": -0.006873624096284215,
-     "alpha": 0.0016931575329384267,
+     "book_ret": -0.0068736156894341205,
+     "alpha": 0.0016931659397885213,
      "invested": 0.9624,
      "pctile_vs_random": 0.27,
      "book": [
@@ -2408,8 +2587,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.02183674981555909,
-     "alpha": 0.053649290195242824,
+     "book_ret": 0.02183674923974831,
+     "alpha": 0.053649289619432036,
      "invested": 0.9859,
      "pctile_vs_random": 0.85,
      "book": [
@@ -2586,6 +2765,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.0649111789794886,
+     "alpha": -0.0379128514131971,
+     "invested": 0.9923,
+     "pctile_vs_random": 0.05,
+     "book": [
+      [
+       "TGT",
+       0.2576
+      ],
+      [
+       "PRU",
+       0.2325
+      ],
+      [
+       "BIIB",
+       0.214
+      ],
+      [
+       "EIX",
+       0.1458
+      ],
+      [
+       "PCAR",
+       0.1424
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -2597,18 +2810,18 @@
    "registered": "2026-09-21",
    "source": "Pass 2",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.010838945612086913,
-    "alpha_t": 1.2997895398714783,
-    "mean_invested": 0.9763454545454546,
-    "mean_alpha_at_exposure": 0.010675594117766307,
-    "mean_vs_production": 0.0062333963826253416,
-    "weeks_differed": 11,
+    "weeks": 12,
+    "mean_alpha": 0.00676751878622753,
+    "alpha_t": 0.7839288799100349,
+    "mean_invested": 0.9765,
+    "mean_alpha_at_exposure": 0.006568732954688211,
+    "mean_vs_production": 0.005414854222540936,
+    "weeks_differed": 12,
     "weeks_better_than_production": 7,
-    "mean_vs_random": 0.0019279154046835676,
-    "mean_pctile_vs_random": 0.49500000000000005,
-    "cumulative": -3.2278271211105825e-05,
-    "max_drawdown": -0.0739031467532828
+    "mean_vs_random": -0.0006576151777453178,
+    "mean_pctile_vs_random": 0.45625,
+    "cumulative": -0.06504668346885423,
+    "max_drawdown": -0.11298944236052122
    },
    "weekly": [
     {
@@ -2715,8 +2928,8 @@
     },
     {
      "week": "2026-10-12",
-     "book_ret": -0.008582590914313307,
-     "alpha": 0.011358892832896192,
+     "book_ret": -0.008582587436596338,
+     "alpha": 0.01135889631061316,
      "invested": 0.9596,
      "pctile_vs_random": 0.33,
      "book": [
@@ -2749,8 +2962,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.02502976788484539,
-     "alpha": 0.03449239310862688,
+     "book_ret": 0.025029759580630667,
+     "alpha": 0.03449238480441216,
      "invested": 0.9567,
      "pctile_vs_random": 0.81,
      "book": [
@@ -2786,8 +2999,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": -0.0033812257072720073,
-     "alpha": 0.0051855559219506344,
+     "book_ret": -0.0033812171050733547,
+     "alpha": 0.005185564524149287,
      "invested": 0.9456,
      "pctile_vs_random": 0.31,
      "book": [
@@ -2822,8 +3035,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.0189434040048464,
-     "alpha": 0.05075594438453013,
+     "book_ret": 0.018943403434642195,
+     "alpha": 0.050755943814325924,
      "invested": 0.9723,
      "pctile_vs_random": 0.835,
      "book": [
@@ -3000,6 +3213,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.06501650707001388,
+     "alpha": -0.03801817950372238,
+     "invested": 0.9782,
+     "pctile_vs_random": 0.03,
+     "book": [
+      [
+       "TGT",
+       0.2576
+      ],
+      [
+       "PRU",
+       0.2327
+      ],
+      [
+       "BIIB",
+       0.1995
+      ],
+      [
+       "PCAR",
+       0.1424
+      ],
+      [
+       "EIX",
+       0.146
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -3010,18 +3257,18 @@
    "registered": "2026-09-21",
    "source": "Pass 2",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.005176057992775793,
-    "alpha_t": 0.7868365049319551,
-    "mean_invested": 0.9498909090909091,
-    "mean_alpha_at_exposure": 0.004817929797372988,
-    "mean_vs_production": 0.0005705087633142225,
+    "weeks": 12,
+    "mean_alpha": 0.002060969156269113,
+    "alpha_t": 0.30465041934513787,
+    "mean_invested": 0.9540666666666667,
+    "mean_alpha_at_exposure": 0.001732684977149874,
+    "mean_vs_production": 0.0007083045925825194,
     "weeks_differed": 3,
     "weeks_better_than_production": 2,
-    "mean_vs_random": -0.003357820713283269,
-    "mean_pctile_vs_random": 0.45,
-    "cumulative": -0.057666178971857995,
-    "max_drawdown": -0.07670718124766496
+    "mean_vs_random": -0.004950075239173756,
+    "mean_pctile_vs_random": 0.42124999999999996,
+    "cumulative": -0.11345548428557861,
+    "max_drawdown": -0.11345548428557861
    },
    "weekly": [
     {
@@ -3162,8 +3409,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.0079453385837193,
-     "alpha": 0.017407963807500794,
+     "book_ret": 0.007945326477799674,
+     "alpha": 0.01740795170158117,
      "invested": 0.8948,
      "pctile_vs_random": 0.555,
      "book": [
@@ -3199,8 +3446,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": 0.008774148785009138,
-     "alpha": 0.01734093041423178,
+     "book_ret": 0.008774158957053595,
+     "alpha": 0.017340940586276235,
      "invested": 0.7497,
      "pctile_vs_random": 0.59,
      "book": [
@@ -3233,8 +3480,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.00945313548352931,
-     "alpha": 0.04126567586321304,
+     "book_ret": 0.009453134910715175,
+     "alpha": 0.0412656752903989,
      "invested": 1.0,
      "pctile_vs_random": 0.75,
      "book": [
@@ -3410,6 +3657,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.05920333310490658,
+     "alpha": -0.03220500553861508,
+     "invested": 1.0,
+     "pctile_vs_random": 0.105,
+     "book": [
+      [
+       "BIIB",
+       0.2491
+      ],
+      [
+       "PRU",
+       0.238
+      ],
+      [
+       "PCAR",
+       0.2072
+      ],
+      [
+       "TGT",
+       0.1555
+      ],
+      [
+       "MRNA",
+       0.1502
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -3420,18 +3701,18 @@
    "registered": "2026-09-21",
    "source": "Pass 2",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.009123336226795321,
-    "alpha_t": 1.6828373894526223,
-    "mean_invested": 0.9677272727272727,
-    "mean_alpha_at_exposure": 0.008875795127098176,
-    "mean_vs_production": 0.004517786997333748,
-    "weeks_differed": 8,
-    "weeks_better_than_production": 5,
-    "mean_vs_random": 0.0003823200296327075,
-    "mean_pctile_vs_random": 0.5159090909090909,
-    "cumulative": -0.014666501179894098,
-    "max_drawdown": -0.0557061548537392
+    "weeks": 12,
+    "mean_alpha": 0.005760413310134975,
+    "alpha_t": 0.9627166589531938,
+    "mean_invested": 0.9699749999999999,
+    "mean_alpha_at_exposure": 0.005521576374070814,
+    "mean_vs_production": 0.004407748746448381,
+    "weeks_differed": 9,
+    "weeks_better_than_production": 6,
+    "mean_vs_random": -0.0014553791849705577,
+    "mean_pctile_vs_random": 0.48291666666666666,
+    "cumulative": -0.07204253700274266,
+    "max_drawdown": -0.08055255944671047
    },
    "weekly": [
     {
@@ -3608,8 +3889,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": 0.006334688673130672,
-     "alpha": 0.014901470302353313,
+     "book_ret": 0.0063347022485535365,
+     "alpha": 0.014901483877776178,
      "invested": 0.9309,
      "pctile_vs_random": 0.465,
      "book": [
@@ -3646,8 +3927,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.008620705572867642,
-     "alpha": 0.04043324595255137,
+     "book_ret": 0.008620704989446998,
+     "alpha": 0.040433245369130726,
      "invested": 0.9959,
      "pctile_vs_random": 0.75,
      "book": [
@@ -3821,6 +4102,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.058230079331422546,
+     "alpha": -0.031231751765131044,
+     "invested": 0.9947,
+     "pctile_vs_random": 0.12,
+     "book": [
+      [
+       "PRU",
+       0.2458
+      ],
+      [
+       "BIIB",
+       0.2393
+      ],
+      [
+       "PWR",
+       0.2112
+      ],
+      [
+       "EIX",
+       0.1542
+      ],
+      [
+       "MRNA",
+       0.1443
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -3832,18 +4147,18 @@
    "registered": "2026-09-21",
    "source": "Pass 2",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.00545816287546572,
-    "alpha_t": 0.7285183237605901,
-    "mean_invested": 0.9551,
-    "mean_alpha_at_exposure": 0.005302355395979567,
-    "mean_vs_production": 0.0008526136460041476,
-    "weeks_differed": 10,
+    "weeks": 12,
+    "mean_alpha": 0.00184056634940538,
+    "alpha_t": 0.23788623633103897,
+    "mean_invested": 0.9588416666666667,
+    "mean_alpha_at_exposure": 0.0016977428265430733,
+    "mean_vs_production": 0.0004879017857187861,
+    "weeks_differed": 11,
     "weeks_better_than_production": 5,
-    "mean_vs_random": -0.0031930506339457178,
-    "mean_pctile_vs_random": 0.44,
-    "cumulative": -0.056126802384857344,
-    "max_drawdown": -0.07568823270201419
+    "mean_vs_random": -0.005275685978745331,
+    "mean_pctile_vs_random": 0.4079166666666667,
+    "cumulative": -0.11743261312894138,
+    "max_drawdown": -0.11743261312894138
    },
    "weekly": [
     {
@@ -3984,8 +4299,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.02455285836966533,
-     "alpha": 0.034015483593446826,
+     "book_ret": 0.02455284470164601,
+     "alpha": 0.034015469925427505,
      "invested": 0.8506,
      "pctile_vs_random": 0.83,
      "book": [
@@ -4021,8 +4336,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": -0.006412886040325978,
-     "alpha": 0.0021538955888966635,
+     "book_ret": -0.006412877581066298,
+     "alpha": 0.0021539040481563434,
      "invested": 0.9607,
      "pctile_vs_random": 0.27,
      "book": [
@@ -4061,8 +4376,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": -8.718717735115272e-05,
-     "alpha": 0.03172535320233258,
+     "book_ret": -8.719514329338907e-05,
+     "alpha": 0.03172534523639034,
      "invested": 0.9805,
      "pctile_vs_random": 0.65,
      "book": [
@@ -4106,8 +4421,8 @@
     },
     {
      "week": "2026-11-09",
-     "book_ret": 0.03074191456487923,
-     "alpha": 0.014002265389308315,
+     "book_ret": 0.03074190264786192,
+     "alpha": 0.014002253472291004,
      "invested": 0.9808,
      "pctile_vs_random": 0.87,
      "book": [
@@ -4239,6 +4554,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.06495129791183067,
+     "alpha": -0.03795297034553917,
+     "invested": 1.0,
+     "pctile_vs_random": 0.055,
+     "book": [
+      [
+       "PRU",
+       0.2458
+      ],
+      [
+       "PCAR",
+       0.2272
+      ],
+      [
+       "BIIB",
+       0.2024
+      ],
+      [
+       "TGT",
+       0.1704
+      ],
+      [
+       "EIX",
+       0.1542
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -4249,18 +4598,18 @@
    "registered": "2026-09-21",
    "source": "Pass 2, reference",
    "summary": {
-    "weeks": 11,
-    "mean_alpha": 0.0092230767058426,
-    "alpha_t": 1.2560225560963778,
-    "mean_invested": 0.9316818181818182,
-    "mean_alpha_at_exposure": 0.008545733842309475,
-    "mean_vs_production": 0.004617527476381027,
-    "weeks_differed": 11,
+    "weeks": 12,
+    "mean_alpha": 0.004360583810923296,
+    "alpha_t": 0.5265657248135943,
+    "mean_invested": 0.9330083333333333,
+    "mean_alpha_at_exposure": 0.0036217934889784605,
+    "mean_vs_production": 0.0030079192472367024,
+    "weeks_differed": 12,
     "weeks_better_than_production": 5,
-    "mean_vs_random": 0.00019651241608989266,
-    "mean_pctile_vs_random": 0.47454545454545455,
-    "cumulative": -0.015736177544951713,
-    "max_drawdown": -0.06970113787244636
+    "mean_vs_random": -0.003254057897805071,
+    "mean_pctile_vs_random": 0.4354166666666666,
+    "cumulative": -0.09066342453643095,
+    "max_drawdown": -0.12453717652673058
    },
    "weekly": [
     {
@@ -4401,8 +4750,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.011783230127089053,
-     "alpha": 0.02124585535087055,
+     "book_ret": 0.011783222072644947,
+     "alpha": 0.021245847296426444,
      "invested": 0.9189,
      "pctile_vs_random": 0.59,
      "book": [
@@ -4438,8 +4787,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": 0.003882789041714659,
-     "alpha": 0.0124495706709373,
+     "book_ret": 0.0038827998118409427,
+     "alpha": 0.012449581441063584,
      "invested": 0.8978,
      "pctile_vs_random": 0.425,
      "book": [
@@ -4474,8 +4823,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.006592168865321556,
-     "alpha": 0.03840470924500529,
+     "book_ret": 0.006592168170348607,
+     "alpha": 0.038404708550032335,
      "invested": 0.9765,
      "pctile_vs_random": 0.715,
      "book": [
@@ -4584,8 +4933,8 @@
     },
     {
      "week": "2026-11-23",
-     "book_ret": 0.03418488517742904,
-     "alpha": 0.028676359864056394,
+     "book_ret": 0.03418488911761394,
+     "alpha": 0.028676363804241295,
      "invested": 0.9242,
      "pctile_vs_random": 0.79,
      "book": [
@@ -4649,6 +4998,40 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.07612517156037467,
+     "alpha": -0.049126843994083166,
+     "invested": 0.9476,
+     "pctile_vs_random": 0.005,
+     "book": [
+      [
+       "TGT",
+       0.2882
+      ],
+      [
+       "PRU",
+       0.2593
+      ],
+      [
+       "EIX",
+       0.1626
+      ],
+      [
+       "PCAR",
+       0.1594
+      ],
+      [
+       "COLD",
+       0.0781
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -4659,18 +5042,18 @@
    "registered": "2026-09-22",
    "source": "Pass 9b, the engine alone",
    "summary": {
-    "weeks": 10,
-    "mean_alpha": 0.002316932279094423,
-    "alpha_t": 0.12145502509267433,
+    "weeks": 11,
+    "mean_alpha": 0.0037523197424457685,
+    "alpha_t": 0.21671035254052767,
     "mean_invested": 1.0,
-    "mean_alpha_at_exposure": 0.002316932279094423,
-    "mean_vs_production": -0.003972416250488499,
-    "weeks_differed": 10,
-    "weeks_better_than_production": 8,
-    "mean_vs_random": -0.00827021734001246,
-    "mean_pctile_vs_random": 0.5355000000000001,
-    "cumulative": -0.10865737287167199,
-    "max_drawdown": -0.16840460572653748
+    "mean_alpha_at_exposure": 0.0037523197424457685,
+    "mean_vs_production": 0.0011646453300829449,
+    "weeks_differed": 11,
+    "weeks_better_than_production": 9,
+    "mean_vs_random": -0.005142003557995989,
+    "mean_pctile_vs_random": 0.5627272727272727,
+    "cumulative": -0.1165833089617907,
+    "max_drawdown": -0.16840459782685968
    },
    "weekly": [
     {
@@ -4727,8 +5110,8 @@
     },
     {
      "week": "2026-10-12",
-     "book_ret": -0.16840460572653748,
-     "alpha": -0.14846312197932798,
+     "book_ret": -0.1684045978268597,
+     "alpha": -0.1484631140796502,
      "invested": 1.0,
      "pctile_vs_random": 0.0,
      "book": [
@@ -4782,8 +5165,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": 0.01768745334262885,
-     "alpha": 0.026254234971851493,
+     "book_ret": 0.01768747444184256,
+     "alpha": 0.026254256071065202,
      "invested": 1.0,
      "pctile_vs_random": 0.715,
      "book": [
@@ -4812,8 +5195,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.0199350520395903,
-     "alpha": 0.05174759241927403,
+     "book_ret": 0.019935035801479446,
+     "alpha": 0.05174757618116317,
      "invested": 1.0,
      "pctile_vs_random": 0.8,
      "book": [
@@ -4949,6 +5332,32 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.008892145951112908,
+     "alpha": 0.018106181615178595,
+     "invested": 1.0,
+     "pctile_vs_random": 0.835,
+     "book": [
+      [
+       "BIIB",
+       0.3333
+      ],
+      [
+       "MRNA",
+       0.3333
+      ],
+      [
+       "REGN",
+       0.3333
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -4960,17 +5369,17 @@
    "registered": "2026-09-22",
    "source": "Pass 10, the owner's map (weekly clusters)",
    "summary": {
-    "weeks": 10,
-    "mean_alpha": 0.009139430103127153,
-    "alpha_t": 0.9118612063664582,
+    "weeks": 11,
+    "mean_alpha": 0.008711979162287834,
+    "alpha_t": 0.9598853301515262,
     "mean_invested": 1.0,
-    "mean_alpha_at_exposure": 0.009139430103127153,
-    "mean_vs_production": 0.0028500815735442307,
-    "weeks_differed": 10,
-    "weeks_better_than_production": 5,
-    "mean_vs_random": -0.00144771951597973,
-    "mean_pctile_vs_random": 0.437,
-    "cumulative": -0.030347938619049164,
+    "mean_alpha_at_exposure": 0.008711979162287834,
+    "mean_vs_production": 0.0061243047499250115,
+    "weeks_differed": 11,
+    "weeks_better_than_production": 6,
+    "mean_vs_random": -0.000182344138153922,
+    "mean_pctile_vs_random": 0.46181818181818185,
+    "cumulative": -0.05222412090302131,
     "max_drawdown": -0.0648926843043931
    },
    "weekly": [
@@ -5149,8 +5558,8 @@
     },
     {
      "week": "2026-11-09",
-     "book_ret": -0.004504972522083336,
-     "alpha": -0.021244621697654252,
+     "book_ret": -0.004504972541465757,
+     "alpha": -0.02124462171703667,
      "invested": 1.0,
      "pctile_vs_random": 0.265,
      "book": [
@@ -5250,6 +5659,32 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.02256085779301442,
+     "alpha": 0.004437469773277081,
+     "invested": 1.0,
+     "pctile_vs_random": 0.71,
+     "book": [
+      [
+       "PANW",
+       0.3333
+      ],
+      [
+       "AKAM",
+       0.3333
+      ],
+      [
+       "BIIB",
+       0.3333
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -5260,18 +5695,18 @@
    "registered": "2026-09-22",
    "source": "Pass 11, the engine alone with a point-in-time P/E",
    "summary": {
-    "weeks": 10,
-    "mean_alpha": 0.01910172368432442,
-    "alpha_t": 2.4056527080000114,
+    "weeks": 11,
+    "mean_alpha": 0.01329242496260884,
+    "alpha_t": 1.43894459541805,
     "mean_invested": 1.0,
-    "mean_alpha_at_exposure": 0.01910172368432442,
-    "mean_vs_production": 0.012812375154741502,
-    "weeks_differed": 10,
+    "mean_alpha_at_exposure": 0.01329242496260884,
+    "mean_vs_production": 0.010704750550246018,
+    "weeks_differed": 11,
     "weeks_better_than_production": 6,
-    "mean_vs_random": 0.00851457406521754,
-    "mean_pctile_vs_random": 0.5655,
-    "cumulative": 0.06835099809487533,
-    "max_drawdown": -0.06808564193431788
+    "mean_vs_random": 0.004398101662167085,
+    "mean_pctile_vs_random": 0.5168181818181817,
+    "cumulative": -0.008355419324097557,
+    "max_drawdown": -0.11559379915071599
    },
    "weekly": [
     {
@@ -5413,8 +5848,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.005744131482664245,
-     "alpha": 0.03755667186234797,
+     "book_ret": 0.005744130234656696,
+     "alpha": 0.037556670614340426,
      "invested": 1.0,
      "pctile_vs_random": 0.65,
      "book": [
@@ -5501,8 +5936,8 @@
     },
     {
      "week": "2026-11-23",
-     "book_ret": 0.033730480516459396,
-     "alpha": 0.02822195520308675,
+     "book_ret": 0.0337304981169589,
+     "alpha": 0.02822197280358625,
      "invested": 1.0,
      "pctile_vs_random": 0.71,
      "book": [
@@ -5550,6 +5985,32 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.07179890617333043,
+     "alpha": -0.04480057860703893,
+     "invested": 1.0,
+     "pctile_vs_random": 0.03,
+     "book": [
+      [
+       "PRU",
+       0.3333
+      ],
+      [
+       "EIX",
+       0.3333
+      ],
+      [
+       "COLD",
+       0.3333
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -5560,18 +6021,18 @@
    "registered": "2026-09-22",
    "source": "Pass 13, every engine's five, equal over the union",
    "summary": {
-    "weeks": 10,
-    "mean_alpha": 0.008957080022506806,
-    "alpha_t": 1.2641411125118043,
+    "weeks": 11,
+    "mean_alpha": 0.006535505892613108,
+    "alpha_t": 0.9539070235628251,
     "mean_invested": 1.0,
-    "mean_alpha_at_exposure": 0.008957080022506806,
-    "mean_vs_production": 0.0026677314929238853,
-    "weeks_differed": 10,
-    "weeks_better_than_production": 7,
-    "mean_vs_random": -0.0022863793642500683,
-    "mean_pctile_vs_random": 0.5065000000000001,
-    "cumulative": -0.033399442528125545,
-    "max_drawdown": -0.058466667141031436
+    "mean_alpha_at_exposure": 0.006535505892613108,
+    "mean_vs_production": 0.003947831480250284,
+    "weeks_differed": 11,
+    "weeks_better_than_production": 8,
+    "mean_vs_random": -0.0027867942055970316,
+    "mean_pctile_vs_random": 0.48863636363636365,
+    "cumulative": -0.07658576673326711,
+    "max_drawdown": -0.07658576673326711
    },
    "weekly": [
     {
@@ -5676,8 +6137,8 @@
     },
     {
      "week": "2026-10-12",
-     "book_ret": -0.04597649155465945,
-     "alpha": -0.026035007807449953,
+     "book_ret": -0.04597648892143353,
+     "alpha": -0.02603500517422403,
      "invested": 1.0,
      "pctile_vs_random": 0.03,
      "book": [
@@ -5726,8 +6187,8 @@
     },
     {
      "week": "2026-10-19",
-     "book_ret": 0.02006891296787773,
-     "alpha": 0.029531538191659226,
+     "book_ret": 0.020068908281351702,
+     "alpha": 0.029531533505133198,
      "invested": 1.0,
      "pctile_vs_random": 0.775,
      "book": [
@@ -5775,8 +6236,8 @@
     },
     {
      "week": "2026-10-26",
-     "book_ret": 0.007215078914609627,
-     "alpha": 0.01578186054383227,
+     "book_ret": 0.007215088215491264,
+     "alpha": 0.015781869844713907,
      "invested": 1.0,
      "pctile_vs_random": 0.52,
      "book": [
@@ -5821,8 +6282,8 @@
     },
     {
      "week": "2026-11-02",
-     "book_ret": 0.005653199931351074,
-     "alpha": 0.037465740311034806,
+     "book_ret": 0.005653194102644939,
+     "alpha": 0.03746573448232867,
      "invested": 1.0,
      "pctile_vs_random": 0.79,
      "book": [
@@ -5981,8 +6442,8 @@
     },
     {
      "week": "2026-11-23",
-     "book_ret": 0.03539199618389912,
-     "alpha": 0.029883470870526473,
+     "book_ret": 0.03539200205073229,
+     "alpha": 0.029883476737359645,
      "invested": 1.0,
      "pctile_vs_random": 0.85,
      "book": [
@@ -6074,6 +6535,56 @@
       "Marky": [],
       "Ophelia": []
      }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.04467857025832396,
+     "alpha": -0.017680242692032458,
+     "invested": 1.0,
+     "pctile_vs_random": 0.31,
+     "book": [
+      [
+       "BIIB",
+       0.1111
+      ],
+      [
+       "MRNA",
+       0.1111
+      ],
+      [
+       "REGN",
+       0.1111
+      ],
+      [
+       "PRU",
+       0.1111
+      ],
+      [
+       "EIX",
+       0.1111
+      ],
+      [
+       "COLD",
+       0.1111
+      ],
+      [
+       "TGT",
+       0.1111
+      ],
+      [
+       "PCAR",
+       0.1111
+      ],
+      [
+       "HON",
+       0.1111
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
     }
    ]
   },
@@ -6084,18 +6595,18 @@
    "registered": "2026-11-23",
    "source": "Pass 49, the engines scan only the channel screen's names",
    "summary": {
-    "weeks": 2,
-    "mean_alpha": 0.02637199471132765,
-    "alpha_t": 13.85820180289677,
-    "mean_invested": 0.9216,
-    "mean_alpha_at_exposure": 0.02646468104902559,
-    "mean_vs_production": 0.01588776775752948,
-    "weeks_differed": 2,
-    "weeks_better_than_production": 2,
-    "mean_vs_random": 0.01060059552051592,
-    "mean_pctile_vs_random": 0.7649999999999999,
-    "cumulative": 0.05378191143522559,
-    "max_drawdown": 0.0
+    "weeks": 3,
+    "mean_alpha": 0.011285628774644285,
+    "alpha_t": 0.746092157899456,
+    "mean_invested": 0.9399333333333333,
+    "mean_alpha_at_exposure": 0.01113683271142584,
+    "mean_vs_production": 0.015772500383623572,
+    "weeks_differed": 3,
+    "weeks_better_than_production": 3,
+    "mean_vs_random": 0.0037201863857348754,
+    "mean_pctile_vs_random": 0.6033333333333334,
+    "cumulative": 0.005428674602018679,
+    "max_drawdown": -0.04588543066501394
    },
    "weekly": [
     {
@@ -6162,6 +6673,40 @@
       [
        "MO",
        0.1362
+      ]
+     ],
+     "earnings_skipped": {
+      "Cecil": [],
+      "Marky": [],
+      "Ophelia": []
+     }
+    },
+    {
+     "week": "2026-12-07",
+     "book_ret": -0.045885430665013945,
+     "alpha": -0.018887103098722442,
+     "invested": 0.9766,
+     "pctile_vs_random": 0.28,
+     "book": [
+      [
+       "TGT",
+       0.2725
+      ],
+      [
+       "BIIB",
+       0.2372
+      ],
+      [
+       "PFE",
+       0.2095
+      ],
+      [
+       "NUE",
+       0.1275
+      ],
+      [
+       "SJM",
+       0.1299
       ]
      ],
      "earnings_skipped": {

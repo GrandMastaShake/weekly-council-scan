@@ -234,6 +234,246 @@
    "empty_price_tickers": [
     "PAYC"
    ]
+  },
+  {
+   "W": "2026-12-14",
+   "logged_at": "2026-12-14T12:20:14.344634-05:00",
+   "late": false,
+   "council": [
+    {
+     "t": "RBLX",
+     "w": 0.207,
+     "beta": 1.768361025838185,
+     "r5": 0.19819216303864962,
+     "vs200": 0.4295814655630463,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": true,
+     "reported": false
+    },
+    {
+     "t": "VICI",
+     "w": 0.19699999999999998,
+     "beta": 0.09211379567294588,
+     "r5": -0.0340356621637371,
+     "vs200": -0.07480244805519443,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "MSI",
+     "w": 0.161,
+     "beta": 0.10129848814896827,
+     "r5": -0.0316594389463245,
+     "vs200": 0.2097879687695512,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "CSCO",
+     "w": 0.133,
+     "beta": 1.498852201440651,
+     "r5": 0.07418237542936246,
+     "vs200": 0.1307361227382673,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "HON",
+     "w": 0.124,
+     "beta": 0.9115446542163183,
+     "r5": -0.02139731403621714,
+     "vs200": 0.004313941684926936,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    }
+   ],
+   "arena": [
+    {
+     "t": "MRNA",
+     "w": 0.08,
+     "beta": 2.018979868106938,
+     "r5": -0.07195861684321225,
+     "vs200": 1.0620288153194686,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "S",
+     "w": 0.08,
+     "beta": 1.284990059308736,
+     "r5": -0.025713380699856403,
+     "vs200": 0.6076122166924778,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "NTSK",
+     "w": 0.08,
+     "beta": 1.5925646059426912,
+     "r5": -0.09211599945637206,
+     "vs200": 1.2105715167142126,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "GKOS",
+     "w": 0.08,
+     "beta": 0.9072072578820204,
+     "r5": -0.03949389648426316,
+     "vs200": 0.5937890893942135,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "BIIB",
+     "w": 0.08,
+     "beta": 0.47069146853740884,
+     "r5": 0.0009948523727127956,
+     "vs200": 0.4170449440570476,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "BITI",
+     "w": 0.05,
+     "beta": -1.403689699931648,
+     "r5": 0.04181367182646878,
+     "vs200": 0.4227192512169631,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "BTAL",
+     "w": 0.1,
+     "beta": -0.9220978477788209,
+     "r5": 0.011177318753913035,
+     "vs200": 0.07843913871751274,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "GGLS",
+     "w": 0.05,
+     "beta": -1.1244065092281363,
+     "r5": 0.05931725527343046,
+     "vs200": 0.18669119554668145,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "GLD",
+     "w": 0.05,
+     "beta": 0.6728936810832594,
+     "r5": -0.017641448942326776,
+     "vs200": -0.1414641546313623,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "META",
+     "w": 0.05,
+     "unpriced": true
+    },
+    {
+     "t": "NFSX",
+     "w": 0.05,
+     "unpriced": true
+    },
+    {
+     "t": "PSQ",
+     "w": 0.1,
+     "beta": -1.4582660448561242,
+     "r5": 0.021598216677133797,
+     "vs200": 0.05904564761883413,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "SPCX",
+     "w": 0.05,
+     "beta": 1.6366975343357832,
+     "r5": 0.09658359617111989,
+     "vs200": null,
+     "reported_on": null,
+     "jumped": true,
+     "under200": null,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "SCO",
+     "w": 0.05,
+     "beta": 0.6725349668731069,
+     "r5": 0.09946623854202685,
+     "vs200": -0.1400053194280464,
+     "reported_on": null,
+     "jumped": true,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "VIXY",
+     "w": 0.1,
+     "beta": -4.612893450702294,
+     "r5": 0.08826528104927522,
+     "vs200": -0.06169994413433377,
+     "reported_on": null,
+     "jumped": true,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    }
+   ],
+   "council_beta": 0.7128850866024885,
+   "empty_price_tickers": [
+    "META",
+    "NFSX"
+   ]
   }
  ]
 }

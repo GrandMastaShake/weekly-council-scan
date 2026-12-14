@@ -2,7 +2,7 @@
 
 Registered 2026-10-12 as Pass 29 (`lab/README.md`, 85714da). A paper ledger, not a Council member. Every Monday the routine runs, the five highest-surprise names among last week's S&P 500 reporters are bought at the open and held to the Friday of week W+3, if at least 15 candidates exist. `lab/forward_sleeve.py` rewrites this page from `lab/sleeve_ledger.json` (append-only) and the bars; edits by hand are overwritten.
 
-Last run: 2026-12-07 12:17. Latest bar: 2026-12-07. Mondays logged: 9; active: 4.
+Last run: 2026-12-14 12:18. Latest bar: 2026-12-14. Mondays logged: 10; active: 4.
 
 **Status: too early (4 closed cohorts; 12 across three seasons are needed).** Closed cohorts: 4; mean edge over the tradeable pool -0.40% a week of holding; ahead in 25% of cohorts.
 
@@ -19,5 +19,6 @@ By season: 2026Q4 -0.40%.
 | 2026-11-23 late | inactive | 13 | -- | | | | | | | |
 | 2026-11-30 late | inactive | 11 | -- | | | | | | | |
 | 2026-12-07 late | inactive | 8 | -- | | | | | | | |
+| 2026-12-14 late | inactive | 8 | -- | | | | | | | |
 
 Open cohorts are marked to the latest close and do not count toward the status. Rule: confirmed at 12 or more closed cohorts across three seasons with a mean edge of at least +0.20% a week of holding, a Newey-West t of 2 or more and a positive mean in two seasons; rejected at 12 or more with a mean of 0 or below, or at 8 or more with t of -1 or lower; otherwise it keeps running, to 24 cohorts. Pass 23's backtest, for reference: +0.404% a week of holding over 34 active weeks (t 3.02).

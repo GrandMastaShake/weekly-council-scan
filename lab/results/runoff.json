@@ -23,7 +23,10 @@
      "exposure_source": "Talen Energy 10-K FY2025, Item 1: independent power producer whose fleet includes the Susquehanna nuclear plant; serves data center demand",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.04991711012072919,
+     "priced": false,
+     "signed_5": 0.03653911061266257,
+     "signed_20": null
     },
     {
      "ticker": "LEU",
@@ -37,10 +40,7 @@
      "exposure_source": "Centrus Energy 10-K FY2025, Item 1: supplies low-enriched uranium to nuclear utilities",
      "member": false,
      "bench": "IWM",
-     "runup": -0.041736693708861905,
-     "priced": false,
-     "signed_5": -0.08888656476905843,
-     "signed_20": null
+     "no_data": true
     },
     {
      "ticker": "CENX",
@@ -206,9 +206,9 @@
      "exposure_source": "International Seaways 10-K FY2025, Item 1: owns and operates crude and product tankers, VLCCs included",
      "member": false,
      "bench": "IWM",
-     "runup": -0.004422903267102929,
+     "runup": -0.00442289798621065,
      "priced": false,
-     "signed_5": -0.01222033749871898,
+     "signed_5": -0.012220331199431889,
      "signed_20": null
     },
     {
@@ -1297,9 +1297,9 @@
      "exposure_source": "Amkor Technology 10-K FY2025, Item 1: outsourced semiconductor packaging and test, including advanced packaging for computing and AI devices",
      "member": false,
      "bench": "IWM",
-     "runup": 0.05384359646214798,
+     "runup": 0.05384362388154629,
      "priced": true,
-     "signed_5": -0.058661964358993623,
+     "signed_5": -0.05866199399485317,
      "signed_20": null
     },
     {
@@ -1472,16 +1472,482 @@
      "no_data": true
     }
    ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "BIIB",
+    "day": "2026-12-03",
+    "direction": "up",
+    "move_vs_spy": 0.1867,
+    "volume_x": 5.29,
+    "sector": "Health Care",
+    "sub_industry": "Biotechnology",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-07",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "AZN",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Biogen's litifilimab wins a Phase 3 in cutaneous lupus, a rival to an approved lupus antibody seeking the same use"
+     ],
+     "expected": -1,
+     "exposure_source": "AstraZeneca Form 20-F FY2025, Item 4: Saphnelo (anifrolumab) approved in systemic lupus, in trials for cutaneous lupus",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.018815830815297585,
+     "priced": false,
+     "signed_5": -0.017459532873924655,
+     "signed_20": null
+    },
+    {
+     "ticker": "CABA",
+     "type": "substitute",
+     "degree": 2,
+     "chain": [
+      "litifilimab misses both Phase 3 trials in systemic lupus while winning in skin lupus",
+      "systemic lupus keeps few effective drugs, raising the value of cell therapies aimed at it"
+     ],
+     "expected": 1,
+     "exposure_source": "Cabaletta Bio 10-K FY2025, Item 1: rese-cel CAR-T in systemic lupus and lupus nephritis",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.04662307871470328,
+     "priced": false,
+     "signed_5": -0.11450170697617845,
+     "signed_20": null
+    },
+    {
+     "ticker": "KYTX",
+     "type": "substitute",
+     "degree": 2,
+     "chain": [
+      "litifilimab misses both Phase 3 trials in systemic lupus while winning in skin lupus",
+      "systemic lupus keeps few effective drugs, raising the value of cell therapies aimed at it"
+     ],
+     "expected": 1,
+     "exposure_source": "Kyverna Therapeutics 10-K FY2025, Item 1: KYV-101 CAR-T in lupus nephritis and other autoimmune disease",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.05200060883252644,
+     "priced": false,
+     "signed_5": 0.02101152389078642,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "DXCM",
+    "day": "2026-12-03",
+    "direction": "down",
+    "move_vs_spy": -0.1597,
+    "volume_x": 4.59,
+    "sector": "Health Care",
+    "sub_industry": "Health Care Equipment",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-07",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "SENS",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Medicare's draft glucose-monitor coverage is narrower than expected, shrinking the market every CGM maker sells into"
+     ],
+     "expected": -1,
+     "exposure_source": "Senseonics 10-K FY2025, Item 1: Eversense implantable continuous glucose monitor",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.059267671542094114,
+     "priced": true,
+     "signed_5": -0.28577740411149866,
+     "signed_20": null
+    },
+    {
+     "ticker": "AHCO",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Medicare's draft glucose-monitor coverage is narrower than expected",
+      "fewer new Medicare patients get CGMs from home medical suppliers"
+     ],
+     "expected": -1,
+     "exposure_source": "AdaptHealth 10-K FY2025, Item 1: diabetes supplies including CGMs sold to Medicare and insured patients",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.022288831582082502,
+     "priced": false,
+     "signed_5": 0.027329431015541084,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-04",
+    "slug": "ai-encryption-scare-bitcoin-gold",
+    "headline": "The Encryption Scare: Apple, Google and Microsoft joined the NSA in warning that AI threatens current encryption. Cybersecurity stocks jumped (Palo Alto +27% on the week); Bitcoin fell 24% to $45,358; gold rose.",
+    "source": "README Market Brief 2026-12-05"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-07",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "LAES",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+      "companies speed up replacing keys and chips with post-quantum secure hardware"
+     ],
+     "expected": 1,
+     "exposure_source": "SEALSQ Corp Form 20-F FY2025, Item 4: secure semiconductors and post-quantum cryptography chips",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.04203714884473564,
+     "priced": false,
+     "signed_5": -0.025394175810372066,
+     "signed_20": null
+    },
+    {
+     "ticker": "RMBS",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+      "chip designers license quantum-safe security IP blocks for new silicon"
+     ],
+     "expected": 1,
+     "exposure_source": "Rambus 10-K FY2025, Item 1: silicon IP including security IP and quantum-safe cryptography cores",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.07343308857369668,
+     "priced": false,
+     "signed_5": 0.10864174849372499,
+     "signed_20": null
+    },
+    {
+     "ticker": "CLSK",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+      "bitcoin falls 24% as trust in its cryptography is questioned",
+      "a bitcoin miner earns less per coin mined against fixed power costs"
+     ],
+     "expected": -1,
+     "exposure_source": "CleanSpark 10-K FY2025 (Sept FY), Item 1: bitcoin mining operations in the US",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.1107934000441152,
+     "priced": true,
+     "signed_5": 0.009327282097239764,
+     "signed_20": null
+    },
+    {
+     "ticker": "CDE",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Apple, Google, Microsoft and the NSA warn that AI threatens current encryption",
+      "investors move money from digital stores of value into gold",
+      "a higher gold price widens a gold miner's margin per ounce"
+     ],
+     "expected": 1,
+     "exposure_source": "Coeur Mining 10-K FY2025, Item 1: gold and silver mines in the US, Mexico and Canada",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.02310574566294532,
+     "priced": false,
+     "signed_5": 0.008816890507584052,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-04",
+    "slug": "cyber-monday-record-empty-aisles",
+    "headline": "Record Clicks, Empty Aisles: Cyber Monday set a record ($15.6B online, +9.5%), but store traffic was weak: Ross -8.6%, Nike -5.9%, Walmart -4.8%.",
+    "source": "README Market Brief 2026-12-05"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-07",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "PACK",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Cyber Monday sets an online record while store traffic is weak",
+      "more parcels are shipped, each needing protective paper packaging"
+     ],
+     "expected": 1,
+     "exposure_source": "Ranpak Holdings 10-K FY2025, Item 1: paper-based protective packaging systems for e-commerce shippers",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.04475934845259655,
+     "priced": false,
+     "signed_5": -0.0058524412193664554,
+     "signed_20": null
+    },
+    {
+     "ticker": "GXO",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Cyber Monday sets an online record while store traffic is weak",
+      "retailers send more holiday orders through outsourced e-commerce fulfillment and returns centers"
+     ],
+     "expected": 1,
+     "exposure_source": "GXO Logistics 10-K FY2025, Item 1: contract logistics, e-commerce fulfillment and reverse logistics",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.0011158140895942692,
+     "priced": false,
+     "signed_5": -0.009723451588167564,
+     "signed_20": null
+    },
+    {
+     "ticker": "MAC",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "Cyber Monday sets an online record while store traffic is weak",
+      "mall tenants sell less in stores and push back on rents and new leases"
+     ],
+     "expected": -1,
+     "exposure_source": "Macerich 10-K FY2025, Item 1: owner and operator of regional malls in the US",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.023271982646312805,
+     "priced": false,
+     "signed_5": 0.009887233976602072,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-04",
+    "slug": "jobs-fell-surveys-strong-yields-5",
+    "headline": "Jobs Fell, Surveys Didn't: Payrolls -6,000 vs +90,000 expected; unemployment fell to 4.0%; factory (55.4) and services (55.8) surveys stayed strong; jobless claims only 181K; 10-year stayed at 5.02%.",
+    "source": "README Market Brief 2026-12-05"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-07",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "KFRC",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "November payrolls fall 6,000 while surveys stay strong and the 10-year holds above 5%",
+      "employers hold back hiring and trim the temporary and contract staff they add first and cut first"
+     ],
+     "expected": -1,
+     "exposure_source": "Kforce 10-K FY2025, Item 1: technology and finance temporary staffing and professional services",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "MSM",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "the factory survey holds at 55.4 even as payrolls fall",
+      "factories run more shifts and order more cutting tools and maintenance supplies"
+     ],
+     "expected": 1,
+     "exposure_source": "MSC Industrial Direct 10-K FY2025 (Aug FY), Item 1: distributor of metalworking and MRO supplies to manufacturers",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "STC",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "November payrolls fall 6,000 while surveys stay strong and the 10-year holds above 5%",
+      "mortgage rates stay high with the 10-year over 5% and a Fed hike priced",
+      "fewer home sales and refinances mean fewer title insurance orders"
+     ],
+     "expected": -1,
+     "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-04",
+    "slug": "nvidia-late-filing-control-weakness",
+    "headline": "NVIDIA's Paperwork Problem: NVIDIA delayed its quarterly filing and admitted material weaknesses in internal controls; stock -7.8% Friday; deadline about Dec 9. CEO Huang told the Senate chips are being smuggled into China.",
+    "source": "README Market Brief 2026-12-05"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-07",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "WK",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+      "audit committees across tech widen and re-test their SOX control work, buying more controls software"
+     ],
+     "expected": 1,
+     "exposure_source": "Workiva 10-K FY2025, Item 1: cloud platform for financial reporting, SOX and internal-controls compliance",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "DFIN",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+      "more issuers face late filings, amendments and added disclosure work that run through filing agents"
+     ],
+     "expected": 1,
+     "exposure_source": "Donnelley Financial Solutions 10-K FY2025, Item 1: SEC filing software and services for public companies",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "FCN",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+      "boards and audit committees hire outside forensic accountants to investigate control failures"
+     ],
+     "expected": 1,
+     "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Forensic and Litigation Consulting segment, accounting investigations",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "SMCI",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "NVIDIA delays its quarterly filing and admits material weaknesses in internal controls",
+      "investors re-check the accounting of AI server builders that live on NVIDIA allocations, one of which has its own control history"
+     ],
+     "expected": -1,
+     "exposure_source": "Super Micro Computer 10-K FY2025, Item 1: AI server systems built on NVIDIA GPUs; Item 9A control disclosures",
+     "member": true,
+     "bench": "SPY",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-04",
+    "slug": "openai-revenue-miss-ai-bills",
+    "headline": "Who Pays for AI?: A WSJ report said OpenAI missed its revenue targets. Companies owed money by OpenAI fell hardest: Oracle -9.4%, AMD -8.0%. Memory makers still rose 8-12% on the week.",
+    "source": "README Market Brief 2026-12-05"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-07",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "CRWV",
+     "type": "customer",
+     "degree": 1,
+     "chain": [
+      "a WSJ report says OpenAI missed its revenue targets; it is the largest contracted customer of a GPU cloud provider"
+     ],
+     "expected": -1,
+     "exposure_source": "CoreWeave 10-K FY2025, Item 1 and risk factors: multi-year compute contracts with OpenAI, a major customer",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "APLD",
+     "type": "customer",
+     "degree": 3,
+     "chain": [
+      "a WSJ report says OpenAI missed its revenue targets",
+      "CoreWeave, which counts OpenAI as a large customer, faces questions on its own cash flows",
+      "a developer that leases its AI data center campus to CoreWeave carries that tenant risk"
+     ],
+     "expected": -1,
+     "exposure_source": "Applied Digital 10-K FY2025 (May FY), Item 1: Polaris Forge HPC campus leased to CoreWeave",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "OWL",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "a WSJ report says OpenAI missed its revenue targets",
+      "lenders and equity backers of OpenAI-linked data center projects face higher risk and slower new deals"
+     ],
+     "expected": -1,
+     "exposure_source": "Blue Owl Capital 10-K FY2025, Item 1: real assets and digital infrastructure platform financing data center development",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "POWL",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "a WSJ report says OpenAI missed its revenue targets",
+      "OpenAI-linked buildouts at Oracle and its partners get questioned and slowed",
+      "fewer new data center halls order medium-voltage switchgear and power distribution gear"
+     ],
+     "expected": -1,
+     "exposure_source": "Powell Industries 10-K FY2025 (Sept FY), Item 1: custom electrical power distribution equipment, including for data centers",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
   }
  ],
  "pending": [
-  "2026-12-03_BIIB",
-  "2026-12-03_DXCM",
-  "2026-12-04_ai-encryption-scare-bitcoin-gold",
-  "2026-12-04_cyber-monday-record-empty-aisles",
-  "2026-12-04_jobs-fell-surveys-strong-yields-5",
-  "2026-12-04_nvidia-late-filing-control-weakness",
-  "2026-12-04_openai-revenue-miss-ai-bills"
+  "2026-12-07_TSLA",
+  "2026-12-08_APP",
+  "2026-12-11_ai-data-center-pause-who-pays",
+  "2026-12-11_bonds-smell-slowdown-home-sales-fall",
+  "2026-12-11_fed-hiked-promised-more",
+  "2026-12-11_oil-war-premium-came-out",
+  "2026-12-11_tesla-ends-spacex-merger-talks"
  ],
  "late": []
 }
