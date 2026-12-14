@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-14",
   "next_review": "2027-01-01",
   "source": "yahoo",
   "tickers": [
@@ -19,6 +19,7 @@
       "t": "AAPL",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
+        "wiki/synthesis.md",
         "wiki/tech.md",
         "wiki/universe.md"
       ]
@@ -76,6 +77,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "ACN",
       "wiki_refs": [
+        "wiki/earnings-surveillance.md",
         "wiki/universe.md"
       ]
     },
@@ -95,6 +97,7 @@
       "t": "ADBE",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -113,7 +116,6 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "ADSK",
       "wiki_refs": [
-        "wiki/earnings-surveillance.md",
         "wiki/universe.md"
       ]
     },
@@ -134,24 +136,6 @@
       "wiki_refs": [
         "wiki/universe.md",
         "wiki/utilities.md"
-      ]
-    },
-    {
-      "added": null,
-      "adv_usd": null,
-      "adv_usd_reason": "enrichment disabled (enrich=False)",
-      "cap": null,
-      "cap_reason": "enrichment disabled (enrich=False)",
-      "name": null,
-      "name_reason": "enrichment disabled (enrich=False)",
-      "removed": null,
-      "sector": null,
-      "sector_reason": "enrichment disabled (enrich=False)",
-      "sub": null,
-      "sub_reason": "enrichment disabled (enrich=False)",
-      "t": "AES",
-      "wiki_refs": [
-        "wiki/universe.md"
       ]
     },
     {
@@ -301,6 +285,7 @@
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
         "wiki/semiconductors.md",
+        "wiki/synthesis.md",
         "wiki/tech.md",
         "wiki/universe.md"
       ]
@@ -527,6 +512,7 @@
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
         "wiki/semiconductors.md",
+        "wiki/synthesis.md",
         "wiki/tech.md",
         "wiki/universe.md"
       ]
@@ -643,6 +629,7 @@
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
         "wiki/financials.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -715,6 +702,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "BIIB",
       "wiki_refs": [
+        "wiki/healthcare.md",
         "wiki/universe.md"
       ]
     },
@@ -733,8 +721,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "BKNG",
       "wiki_refs": [
-        "wiki/consumer-discretionary.md",
-        "wiki/synthesis.md"
+        "wiki/consumer-discretionary.md"
       ]
     },
     {
@@ -789,6 +776,7 @@
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
         "wiki/financials.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -1109,12 +1097,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "CME",
       "wiki_refs": [
-        "wiki/canary-watch.md",
-        "wiki/economic-calendar.md",
-        "wiki/semiconductors.md",
-        "wiki/synthesis.md",
-        "wiki/universe.md",
-        "wiki/utilities.md"
+        "wiki/universe.md"
       ]
     },
     {
@@ -1151,7 +1134,6 @@
       "t": "CMS",
       "wiki_refs": [
         "wiki/healthcare.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -1262,6 +1244,7 @@
       "wiki_refs": [
         "wiki/consumer-staples.md",
         "wiki/earnings-surveillance.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -1336,7 +1319,6 @@
       "t": "CRM",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -1371,8 +1353,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "CRWD",
       "wiki_refs": [
-        "wiki/earnings-surveillance.md",
-        "wiki/synthesis.md"
+        "wiki/earnings-surveillance.md"
       ]
     },
     {
@@ -1391,6 +1372,7 @@
       "t": "CSCO",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
+        "wiki/synthesis.md",
         "wiki/tech.md",
         "wiki/universe.md"
       ]
@@ -1429,6 +1411,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "CTAS",
       "wiki_refs": [
+        "wiki/earnings-surveillance.md",
         "wiki/universe.md"
       ]
     },
@@ -1694,6 +1677,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "DUK",
       "wiki_refs": [
+        "wiki/synthesis.md",
         "wiki/universe.md",
         "wiki/utilities.md"
       ]
@@ -1750,6 +1734,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "ED",
       "wiki_refs": [
+        "wiki/synthesis.md",
         "wiki/universe.md",
         "wiki/utilities.md"
       ]
@@ -1769,7 +1754,6 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "EIX",
       "wiki_refs": [
-        "wiki/synthesis.md",
         "wiki/universe.md",
         "wiki/utilities.md"
       ]
@@ -1848,7 +1832,6 @@
       "t": "EQIX",
       "wiki_refs": [
         "wiki/real-estate.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -1962,6 +1945,7 @@
       "t": "EW",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -2238,7 +2222,6 @@
       "t": "GEV",
       "wiki_refs": [
         "wiki/industrials.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -2258,7 +2241,6 @@
       "t": "GILD",
       "wiki_refs": [
         "wiki/healthcare.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -2336,7 +2318,6 @@
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
         "wiki/financials.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -2504,7 +2485,6 @@
       "t": "HPE",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -2542,7 +2522,6 @@
       "t": "HUM",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
-        "wiki/healthcare.md",
         "wiki/universe.md"
       ]
     },
@@ -2817,6 +2796,7 @@
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
         "wiki/healthcare.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -3101,7 +3081,6 @@
       "t": "LOW",
       "wiki_refs": [
         "wiki/consumer-discretionary.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -3321,7 +3300,6 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "MDT",
       "wiki_refs": [
-        "wiki/earnings-surveillance.md",
         "wiki/healthcare.md",
         "wiki/universe.md"
       ]
@@ -3361,8 +3339,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "MLM",
       "wiki_refs": [
-        "wiki/materials.md",
-        "wiki/synthesis.md"
+        "wiki/materials.md"
       ]
     },
     {
@@ -3419,7 +3396,6 @@
       "t": "MO",
       "wiki_refs": [
         "wiki/consumer-staples.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -3549,7 +3525,6 @@
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
         "wiki/financials.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -3623,6 +3598,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "MU",
       "wiki_refs": [
+        "wiki/earnings-surveillance.md",
         "wiki/semiconductors.md",
         "wiki/synthesis.md",
         "wiki/tech.md",
@@ -3644,6 +3620,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "NDSN",
       "wiki_refs": [
+        "wiki/earnings-surveillance.md",
         "wiki/universe.md"
       ]
     },
@@ -3662,7 +3639,6 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "NEE",
       "wiki_refs": [
-        "wiki/synthesis.md",
         "wiki/universe.md",
         "wiki/utilities.md"
       ]
@@ -3762,7 +3738,6 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "NOC",
       "wiki_refs": [
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -3876,7 +3851,6 @@
       "t": "NVDA",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
-        "wiki/economic-calendar.md",
         "wiki/semiconductors.md",
         "wiki/synthesis.md",
         "wiki/tech.md",
@@ -3916,12 +3890,9 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "O",
       "wiki_refs": [
-        "wiki/financials.md",
-        "wiki/healthcare.md",
-        "wiki/industrials.md",
+        "wiki/consumer-discretionary.md",
         "wiki/real-estate.md",
         "wiki/synthesis.md",
-        "wiki/tech.md",
         "wiki/universe.md"
       ]
     },
@@ -4009,6 +3980,7 @@
       "t": "ORCL",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
+        "wiki/synthesis.md",
         "wiki/tech.md",
         "wiki/universe.md"
       ]
@@ -4084,6 +4056,7 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "PANW",
       "wiki_refs": [
+        "wiki/synthesis.md",
         "wiki/tech.md",
         "wiki/universe.md"
       ]
@@ -4158,7 +4131,6 @@
       "t": "PEP",
       "wiki_refs": [
         "wiki/consumer-staples.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -4219,6 +4191,7 @@
       "t": "PGR",
       "wiki_refs": [
         "wiki/financials.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -4414,6 +4387,7 @@
       "t": "PSX",
       "wiki_refs": [
         "wiki/energy.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -4688,7 +4662,6 @@
       "t": "RTX",
       "wiki_refs": [
         "wiki/industrials.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -4747,7 +4720,8 @@
       "t": "SCHW",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
-        "wiki/financials.md"
+        "wiki/financials.md",
+        "wiki/synthesis.md"
       ]
     },
     {
@@ -4766,7 +4740,6 @@
       "t": "SHW",
       "wiki_refs": [
         "wiki/materials.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -4803,7 +4776,6 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "SJM",
       "wiki_refs": [
-        "wiki/earnings-surveillance.md",
         "wiki/universe.md"
       ]
     },
@@ -4877,6 +4849,7 @@
       "t": "SNPS",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
+        "wiki/semiconductors.md",
         "wiki/universe.md"
       ]
     },
@@ -4985,7 +4958,6 @@
       "t": "SPG",
       "wiki_refs": [
         "wiki/real-estate.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -5186,7 +5158,6 @@
       "wiki_refs": [
         "wiki/consumer-staples.md",
         "wiki/earnings-surveillance.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -5709,7 +5680,6 @@
       "sub_reason": "enrichment disabled (enrich=False)",
       "t": "WEC",
       "wiki_refs": [
-        "wiki/synthesis.md",
         "wiki/universe.md",
         "wiki/utilities.md"
       ]
@@ -5787,6 +5757,7 @@
       "t": "WMB",
       "wiki_refs": [
         "wiki/energy.md",
+        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
@@ -5938,7 +5909,6 @@
       "t": "ZS",
       "wiki_refs": [
         "wiki/earnings-surveillance.md",
-        "wiki/synthesis.md",
         "wiki/universe.md"
       ]
     },
