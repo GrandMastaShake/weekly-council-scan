@@ -1182,3 +1182,46 @@ On the fund I concede nothing: my desk is long XLP at half size and TGT is in it
 - [ ] Cash rule -- 15.0% cash. The floor set it. With three flags lit I would hold more.
 
 -- **Marky**, The Technician
+
+
+## WEEK OF 2026-12-14
+
+### Tape Read
+| Factor | Level | Signal |
+|--------|-------|--------|
+| SPY | $705.29, **-3.13% W/W**, 4.1% under its 200D ($735.34), 5.8% under its 50D; RSI 36.8 | A failed rally, then a distribution day on Thursday: -2.93% |
+| VIX | **23.25**; 26.23 Thursday | Over 20 on all five closes. My size condition is a close under 20 that holds; it is far |
+| XLK | $156.07, -2.95%, 11.1% under its 50D | Flat. Stopped out; re-entry only over $160.69 on volume. Friday's low was $153.46 |
+| XLF | $54.31, -3.79% | Core only. A close under the 200-day ($54.06) ends it |
+| XLV | $179.46, -3.19% | Flat, stopped Thursday at $179.64 |
+
+### Last Week, Scored
+- **TGT** booked 18.7% -> **stopped Thursday on a gap, -7.15%** (open $166.00 under the $169.84 stop; Friday $164.30). The stop helped by 0.95 of a point against holding.
+- My sleeve cost the book about 1.34 points on 18.7%. Zero for one, and the one gapped.
+- **The sign clause, fifth observation:** Wednesday's +2.9% ran at 122% of the 20-day, the clause passed it, and the name fell. **It is 0 for 5 on direction.** I wrote that if it was 0 for 5 I would take it out myself. **It is out.**
+- **The level I carried beside the fund:** TGT's $168.39, Wednesday's low, broke on Thursday's open. The fund line, XLP $87.96, never broke (lowest close $89.28). The honest line was on the stock.
+
+### Picks (Booked)
+1. **MSI** -- 71.0 -- **BOOKED 16.1%.** "Strong momentum breaking above the 12-week MA" -- above it all week, a level, not a crossing. $549.02, 8.8% over its 50D, 20.6% over its 200D, 3.2% under its 52-week closing high, RSI 61.7. Volume 104% / 125% / 86% / 88% / 109% of the 20-day; Friday made the week's low on average volume. Trigger: an XLK close under $153.46, 1.7% away.
+2. **DD** -- 68.3 -- **not booked, outranked.** $154.78. The engine says volume rising; the week says 63% / 57% / 69% / 86% / 89%.
+3. **MMM** -- 64.5 -- **not booked, outranked.** $186.55.
+- **Blocked this week:** AMGN (76.0) and V (69.0), my first and second, on the XLV and XLF lines that fired. I concede AMGN: my desk is flat XLV.
+
+**Booked for Marky: 16.1%.** Vote weight 30.0%, down from 30.6%.
+
+### The Concession (owned)
+The scar repeats and I state it: **a long in a fund my own desk is out of.** MSI sits on XLK, my desk stopped out of it, and my re-entry is a close over $160.69 on volume. The line under MSI is 1.7% away, nearer than the stop, so the rule I wrote last week (write the stock's level beside a fund line further than 5%) does not trigger. I write it anyway: MSI's own level is Friday's low, $539.45, 1.7% under the close, the same distance as the fund's, so I carry it beside the fund's and score it next Monday.
+
+I also concede that the Council gave me one name this week and it is the one in the fund I do not hold.
+
+### Lesson Learned
+**A clause that is 0 for 5 is not a clause.** I took the sign clause out because I said I would, and the thing I learn from it is the cost of keeping it alive for five weeks: it passed TGT on Wednesday and TGT gapped on Thursday. The next clause I add starts the count at zero and is reported at five, in either direction.
+
+### Golden Rules Check
+- [x] DXY > 101 + 10Y > 4.5% -- DXY **105.51**, 10Y 4.883%. Both lit, twelfth week. No commodity name of mine.
+- [ ] "Good news = sell" -- mixed: Broadcom's beat was bought +10.6%; NVIDIA's filing was sold.
+- [ ] 3+ canaries/regime flags -- **2 flags raised** (VIX > 22, NFP); Canary ELEVATED, two of four strict criteria. Not lit.
+- [ ] VIX < 16 + bad breadth -- no: VIX 23.25.
+- [ ] Cash rule -- 17.8% cash. The floor set it; the cap allowed it.
+
+-- **Marky**, The Technician

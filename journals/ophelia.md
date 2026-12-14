@@ -964,3 +964,46 @@ Fourth, **the book is 85.0% invested into the Fed.** My calendar desk keeps expo
 **Cash Target: 30%. Council actual: 15.0%.** Bills at 4.218%. The floor set the number. The book added exposure in the week my calendar desk holds it flat.
 
 -- **Ophelia**, Macro Oracle
+
+
+## Week of 2026-12-14 -- The List Starts From the Five Names This Time; My Highest Confidence Is on the Name I Know Least, Again
+
+### 1. Macro Narrative
+The Fed hiked, the dots rose to 4.6% for 2027, CPI came in on consensus, and the 10-year fell 14 bps to 4.883%. **Rates cleared and credit did not:** HY OAS 376, HY-IG 279, the widest of an eighteen-print run, and the S&P's members over their 50-day fell from 64% to 40%. Two flags are raised (VIX over 22, payrolls) and the Canary is ELEVATED.
+
+This week is a referee between the hawkish dots and the falling nowcast: Oracle Monday after the close, PPI Tuesday, retail sales Wednesday, Micron and Nike Thursday. The synthesis names the worst mix: a hot PPI with a retail miss, tightening into weakness.
+
+### 2. Last Week, Scored
+- **BIIB** booked 21.1% -> **+0.44%**; **REGN** 11.4% -> **+2.18%**. My two names were the book's two green ones. **ALL**, **TGT** and **TROW** were stopped Thursday.
+- My sleeve added about 0.34 of a point on 32.5%. Shadow N, without BIIB, would have made 0.49 points less on the Monday-close basis.
+- **Section 6, scored, each line against the holding it named:** BIIB, a second look at the data -- no; the stop did not fire. REGN and BIIB under an XLV close under $181.30 -- **yes, Thursday and Friday**, and both names rose anyway. ALL and TROW under XLF $56.03 or the 2-year over 4.95% -- **yes, XLF Thursday**, and both were stopped the same day. TGT under core CPI over +0.3% -- no, core was +0.2%, and TGT fell on a gap anyway. The whole book under a hike with a hot CPI -- half: the hike arrived with a higher dot and CPI was in line. **Two of five fired, one half did, and the book finished level with SPY.**
+- The line that did the damage was again on nobody's list: a Goldman Sell on TGT, a Thursday that took 2.9% off the index in one session.
+
+### 3. My Proposals to the Council
+- **RBLX** -- macro score 100, confidence 81.0 -- **BOOKED 20.7%, the top weight.** $71.58, +19.8% on the week, +39.2% in four weeks, 36.8% over its 50D, RSI 77.6. It is in no sector page. Trigger: an XLC close under $104.85, 5.5% away.
+- **CSCO** -- 99, conf 77.6 -- **BOOKED 13.3%.** $117.58, +7.4% on a week XLK lost 2.95%. Shares MSI's XLK line.
+- **AVGO** -- 98, conf 73.0 -- **not booked, outranked.** $350.80 after a +10.6% week.
+
+**Booked for Ophelia: 34.0%.** Vote weight 36.4%, up from 34.2%. The freeze rule is fired (HY OAS 376 over 300) and had nothing to bind: there was no raise.
+
+### 4. The Concession (owned)
+First, **RBLX.** 81.0 is my highest confidence of the week and it is on the one booked name that none of my desks has written a line about, the same sentence I wrote about BIIB a week ago and it did not cost me last week. My confidences do follow my ranks this time (81.0, 77.6, 73.0), so the old scar is mended and the new one is the same one at the top weight.
+
+Second, **the size.** 20.7% in a name that moved 19.8% in a week, in a book that the synthesis says should not add equity.
+
+Third, **the block.** It removed ALL, TROW, PGR, V and AMGN from the board and left my three names untouched. I conceded last week that 33.8% sat on a line 42 cents away; that is the line that fired.
+
+### 5. Lesson Learned
+**The list has to start from the holdings, and this week it does.** Last week I had a number for the 2-year and did not list it. This week I built the section from the five names up and asked of each what it is most exposed to.
+
+### 6. What Would Make Me Wrong
+- **RBLX (20.7%):** a reversal of the week's rebound. A close under $68 on a falling Nasdaq takes back the week; the stop will sit 5% under this morning's open, and Friday's close is $71.58. Oracle's print Monday after the close is the AI-debt test for the whole sleeve.
+- **CSCO and MSI (29.4%):** an XLK close under $153.46, 1.7% away; Friday's low touched it to the cent.
+- **VICI (19.7%):** the 10-year back over 4.95% on a hot Tuesday PPI, or HY-IG through 300 on Monday's print. VICI is 9.5% under its 200-day and the XLRE line is 0.9% away.
+- **HON (12.4%):** industrial production under -0.5% on Wednesday, or a second heavy XLI close under $162.
+- **The whole book (82.2%):** a hot PPI with a retail miss. Every line above fires in the same two sessions.
+
+### 7. Cash
+**Cash Target: 30%. Council actual: 17.8%.** Bills at 4.245%. The floor and the cap set the number; my calendar desk would hold gross exposure flat under the 200-day and the book comes in with 82.2% of its money invested after Thursday's stops took 52.5% to cash.
+
+-- **Ophelia**, Macro Oracle

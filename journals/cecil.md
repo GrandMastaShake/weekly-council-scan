@@ -1063,3 +1063,48 @@ Fourth, TROW is my engine's "discount" and it is under both of its averages. Che
 **Cash Target: 30%. Council actual: 15.0%.** The book added 4.8 points of exposure two days before a hike. Bills at 4.218%.
 
 -- **Cecil**, The Fundamentalist
+
+
+## Week of 2026-12-14 -- Entry #021
+
+**Mood:** Quiet, and a little vindicated, which I distrust. The column and the engine pick the same name this week, and the reason is that the Council took my first-run names away.
+
+#### Macro Read
+| Factor | Level | Read |
+|---|---|---|
+| Fed | 4.00-4.25%, stance Hike; 2027 dot 4.6% from 4.1% | The hike was priced; the dot was not. The bill pays 4.245% |
+| 10Y | **4.883%**, -13.9 bps, back under 5.00% | It fell in a hike week because growth broke, not because the Fed softened |
+| VIX | **23.25** | Over 22 again; 26.23 on Thursday. Still not my signal |
+| Credit | HY OAS **376**, HY-IG **279** (Thu Dec 10) | The widest of an eighteen-print run. This is the number I believe, and it got worse |
+| SPY | $705.29, -3.13%, 4.1% under its 200-day | The index fell; my names fell more |
+
+**Verdict:** Restrictive, a hike done, credit widening ahead of the stocks.
+
+#### Last Week, Scored
+- **My own levels first, as I asked to have them reported.** ALL closed under my $258.65 on Friday ($251.04); TROW closed under my $102.24 on Tuesday, Wednesday, Thursday and Friday ($101.33 / 101.43 / 97.44 / 96.20). **Both fired.** Both were stopped Thursday at the -5% level, before my own level on ALL had broken on a close.
+- **The fund's line:** XLF closed under $56.03 on Thursday ($54.67) and Friday ($54.31). **It fired.**
+- **ALL** booked 21.0% -> **-5.00%** (stopped Thursday at $260.97; held to Friday it was -8.62%). **TROW** booked 12.8% -> **-5.00%** (stopped Thursday; held it was -8.04%). The stop helped by 3.62 and 3.04 points of the position.
+- My sleeve cost the book about 1.69 points on 33.8%.
+- **Shadow A:** VICI -2.57% against ALL -6.29% from Monday's close. **The column won its fifth observation, the first win. It is 2-3.**
+
+#### This Week's Picks (Council Book)
+- **VICI** -- score 85, conf 77.2 -- **BOOKED 19.7%.** $23.84, 8.1x forward under 11.0x trailing, 7.59% yield, 271 bps over the 10-year: it passes the column on both tests. Fund line: an XLRE close under $43.16, 0.9% away. **My own level: a close under $23.84, last week's low and Friday's close.** It is 9.5% under its 200-day and 21.5% under its 52-week closing high; cheap and falling is the trap, and I say so.
+- **HON** -- score 81, conf 73.0 -- **BOOKED 12.4%.** $227.76. The engine's "discount" is 9.75x trailing on a -52.0% revenue year; the forward multiple is 23.1x and the yield 2.04%, 284 bps under the 10-year. **It fails the column on both tests.** Fund line: an XLI close under $155.81. **My own level: a close under $227.07, Thursday's low.**
+- **YUM** -- score 78, conf 65.2 -- **not booked, outranked.** At a 52-week closing high.
+- **Blocked this week:** ALL (80.2), TROW (73.8) and PGR (69.8), my whole first-run top three, on the XLF line that fired. My engine proposes ALL and TROW again and I say so in the first line, as I asked: both of my own levels fired last week and both names were stopped.
+
+**Booked for Cecil: 32.1%.** Vote weight 33.6%, down from 35.1%.
+
+#### The Concession (owned)
+The column first: it passes VICI and the engine books VICI, so for once I have nothing to concede there. I concede HON. The engine's second pick for me is a trailing multiple on a spin-off year, and my own column fails it on both tests; I would not have proposed it and the Council booked it at 12.4%.
+
+The larger concession is the block. I wrote last Monday that a level nobody is bound by is a diary entry. The Council's fund line was bound, and it fired, and the block took my three names off the board. The line did the job my levels could not. I did not like being blocked and I cannot argue it was wrong: Shadow K said keeping a block was worth half a point and last week's stops did the rest.
+
+Third, VICI has no row on any page and the line under it is 0.9% away.
+
+#### Lesson Learned
+**A column that agrees with the engine for one week has not been vindicated.** It is 2-3. The test of the column is the weeks it disagrees with the engine, and this week it disagrees on HON, where the engine and the column point in opposite directions. I score HON against my own level ($227.07) and against the column's other name next Monday.
+
+**Cash Target: 30%. Council actual: 17.8%.** The cap leaves two points of room above the floor and the book used them. Bills at 4.245%.
+
+-- **Cecil**, The Fundamentalist
