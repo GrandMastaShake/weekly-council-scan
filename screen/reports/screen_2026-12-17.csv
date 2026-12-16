@@ -1,0 +1,13 @@
+tier,new,ticker,price,cap_b,macd,exit_40d_low,exit_dist,to_2y_high,overhead,ceilings,base_25d,above_50d,chan_pct_yr,z,off_hi,sector,industry,flags
+"B","","SLDE","26.0","3.05","cross 3d","23.75","-8.7","11.8","6.9","2","13.1","n","84","-0.87","-10.6","Financial","Insurance - Property & Casualty",""
+"B","","SGMT","10.35","0.74","cross 2d","9.08","-12.3","10.2","7.4","2","25.7","Y","87","-0.39","-9.3","Healthcare","Biotechnology","BIOTECH"
+"B","","NMM","88.44","2.49","cross 1d","81.07","-8.3","9.2","8.0","2","10.0","Y","40","-0.59","-8.4","Industrials","Marine Shipping",""
+"B","","HAFN","9.14","4.89","cross 1d","8.46","-7.4","21.0","10.2","2","15.8","n","110","-1.47","-17.4","Industrials","Marine Shipping",""
+"B","","SIG","100.64","3.74","cross 3d","98.19","-2.4","27.6","15.4","2","22.9","n","90","-1.64","-21.6","Consumer Cyclical","Luxury Goods",""
+"B","","CNNE","16.57","0.65","0.53% away, rising","16.1","-2.8","32.2","50.6","5","8.0","n","48","-1.56","-9.3","Consumer Cyclical","Restaurants",""
+"B","","ESTC","79.61","8.41","cross 1d","74.79","-6.1","47.9","57.3","6","19.1","n","115","-1.49","-25.3","Technology","Software - Application",""
+"B","","GO","10.99","1.09","cross 4d","10.48","-4.6","69.8","63.7","6","25.2","n","69","-1.77","-21.6","Consumer Defensive","Grocery Stores",""
+"B","","DOCS","28.54","5.09","cross 4d","28.03","-1.8","191.3","66.1","10","18.9","n","159","-2.08","-17.7","Healthcare","Health Information Services",""
+"C","","FTRE","21.47","2.07","cross 1d","18.55","-13.6","20.5","3.2","2","19.8","Y","56","-0.23","-17.0","Healthcare","Biotechnology","BIOTECH"
+"C","","MRVI","7.51","1.95","0.17% away, rising","6.48","-13.7","19.8","6.6","2","18.8","Y","39","-0.17","-16.6","Healthcare","Biotechnology","BIOTECH"
+"C","","LBRX","44.13","1.43","cross 2d","38.09","-13.7","12.1","10.1","2","15.1","Y","29","0.24","-10.8","Healthcare","Biotechnology","BIOTECH"
