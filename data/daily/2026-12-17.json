@@ -1,0 +1,1417 @@
+{
+  "as_of": "2026-12-17",
+  "cadence": "daily",
+  "commodities": {
+    "GOLD": {
+      "close": 3714.3,
+      "volume": 659
+    },
+    "SILVER": {
+      "close": 43.322,
+      "volume": 106
+    },
+    "WTI": {
+      "close": 81.51,
+      "volume": 171567
+    },
+    "WTI_NEXT": {
+      "close": 80.91,
+      "volume": 150811
+    }
+  },
+  "fetched_at": "2026-12-18T15:45:40Z",
+  "fx": {
+    "DXY": {
+      "close": 106.05,
+      "volume": null
+    }
+  },
+  "missing": [
+    {
+      "reason": "no bar dated 2026-12-17 in window 2026-12-07..2026-12-18",
+      "ticker": "BLFS"
+    },
+    {
+      "reason": "no data returned for window 2026-12-14..2026-12-25",
+      "ticker": "US2Y_FUT"
+    }
+  ],
+  "provenance": {
+    "commodities": {
+      "GOLD": {
+        "contract": "GCZ26",
+        "fetched_at": "2026-12-18T15:45:40Z",
+        "source": "yahoo"
+      },
+      "SILVER": {
+        "contract": "SIZ26",
+        "fetched_at": "2026-12-18T15:45:40Z",
+        "source": "yahoo"
+      },
+      "WTI": {
+        "contract": "CLF27",
+        "fetched_at": "2026-12-18T15:45:39Z",
+        "source": "yahoo"
+      },
+      "WTI_NEXT": {
+        "contract": "CLG27",
+        "fetched_at": "2026-12-18T15:45:40Z",
+        "source": "yahoo"
+      }
+    },
+    "rates": {
+      "US2Y": {
+        "fetched_at": "2026-12-18T15:45:39Z",
+        "source": "treasury"
+      }
+    }
+  },
+  "rates": {
+    "US10Y": {
+      "close": 4.971,
+      "volume": null
+    },
+    "US2Y": {
+      "close": 4.81,
+      "volume": null
+    }
+  },
+  "series": {
+    "AAPL": {
+      "close": 328.73,
+      "volume": 62507700
+    },
+    "ABBV": {
+      "close": 284.88,
+      "volume": 4752500
+    },
+    "ABNB": {
+      "close": 182.45,
+      "volume": 3895800
+    },
+    "ACN": {
+      "close": 213.98,
+      "volume": 11688300
+    },
+    "ADBE": {
+      "close": 202.45,
+      "volume": 4826100
+    },
+    "ADSK": {
+      "close": 218.53,
+      "volume": 2001200
+    },
+    "AEP": {
+      "close": 123.54,
+      "volume": 4559400
+    },
+    "AFL": {
+      "close": 113.31,
+      "volume": 2829300
+    },
+    "AIG": {
+      "close": 73.76,
+      "volume": 3889500
+    },
+    "AJG": {
+      "close": 275.3,
+      "volume": 1543200
+    },
+    "AKAM": {
+      "close": 112.42,
+      "volume": 4874200
+    },
+    "ALB": {
+      "close": 82.16,
+      "volume": 2310900
+    },
+    "ALL": {
+      "close": 251.97,
+      "volume": 2403500
+    },
+    "AMAT": {
+      "close": 326.57,
+      "volume": 8391300
+    },
+    "AMD": {
+      "close": 507.18,
+      "volume": 31193000
+    },
+    "AMGN": {
+      "close": 471.95,
+      "volume": 2940500
+    },
+    "AMP": {
+      "close": 464.43,
+      "volume": 595800
+    },
+    "AMT": {
+      "close": 196.13,
+      "volume": 3017700
+    },
+    "AMZN": {
+      "close": 259.43,
+      "volume": 47497400
+    },
+    "ANET": {
+      "close": 219.67,
+      "volume": 9363600
+    },
+    "AON": {
+      "close": 316.49,
+      "volume": 1036200
+    },
+    "APD": {
+      "close": 288.83,
+      "volume": 2022800
+    },
+    "APH": {
+      "close": 77.4,
+      "volume": 21114700
+    },
+    "APO": {
+      "close": 113.34,
+      "volume": 5173300
+    },
+    "ARE": {
+      "close": 38.49,
+      "volume": 3574400
+    },
+    "ATO": {
+      "close": 162.72,
+      "volume": 1613400
+    },
+    "AVGO": {
+      "close": 389.05,
+      "volume": 42499900
+    },
+    "AWK": {
+      "close": 153.58,
+      "volume": 1883600
+    },
+    "AXON": {
+      "close": 414.61,
+      "volume": 1736200
+    },
+    "AXP": {
+      "close": 298.12,
+      "volume": 2927500
+    },
+    "AZO": {
+      "close": 2962.9399,
+      "volume": 151900
+    },
+    "BA": {
+      "close": 152.2,
+      "volume": 8973300
+    },
+    "BAC": {
+      "close": 46.11,
+      "volume": 53489900
+    },
+    "BAX": {
+      "close": 25.5,
+      "volume": 4994400
+    },
+    "BDX": {
+      "close": 207.3,
+      "volume": 1745100
+    },
+    "BFLY": {
+      "close": 6.33,
+      "volume": 5016800
+    },
+    "BIIB": {
+      "close": 296.52,
+      "volume": 1363000
+    },
+    "BKNG": {
+      "close": 148.21,
+      "volume": 8531300
+    },
+    "BKR": {
+      "close": 45.74,
+      "volume": 9795100
+    },
+    "BLK": {
+      "close": 1093.04,
+      "volume": 786200
+    },
+    "BMY": {
+      "close": 53.93,
+      "volume": 19244600
+    },
+    "BNY": {
+      "close": 139.32,
+      "volume": 2962300
+    },
+    "BSX": {
+      "close": 45.34,
+      "volume": 18703200
+    },
+    "BTC": {
+      "close": 20.37,
+      "volume": 2877500
+    },
+    "BX": {
+      "close": 111.69,
+      "volume": 5210300
+    },
+    "BXP": {
+      "close": 62.83,
+      "volume": 1251000
+    },
+    "C": {
+      "close": 108.27,
+      "volume": 12130800
+    },
+    "CALM": {
+      "close": 63.97,
+      "volume": 1023300
+    },
+    "CARR": {
+      "close": 49.14,
+      "volume": 17703700
+    },
+    "CAT": {
+      "close": 569.64,
+      "volume": 3748000
+    },
+    "CB": {
+      "close": 352.82,
+      "volume": 2234200
+    },
+    "CBRE": {
+      "close": 134.5,
+      "volume": 2076200
+    },
+    "CCI": {
+      "close": 88.11,
+      "volume": 5291200
+    },
+    "CCJ": {
+      "close": 67.82,
+      "volume": 3540400
+    },
+    "CDNS": {
+      "close": 322.16,
+      "volume": 2245500
+    },
+    "CEG": {
+      "close": 268.03,
+      "volume": 5064400
+    },
+    "CI": {
+      "close": 253.76,
+      "volume": 3221400
+    },
+    "CME": {
+      "close": 306.66,
+      "volume": 2019200
+    },
+    "CMG": {
+      "close": 34.59,
+      "volume": 23483800
+    },
+    "CMS": {
+      "close": 68.73,
+      "volume": 4091400
+    },
+    "CNP": {
+      "close": 39.38,
+      "volume": 6062100
+    },
+    "COIN": {
+      "close": 92.87,
+      "volume": 9257700
+    },
+    "COLD": {
+      "close": 14.84,
+      "volume": 6768000
+    },
+    "COP": {
+      "close": 127.07,
+      "volume": 5862300
+    },
+    "COR": {
+      "close": 349.36,
+      "volume": 2112100
+    },
+    "COST": {
+      "close": 1019.7,
+      "volume": 2019000
+    },
+    "CPAY": {
+      "close": 462.51,
+      "volume": 1212400
+    },
+    "CPRT": {
+      "close": 32.57,
+      "volume": 15389400
+    },
+    "CPT": {
+      "close": 97.54,
+      "volume": 2290400
+    },
+    "CRM": {
+      "close": 159.24,
+      "volume": 10743100
+    },
+    "CRSP": {
+      "close": 42.03,
+      "volume": 3110800
+    },
+    "CRWD": {
+      "close": 241.1,
+      "volume": 9582800
+    },
+    "CSCO": {
+      "close": 125.22,
+      "volume": 45189800
+    },
+    "CSX": {
+      "close": 47.2,
+      "volume": 10048200
+    },
+    "CTAS": {
+      "close": 225.39,
+      "volume": 3063500
+    },
+    "CVNA": {
+      "close": 77.37,
+      "volume": 8793000
+    },
+    "CVS": {
+      "close": 78.27,
+      "volume": 11725100
+    },
+    "CVX": {
+      "close": 196.74,
+      "volume": 7661600
+    },
+    "D": {
+      "close": 64.58,
+      "volume": 4493800
+    },
+    "DD": {
+      "close": 152.11,
+      "volume": 974900
+    },
+    "DDOG": {
+      "close": 201.23,
+      "volume": 5449100
+    },
+    "DE": {
+      "close": 613.52,
+      "volume": 1145600
+    },
+    "DHR": {
+      "close": 234.16,
+      "volume": 2873800
+    },
+    "DIA": {
+      "close": 490.23,
+      "volume": 3530400
+    },
+    "DIS": {
+      "close": 126.37,
+      "volume": 11233700
+    },
+    "DLR": {
+      "close": 172.14,
+      "volume": 2047700
+    },
+    "DOC": {
+      "close": 19.92,
+      "volume": 6157000
+    },
+    "DOW": {
+      "close": 25.75,
+      "volume": 8063200
+    },
+    "DPZ": {
+      "close": 361.44,
+      "volume": 758800
+    },
+    "DUK": {
+      "close": 125.28,
+      "volume": 5585400
+    },
+    "DXCM": {
+      "close": 79.5,
+      "volume": 5955400
+    },
+    "ECL": {
+      "close": 298.8,
+      "volume": 1025100
+    },
+    "ED": {
+      "close": 113.86,
+      "volume": 2416800
+    },
+    "EIX": {
+      "close": 63.33,
+      "volume": 2791100
+    },
+    "ELV": {
+      "close": 366.95,
+      "volume": 2020500
+    },
+    "EMR": {
+      "close": 159.3,
+      "volume": 3092600
+    },
+    "EOG": {
+      "close": 138.6,
+      "volume": 4005100
+    },
+    "EQIX": {
+      "close": 1049.55,
+      "volume": 644600
+    },
+    "ES": {
+      "close": 69.04,
+      "volume": 2866400
+    },
+    "ESS": {
+      "close": 270.56,
+      "volume": 787000
+    },
+    "ETN": {
+      "close": 331.68,
+      "volume": 3557600
+    },
+    "ETR": {
+      "close": 103.61,
+      "volume": 4767900
+    },
+    "EVRG": {
+      "close": 81.97,
+      "volume": 2892500
+    },
+    "EW": {
+      "close": 106.3,
+      "volume": 3627700
+    },
+    "EXC": {
+      "close": 43.28,
+      "volume": 8068900
+    },
+    "EXR": {
+      "close": 155.23,
+      "volume": 1229500
+    },
+    "FAST": {
+      "close": 51.84,
+      "volume": 5942300
+    },
+    "FCX": {
+      "close": 50.49,
+      "volume": 13036200
+    },
+    "FDX": {
+      "close": 299.65,
+      "volume": 1403400
+    },
+    "FE": {
+      "close": 44.49,
+      "volume": 3453800
+    },
+    "FIVE": {
+      "close": 192.39,
+      "volume": 1319300
+    },
+    "FIZZ": {
+      "close": 34.82,
+      "volume": 350700
+    },
+    "FRT": {
+      "close": 108.92,
+      "volume": 1097300
+    },
+    "FSLR": {
+      "close": 148.21,
+      "volume": 2495600
+    },
+    "FTNT": {
+      "close": 179.48,
+      "volume": 4505200
+    },
+    "GD": {
+      "close": 359.28,
+      "volume": 1435200
+    },
+    "GE": {
+      "close": 331.85,
+      "volume": 6822200
+    },
+    "GEHC": {
+      "close": 76.73,
+      "volume": 3573700
+    },
+    "GEV": {
+      "close": 805.2,
+      "volume": 3344200
+    },
+    "GILD": {
+      "close": 154.56,
+      "volume": 9905500
+    },
+    "GLD": {
+      "close": 339.19,
+      "volume": 7506100
+    },
+    "GLPI": {
+      "close": 37.35,
+      "volume": 2880000
+    },
+    "GOOG": {
+      "close": 275.29,
+      "volume": 28425800
+    },
+    "GOOGL": {
+      "close": 279.92,
+      "volume": 36221400
+    },
+    "GS": {
+      "close": 814.51,
+      "volume": 1930000
+    },
+    "GWW": {
+      "close": 1401.25,
+      "volume": 260800
+    },
+    "HAL": {
+      "close": 28.66,
+      "volume": 9534300
+    },
+    "HCA": {
+      "close": 483.7,
+      "volume": 1027600
+    },
+    "HD": {
+      "close": 330.11,
+      "volume": 3917700
+    },
+    "HIG": {
+      "close": 123.97,
+      "volume": 1879800
+    },
+    "HIMS": {
+      "close": 12.99,
+      "volume": 12193100
+    },
+    "HLT": {
+      "close": 350.51,
+      "volume": 2554500
+    },
+    "HON": {
+      "close": 221.11,
+      "volume": 3405300
+    },
+    "HPE": {
+      "close": 47.15,
+      "volume": 17361400
+    },
+    "HST": {
+      "close": 24.01,
+      "volume": 8197400
+    },
+    "HUM": {
+      "close": 429.11,
+      "volume": 1609200
+    },
+    "IDXX": {
+      "close": 706.9,
+      "volume": 493400
+    },
+    "ILMN": {
+      "close": 231.32,
+      "volume": 1613800
+    },
+    "IMAX": {
+      "close": 49.41,
+      "volume": 751200
+    },
+    "INOD": {
+      "close": 31.11,
+      "volume": 1438900
+    },
+    "INTC": {
+      "close": 58.59,
+      "volume": 118349000
+    },
+    "INTU": {
+      "close": 274.02,
+      "volume": 3635600
+    },
+    "INVH": {
+      "close": 27.13,
+      "volume": 6801000
+    },
+    "IONQ": {
+      "close": 33.05,
+      "volume": 27678800
+    },
+    "IQV": {
+      "close": 268.89,
+      "volume": 1446100
+    },
+    "IRM": {
+      "close": 111.31,
+      "volume": 2554400
+    },
+    "ISRG": {
+      "close": 410.22,
+      "volume": 2393200
+    },
+    "ITW": {
+      "close": 271.24,
+      "volume": 1693800
+    },
+    "IWM": {
+      "close": 264.92,
+      "volume": 29691200
+    },
+    "JCI": {
+      "close": 140.51,
+      "volume": 4919400
+    },
+    "JKHY": {
+      "close": 149.49,
+      "volume": 1438600
+    },
+    "JNJ": {
+      "close": 252.92,
+      "volume": 8137600
+    },
+    "JPM": {
+      "close": 300.9,
+      "volume": 9342500
+    },
+    "KDP": {
+      "close": 32.78,
+      "volume": 11491300
+    },
+    "KEY": {
+      "close": 17.8,
+      "volume": 16408700
+    },
+    "KIM": {
+      "close": 24.52,
+      "volume": 6549700
+    },
+    "KKR": {
+      "close": 89.44,
+      "volume": 7232900
+    },
+    "KLAC": {
+      "close": 151.3,
+      "volume": 12329700
+    },
+    "KMB": {
+      "close": 102.29,
+      "volume": 8684500
+    },
+    "KMI": {
+      "close": 31.79,
+      "volume": 11274400
+    },
+    "KO": {
+      "close": 92.79,
+      "volume": 17485400
+    },
+    "LIN": {
+      "close": 492.24,
+      "volume": 2288500
+    },
+    "LLY": {
+      "close": 1325.0,
+      "volume": 2969600
+    },
+    "LMT": {
+      "close": 582.65,
+      "volume": 875700
+    },
+    "LNG": {
+      "close": 305.67,
+      "volume": 3543200
+    },
+    "LNT": {
+      "close": 69.49,
+      "volume": 3502500
+    },
+    "LOW": {
+      "close": 215.64,
+      "volume": 2462000
+    },
+    "LRCX": {
+      "close": 199.65,
+      "volume": 13804200
+    },
+    "LYB": {
+      "close": 46.5,
+      "volume": 7068000
+    },
+    "LYV": {
+      "close": 188.12,
+      "volume": 4056300
+    },
+    "MA": {
+      "close": 645.77,
+      "volume": 3280100
+    },
+    "MAA": {
+      "close": 117.86,
+      "volume": 1202500
+    },
+    "MAR": {
+      "close": 398.22,
+      "volume": 1649200
+    },
+    "MCD": {
+      "close": 279.68,
+      "volume": 3377300
+    },
+    "MCK": {
+      "close": 1030.89,
+      "volume": 793100
+    },
+    "MCO": {
+      "close": 465.82,
+      "volume": 831600
+    },
+    "MDLZ": {
+      "close": 62.62,
+      "volume": 10410200
+    },
+    "MDT": {
+      "close": 93.39,
+      "volume": 8687900
+    },
+    "META": {
+      "close": 703.8,
+      "volume": 16970200
+    },
+    "MLM": {
+      "close": 537.23,
+      "volume": 1582400
+    },
+    "MMM": {
+      "close": 181.65,
+      "volume": 2212100
+    },
+    "MNST": {
+      "close": 43.81,
+      "volume": 12771100
+    },
+    "MO": {
+      "close": 75.76,
+      "volume": 8018700
+    },
+    "MOD": {
+      "close": 253.21,
+      "volume": 2016200
+    },
+    "MP": {
+      "close": 33.2,
+      "volume": 8215200
+    },
+    "MPC": {
+      "close": 353.0,
+      "volume": 2107000
+    },
+    "MRK": {
+      "close": 137.89,
+      "volume": 15190500
+    },
+    "MRNA": {
+      "close": 242.05,
+      "volume": 37836100
+    },
+    "MRSH": {
+      "close": 205.65,
+      "volume": 2158300
+    },
+    "MS": {
+      "close": 167.8,
+      "volume": 7027300
+    },
+    "MSFT": {
+      "close": 439.2,
+      "volume": 35551100
+    },
+    "MSI": {
+      "close": 552.97,
+      "volume": 912600
+    },
+    "MTCH": {
+      "close": 41.69,
+      "volume": 2863800
+    },
+    "MU": {
+      "close": 859.81,
+      "volume": 50559100
+    },
+    "NDSN": {
+      "close": 318.6,
+      "volume": 678700
+    },
+    "NEE": {
+      "close": 81.33,
+      "volume": 10520300
+    },
+    "NEM": {
+      "close": 104.71,
+      "volume": 5853600
+    },
+    "NFLX": {
+      "close": 60.48,
+      "volume": 42623400
+    },
+    "NI": {
+      "close": 42.55,
+      "volume": 4875200
+    },
+    "NKE": {
+      "close": 34.01,
+      "volume": 40829400
+    },
+    "NOC": {
+      "close": 546.71,
+      "volume": 753000
+    },
+    "NOW": {
+      "close": 79.14,
+      "volume": 18477300
+    },
+    "NRG": {
+      "close": 106.11,
+      "volume": 3514300
+    },
+    "NSC": {
+      "close": 313.83,
+      "volume": 535600
+    },
+    "NTLA": {
+      "close": 10.02,
+      "volume": 4225600
+    },
+    "NUE": {
+      "close": 253.73,
+      "volume": 2093500
+    },
+    "NVDA": {
+      "close": 137.77,
+      "volume": 386340900
+    },
+    "NXPI": {
+      "close": 272.76,
+      "volume": 5193600
+    },
+    "O": {
+      "close": 58.62,
+      "volume": 5633300
+    },
+    "ODFL": {
+      "close": 167.68,
+      "volume": 2641400
+    },
+    "OKE": {
+      "close": 88.55,
+      "volume": 3125500
+    },
+    "OKLO": {
+      "close": 20.22,
+      "volume": 9070200
+    },
+    "ORA": {
+      "close": 88.24,
+      "volume": 1284300
+    },
+    "ORCL": {
+      "close": 120.01,
+      "volume": 46662300
+    },
+    "ORLY": {
+      "close": 87.1,
+      "volume": 6247400
+    },
+    "OTIS": {
+      "close": 68.31,
+      "volume": 4320600
+    },
+    "OXY": {
+      "close": 49.24,
+      "volume": 9362000
+    },
+    "PANW": {
+      "close": 465.99,
+      "volume": 5917300
+    },
+    "PAYX": {
+      "close": 107.84,
+      "volume": 2733700
+    },
+    "PCAR": {
+      "close": 103.26,
+      "volume": 3238800
+    },
+    "PEG": {
+      "close": 72.73,
+      "volume": 3293300
+    },
+    "PEP": {
+      "close": 136.47,
+      "volume": 8692100
+    },
+    "PFE": {
+      "close": 26.01,
+      "volume": 43294600
+    },
+    "PG": {
+      "close": 171.9,
+      "volume": 8098600
+    },
+    "PGR": {
+      "close": 225.81,
+      "volume": 2780900
+    },
+    "PH": {
+      "close": 928.69,
+      "volume": 480900
+    },
+    "PLD": {
+      "close": 129.06,
+      "volume": 4692500
+    },
+    "PLTR": {
+      "close": 194.8,
+      "volume": 20264500
+    },
+    "PM": {
+      "close": 178.92,
+      "volume": 8683000
+    },
+    "PNR": {
+      "close": 65.39,
+      "volume": 1962300
+    },
+    "PPG": {
+      "close": 113.99,
+      "volume": 1703800
+    },
+    "PPL": {
+      "close": 32.8,
+      "volume": 10617400
+    },
+    "PRU": {
+      "close": 106.56,
+      "volume": 2302100
+    },
+    "PSA": {
+      "close": 323.3,
+      "volume": 816600
+    },
+    "PSX": {
+      "close": 241.44,
+      "volume": 3532600
+    },
+    "PWR": {
+      "close": 652.51,
+      "volume": 1887300
+    },
+    "PYPL": {
+      "close": 54.24,
+      "volume": 7713200
+    },
+    "QBTS": {
+      "close": 9.32,
+      "volume": 17976300
+    },
+    "QCOM": {
+      "close": 168.01,
+      "volume": 13608200
+    },
+    "QQQ": {
+      "close": 667.39,
+      "volume": 59438000
+    },
+    "QUBT": {
+      "close": 5.63,
+      "volume": 7549400
+    },
+    "RBLX": {
+      "close": 71.48,
+      "volume": 9327900
+    },
+    "RDDT": {
+      "close": 100.53,
+      "volume": 4108700
+    },
+    "REG": {
+      "close": 73.01,
+      "volume": 1793000
+    },
+    "REGN": {
+      "close": 1023.72,
+      "volume": 792000
+    },
+    "RGTI": {
+      "close": 11.25,
+      "volume": 19745600
+    },
+    "RKLB": {
+      "close": 56.75,
+      "volume": 22360000
+    },
+    "ROP": {
+      "close": 445.42,
+      "volume": 1014700
+    },
+    "ROST": {
+      "close": 198.21,
+      "volume": 3486100
+    },
+    "RSG": {
+      "close": 240.87,
+      "volume": 1858600
+    },
+    "RTX": {
+      "close": 196.59,
+      "volume": 4766500
+    },
+    "SBAC": {
+      "close": 184.0,
+      "volume": 1346300
+    },
+    "SBUX": {
+      "close": 102.78,
+      "volume": 8588800
+    },
+    "SCHW": {
+      "close": 91.96,
+      "volume": 9003800
+    },
+    "SHW": {
+      "close": 336.5,
+      "volume": 2200400
+    },
+    "SIDU": {
+      "close": 0.959,
+      "volume": 7202600
+    },
+    "SJM": {
+      "close": 123.8,
+      "volume": 948100
+    },
+    "SLB": {
+      "close": 43.41,
+      "volume": 10665800
+    },
+    "SM": {
+      "close": 28.0,
+      "volume": 3531200
+    },
+    "SMCI": {
+      "close": 25.44,
+      "volume": 35986300
+    },
+    "SMH": {
+      "close": 468.28,
+      "volume": 14261300
+    },
+    "SNPS": {
+      "close": 474.32,
+      "volume": 2056000
+    },
+    "SO": {
+      "close": 91.7,
+      "volume": 9745600
+    },
+    "SOFI": {
+      "close": 12.61,
+      "volume": 48143700
+    },
+    "SOLV": {
+      "close": 86.62,
+      "volume": 1179400
+    },
+    "SOUN": {
+      "close": 2.61,
+      "volume": 22685800
+    },
+    "SPCX": {
+      "close": 152.41,
+      "volume": 113708900
+    },
+    "SPG": {
+      "close": 221.94,
+      "volume": 1408900
+    },
+    "SPGI": {
+      "close": 453.98,
+      "volume": 2175500
+    },
+    "SPOT": {
+      "close": 582.15,
+      "volume": 2545100
+    },
+    "SPY": {
+      "close": 719.14,
+      "volume": 75666100
+    },
+    "SRE": {
+      "close": 78.74,
+      "volume": 5091400
+    },
+    "SSD": {
+      "close": 181.65,
+      "volume": 374700
+    },
+    "STZ": {
+      "close": 135.74,
+      "volume": 2563700
+    },
+    "SYK": {
+      "close": 290.88,
+      "volume": 3267300
+    },
+    "SYM": {
+      "close": 32.72,
+      "volume": 5842400
+    },
+    "TDG": {
+      "close": 1251.89,
+      "volume": 262500
+    },
+    "TEL": {
+      "close": 209.45,
+      "volume": 1716200
+    },
+    "TER": {
+      "close": 255.2,
+      "volume": 3785800
+    },
+    "TGT": {
+      "close": 163.19,
+      "volume": 2676300
+    },
+    "TMO": {
+      "close": 712.05,
+      "volume": 2136300
+    },
+    "TMUS": {
+      "close": 156.48,
+      "volume": 5014200
+    },
+    "TPR": {
+      "close": 118.81,
+      "volume": 1580700
+    },
+    "TROW": {
+      "close": 93.82,
+      "volume": 2612600
+    },
+    "TRV": {
+      "close": 377.51,
+      "volume": 2442600
+    },
+    "TSLA": {
+      "close": 376.03,
+      "volume": 26533700
+    },
+    "TSM": {
+      "close": 357.07,
+      "volume": 15796500
+    },
+    "TTWO": {
+      "close": 205.49,
+      "volume": 3503700
+    },
+    "TXT": {
+      "close": 77.91,
+      "volume": 1774200
+    },
+    "UDR": {
+      "close": 37.2,
+      "volume": 4667000
+    },
+    "ULTA": {
+      "close": 620.21,
+      "volume": 580600
+    },
+    "UMH": {
+      "close": 14.14,
+      "volume": 658800
+    },
+    "UNH": {
+      "close": 349.16,
+      "volume": 5749600
+    },
+    "UNP": {
+      "close": 278.78,
+      "volume": 3795300
+    },
+    "UPS": {
+      "close": 109.16,
+      "volume": 4795200
+    },
+    "UPST": {
+      "close": 17.42,
+      "volume": 5199300
+    },
+    "URI": {
+      "close": 1071.95,
+      "volume": 457800
+    },
+    "V": {
+      "close": 423.64,
+      "volume": 6032000
+    },
+    "VEEV": {
+      "close": 265.42,
+      "volume": 931300
+    },
+    "VICI": {
+      "close": 23.6,
+      "volume": 11089200
+    },
+    "VLO": {
+      "close": 347.49,
+      "volume": 2312800
+    },
+    "VMI": {
+      "close": 404.27,
+      "volume": 186800
+    },
+    "VMRK": {
+      "close": 66.26,
+      "volume": 6548300
+    },
+    "VRTX": {
+      "close": 528.35,
+      "volume": 1217600
+    },
+    "VSAT": {
+      "close": 62.5,
+      "volume": 2469300
+    },
+    "VST": {
+      "close": 135.5,
+      "volume": 5240200
+    },
+    "VTR": {
+      "close": 89.64,
+      "volume": 3710600
+    },
+    "WEC": {
+      "close": 114.16,
+      "volume": 3348000
+    },
+    "WELL": {
+      "close": 254.45,
+      "volume": 3156000
+    },
+    "WFC": {
+      "close": 76.95,
+      "volume": 21685900
+    },
+    "WM": {
+      "close": 235.2,
+      "volume": 2648600
+    },
+    "WMB": {
+      "close": 70.37,
+      "volume": 9383200
+    },
+    "WMT": {
+      "close": 120.12,
+      "volume": 22508100
+    },
+    "WRB": {
+      "close": 71.68,
+      "volume": 2268500
+    },
+    "WY": {
+      "close": 19.13,
+      "volume": 10927300
+    },
+    "XEL": {
+      "close": 77.56,
+      "volume": 5919200
+    },
+    "XLB": {
+      "close": 48.47,
+      "volume": 10960100
+    },
+    "XLC": {
+      "close": 111.12,
+      "volume": 7619200
+    },
+    "XLE": {
+      "close": 58.69,
+      "volume": 29960600
+    },
+    "XLF": {
+      "close": 54.25,
+      "volume": 45110500
+    },
+    "XLI": {
+      "close": 163.64,
+      "volume": 9045700
+    },
+    "XLK": {
+      "close": 165.48,
+      "volume": 15244600
+    },
+    "XLP": {
+      "close": 88.02,
+      "volume": 13554300
+    },
+    "XLRE": {
+      "close": 44.21,
+      "volume": 7139600
+    },
+    "XLU": {
+      "close": 42.72,
+      "volume": 24940800
+    },
+    "XLV": {
+      "close": 177.8,
+      "volume": 11362100
+    },
+    "XLY": {
+      "close": 115.36,
+      "volume": 7258100
+    },
+    "XOM": {
+      "close": 150.13,
+      "volume": 13028300
+    },
+    "XYL": {
+      "close": 94.69,
+      "volume": 3426300
+    },
+    "YUM": {
+      "close": 163.93,
+      "volume": 2196900
+    },
+    "ZS": {
+      "close": 268.91,
+      "volume": 1639100
+    },
+    "ZTS": {
+      "close": 78.7,
+      "volume": 5473900
+    }
+  },
+  "session": "close",
+  "source": "yahoo-daily",
+  "vol": {
+    "VIX": {
+      "close": 20.38,
+      "volume": null
+    }
+  }
+}
