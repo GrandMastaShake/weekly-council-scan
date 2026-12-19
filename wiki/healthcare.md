@@ -2,28 +2,29 @@
 
 > **Sector:** Health Care | **ETF:** Health Care Select Sector SPDR (XLV) | **Expense Ratio:** 0.08%
 >
-> *"The shelter leaked. XLV fell 3.19% to $179.46, its lowest close since Nov 23, in a week full of good company news: Eli Lilly's retatrutide beat its own Zepbound in a Phase 3 study (WSJ, Dec 7), Lilly launched a $30B buyback and raised its dividend 15% (Investing.com), and Friday its GLP-1 pill won FDA approval for type 2 diabetes (WSJ). Lilly still fell 3.5%. The fund went with the market on Thursday, -2.3% the day after the Fed's hike, and closed under both of Marky's lines; he is flat. Managed care was worst again: CVS -6.8%, CI -5.4%, UNH -5.0%. Regeneron set a record close Tuesday and was one of only three large names up on the week. XBI fell 4.96%."*
+> *"XLV fell 0.79% to $178.04 in a week SPY rose 3.47%: a 4.3-point lag, the second straight week the shelter did not shelter. Monday's news set the tone. Bristol Myers and J&J's blood thinner milvexian missed its primary goal in a Phase 3 stroke-prevention study (WSJ, Proactive) and BMY fell 8.4%, its worst day in nearly eight years (Stocktwits). Pfizer guided 2027 revenue and earnings lower on a $5B patent hit and fell 7.3% for the week. Novo Nordisk's new weight-loss shot won FDA approval Thursday (WSJ), and Lilly fell all five days. Tuesday's $175.89 close broke the November shelf at $177.07 on volume, the lowest close since Oct 19. UnitedHealth set a 2027 profit floor above estimates (Reuters). The tools names rallied: TMO +6.2%."*
 
 ---
 
 ## ETF SNAPSHOT
 
-| Metric | Current | Prior Week (Dec 4) | Change |
+| Metric | Current | Prior Week (Dec 11) | Change |
 |---|---|---|---|
-| Price | **$179.46** | $185.38 (settled close) | **-3.19%**; SPY -3.13%: no lead this week |
-| 52W Range | $140.81 – $192.32 | $140.81 – $192.32 | Closing high $189.66 (Nov 4) is 5.7% above |
+| Price | **$178.04** | $179.46 (settled close) | **-0.79%**; SPY +3.47%: a 4.3-point lag |
+| 52W Range | $140.81 – $192.32 | $140.81 – $192.32 | Closing high $189.66 (Nov 4) is 6.5% above |
 | AUM | ~$47.4B | ~$47.4B | Yahoo totalAssets unchanged |
-| YTD Return | +17.4% (daily bars) | +21.2% | SPY +4.2% YTD on the same basis |
-| 1Y Return | +19.9% | — | 252-session daily-bar basis |
-| P/E (trailing) | ~30.7 | ~32 | Yahoo figure |
-| Dividend Yield | ~1.39% | — | Yahoo figure |
-| Avg Daily Volume | ~10.3M this week (20D avg 12.2M) | — | Every session under the 20D, Thursday's drop included |
+| YTD Return | +16.4% (daily bars) | +17.4% | SPY +7.9% YTD on the same basis |
+| 1Y Return | +17.7% | +19.9% | 252-session daily-bar basis |
+| P/E (trailing) | ~30.4 | ~30.7 | Yahoo figure |
+| Dividend Yield | ~1.39% | ~1.39% | Yahoo figure |
+| Beta | 0.39 (3Y) | — | Yahoo figure |
+| Avg Daily Volume | ~13.4M this week (20D avg 12.2M) | ~10.3M | Tuesday 14.7M on the break; Friday 14.5M on expiration |
 
-Week path: Mon $185.34 (0.0%), Tue $185.10 (-0.1%), Wed $183.81 (-0.7%), **Thu $179.64 (-2.3%; closed in the bottom 5% of its range)**, **Fri $179.46** (-0.1%; H $181.64 / L $179.40). Week range $179.40 – $186.54. Pulled Fri Dec 11 evening; every last bar dated Dec 11. Every Dec 4 close on last week's page matches the bars.
+Week path: Mon $178.40 (-0.6%), **Tue $175.89** (-1.4%; H $179.14 / L $175.75, closed in the bottom 4% of its range), Wed $176.34 (+0.3%; intraday low **$173.55**), Thu $177.80 (+0.8%), Fri **$178.04** (+0.1%). Week range $173.55 – $179.97. Pulled Fri Dec 18 about 21:50 ET; every last bar dated Dec 18.
 
-**Marky Tape Read:** I came in full: half re-added at $182.52 with a close under **$181.30** as its stop, and the 50D as the stop for the rest. **Thursday** closed **$179.64**: under $181.30, and under that day's 50D ($180.16). **Both stops fired on the same close; I am flat at $179.64.** I gave back Friday's breakout over $185.36 in four sessions, and that line held exactly one close. **Friday** confirmed it: no bounce while the Nasdaq rose 1%, a close at $179.46, six cents over the day's low, now under the 50D ($180.42). The selling came on light volume — every day under the 20D — so this is buyers leaving, not sellers rushing. RSI **43.6**. Over the 200D ($161.96) by 10.8%.
+**Marky Tape Read:** Flat coming in, and I stayed flat. I said if **$177.07** went on volume, the November shelf was gone. **Tuesday closed $175.89 on 14.7M shares, 1.2x the 20D**, at the bottom of its range: the shelf went. Wednesday went lower intraday, to $173.55, then closed $176.34; Thursday and Friday climbed back over $177.07 to $178.04, on a day the market rose and options expired. That is a reclaim on borrowed strength. RSI **43.1**. The fund is 1.8% under its 20D ($181.25), **1.9% under its 50D ($181.40)**, and 9.6% over its 200D ($162.50). My re-entry is unchanged: two closes over the 50D, half size, with a new stop under Wednesday's $173.55.
 
-**Ophelia Macro Read:** The trial news was as good as it gets for the sector's largest name, and it did not matter. The Fed hiked 25bp to 4.00–4.25% and the market sold everything Thursday; XLV's correlation to SPY went back to one. BofA's Hartnett named "crowded quality havens" exposed to a rotation into bonds, Lilly among them (Investing.com), and the 10-year fell to **4.88%** (Treasury par) as money moved there. No new Medicare pricing or Medicare Advantage action was found this week. J&J gave a soft 2027 profit outlook while raising its long-term sales targets (WSJ, Reuters, Dec 8). The sector lost its shelter role this week because the shelter of choice became Treasuries.
+**Ophelia Macro Read:** Last week bonds were the shelter. This week bonds sold off — the 10-year rose to **4.98%** (Treasury par) from 4.88% — and money went to chips, not to healthcare. That is the more worrying of the two: the sector lagged a rally as badly as it led a selloff two weeks ago. Its own news was mixed to bad: a Phase 3 failure at BMY and J&J, Pfizer's 2027 guide down on patent expiries, a new Novo obesity shot approved against Lilly. AstraZeneca agreed to buy Rhythm Pharmaceuticals for $11.2B (Reuters) — the M&A bid under the group continues. No new Medicare pricing or Medicare Advantage action was found.
 
 ---
 
@@ -31,31 +32,31 @@ Week path: Mon $185.34 (0.0%), Tue $185.10 (-0.1%), Wed $183.81 (-0.7%), **Thu $
 
 | Rank | Ticker | Name | Weight | Price | Wk Chg¹ | Mean Target | Upside | Fwd P/E | Signal |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | LLY | Eli Lilly | 16.77% | $1,374.86 | **-3.5%** | $1,509.59 | +9.8% | 27.0 | ⚠️ |
-| 2 | JNJ | Johnson & Johnson | 9.82% | $258.48 | **-3.7%** | $284.67 | +10.1% | 22.9 | 🔴 |
-| 3 | ABBV | AbbVie | 7.73% | $290.78 | +0.4% | $319.56 | +9.9% | 17.9 | ⚡ |
-| 4 | MRK | Merck | 5.27% | $139.17 | **-3.7%** | $161.18 | +15.8% | 15.5 | 🔴 |
-| 5 | UNH | UnitedHealth | 4.79% | $341.69 | **-5.0%** | $471.96 | +38.1% | 14.6 | 🔴 |
-| 6 | TMO | Thermo Fisher | 3.82% | $671.34 | **-4.9%** | $761.97 | +13.5% | 24.2 | 🔴 |
-| 7 | AMGN | Amgen | 3.79% | $472.32 | -2.7% | $445.05 | -5.8% | 18.8 | ⚡ |
-| 8 | GILD | Gilead | 3.26% | $166.23 | **-5.0%** | $177.27 | +6.6% | 16.4 | ⚠️ |
-| 9 | ABT | Abbott | 2.76% | $104.10 | +0.3% | $119.25 | +14.6% | 17.6 | 🔴 |
-| 10 | PFE | Pfizer | 2.45% | $27.82 | **-3.6%** | $30.45 | +9.5% | 9.4 | 🔴 |
-| 11 | BMY | Bristol Myers | (outside top 10) | $59.90 | **-7.7%** | $65.38 | +9.1% | 9.0 | 🔴 |
-| 12 | DHR | Danaher | (outside top 10) | $222.37 | **-4.4%** | $262.59 | +18.1% | 23.9 | 🔴 |
-| 13 | VRTX | Vertex | (outside top 10) | $521.38 | **-4.7%** | $595.79 | +14.3% | 26.2 | 🔴 |
-| 14 | REGN | Regeneron | (outside top 10) | **$1,041.10** | +2.2% | $1,010.69 | -2.9% | 14.4 | 🔥 |
+| 1 | LLY | Eli Lilly | 16.77% | $1,315.00 | **-4.4%** | $1,528.23 | +16.2% | 25.7 | 🔴 |
+| 2 | JNJ | Johnson & Johnson | 9.82% | $254.11 | -1.7% | $286.12 | +12.6% | 22.6 | 🔴 |
+| 3 | ABBV | AbbVie | 7.73% | $285.17 | -1.9% | $318.64 | +11.7% | 17.6 | 🔴 |
+| 4 | MRK | Merck | 5.27% | $136.02 | -1.6% | $161.45 | +18.7% | 15.2 | 🔴 |
+| 5 | UNH | UnitedHealth | 4.79% | $347.28 | +1.6% | $465.46 | +34.0% | 14.7 | 🔴 |
+| 6 | TMO | Thermo Fisher | 3.82% | $712.39 | **+6.2%** | $763.82 | +7.2% | 25.6 | ⚡ |
+| 7 | AMGN | Amgen | 3.79% | $475.54 | +0.7% | $445.71 | -6.3% | 18.9 | ⚡ |
+| 8 | GILD | Gilead | 3.26% | $156.56 | **-5.3%** | $178.23 | +13.8% | 15.5 | 🔴 |
+| 9 | ABT | Abbott | 2.76% | $104.93 | +0.8% | $119.35 | +13.7% | 17.7 | 🔴 |
+| 10 | PFE | Pfizer | 2.45% | $25.79 | **-7.3%** | $29.91 | +16.0% | 8.8 | 🔴 |
+| 11 | BMY | Bristol Myers | (outside top 10) | $54.98 | **-8.2%** | $64.21 | +16.8% | 8.2 | 🔴 |
+| 12 | DHR | Danaher | (outside top 10) | $233.17 | **+4.9%** | $263.05 | +12.8% | 25.0 | ⚡ |
+| 13 | VRTX | Vertex | (outside top 10) | $524.96 | +0.7% | $598.14 | +13.9% | 26.4 | 🔴 |
+| 14 | REGN | Regeneron | (outside top 10) | $1,029.90 | -1.1% | $1,030.16 | +0.0% | 14.1 | ⚡ |
 
-> 🔥 = New high / strong momentum | ⚡ = Neutral / stable, over its 20D | ⚠️ = Below its 20D, caution | 🔴 = Below its 50D. ¹ Change vs the settled Dec 4 daily bar → Dec 11 close. **Weights:** Yahoo funds_data returned the same top ten as last week; carried. Targets = Yahoo mean (pulled Dec 11): LLY $1,491.92 → $1,509.59 (raised after the trial); REGN $996.96 → $1,010.69; AMGN $443.78 → $445.05. **REGN closed at $1,060.48 Tuesday, a record on the two-year bars**, and still trades over its mean target. Also tracked: ISRG $402.67 (-4.5%), SYK $300.61 (-5.0%), **CVS $80.16 (-6.8%)**, **CI $258.95 (-5.4%)**, **ELV $369.68 (-5.0%)**, MDT $91.30 (-2.9%); BIIB $301.84 (+0.1%).
+> 🔥 = New high / strong momentum | ⚡ = Neutral / stable, over its 20D | ⚠️ = Below its 20D, caution | 🔴 = Below its 50D. ¹ Change vs the settled Dec 11 daily bar → Dec 18 close. **Restatement:** the adjusted Dec 11 bars for MRK ($138.29), TMO ($670.87) and GILD ($165.38) sit below last week's page ($139.17, $671.34, $166.23) — dividend adjustments in the auto-adjusted series; the bars are used. **Weights:** Yahoo funds_data returned the same top ten for a third week; carried. Targets = Yahoo mean (pulled Dec 18): LLY $1,509.59 → $1,528.23; BMY $65.38 → $64.21; PFE $30.45 → $29.91. Also tracked: ISRG $417.49 (+3.7%), SYK $290.35 (-3.4%), CVS $79.01 (-1.4%), CI $254.72 (-1.6%), ELV $370.79 (+0.3%), MDT $93.21 (+2.1%), BIIB $298.74 (-1.0%).
 
-**Concentration Risk:** Top 3 = 34.3%, top 10 = 60.5%. By weight × move the top ten cost about **1.9 of the 3.19 points**: LLY -0.58, JNJ -0.36, UNH -0.24, MRK -0.20, TMO -0.19. Only ABBV and ABT rose. Nine of the fourteen tracked large names closed under their 50D.
+**Concentration Risk:** Top 3 = 34.3%, top 10 = 60.5%. By weight × move the top ten cost about **1.1 points**, more than the fund's 0.79: LLY -0.73, PFE -0.18, JNJ -0.17, GILD -0.17, ABBV -0.15; TMO +0.24 the only large offset. The other names added back about 0.3. Four of ten rose (UNH, TMO, AMGN, ABT).
 
 **Sector Split:**
-1. **Pharma — good news, lower prices.** **LLY -3.5%**: retatrutide beat Zepbound in a Phase 3 study (WSJ, MarketWatch, Dec 7), the CEO said Lilly is "still a long way from peaking" in obesity (Reuters), it launched a **$30B buyback and a 15% dividend raise** (Investing.com), and Friday the **FDA approved its GLP-1 pill for type 2 diabetes** (WSJ). The stock fell 2.7% Thursday with the market. **JNJ -3.7%**: a soft 2027 profit outlook against higher long-term sales growth targets and a goal of $30B free cash flow by 2029 (WSJ, Reuters, InvestorsHub, Dec 8); -3.5% Thursday. **BMY -7.7%** agreed to buy Halia Therapeutics for $1.8B (WSJ, Dec 10); -4.0% Tuesday before the deal with no headline found. **ABBV +0.4%** agreed to buy Apogee (Proactive, via International Biotechnology Trust, Dec 11; terms not read); Viking rallied on unconfirmed AbbVie talk (Stocktwits). **REGN +2.2%**, the record Tuesday.
-2. **Managed care — the slide resumed.** **CVS -6.8%**, **CI -5.4%** to its lowest close since Mar 30 despite saying it expects to reaffirm 2026 EPS of at least $30.60 (InvestorsHub, Dec 11), **UNH -5.0%** (-3.8% Thursday), **ELV -5.0%** to its lowest close since Jul 16. No new Medicare Advantage action found.
-3. **Medtech and tools — down with the tape.** **TMO -4.9%**, **SYK -5.0%**, **ISRG -4.5%** (-4.1% Thursday), **DHR -4.4%**. Citi reset its medtech ratings and named top picks for 2027 (Investing.com, Dec 9); Goldman named its tools picks (Dec 11). **ABT +0.3%** after last week's -3.9%.
+1. **Pharma — a failure, a guide-down and a rival.** **BMY -8.2%**: milvexian, developed with J&J, failed its primary goal in a late-stage secondary stroke-prevention study (WSJ, Proactive, IBD's word: "stunning"); -8.4% Monday, and MarketWatch said the failure rippled across several biopharma stocks. Wednesday's $53.46 close was BMY's lowest since June. **JNJ -1.7%**; separately J&J named CFO Joe Wolk vice chairman as its medtech chief retires (Reuters). **PFE -7.3%** to its lowest close since Aug 5: it held its 2026 outlook but forecast lower 2027 revenue and earnings with patent expirations costing about $5B (WSJ, InvestorsHub); its CEO sees a return to growth toward the end of the decade (Stocktwits); UBS flagged margin pressure (Proactive). **LLY -4.4%**, down all five days, to its lowest close since Oct 28: Novo's Glemway shot won FDA approval Thursday (WSJ, Stocktwits), and Bloomberg reported Lilly plans to flood Europe with its new obesity pill. **GILD -5.3%**, -4.0% Monday; no company headline found. ABBV -1.9%, MRK -1.6%.
+2. **Managed care — UnitedHealth gave a number.** **UNH +1.6%**: a 2027 profit floor above consensus with a revenue view short of the Street (Reuters, Bloomberg: "by a hair"), a lifted 2026 forecast (Proactive), and a plan to restructure its PBM as a standalone unit (Reuters). Mizuho named its 2027 services picks (Investing.com). **ELV +0.3%**; **CI -1.6%** after a $247.40 Wednesday close, its lowest since Oct 2025; **CVS -1.4%**, lowest close since April on Wednesday.
+3. **Tools and medtech — tools led.** **TMO +6.2%** (+5.4% Wednesday) and **DHR +4.9%** (+4.2% Wednesday); no company headline found for the Wednesday move. TMO is back over its 20D and 50D. **ISRG +3.7%**, MDT +2.1%, ABT +0.8%; **SYK -3.4%**, at its lowest close since Oct 14.
 
-**Cecil Fundamental Read:** My managed-care book: **UNH, added at $406.97, is down 16.0%; ELV, started at $420.07, down 12.0%; CVS, a third at $83.85, down 4.4%.** Cigna reaffirming its year and falling 5% anyway tells me the market is not pricing 2026; it is pricing the Medicare Advantage rules I still cannot size. **I hold all three and add none.** LLY at **27.0x** forward with a Phase 3 win, a pill approval and a $30B buyback is the best fundamental week any large name had; at 9.8% under a freshly raised target I start watching it, not buying it. BMY at **9.0x** is paying $1.8B for pipeline because its cliff is real. REGN at 14.4x I still missed.
+**Cecil Fundamental Read:** My managed-care book: **UNH, added at $406.97, is down 14.7%; ELV, started at $420.07, down 11.7%; CVS, a third at $83.85, down 5.8%.** UnitedHealth's 2027 floor is the first number anyone in the group has put on next year; it is above consensus, which tells me management thinks it can absorb the Medicare Advantage proposals. I still want the rules final before I add. **Hold all three, add none.** Pfizer at **8.8x** forward is cheap because the $5B cliff is now in the guide. BMY at **8.2x** lost the drug that was meant to bridge its cliff; cheap got cheaper for a reason. LLY at **25.7x** and 16% under a rising target: I said I was watching it; five straight down days with a new competitor approved is not my entry yet.
 
 ---
 
@@ -63,13 +64,13 @@ Week path: Mon $185.34 (0.0%), Tue $185.10 (-0.1%), Wed $183.81 (-0.7%), **Thu $
 
 | Ticker | Name | Market Cap | Price | Wk Change | Catalyst / News | Council Read |
 |---|---|---|---|---|---|---|
-| RXRX | Recursion Pharmaceuticals | **$1.74B** ✓ | $2.79 | **-13.1%** | No fresh company headline (Finviz feed checked) | 🔴 -9.1% Thursday; under its 20D ($2.95), 50D ($3.51) and 200D ($3.40). Gave back most of last week. |
-| RCUS | Arcus Biosciences | **$2.52B** ✓ | $17.52 | **-12.4%** | No fresh headline | 🔴 Down four of five days; back under its 20D ($17.86), 50D ($19.56) and 200D ($24.24). |
-| BEAM | Beam Therapeutics | **$2.89B** ✓ | $27.94 | +0.6% | ARK Invest bought BEAM three days running (Stocktwits, Dec 9–10); no company headline; next report Feb 23 (Yahoo) | ⚡ +7.4% Wednesday, -6.9% Thursday. Over its 20D ($24.90), 50D ($25.20) and 200D ($27.61); the only one of the five holding its trend. |
-| VERA | Vera Therapeutics | **$2.11B** ✓ | $29.14 | **-16.8%** | No new headline; the Nov 25 FDA delay for Vertex's rival drug carried | 🔴 Down all five days, giving back half of the Nov 25 jump; under all three averages. |
-| ALVO | Alvotech | **$1.06B** ✓ | $2.96 | **-29.7%** | **No headline found** for the drop; the Dec 4 FDA interchangeability approval carried | 🔴 -15.2% Monday, down four of five days; erased the approval jump and more. Yahoo shows no split or other corporate action. On notice. |
+| RXRX | Recursion Pharmaceuticals | **$2.03B** ✓ | $3.25 | **+16.5%** | No fresh company headline (Finviz feed checked) | ⚡ +12.6% Thursday and +7.3% Friday; back over its 20D ($2.95) and a hair under its 50D ($3.37) and 200D ($3.38). RSI 54.3. Seven weeks without a company headline. |
+| RCUS | Arcus Biosciences | **$2.31B** ✓ | $16.05 | **-8.4%** | Named among Mizuho's top biotech picks for 2027 (Investing.com, Dec 16) | 🔴 Friday's -6.6% took it to its lowest close since Nov 20; under all three averages. The pick did not hold the price. |
+| BEAM | Beam Therapeutics | **$2.83B** ✓ | $27.36 | -2.1% | No fresh headline; ARK's buying (Dec 9–10) carried; next report Feb 23 (Yahoo) | ⚡ Still over its 20D ($26.48) and 50D ($25.47), a hair under its 200D ($27.62). |
+| VERA | Vera Therapeutics | **$2.18B** ✓ | $30.11 | +3.3% | No new headline | ⚠️ Up three of five days; over its 50D ($29.96), under its 20D ($31.28) and 200D ($34.73). |
+| NBTX | Nanobiotix (**new**) | **~$1.00B** ✓ | $19.70 | **-34.1%** | The timeline for its Phase 3 trial was extended (Investing.com, Dec 18); its radioenhancer is partnered with J&J | 🔴 -39.1% Friday from $32.36. On the board as a test of whether a delay, not a failure, gets bought. RSI 28.1. |
 
-> All five verified under $5B at the Dec 11 close (Yahoo marketCap). **No rotation this week:** four of five fell hard without company news, and I did not source a replacement with a dated catalyst. ALVO's -29.7% with no headline puts it first in line to go next week; RXRX and RCUS have now gone six weeks without a company headline. **Bench — SVRA** ($3.94, -11.9%, cap $0.87B): no new FDA date found. XBI fell 4.96% to $156.33, its lowest close since Nov 23, still over its 20D ($154.83).
+> All five verified under $5B at the Dec 18 close (Yahoo marketCap). **Rotation: ALVO out, NBTX in.** Last week's page put Alvotech first in line to go after a -29.7% week with no headline; it rose 2.7% this week, still with no headline, and nothing dated ahead before its Mar 10 report (Yahoo). Nanobiotix replaces it with a dated, sourced catalyst. The Friday drop has a cause in the headline (the trial delay); Yahoo shows no corporate action. **Bench:** SVRA not re-checked. Candidates checked and passed over: **XENE** (strong depression-trial results Dec 17, but its cap is $5.12B, over the line); **SLS** ($2.35B, -34.7% after its ASH presentation on Dec 14; the cause of the drop was not sourced, so not added). XBI rose 1.34% to $158.43, back over its 20D ($157.61) and 50D ($153.87) — biotech beat XLV by more than two points.
 
 ---
 
@@ -78,20 +79,21 @@ Week path: Mon $185.34 (0.0%), Tue $185.10 (-0.1%), Wed $183.81 (-0.7%), **Thu $
 | Level | Price | Significance |
 |---|---|---|
 | **52-Week High** | $192.32 | Nov 4 intraday |
-| 52-Week Closing High | **$189.66** | Nov 4; 5.7% above price |
-| Lost Line (Nov 13 low) | $185.36 | Retaken Dec 4 for one close; lost Wednesday |
-| 20-Day MA | $182.95 | Price 1.9% under it |
-| **Marky's Line** | $181.30 | **Thursday's $179.64 close took the re-added half** |
-| 50-Day MA | $180.42 | **Lost Thursday; took the rest.** Price 0.5% under it |
-| Current Price | $179.46 | Friday close, six cents over the day's low |
-| Week Low | $179.40 | Friday intraday |
-| Hard Line / Old Breakout | $177.07 / $176.60 | The shelf of Nov 20–23; next support |
-| 200-Day MA | $161.96 | Rising; 9.7% below |
-| RSI (14) | 43.6 | From 55.7. REGN 67.8 the highest of the tracked large names; CI 31.9 the lowest |
+| 52-Week Closing High | **$189.66** | Nov 4; 6.5% above price |
+| Lost Line (Nov 13 low) | $185.36 | Second-half re-entry |
+| 50-Day MA | $181.40 | Marky's re-entry: two closes over it. Price 1.9% under |
+| 20-Day MA | $181.25 | Price 1.8% under it |
+| Week High | $179.97 | Monday intraday |
+| Current Price | $178.04 | Friday close, 62% of its range |
+| Old Shelf | $177.07 | **Broken Tuesday on volume**, retaken Thursday |
+| Tuesday Close | $175.89 | Lowest close since Oct 19 |
+| Week Low / New Stop | $173.55 | Wednesday intraday; the stop for any re-entry |
+| 200-Day MA | $162.50 | Rising; 8.7% below |
+| RSI (14) | 43.1 | From 43.6. BIIB 64.1 and REGN 62.1 the highest of the tracked large names; PFE 30.5 the lowest |
 
-**Marky Setup Assessment:** **Flat**, both halves off at Thursday's $179.64. I re-enter half on **two closes back over the 50D ($180.42)** with the stop a close under $177.07, the November shelf; the second half needs a close back over $185.36. The good news is the volume: the whole drop came on sessions lighter than the 20D. If $177.07 goes on volume, the shelf is gone and the 200D is the next real level.
+**Marky Setup Assessment:** **Flat.** The shelf I named broke on volume Tuesday, which is what I said would send me looking at the 200D. It did not follow through: Wednesday's low at $173.55 held and Thursday's close was back over $177.07. I call the shelf damaged, not gone. **Half back on two closes over the 50D ($181.40), stop a close under $173.55**; the second half on a close over $185.36. A close under $173.55 and the 200D at $162.50 is the next real level.
 
-**The relative strength story:** XLV -3.19% vs SPY -3.13%; Thursday -2.3% vs SPY -2.9%; Friday -0.1% vs SPY +0.3%. YTD XLV about +17.4% vs SPY about +4.2% on daily bars. The lead is intact for the year and gone for the week.
+**The relative strength story:** XLV -0.79% vs SPY +3.47% for the week; Thursday +0.8% vs SPY +3.3%. YTD XLV +16.4% vs SPY +7.9% on daily bars. Over two weeks the fund has gone from leading to lagging in both directions: it fell with the market and did not rise with it.
 
 ---
 
@@ -99,20 +101,21 @@ Week path: Mon $185.34 (0.0%), Tue $185.10 (-0.1%), Wed $183.81 (-0.7%), **Thu $
 
 | Factor | Level | Implication for XLV |
 |---|---|---|
-| 10Y Treasury | **4.88%** Fri (Treasury par), from 5.01%; 30Y 5.26% | Bonds became the shelter; BofA's Hartnett flagged crowded quality havens, LLY included, as exposed to a bond rotation (Investing.com) |
-| Fed / FOMC | **Hiked 25bp to 4.00–4.25%** Dec 9, 12-0; 2027 median dot 4.6% | The market sold defensives with everything else Thursday |
-| Inflation / Growth | Nov CPI 3.7% y/y, core 2.9% (on consensus); GDPNow Q4 1.5% from 3.1% (Finviz calendar) | — |
-| **GLP-1** | Retatrutide beat Zepbound in Phase 3 (Dec 7); Lilly's GLP-1 pill approved for type 2 diabetes (Dec 11); MBX Biosciences jumped 64% on its own obesity data (IBD, Dec 10) | The class keeps getting better and more crowded; the leader fell 3.5% |
+| 10Y Treasury | **4.98%** Fri (Treasury par), from 4.88%; 30Y 5.37% | Bonds sold off and the money went to chips, not defensives |
+| Fed / FOMC | 4.00–4.25% (unchanged since the Dec 9 hike) | Hassett: the Fed may be "overplaying" its hand (Stocktwits) |
+| Inflation / Growth | Core PPI +0.4% m/m vs 0.2%; retail sales control +0.7%; claims 181K (Finviz calendar) | A firm economy favors cyclicals over defensives |
+| **GLP-1** | Novo's Glemway shot approved (Dec 17, WSJ); Lilly plans a fast European launch of its pill (Bloomberg); AstraZeneca–Rhythm $11.2B (Reuters) | More competitors, more bidders; the leader fell all week |
+| **Trial readouts** | BMY/J&J milvexian Phase 3 stroke failure (Dec 14); Xenon's depression trial beat (Stocktwits, Dec 17) | A large-cap failure and a mid-cap win |
+| **Patent cliffs** | Pfizer: ~$5B of 2027 revenue lost to expirations (InvestorsHub) | The cliff is now in a guide, not a forecast |
 | **Medicare — negotiation (Cycle 3)** | Announced Nov 23 (13 drugs, ~45%, from 2028; carried) | No new action found this week |
-| **Medicare Advantage — star ratings / CRUSH** | Both proposals open (carried) | No final rule; comment deadlines not sourced |
+| **Medicare Advantage — star ratings / CRUSH** | Both proposals open (carried) | UNH's 2027 floor is the first company sizing; no final rule |
 | **Medicare — GLOBE model** | Start Jan 1, 2027; PhRMA suit (carried) | No new action sourced |
 | Pharma tariffs | Not re-sourced this week | — |
-| M&A | BMY–Halia $1.8B (WSJ); AbbVie–Apogee (Proactive; terms not read) | Big pharma buying pipeline ahead of cliffs |
-| XBI | **$156.33, -4.96%** | Lowest close since Nov 23 |
-| DXY | **105.49** (Fri evening, DX-Y.NYB), from 104.90 | Over the 102 translation line |
-| VIX | **23.25** (21.67) | Thursday 26.23 |
+| XBI | **$158.43, +1.34%** | Over its 20D and 50D |
+| DXY | **106.44** (Fri evening, DX-Y.NYB), from 105.51 | Over the 102 translation line |
+| VIX | **17.39** (23.25) | A risk-on week |
 
-**Ophelia Verdict:** **Large pharma neutral**, unchanged: the best clinical week Lilly could have, and I note the market would not pay for it on a risk-off day. **Managed care stays cautious**: Cigna reaffirmed and fell 5%; the open Medicare Advantage rules are still the price. **Medtech neutral**: this week's drop had a cause, the tape. **XBI neutral.** The sector did not earn its shelter label this week; Treasuries did. I would rather see XLV hold $177 on its own than chase it back.
+**Ophelia Verdict:** **Large pharma moves to cautious** from neutral: a Phase 3 failure, a guide-down on patent expiries and a new rival to the sector's largest name in one week, while the sector lagged a rally by four points. **Managed care stays cautious**, though UnitedHealth's floor is the first constructive number in months. **Medtech and tools neutral**: they rose with the market. **XBI neutral.** I want XLV over its 50D before I call it a shelter again.
 
 ---
 
@@ -120,92 +123,95 @@ Week path: Mon $185.34 (0.0%), Tue $185.10 (-0.1%), Wed $183.81 (-0.7%), **Thu $
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### This Week's Story: The Best News, and Nobody Paid for It
+### This Week's Story: Left Behind
 
-XLV fell **3.19% to $179.46**, in line with SPY (-3.1%) after two weeks of leading it. XBI -5.0%.
+XLV fell **0.79% to $178.04** while SPY rose 3.5% and XBI 1.3%.
 
-**Catalyst 1 — Lilly's Monday (Dec 7):** Lilly said retatrutide beat Zepbound in a Phase 3 study (WSJ, MarketWatch), William Blair and others backed the stock (Stocktwits), and the company announced a $30B buyback and a 15% dividend increase (Investing.com). LLY closed Monday +0.3%.
+**Catalyst 1 — The failure (Mon Dec 14):** Bristol Myers and J&J said milvexian missed its primary goal in a late-stage secondary stroke-prevention study (WSJ, Proactive). BMY fell 8.4% — Stocktwits called it the worst day in nearly eight years — and MarketWatch said the failure rippled across several biopharma names. AstraZeneca agreed to buy Rhythm for $11.2B (Reuters).
 
-**Catalyst 2 — J&J's outlook (Tue Dec 8):** J&J raised its long-term sales growth target and set a $30B free-cash-flow goal for 2029, but its 2027 profit outlook fell short of expectations (WSJ, Proactive, Reuters). The stock was flat that day and fell 3.5% two days later.
+**Catalyst 2 — Pfizer's guide (Tue Dec 15):** Pfizer held 2026 but forecast lower 2027 revenue and earnings as patent expirations cost about $5B (WSJ, InvestorsHub). PFE fell 4.9% and another 4.1% Wednesday. XLV fell 1.4% Tuesday to $175.89 on volume, breaking the November shelf. After the close, UnitedHealth set a 2027 profit floor above consensus with revenue short of estimates (Reuters).
 
-**Catalyst 3 — The hike and the rout (Wed–Thu):** The Fed raised rates 25bp on Wednesday. On Thursday the market fell almost 3% (Reuters) and XLV fell 2.3% with it — every large name in the fund except AbbVie lower. Bristol Myers agreed to buy Halia Therapeutics for $1.8B the same morning (WSJ).
+**Catalyst 3 — Tools (Wed Dec 16):** TMO +5.4% and DHR +4.2% with no company headline found; the fund bounced off an intraday low of $173.55.
 
-**Catalyst 4 — Friday (Dec 11):** The FDA approved Lilly's GLP-1 pill for type 2 diabetes (WSJ) and Cigna said it expects to reaffirm its 2026 guidance (InvestorsHub). The Nasdaq rose 1%; XLV fell 0.1% and CI fell 2.4%. AbbVie agreed to buy Apogee (Proactive).
+**Catalyst 4 — Novo (Thu–Fri Dec 17–18):** The FDA approved Novo's Glemway weight-loss shot (WSJ); Bloomberg reported Lilly plans to flood Europe with its obesity pill. LLY fell 0.5% and 0.8%, its fifth straight decline. The market rallied 3% Thursday; XLV rose 0.8%.
 
-**The Bottom Line:** Two weeks ago healthcare was where money hid from AI. This week the hiding place was Treasuries — the 10-year fell 13bp — and BofA's Hartnett said out loud that the crowded "quality havens" were exposed. The sector's own news was good: a Phase 3 win, an approval, a buyback, two acquisitions. That none of it held the price is the information. Managed care, without new rules, kept falling on the rules already proposed.
+**The Bottom Line:** Last week the sector's good news could not hold its price on a risk-off day. This week the news turned bad — a large-cap trial failure, a patent cliff in a guide, a new competitor to Lilly — on a risk-on day, and the sector was left behind. What helped was specific: UnitedHealth's floor and the tools names. A shelter that lags both ways is not acting like one.
 
 ---
 
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
 
-**Dates are Yahoo Finance calendar dates pulled Dec 11, not company-confirmed:**
+**Dates are Yahoo Finance calendar dates pulled Dec 18, not company-confirmed:**
 
 | Company | Ticker | Date | EPS Est. | What to Watch |
 |---|---|---|---|---|
-| UnitedHealth | UNH | Jan 12 | $2.27 | First sizing of the two MA proposals; 2027 guide |
+| UnitedHealth | UNH | Jan 12 | $2.38 | Delivery against the 2027 floor set Dec 15; MA proposals |
 | Intuitive Surgical | ISRG | Jan 21 | $2.95 | Procedure growth |
-| Johnson & Johnson | JNJ | Jan 26 | $2.52 | The 2027 outlook given Dec 8 |
-| Danaher | DHR | Jan 27 | $2.48 | — |
-| Thermo / Abbott / Regeneron / Stryker / Elevance | TMO / ABT / REGN / SYK / ELV | Jan 28 | $7.12 / $1.64 / $25.82 / $5.02 / $2.07 | REGN at a record into the print |
-| Merck / Pfizer / Amgen | MRK / PFE / AMGN | Feb 2 | $1.75 / $0.68 / $5.61 | — |
-| Lilly / AbbVie / Cigna / BMY | LLY / ABBV / CI / BMY | Feb 3 / Feb 3 / Feb 4 / Feb 4 | $11.27 / $3.88 / $7.11 / $1.50 | Retatrutide filing timing; the pill launch |
-| Biogen | BIIB | Feb 5 | $2.76 | — |
+| Johnson & Johnson | JNJ | Jan 26 | $2.42 | Milvexian write-down, if any; the medtech leadership change |
+| Danaher | DHR | Jan 27 | $2.48 | Whether this week's tools rally has a cause |
+| Thermo / Abbott / Stryker / Elevance | TMO / ABT / SYK / ELV | Jan 28 | $7.12 / $1.64 / $5.02 / $2.07 | — |
+| Regeneron | REGN | Jan 29 | $25.68 | At its mean target |
+| Merck / Pfizer / Amgen / BMY | MRK / PFE / AMGN / BMY | Feb 2 | $1.74 / $0.67 / $5.61 / $1.50 | PFE: the 2027 guide given Dec 15; BMY after milvexian |
+| Lilly / AbbVie | LLY / ABBV | Feb 3 | $11.25 / $3.88 | The pill launch; Novo's Glemway |
+| Cigna / Biogen | CI / BIIB | Feb 4 | $7.11 / $2.76 | — |
 | Gilead / CVS / Vertex | GILD / CVS / VRTX | Feb 9 / Feb 9 / Feb 11 | $1.09 / $1.03 / $4.10 | VRTX: the povetacicept date |
 | Medtronic | MDT | Feb 23 | $1.41 | — |
 
-> **Changes vs last week's page:** **JNJ's estimate now reads $2.52** (last week's flagged $2.01, and $2.92 before that); still not reconciled, so treat it as unconfirmed. LLY $11.26 → $11.27; CI $7.14 → $7.11; CVS $1.05 → $1.03; MDT $1.42 → $1.41. Dates unchanged. Small caps: ALVO, RXRX, RCUS Feb 24; BEAM Feb 23; VERA Feb 25 (Yahoo).
+> **Changes vs last week's page:** **BMY's Yahoo date moved to Feb 2 from Feb 4; REGN's to Jan 29 from Jan 28.** UNH's estimate $2.27 → $2.38 after its outlook; **JNJ $2.52 → $2.42** (still not reconciled across three weeks — treat as unconfirmed); LLY $11.27 → $11.25; REGN $25.82 → $25.68; MRK $1.75 → $1.74; PFE $0.68 → $0.67. Small caps: BEAM Feb 23; RXRX, RCUS Feb 24; VERA Feb 25; NBTX Mar 30 (Yahoo).
 
 **Other dated catalysts:**
 
 | Catalyst | Company | Date | What to Watch |
 |---|---|---|---|
-| Cycle-3 explanations | LLY, BI, others | By March 2027 (CMS, via search; carried) | The basis for each price |
 | GLOBE model start | Part B drugmakers | Jan 1, 2027 (carried) | The PhRMA suit |
+| Cycle-3 explanations | LLY, BI, others | By March 2027 (CMS, via search; carried) | The basis for each price |
+| Medicare Advantage final rules | UNH, ELV, CVS, CI | Not sourced | The size of the star-ratings and CRUSH changes |
 
-**Marky's Binary Event Read:** No large-cap prints until UnitedHealth on Jan 12. I am flat into the holidays unless two closes over the 50D come first.
+**Marky's Binary Event Read:** UnitedHealth on Jan 12 is the first print and now has its own floor to meet. Until then, the 50D is the only test I care about.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- Two closes back over the **50D ($180.42)**; then $185.36 and the $189.66 closing high
-- Lilly's pill and retatrutide data pull money back into the leader; Medicare Advantage rules land softer than proposed
-- The 10-year stabilizes and the rotation into bonds stops pulling from quality
+- Two closes over the **50D ($181.40)**; then $185.36 and the $189.66 closing high
+- UnitedHealth's floor holds and the MA rules land softer than proposed; managed care re-rates
+- The tools rally broadens and M&A (AstraZeneca–Rhythm) keeps a bid under mid-cap biotech
 
 ### 🔴 Bear Case
-- A close under **$177.07**, the November shelf, on volume; then the 200D at $161.96 is the next real level
-- More "crowded haven" selling into year-end; managed care makes new lows on the open MA rules
-- XBI back under its 20D and 50D ($153.37)
+- A close under **$173.55**; the damaged shelf gives way and the 200D at $162.50 is next
+- Lilly keeps falling as Novo's Glemway and other obesity drugs reach market
+- More patent-cliff guides like Pfizer's in the January reports
+- Money keeps rotating into cyclicals while yields rise
 
 ### ⚠️ The Wild Card
-**Good news that does not move the stock.** Lilly had a Phase 3 win, an approval and a $30B buyback in five days and fell 3.5%. If the market will not pay for that, the sector's 30x trailing multiple is carrying more than earnings — it is carrying the shelter premium, and that premium can leave faster than earnings change.
+**A shelter that lags both ways.** Two weeks ago XLV fell with a falling market; this week it lagged a rising one by four points. If that persists, the 30x trailing multiple has lost the support that made it acceptable: the sector is priced for safety and is not delivering it.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Pharma neutral, managed care cautious, medtech neutral. The shelter this week was the 10-year, not this sector. I want XLV to hold $177 without help."*
+**Ophelia:** *"Pharma to cautious: a Phase 3 failure, Pfizer's cliff in a guide and a new rival for Lilly. Managed care cautious, with UnitedHealth's floor the first good number. Over the 50D and I'll reconsider."*
 
-**Marky:** *"Both stops fired on Thursday's $179.64 close; I'm flat. Half back on two closes over the 50D, stop under $177.07. The drop came on light volume, which is the one good sign."*
+**Marky:** *"Flat. The shelf broke on volume Tuesday and got taken back Thursday on the market's strength. Half back on two closes over $181.40, stop under $173.55."*
 
-**Cecil:** *"UNH down 16%, ELV down 12%, CVS down 4%; I hold all three and add none until the MA rules have numbers. Lilly had its best week of news and I'm watching it now. REGN I missed."*
+**Cecil:** *"UNH down 14.7%, ELV down 11.7%, CVS down 5.8%. UnitedHealth just told me 2027 has a floor; I hold all three and add when the rules are final. Pfizer and BMY are cheap for reasons that showed up this week."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 11 evening): XLV, XBI, the 14 tracked large names, ISRG, SYK, CVS, CI, ELV, MDT, BIIB, small caps (RXRX, RCUS, BEAM, VERA, ALVO, SVRA) daily bars through Dec 11 (every last bar dated Dec 11); weekly changes vs settled Dec 4 closes (all equal last week's page); mean targets, forward P/E, caps; funds_data top-10 weights (unchanged); Yahoo earnings dates; Yahoo corporate actions for ALVO, VERA, RCUS, RXRX (none). CSVs in the workspace folder 2026-12-11-grid-a: bars/*.csv, data.json
-- U.S. Treasury daily par yield curve (latest row Dec 11); Federal Reserve press release Dec 9 (via search); Finviz economic calendar Dec 7–11
-- Headlines read via the Finviz news feed (Dec 7–11), articles not read: WSJ (retatrutide beats Zepbound; Lilly GLP-1 pill approved; J&J soft 2027 outlook and higher long-term view; BMY–Halia), MarketWatch (retatrutide), Reuters (Lilly CEO on obesity; J&J growth in 2029; Wall St tumbles), Investing.com (Lilly $30B buyback and dividend; Hartnett on crowded havens; Citi medtech reset; Goldman tools picks; beaten-down healthcare), Proactive (J&J outlook; AbbVie–Apogee), InvestorsHub (J&J 2029 targets; Cigna reaffirms), Stocktwits (William Blair on LLY; Viking/AbbVie talk; ARK buys BEAM), IBD (MBX obesity data)
-- Not re-sourced this week (carried or omitted): any Medicare pricing, Medicare Advantage or GLOBE action (none found); pharma tariffs; the terms of AbbVie–Apogee; the cause of ALVO's -29.7%, VERA's -16.8%, RXRX's and RCUS's drops, and BMY's -4.0% Tuesday; HY OAS (FRED timed out)
-- **Corrections to last week's page:** none on prices; every Dec 4 close matches the bars. JNJ's Yahoo estimate changed again ($2.01 → $2.52) and remains unconfirmed
-- **Trigger check:** XLV -3.19% (under 5%); **major trial success: Lilly's retatrutide beat Zepbound in Phase 3 (Dec 7), with an FDA approval for Lilly's GLP-1 pill on Dec 11. Issue opened.** No Medicare pricing decision or patent ruling found
-- For the council: XLV closed Thursday and Friday under **$181.30**, the line the Dec 7 report set under BIIB and REGN
-- Repo cross-checks: prior revision of this page (Dec 4); open issues (#233, #216 earlier healthcare triggers)
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 18, ~21:50 ET): XLV, XBI, the 14 tracked large names, ISRG, SYK, CVS, CI, ELV, MDT, BIIB, small caps (RXRX, RCUS, BEAM, VERA, ALVO, NBTX; XENE, SLS, RYTM checked) daily bars through Dec 18 (every last bar dated Dec 18); weekly changes vs settled Dec 11 closes (three restated by dividend adjustment: MRK, TMO, GILD); mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a third week); Yahoo earnings dates; Yahoo corporate actions for SLS (none recent). CSVs in the workspace folder 2026-12-18-grid-a: bars/*.csv, data.json
+- U.S. Treasury daily par yield curve (latest row Dec 18); Finviz economic calendar Dec 14–18
+- Headlines read via the Finviz news feed (Dec 14–18), articles not read: WSJ (BMY and J&J blood thinner fails; Pfizer lower 2027; Novo's next weight-loss bet), Proactive (milvexian; Pfizer outlook; UBS on Pfizer margins; UNH lifts 2026; UBS on Regeneron), IBD (BMY "stunning" failure), MarketWatch (failure ripples; Pfizer's $80B), Stocktwits (BMY worst day in nearly 8 years; Pfizer 4-month low and CEO; Novo Glemway nod; Xenon target hikes), InvestorsHub (Pfizer $5B patent hit), Reuters (UNH 2027 forecast; UNH PBM restructure; AstraZeneca–Rhythm; J&J leadership), Bloomberg (UNH tops by a hair; Lilly floods Europe), Investing.com (Nanobiotix Phase 3 timeline; Mizuho biotech and services picks; UNH earnings floor), IBT (Novo shot approved, stock falling)
+- Sellas: Stocktwits coverage via search (ASH Dec 14 tambiciclib presentation; REGAL data) — used only to explain why SLS was not added
+- Not re-sourced this week (carried or omitted): any Medicare pricing, Medicare Advantage or GLOBE action (none found); pharma tariffs; the cause of TMO's and DHR's Wednesday jump, GILD's -4.0% Monday and RXRX's +16.5%; HY OAS
+- **Corrections to last week's page:** MRK, TMO and GILD Dec 11 closes restated slightly lower by dividend adjustment in the adjusted bars; JNJ's Yahoo estimate changed again ($2.52 → $2.42) and remains unconfirmed
+- **Trigger check:** XLV -0.79% (under 5%); **major drug trial failure: BMY/J&J milvexian missed its primary goal in a Phase 3 stroke-prevention study (Dec 14), BMY -8.4% that day. Issue opened.** No Medicare pricing decision or patent ruling found (Pfizer's patent expirations are scheduled losses, not a ruling)
+- Repo cross-checks: prior revision of this page (Dec 11); open issues (#264 last week's healthcare trigger; #233 earlier)
 
 ---
 
-*Last updated by Saturday Research Crew: **2026-12-11** (Friday-night run; covering week ended Fri Dec 11, 2026)*
+*Last updated by Saturday Research Crew: **2026-12-18** (Friday-night run; covering week ended Fri Dec 18, 2026)*
 *Next update: Every Saturday 10:00 AM ET*
 *Data sources: Yahoo Finance, CMS, FDA, Federal Reserve, U.S. Treasury / FRED, company IR, Bloomberg, Dow Jones Newswires, market data feeds*
