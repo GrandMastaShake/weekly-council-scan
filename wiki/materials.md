@@ -2,7 +2,7 @@
 
 > **Sector:** Materials | **ETF:** Materials Select Sector SPDR (XLB) | **Expense Ratio:** 0.08%
 >
-> *"XLB fell 5.2% to $49.86, and 18 of the 19 names I track fell with it. The Fed hiked on Wednesday, and Thursday took 3.9% off the fund. Marky's long from $51.21 stopped at Thursday's $49.75. Steel, Dow and Air Products led the losses. The dollar made another 52-week closing high Thursday, at 105.67. The restriction on new commodity longs stays ON, and this week it saved us money."* — Ophelia
+> *"The market had its best three days since April 2025 and XLB still fell 1.8%, to $48.96. Wednesday's $47.94 was its lowest close since March 23, under the November low. Steel was the exception: Nucor guided the quarter well above its October outlook and Goldman upgraded Cliffs. The dollar made another 52-week closing high Wednesday, at 106.62. The restriction on new commodity longs stays ON. Natural gas gave back last week's gain and then some."* — Ophelia
 
 ---
 
@@ -10,20 +10,20 @@
 
 | Metric | Current | 1W Ago | Change |
 |---|---|---|---|
-| Price | $49.86 | $52.59 | **-5.19%** |
-| 52W Range | $42.62 – $53.90 (closing basis, dividend-adjusted bars) | $42.62 – $53.90 | Unchanged; the high is Nov 4 |
+| Price | $48.96 | $49.86 | **-1.81%** |
+| 52W Range | $44.56 – $53.90 (closing basis, dividend-adjusted bars) | $42.62 – $53.90 | The low moved as the window rolled forward (now Dec 19, 2025; $44.77, Dec 31, once that drops off); the high is Nov 4 |
 | AUM | ~$8.0B (yfinance totalAssets) | ~$8.0B | yfinance |
-| YTD Return | **+11.4%** (price basis) | +17.5% | Ahead of SPY (+4.2%) |
-| P/E Ratio | ~22.6 (yfinance trailing) | ~23.8 | yfinance |
+| YTD Return | **+9.4%** (price basis) | +11.4% | Ahead of SPY (+7.5%) |
+| P/E Ratio | ~22.2 (yfinance trailing) | ~22.6 | yfinance |
 | Dividend Yield | ~1.66% (yfinance) | ~1.66% | — |
 | Beta | ~0.72 (yfinance beta3Year) | ~0.72 | yfinance |
 | Total Holdings | 27 (carried) | — | Vylor's fund weight not confirmed |
 
-Week path: Mon $51.72, Tue $51.13, Wed $51.78, **Thu $49.75** (-3.9%, lowest close since Nov 20), **Fri $49.86**. Intraday range **$49.71–$52.79**. Every last bar is dated Fri Dec 11 and looked settled when pulled (~10:45 PM ET), so no repair pull. The Dec 4 close matches last week's page. It is the fund's third weekly loss of 5% or more on two years of bars (Mar 6, Nov 20, Dec 11).
+Week path: Mon $49.10, Tue $48.00 (under the Nov 20 close), **Wed $47.94** (lowest close since Mar 23), Thu $48.47, **Fri $48.96**. Intraday range **$47.34–$50.01**. Every last bar is dated Fri Dec 18 and looked settled when pulled (~10:50 PM ET), so no repair pull. The Dec 11 close matches last week's page.
 
-**Marky Tape Read:** **Stopped Thursday at $49.75; -$1.46 on the trade from $51.21.** The fund held the 200D through Wednesday ($51.78 against $50.89) and closed $1.13 under it Thursday ($50.88). Friday's $49.86 is under the 20D ($51.02), 50D ($51.18) and 200D ($50.86). RSI **41.9**, from 57.6. Flat; re-entry on a close back over the 200D.
+**Marky Tape Read:** **Flat.** No re-entry: the fund never got near the 200D ($50.79) and closed under the Nov 20 low ($48.34) on Tuesday and Wednesday, which the page named the next test. Thursday and Friday bounced with the market but are still under the 20D ($50.42), 50D ($51.10) and 200D. RSI **41.3**, from 41.9. Re-entry stays a close back over the 200D.
 
-**Ophelia Macro Read:** **DXY 105.49** (Fri evening, DX-Y.NYB; provisional) from 104.90; **Thursday's 105.67 was a new 52-week closing high.** Above 101: the **restriction on new commodity longs stays ON** under the page's standing rule; it lifts only on a weekly close under 99.00. No new break either way. **The Fed hiked 25 bp to 4.00–4.25%** on Wednesday with a 4.6% median dot for end-2027 (Fed release). **The metals, Friday-evening reads and provisional:** **gold ~$3,744** (GC=F) against a **$3,756.40 settlement** on Dec 4 (market_state, GCZ26), about **-0.3%**; **silver ~$43.68** (SI=F) against **$45.68 settled** (SIZ26), about **-4.4%**; **copper $5.46** (HG=F) against a $5.58 Friday bar, about **-2.0%**. Silver and copper continuous-symbol volume again jumped tenfold Friday, as last week; read those two loosely. **Natural gas rose about 11%**: NG=F's Thursday bar settled $3.97 against $3.58 on Dec 4 (+10.9%) and read $4.00 Friday evening; volume steady all week, so not a roll. The cause was not sourced. **WTI settled $83.15** on Dec 4 (market_state, CLF27) and read ~$77 Friday evening (CL=F $77.20; provisional). **The 10Y closed 4.88%** (5.02%).
+**Ophelia Macro Read:** **DXY 106.44** (Fri evening, DX-Y.NYB; provisional) from 105.51; **Wednesday's 106.62 was a new 52-week closing high.** Above 101: the **restriction on new commodity longs stays ON** under the page's standing rule; it lifts only on a weekly close under 99.00. No new break either way. **Settled last week (market_state, Dec 11):** gold **$3,720.60** (GCZ26), silver **$43.29** (SIZ26), WTI **$77.20** (CLF27). **This week, Friday-evening reads, provisional:** gold ~$3,675 (GC=F), about **-1.2%** (the continuous symbol may already be a later month); silver ~$43.10 (SI=F), about **-0.4%**; copper $5.47 (HG=F) against a $5.39 Friday bar, about **+1.4%**. Silver and copper continuous-symbol volume jumped again Friday (copper about 40 times the week's run), so read those two loosely. **Natural gas fell about 10%**: NG=F's Thursday bar was $3.61 against $3.97 on Dec 11 (-9.2%) and read $3.57 Friday evening (-10.1%); volume steady all week, so not a roll. The cause was not sourced. **WTI ~$81** (Fri evening, CL=F $81.05), about **+5%** from the settlement. **The 10Y rose to 4.98%**; Williams said Friday rates likely have to go higher (Bloomberg, CNBC headlines).
 
 ---
 
@@ -31,42 +31,42 @@ Week path: Mon $51.72, Tue $51.13, Wed $51.78, **Thu $49.75** (-3.9%, lowest clo
 
 | Rank | Ticker | Name | Weight | Price | Change | Fwd P/E | Mean Target (Implied) | Signal |
 |---|---|---|---|---|---|---|---|---|
-| 1 | LIN | Linde | 13.5% | $504.56 | -4.61% | 25.8 | $557.20 (+10.4%) | ⚠️ |
-| 2 | NEM | Newmont | 6.1% | $108.16 | **-5.48%** | 10.9 | $131.99 (+22.0%) | ⚠️ |
-| 3 | VMC | Vulcan Materials | 5.4% | $288.11 | -1.38% | 28.6 | $320.57 (+11.3%) | ⚡ |
-| 4 | ECL | Ecolab | 5.3% | $303.04 | -3.28% | 32.1 | $345.00 (+13.8%) | ⚡ |
-| 5 | SHW | Sherwin-Williams | 5.2% | $351.96 | -2.91% | 26.8 | $373.83 (+6.2%) | ⚡ |
-| 6 | CRH | CRH plc | 5.0% | $90.43 | **-5.87%** | 15.4 | $120.52 (+33.3%) | ⚠️ |
-| 7 | APD | Air Products | 5.0% | $294.32 | **-7.59%** | 18.9 | $345.91 (+17.5%) | ⚠️ |
-| 8 | MLM | Martin Marietta | 5.0% | $561.00 | **+0.90%** | 31.5 | $630.63 (+12.4%) | 🔥 |
-| 9 | NUE | Nucor | 4.7% | $251.41 | **-8.30%** | 10.4 | $305.50 (+21.5%) | ⚠️ |
-| 10 | STLD | Steel Dynamics | 4.2% | $208.88 | **-10.32%** | 8.8 | $270.46 (+29.5%) | 🔴 |
-| — | FCX | Freeport-McMoRan | (outside top 10) | $51.04 | **-5.59%** | 12.3 | $76.27 (+49.4%) | ⚠️ |
-| — | DD | DuPont | (outside top 10) | $154.78 | -3.70% | 18.9 | $173.82 (+12.3%) | ⚡ |
-| — | DOW | Dow Inc | (outside top 10) | $25.61 | **-13.01%** | 14.0 | $34.39 (+34.3%) | 🔴 |
-| — | PPG | PPG Industries | (outside top 10) | $120.52 | -3.92% | 13.9 | $130.14 (+8.0%) | ⚡ |
-| — | ALB | Albemarle | (outside top 10) | $78.61 | **-7.26%** | 11.2 | $134.22 (+70.7%) | 🔴 |
-| — | IFF | Int'l Flavors | (outside top 10) | $81.70 | -4.69% | 21.2 | $98.63 (+20.7%) | ⚡ |
-| — | CLF | Cleveland-Cliffs | (not in XLB; tracked) | $10.42 | **-12.36%** | 4.7 | $14.50 (+39.2%) | 🔴 |
-| — | CTVA | Corteva (crop protection, post-spin) | (not in Yahoo's top 10) | $7.75 | **-5.14%** | 8.9 | $12.72 (basis unclear) | 🔴 |
-| — | VYLR | Vylor (seed business, spun Oct 1) | (not in Yahoo's top 10) | $67.03 | **-5.72%** | 25.4 | $84.94 (+26.7%) | ⚠️ |
+| 1 | LIN | Linde | 13.5% | $494.15 | -2.06% | 25.3 | $558.13 (+12.9%) | ⚠️ |
+| 2 | NEM | Newmont | 6.1% | $106.12 | -1.89% | 10.7 | $131.99 (+24.4%) | ⚠️ |
+| 3 | VMC | Vulcan Materials | 5.4% | $276.44 | **-4.05%** | 27.4 | $320.57 (+16.0%) | ⚠️ |
+| 4 | ECL | Ecolab | 5.3% | $302.02 | -0.06% (adj.) | 32.0 | $347.57 (+15.1%) | ⚡ |
+| 5 | SHW | Sherwin-Williams | 5.2% | $340.77 | -3.18% | 25.9 | $375.46 (+10.2%) | ⚡ |
+| 6 | CRH | CRH plc | 5.0% | $85.83 | **-5.09%** | 14.8 | $120.27 (+40.1%) | ⚠️ |
+| 7 | APD | Air Products | 5.0% | $289.32 | -1.70% | 18.6 | $347.00 (+19.9%) | ⚠️ |
+| 8 | MLM | Martin Marietta | 5.0% | $545.24 | -2.81% | 30.6 | $630.63 (+15.7%) | ⚡ |
+| 9 | NUE | Nucor | 4.7% | $266.66 | **+6.07%** | 11.0 | $306.06 (+14.8%) | 🔥 |
+| 10 | STLD | Steel Dynamics | 4.2% | $214.01 | +2.46% | 8.7 | $267.68 (+25.1%) | ⚡ |
+| — | FCX | Freeport-McMoRan | (outside top 10) | $50.89 | -0.29% | 12.5 | $73.68 (+44.8%) | ⚠️ |
+| — | DD | DuPont | (outside top 10) | $154.17 | -0.39% | 18.8 | $175.18 (+13.6%) | ⚡ |
+| — | DOW | Dow Inc | (outside top 10) | $25.62 | +0.04% | 14.0 | $33.33 (+30.1%) | 🔴 |
+| — | PPG | PPG Industries | (outside top 10) | $115.92 | -3.82% | 13.4 | $130.86 (+12.9%) | ⚡ |
+| — | ALB | Albemarle | (outside top 10) | $81.28 | +3.92% (adj.) | 12.0 | $127.98 (+57.5%) | ⚠️ |
+| — | IFF | Int'l Flavors | (outside top 10) | $79.30 | -2.45% (adj.) | 20.6 | $99.00 (+24.8%) | ⚡ |
+| — | CLF | Cleveland-Cliffs | (not in XLB; tracked) | $11.91 | **+14.30%** | 4.9 | $14.80 (+24.3%) | 🔥 |
+| — | CTVA | Corteva (crop protection, post-spin) | (not in Yahoo's top 10) | $7.73 | -0.26% | 9.0 | $12.38 (basis unclear) | 🔴 |
+| — | VYLR | Vylor (seed business, spun Oct 1) | (not in Yahoo's top 10) | $66.88 | -0.22% | 25.4 | $84.94 (+27.0%) | ⚠️ |
 
 > 🔥 = Strong momentum / catalyst | ⚡ = Neutral / stable | ⚠️ = Pullback / profit-taking | 🔴 = Crash / broken
-> *Prices are Fri Dec 11 closes (daily bars, auto-adjusted, pulled Fri evening ~10:45 PM ET); weekly changes are against the settled Fri Dec 4 daily-bar closes, all of which match last week's page. VYLR priced in a separate 3-month pull. **Weights (Yahoo funds_data, Dec 11): LIN 13.5%, NEM 6.1%, VMC 5.4%, ECL 5.3%, SHW 5.2%, CRH 5.0%, APD 5.0%, MLM 5.0%, NUE 4.7%, STLD 4.2%**, identical to Dec 4. No move reached ±30%.*
+> *Prices are Fri Dec 18 closes (daily bars, auto-adjusted, pulled Fri evening ~10:50 PM ET); weekly changes are against the settled Fri Dec 11 daily-bar closes. VYLR priced in a separate 3-month pull. **Restatements (dividends; the bar is used):** ECL $302.21 (page $303.04; $0.83 ex Dec 15), ALB $78.22 ($78.61; $0.41 ex Dec 18), IFF $81.29 ($81.70; $0.40 ex Dec 18). **Weights (Yahoo funds_data, Dec 18): LIN 13.5%, NEM 6.1%, VMC 5.4%, ECL 5.3%, SHW 5.2%, CRH 5.0%, APD 5.0%, MLM 5.0%, NUE 4.7%, STLD 4.2%**, identical to Dec 11. No move reached ±30%.*
 
-**One of the 19 names rose (Martin Marietta, +0.9%); nine of the top ten fell.** By rough weighting Linde took about 0.6 points off the fund, Nucor 0.4, Steel Dynamics and Air Products about 0.4 each.
+**Five of the 19 names rose (Nucor, Steel Dynamics, Albemarle, Cleveland-Cliffs, and Dow by a cent); two of the top ten rose.** By rough weighting Linde took about 0.3 points off the fund, Vulcan and CRH about 0.2 each; Nucor added about 0.3.
 
 **The week, by group.**
 
-1. **Steel.** **STLD -10.3%** to its lowest close since Nov 20, **NUE -8.3%** (5.0% of it Thursday), **CLF -12.4%** to its lowest close since July 22. No dated company news; Nucor and Steel Dynamics usually give quarter guidance in mid-December, not yet out.
-2. **Chemicals.** **DOW -13.0%** to its lowest close since January, more than 5% of it Friday; no dated item found. **APD -7.6%** from a 52-week closing high on Dec 3; **LIN -4.6%**, **IFF -4.7%**, **DD -3.7%**.
-3. **Gold and copper miners.** **NEM -5.5%** and **FCX -5.6%** with gold flat and silver and copper lower. Reuters (Dec 8, citing the FT) reports the U.S. is in talks with Glencore and First Quantum to build a copper smelter.
-4. **Aggregates.** The best group: **MLM +0.9%**, **VMC -1.4%**; **CRH -5.9%**. The 10Y fell to 4.88% and Freddie Mac's 30-year rose to 7.23% (Dec 10).
-5. **Lithium.** **ALB -7.3%**; Thursday's $78.16 was a 52-week closing low.
+1. **Steel, the only winner.** **Nucor guided Q4 to $6.70–$6.80 a share** on Dec 17, against $5.80 in Q3 and an October outlook of "in line or modestly higher," on higher realized steel prices despite seasonally lower volumes (Nucor release via Yahoo Finance and Stockhouse; SEC 8-K). **NUE +6.1%**, its highest close since Dec 4. **Goldman upgraded Cleveland-Cliffs** on Dec 16, saying the steel pricing cycle has further to run (Investing.com); **CLF +14.3%**. **STLD +2.5%**: Proactive (Dec 17) reports improving steel margins and aluminum headwinds; its guidance numbers were not read.
+2. **Aggregates and building products.** **CRH -5.1%**, **VMC -4.1%**, **PPG -3.8%**, **SHW -3.2%**, **MLM -2.8%**, with the 10Y up ten basis points to 4.98%. Freddie Mac's 30-year eased to 7.15% (Dec 17). WSJ (Dec 18): "Housing looks awful."
+3. **Gases and chemicals.** **LIN -2.1%**, **APD -1.7%**, **IFF -2.5%**, **DD -0.4%**; **DOW flat** at $25.62 after last week's -13%, with Investing.com (Dec 15) noting its RSI near 21.
+4. **Miners.** **NEM -1.9%** and **FCX -0.3%** with gold slightly lower and copper slightly higher on Friday-evening reads. Wells Fargo cut ratings on major copper miners (Investing.com, Dec 14).
+5. **Lithium.** **ALB +3.9%** after a 52-week closing low Tuesday ($76.39); Bloomberg reported Dec 11 that it is considering selling its China lithium refineries (Investing.com).
 
-**Corteva / Vylor.** **CTVA -5.1%** to $7.75; unadjusted CTVA history still carries the spin's false -85%, so its averages, RSI and "52-week low" are not used. **VYLR -5.7%** to $67.03. As two pieces: Dec 4 $8.17 + $71.10 = $79.27; Dec 11 $7.75 + $67.03 = **$74.78**, **-5.7%** for a holder of one pre-spin share, in line with the fund.
+**Corteva / Vylor.** **CTVA -0.3%** to $7.73; unadjusted CTVA history still carries the spin's false -85%, so its averages, RSI and "52-week low" are not used. **VYLR -0.2%** to $66.88. As two pieces: Dec 11 $7.75 + $67.03 = $74.78; Dec 18 $7.73 + $66.88 = **$74.61**, **-0.2%** for a holder of one pre-spin share.
 
-**Cecil Fundamental Read:** Steel Dynamics at 8.8x and Nucor at 10.4x, both 20–30% under the Street's targets, after a week with no company news. That is the kind of drop I like to buy and the restriction says I can't; I'll write them down and wait. Dow at $25.61 yields 5.2% after a 13% week I can't explain; cheap isn't the same as safe there. PPG at $120.52 is 12% over my $107.50 basis; I hold.
+**Cecil Fundamental Read:** I said Steel Dynamics and Nucor were cheap on no news last week; Nucor then guided 16% over Q3 and I couldn't buy it. It's 11x now, still 15% under the target. CRH at 14.8x and 40% under its target is the one that keeps falling, and I'd start there if the rule allowed it. PPG at $115.92 is 8% over my $107.50 basis; I hold.
 
 ---
 
@@ -76,13 +76,13 @@ Week path: Mon $51.72, Tue $51.13, Wed $51.78, **Thu $49.75** (-3.9%, lowest clo
 
 | Ticker | Name | Mkt Cap | Price | Weekly Change | Signal | Council Read |
 |---|---|---|---|---|---|---|
-| HWKN | Hawkins Inc | **$3.13B** ✅ | $150.53 | -5.83% | ⚠️ | No dated headline. Lost the 20D ($153.67); over the 50D and 200D. Outside the restriction |
-| CENX | Century Aluminum | **$2.76B** ✅ | $27.88 | **-9.30%** | 🔴 | No dated headline. **52-week closing low**; 2.7x forward. Restricted |
-| KALU | Kaiser Aluminum | **$1.62B** ✅ | $98.78 | -4.51% | ⚠️ | No dated headline. Back under the 20D ($99.96); under the 50D and 200D. Restricted |
-| SXC | SunCoke Energy | **$0.81B** ✅ | $9.58 | **-8.33%** | ⚠️ | No dated headline. Under the 20D and 50D, over the 200D ($8.50); 4.9% yield |
-| KRO | Kronos Worldwide | **$0.77B** ✅ | $6.73 | **-13.27%** | 🔴 | No dated headline. Lowest close since Aug 5; under the 20D and 50D, just under the 200D ($7.05). Q3 results unsourced for a sixth week |
+| HWKN | Hawkins Inc | **$2.98B** ✅ | $143.14 | -4.91% | ⚠️ | No dated headline. Under the 20D ($152.04) and 50D, just under the 200D ($144.04). Outside the restriction |
+| CENX | Century Aluminum | **$2.66B** ✅ | $26.87 | -3.62% | 🔴 | Named in an Investing.com oversold-materials list (Dec 15). **New 52-week closing low Tuesday** ($25.72); 2.6x forward. Restricted |
+| KALU | Kaiser Aluminum | **$1.73B** ✅ | $105.75 | **+7.06%** | ⚡ | No dated headline. Back over the 20D ($99.78); under the 50D and 200D. Restricted |
+| SXC | SunCoke Energy | **$0.86B** ✅ | $10.16 | **+6.05%** | ⚡ | IBD feature on record U.S. coke and coal demand (Dec 18). Back over the 20D and 50D ($10.12); 5.0% yield |
+| KRO | Kronos Worldwide | **$0.78B** ✅ | $6.75 | +0.30% | ⚠️ | No dated headline. Under all three averages (200D $7.07). Q3 results unsourced for a seventh week |
 
-**Rotation Note:** All five verified **sub-$5B at the Dec 11 close**. No rotation. Corteva's cap is $5.17B, still over the line. One Finviz news pull covered the miners, steel, chemicals and small names and returned nothing dated this week for any of the five. All five fell.
+**Rotation Note:** All five verified **sub-$5B at the Dec 18 close**. No rotation. Corteva's cap is $5.16B, still over the line. Three rose, two fell.
 
 ---
 
@@ -91,20 +91,21 @@ Week path: Mon $51.72, Tue $51.13, Wed $51.78, **Thu $49.75** (-3.9%, lowest clo
 | Level | Price | Significance |
 |---|---|---|
 | 52W High | $53.90 | Closing basis, Wed Nov 4 |
-| Week High | $52.79 | Monday intraday |
-| Long entry (closed) | $51.21 | Wed Nov 25 close; stopped Thu at $49.75 |
-| 50-Day MA | $51.18 | — |
-| 20-Day MA | $51.02 | Lost Thursday |
-| 200-Day MA | $50.86 | Thursday's close under it was the stop; re-entry line |
-| **Current Price** | **$49.86** | Fri 12/11 close; -5.19% W/W |
-| Week's low close | $49.75 | Thursday; lowest close since Nov 20 |
-| Nov 20 low close | $48.34 | Next support |
-| Structural Low | $42.62 | 52W bottom (closing basis) |
-| RSI(14) | 41.9 | From 57.6 |
+| 50-Day MA | $51.10 | — |
+| 200-Day MA | $50.79 | Re-entry line (a close over it) |
+| 20-Day MA | $50.42 | — |
+| Week High | $50.01 | Monday intraday |
+| **Current Price** | **$48.96** | Fri 12/18 close; -1.81% W/W |
+| Nov 20 low close | $48.34 | Broken Tuesday; now resistance |
+| Week's low close | $47.94 | Wednesday; lowest close since Mar 23 |
+| Week Low | $47.34 | Tuesday intraday |
+| March low close | $46.38 | Mar 20; next support |
+| 52W Low | $44.56 | Closing basis, Dec 19, 2025 |
+| RSI(14) | 41.3 | From 41.9 |
 
-**Marky Setup Assessment:** **Flat. Stopped Thursday at $49.75 (-$1.46).** Re-entry: a close back over the 200D ($50.86). Under $48.34 the November low is the next test.
+**Marky Setup Assessment:** **Flat.** Re-entry: a close back over the 200D ($50.79), 3.7% away. The November low broke Tuesday; the March close ($46.38) is the next floor.
 
-**The relative strength story:** XLB **-5.19% vs SPY -3.13%**, about two points worse; also behind XLY (-3.90%) and XLP (-3.61%). YTD: **XLB +11.4% vs SPY +4.2%**.
+**The relative strength story:** XLB **-1.81% vs SPY +3.47%** (adjusted), more than five points behind in a rally week; also behind XLY (+2.08%) and XLP (-0.16%). YTD: **XLB +9.4% vs SPY +7.5%** on price.
 
 ---
 
@@ -112,108 +113,107 @@ Week path: Mon $51.72, Tue $51.13, Wed $51.78, **Thu $49.75** (-3.9%, lowest clo
 
 | Factor | Level | Implication for XLB |
 |---|---|---|
-| **DXY** | **105.49** (Fri evening, DX-Y.NYB; provisional) vs 104.90; **Thursday's 105.67 is the new 52-week closing high** | **Restriction on new commodity longs stays ON** (standing rule; #115 closed). No new break above 101 or below 99 |
-| **Fed** | Hiked to **4.00–4.25%** (Dec 9); median dot 4.6% end-2027 | A tighter path supports the dollar |
-| 10Y Treasury | **4.88%** (5.02%); 30Y 5.27% | Back under 5% |
-| Gold / Silver | **~$3,744 / ~$43.68** (Fri evening, GC=F / SI=F) vs **$3,756.40 / $45.68 settled** Dec 4 (market_state, GCZ26 / SIZ26) | **About -0.3% / -4.4%, provisional** |
-| Copper | **$5.46** (Fri evening, HG=F) vs a $5.58 Friday bar | **About -2.0%, provisional**; Friday volume jump again |
-| **Nat Gas** | **$3.97 Thursday bar / ~$4.00** (Fri evening, NG=F) vs $3.58 on Dec 4 | **About +11%; no roll** (volume steady). Feedstock cost for Dow and the gas producers. Cause not sourced |
-| Crude / Feedstock | **WTI ~$77** (Fri evening, CL=F $77.20) vs **$83.15 settled** (CLF27); Brent ~$83 (BZ=F) | About -7%, provisional |
-| CPI (Nov) | -0.1% m/m, 3.7% y/y; core 2.9% (BLS, Dec 10) | In line |
+| **DXY** | **106.44** (Fri evening, DX-Y.NYB; provisional) vs 105.51; **Wednesday's 106.62 is the new 52-week closing high** | **Restriction on new commodity longs stays ON** (standing rule; #115 closed). No new break above 101 or below 99 |
+| **Fed** | 4.00–4.25% after the Dec 9 hike; **Williams (Dec 18): rates likely have to move higher** | A tighter path supports the dollar |
+| 10Y Treasury | **4.98%** (4.88%); 30Y 5.37% | Two basis points under 5% |
+| Gold / Silver | **~$3,675 / ~$43.10** (Fri evening, GC=F / SI=F) vs **$3,720.60 / $43.29 settled** Dec 11 (market_state, GCZ26 / SIZ26) | **About -1.2% / -0.4%, provisional** |
+| Copper | **$5.47** (Fri evening, HG=F) vs a $5.39 Friday bar | **About +1.4%, provisional**; Friday volume jump again |
+| **Nat Gas** | **$3.61 Thursday bar / ~$3.57** (Fri evening, NG=F) vs $3.97 on Dec 11 | **About -9.2% on Thursday's bar, -10.1% Friday evening; no roll** (volume steady). Round trip of last week's +11%. Cause not sourced |
+| Crude / Feedstock | **WTI ~$81** (Fri evening, CL=F $81.05) vs **$77.20 settled** (CLF27); Brent ~$88 (BZ=F) | About +5%, provisional |
+| Retail sales (Nov) | Flat; ex-gas +0.5% (Census, Dec 16) | — |
 | ISM Manufacturing PMI | 55.4 (Nov; carried) | December print in January |
-| China | Official manufacturing PMI 49.4 (Nov; carried) | **No stimulus announcement found this week**; the December Central Economic Work Conference (usually mid-month) not yet reported |
-| Housing | 30Y mortgage **7.23%** (Freddie Mac, Dec 10), from 7.21% | Neutral for VMC, MLM, CRH, SHW |
-| Corporate actions | **Corteva/Vylor** pieces -5.7% combined | No move beyond ±30% this week |
-| SPY (context) | $705.29, **-3.13% W/W**; VIX **23.25** | Thursday -2.9% |
+| **China** | **Central Economic Work Conference held Dec 9–10**: "more proactive and effective" fiscal policy, moderately loose money, domestic demand and jobs first (Xinhua via China Daily, Global Times; Kreab, Standard Chartered) | **No major stimulus.** Analysts read it as execution over escalation; StanChart sees the 2027 deficit narrowing to 3.8% of GDP. Bloomberg (Dec 18): "China Returns to Fiscal Austerity." Official PMI 49.4 (Nov; carried) |
+| Housing | 30Y mortgage **7.15%** (Freddie Mac, Dec 17), from 7.23% | Slight help for VMC, MLM, CRH, SHW; didn't show this week |
+| Corporate actions | **Corteva/Vylor** pieces -0.2% combined | No move beyond ±30% this week |
+| SPY (context) | $727.39, **+3.47% W/W** (adj.); VIX **17.39** | Best three days since April 2025 |
 
-**Ophelia Verdict:** The restriction stays ON, and for once it paid: the names it kept us out of fell 5 to 13%. A Fed that hikes and promises more is a Fed that keeps the dollar near its high, and the dollar made a new one Thursday. Gas up 11% is a cost for the chemical names, and Dow fell 13% the same week. A weekly dollar close under 99 lifts the rule. Nothing else does.
+**Ophelia Verdict:** The restriction stays ON. The dollar made another high and a Fed president said more hikes are likely, so nothing in the rule's reason changed. China's work conference came and went without a package. Steel is the one group with its own story, pricing, and it's the group the rule keeps us out of. That's the cost of a rule; I'll take it. A weekly dollar close under 99 lifts it. Nothing else does.
 
-**The China Question:** No package this week. The PMI is still the November number, 49.4; December's comes at month-end.
+**The China Question:** Answered for now: the December conference prioritized execution and jobs over new stimulus. The next tests are the December PMIs at month-end and the March NPC targets.
 
 ---
 
-## THE WEEKLY NARRATIVE — What's Actually Moving XLB (week ending 2026-12-11)
+## THE WEEKLY NARRATIVE — What's Actually Moving XLB (week ending 2026-12-18)
 
-### This Week's Story: The Hike Hit the Cyclicals
+### This Week's Story: Left Out of the Rally
 
-XLB fell **5.19% to $49.86**, about two points worse than SPY, and closed under its 200-day on Thursday.
+XLB fell **1.81% to $48.96** while SPY gained 3.5%, and its Wednesday close was the lowest since March 23.
 
-**The Fed set it up.** A 25 bp hike on Wednesday and a dot plot pointing higher. Thursday the S&P fell 2.9% and XLB 3.9%.
+**The rally was somewhere else.** Wednesday through Friday was AI and tech. Materials got a partial bounce Thursday and Friday and nothing more.
 
-**Steel took the worst of it.** Steel Dynamics -10.3%, Nucor -8.3% and Cleveland-Cliffs -12.4%, with no company news.
+**Building products kept sliding.** CRH, Vulcan, Sherwin-Williams and PPG all fell 3–5% with the 10Y at 4.98% and housing data poor.
 
-**Chemicals followed.** Dow lost 13% to its lowest close since January, Air Products 7.6% from a high a week earlier. Natural gas, their feedstock, rose about 11%.
+**Steel had its own week.** Nucor guided the quarter 16% above Q3 on higher steel prices; Goldman upgraded Cleveland-Cliffs. Nucor +6.1%, Cliffs +14.3%.
 
-**The metals didn't help.** Gold was flat, silver about 4% lower on Friday-evening reads, and the miners fell with the market.
+**Gas round-tripped.** Natural gas gave back last week's 11% gain and a bit more, about -10% by Friday evening. The chemical names stabilized, Dow flat.
 
-**The dollar kept rising.** A new 52-week closing high Thursday at 105.67. Ophelia's restriction stays on, and kept the desk out of most of the week's losers.
+**China didn't come.** The December work conference, missed by last week's page, was held Dec 9–10 and offered no new package.
 
-**The Bottom Line:** **TRIGGER: XLB -5.19% (threshold ±5%).** Natural gas +10.9% on Thursday's settled bar (about +11% Friday evening, provisional) also clears the 10% commodity line. No China stimulus announcement; no new DXY break above 101 or below 99. **Issue #265 opened.**
+**The Bottom Line:** **TRIGGER (provisional): natural gas about -10.1%** on the Friday-evening read (Thursday's bar -9.2%), past the 10% line with no roll; it rests on a Friday-evening level. XLB -1.81% (under ±5%); no China stimulus announcement; no new DXY break above 101 or below 99. **Issue opened, marked provisional.**
 
 ---
 
 ## EARNINGS CALENDAR
 
-Company dates are Yahoo Finance calendar dates pulled Dec 11, not company-confirmed; EPS is the Yahoo consensus mean. No tracked name reports before January.
+Company dates are Yahoo Finance calendar dates pulled Dec 18, not company-confirmed; EPS is the Yahoo consensus mean. No tracked name reports before January.
 
 | Date | Ticker | Company | EPS Est. | Focus |
 |---|---|---|---|---|
-| Mid-Dec (date not sourced) | NUE / STLD | Nucor / Steel Dynamics quarter guidance | — | Whether this week's drop knew something |
-| Jan 21 | FCX | Freeport-McMoRan | $1.01 | — |
-| Jan 25 | NUE / STLD | Nucor / Steel Dynamics | $6.15 / $5.93 | — |
-| Jan 26 | SHW / PPG | Sherwin-Williams / PPG | $2.34 / $1.68 | — |
-| Jan 27 / Jan 28 / Jan 29 | HWKN / DOW / APD | Hawkins / Dow / Air Products | $0.71 / $0.56 / $3.44 | — |
+| Jan 21 | FCX | Freeport-McMoRan | $0.97 | — |
+| Jan 26 | SHW / PPG | Sherwin-Williams / PPG | $2.34 / $1.68 | Building-products demand |
+| Jan 27 | NUE / STLD | Nucor / Steel Dynamics | $6.44 / $5.75 | Nucor against its $6.70–$6.80 guide |
+| Jan 27 / Jan 28 / Jan 29 | HWKN / DOW / APD | Hawkins / Dow / Air Products | $0.71 / $0.55 / $3.44 | — |
 | Jan 27 | — | FOMC | — | Another hike would push the dollar further over 101 |
 | Feb 2 | CTVA | Corteva | $0.01 | — |
 | Feb 4 | LIN | Linde | $4.49 | — |
 | Feb 18 | NEM | Newmont | $1.87 | — |
 
-Vylor's calendar was not pulled.
+Yahoo moved Nucor and Steel Dynamics to Jan 27 (Jan 25 last week); the Yahoo NUE consensus ($6.44) has not caught up with the company's guide. Vylor's calendar was not pulled.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- **A close back over the 200D ($50.86)** puts Marky back in
-- **The dollar rolls over** from 105.67 as the Fed's January meeting nears
-- **China's December work conference** (usually mid-month) brings fiscal stimulus, the trigger this page watches for
-- **Steel guidance** in mid-December holds up
+- **A close back over the 200D ($50.79)** puts Marky back in
+- **The dollar rolls over** from 106.62
+- **Steel pricing** carries Nucor and Steel Dynamics further
+- **Mortgages keep easing** from 7.15% and building products stop falling
 
 ### 🔴 Bear Case
-- **A close under $48.34** (Nov 20) reopens the November low
-- **The dollar goes through 106** on more hike talk
-- **Gas stays over $4**, squeezing the chemical margins
-- **Steel guidance disappoints**, confirming this week's drop
+- **A close under the March low ($46.38)**
+- **The dollar goes through 107** on more hike talk
+- **The 10Y over 5%** again, pressing aggregates and paint
+- **China's austerity** shows up in the December PMIs
 
 ### ⚠️ The Wild Card
-**Natural gas.** Up about 11% in a week with no sourced cause. If it holds, Dow and the gas-fed chemical names carry a cost the Street hasn't modeled.
+**Natural gas.** +11% and then about -10% in two weeks with no sourced cause either way. The chemical names are trading the feedstock, not their own news.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Restriction on: DXY 105.49 after a new closing high at 105.67. It kept us out of a bad week. No new commodity longs until a weekly dollar close under 99."*
+**Ophelia:** *"Restriction on: DXY 106.44 after a new closing high at 106.62. No new commodity longs until a weekly dollar close under 99."*
 
-**Marky:** *"Stopped at $49.75. Flat. Back in on a close over $50.86; under $48.34 I'm glad I'm out."*
+**Marky:** *"Flat. The November low broke. Back in on a close over $50.79; the March close at $46.38 is the floor I'm watching."*
 
-**Cecil:** *"Steel Dynamics under 9 times and Nucor at 10, on no news. I'd buy them; the rule says no. PPG I hold."*
+**Cecil:** *"Nucor proved the cheap steel names right and I couldn't buy them. CRH is next on my list. PPG I hold."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- yfinance 1.6.0 (pulled Fri Dec 11, 2026, ~10:45 PM ET; VYLR in a separate 3-month pull): daily bars through the Fri Dec 11 close for XLB, VYLR and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Dec 4 daily-bar close; 20D/50D/200D by day, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, market caps, AUM, beta; XLB top-10 weights via funds_data (Dec 11); earnings-calendar dates; futures bars and volumes for GC=F, SI=F, HG=F, NG=F, CL=F, BZ=F and DX-Y.NYB
-- data/market_state.json (as of Dec 4): gold settled $3,756.40 (GCZ26), silver $45.68 (SIZ26), WTI $83.15 (CLF27). Dec 11 levels for GC=F, SI=F, HG=F, CL=F, BZ=F, NG=F and DX-Y.NYB are Friday-evening reads, provisional
-- Federal Reserve press release (Dec 9); BLS CPI (Dec 10); Freddie Mac PMMS Dec 10 (7.23%, GlobeNewswire)
-- Trigger issue: #265 (XLB -5.2%; nat gas ~+11%)
-- Finviz headlines: Reuters ("US in talks with Glencore, First Quantum to build copper smelter, FT reports", Dec 8), Investing.com (Nucor and tariffs, Dec 9)
-- China: news search found no stimulus announcement and no report yet of the December Central Economic Work Conference
-- **Correction to last week's page:** the Dec 4 settlements (market_state) came in under the Friday-evening reads the page used: gold $3,756.40 (page ~$3,820), silver $45.68 (page ~$46.50). The week of Dec 4 was therefore about **+3.2%** for gold (page: ~+5.0%) and **+5.8%** for silver (page: ~+7.7%)
-- Not re-sourced this week: a cause for any steel, chemical or miner move; the cause of the gas rally; settled Dec 11 futures and DXY; Vylor's and Kronos's results; the China PMI beyond November; holdings count; Vylor's fund weight
+- yfinance 1.6.0 (pulled Fri Dec 18, 2026, ~10:50 PM ET; VYLR in a separate 3-month pull): daily bars through the Fri Dec 18 close for XLB, VYLR and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Dec 11 daily-bar close; 20D/50D/200D by day, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, market caps, AUM, beta; dividends (ECL, ALB, IFF); XLB top-10 weights via funds_data (Dec 18); earnings-calendar dates; futures bars and volumes for GC=F, SI=F, HG=F, NG=F, CL=F, BZ=F and DX-Y.NYB
+- data/market_state.json (as of Dec 11): gold settled $3,720.60 (GCZ26), silver $43.29 (SIZ26), WTI $77.20 (CLF27). Dec 18 levels for GC=F, SI=F, HG=F, CL=F, BZ=F, NG=F and DX-Y.NYB are Friday-evening reads, provisional
+- Nucor Q4 2026 guidance (Dec 17): company release via Yahoo Finance and Stockhouse; SEC 8-K exhibit; Kalkine
+- Finviz headlines: Investing.com (Goldman upgrades Cliffs, Dec 16; Wells Fargo on copper miners, Dec 14; Dow RSI, Dec 15; oversold materials, Dec 15; Albemarle China refineries, Dec 11), Proactive (Steel Dynamics, Dec 17), IBD (SunCoke, Dec 18), WSJ (housing, Dec 18)
+- China Central Economic Work Conference (Dec 9–10): China Daily, Global Times, Kreab, Standard Chartered via TMGM, China Briefing; Bloomberg headline (Dec 18)
+- Federal Reserve (Dec 9); Census retail sales (Dec 16); Freddie Mac PMMS Dec 17 (7.15%, GlobeNewswire); Williams headlines (Bloomberg, CNBC, Dec 18)
+- **Corrections to last week's page:** the Dec 11 settlements (market_state) put the week at **-1.0%** for gold (page: ~-0.3%) and **-5.2%** for silver (page: ~-4.4%); WTI -7.2% (page: ~-7%). The China work conference was held Dec 9–10; last week's page said it had not yet been reported
+- Not re-sourced this week: the cause of the nat-gas drop; Steel Dynamics' guidance figures; causes for CRH, VMC, KALU, HWKN moves; settled Dec 18 futures and DXY; Vylor's and Kronos's results; holdings count; Vylor's fund weight
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-12-11 (data as of Fri 2026-12-11 close; Grid B Friday-night run)*
+*Last updated by Saturday Research Crew: 2026-12-18 (data as of Fri 2026-12-18 close; Grid B Friday-night run)*
 *Next update: Every Saturday*
-*Data sources: yfinance (Yahoo-sourced), repo market_state, Federal Reserve, BLS, Freddie Mac, company SEC filings, Council desk logs*
+*Data sources: yfinance (Yahoo-sourced), repo market_state, Federal Reserve, Census Bureau, Freddie Mac, company SEC filings, Council desk logs*
