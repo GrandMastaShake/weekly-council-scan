@@ -10,22 +10,22 @@
 
 | Metric | Current | Last Week | Change |
 |---|---|---|---|
-| Price | $427.03 | $440.79 | **-3.12%** |
-| Friday Close vs Thursday | $427.03 vs $413.49 | — | **+3.27%** |
-| Week Range | $413.06 – $439.19 | $437.07 – $473.93 | — |
-| 52W Range | $339.24 – $668.91 (closes; the intraday high was $671.83) | $338.06 – $671.83 (intraday) | Low end moved up as the window rolled |
-| AUM | ~$60.1B (yfinance total assets; same as last week, so likely not refreshed) | ~$60.1B | — |
-| YTD Return | **+18.6%** (price, from the Dec 31, 2025 close of $360.13) | +22.4% | -3.8 pts |
-| 1Y Return | ~+15.1% (price, from the Dec 11, 2025 close) | ~+21.9% | — |
-| P/E Ratio | ~23.1x (yfinance trailing) | ~23.8x | Moved with price |
+| Price | $470.61 | $427.03 | **+10.21%** |
+| Friday Close vs Thursday | $470.61 vs $468.28 | — | +0.50% |
+| Week Range | $409.41 – $471.09 | $413.06 – $439.19 | — |
+| 52W Range | $347.25 – $668.91 (closes; the intraday high was $671.83) | $339.24 – $668.91 | Low end moved up as the window rolled |
+| AUM | ~$60.1B (yfinance total assets; unchanged again, so likely not refreshed) | ~$60.1B | — |
+| YTD Return | **+30.7%** (price, from the Dec 31, 2025 close of $360.13) | +18.6% | +12.1 pts |
+| 1Y Return | ~+35.5% (price, from the Dec 18, 2025 close) | ~+15.1% | Helped by a lower base as the window rolled |
+| P/E Ratio | ~25.4x (yfinance trailing) | ~23.1x | Moved with price |
 | Dividend Yield | ~0.25% | ~0.25% | — |
 | Beta | 2.32 (3Y, yfinance) | 2.32 | — |
 | Total Holdings | ~26 | — | — |
-| Friday Volume | **11.77M shares** (20-day average 11.28M) | 10.88M | +8% |
+| Friday Volume | **9.92M shares** (20-day average 11.40M) | 11.77M | -16% |
 
-**Marky Tape Read:** Last week the fund was sold at the top of its band. This week it lost the floor. Daily closes: **$423.32 Monday (-3.96%), $422.91 Tuesday (-0.10%), $435.76 Wednesday (+3.04%), $413.49 Thursday (-5.11%), $427.03 Friday (+3.27%)**. Net: **-3.12% W/W**, level with SPY (**-3.13%**, $705.29). SOX **-2.08%** (9,362.48 → 9,167.84). **Monday opened at $423.78, under last week's $437.07–440.06 support, and traded down to $415.88: through my $418.41 stop.** Wednesday's bounce on Broadcom's numbers stopped at $436.11, the bottom of last week's range. Thursday, the morning after the Fed hiked, the fund made the week's high ($439.19) and closed at $413.49, the low end of the day. Friday's low ($413.06) held Thursday's to the cent, and the fund closed +3.3%. Volume: **9.1M, 6.7M, 7.9M, 9.8M, 11.8M**. Only Friday beat the 11.3M 20-day average, on the up day. RSI **42.5** (from 42.7). The 20D ($443.48) is 3.9% overhead, the 50D ($506.41) 18.6% and the 200D ($527.15) 23.4%. SMH is **36% under its June closing high** ($668.91).
+**Marky Tape Read:** Two days down, three days up, and the three won. Daily closes: **$414.88 Monday (-2.85%), $409.58 Tuesday (-1.28%), $432.29 Wednesday (+5.54%), $468.28 Thursday (+8.33%), $470.61 Friday (+0.50%)**. Net: **+10.21% W/W against SPY's +3.13%** ($727.39). SOX **+11.20%** (9,167.84 → 10,194.41). Last week's $413.06 floor broke first: Tuesday traded $409.41 and closed under it. **Then Thursday gapped from Wednesday's $436.10 high to a $447.86 low and never looked back: a close over my $440.79 line on 14.6M shares against an 11.4M 20-day average.** Volume: **11.6M, 7.6M, 11.2M, 14.6M, 9.9M**. The breakout day had the volume; Friday's follow-through didn't. RSI **53.8** (from 42.5). The fund is 7.6% over its 20D ($437.47), with the 50D ($487.74) 3.6% overhead and the 200D ($528.14) 12.2%. SMH is still **29.6% under its June closing high** ($668.91).
 
-**Ophelia Macro Read:** The Fed did what it said it would, and then a bit more. **It raised rates 25bp to 4.00–4.25% on Wednesday, unanimously, and moved the 2027 median dot to 4.6% from 4.1%** (Fed release via the Finviz calendar). Thursday's November CPI came in on consensus: **headline -0.1% MoM, 3.7% Y/Y; core +0.2%, 2.9% Y/Y**. That ended three straight hot core prints. Bonds read the week as a growth story: **the 10-year fell 13.9bp to 4.883%** (closes 5.004 / 5.004 / 4.937 / 4.929 / 4.883), its first weekly close under 5.00% in two weeks, as **GDPNow fell to 1.5% from 3.1%**. **VIX closed 23.25**, over 22 on four of five closes (26.23 Thursday). **DXY 105.51** (+0.58%), with a new 52-week closing high of 105.67 Thursday.
+**Ophelia Macro Read:** Chips rallied against the bond market. **The 10-year rose 9.6bp to 4.979%** (closes 4.859 / 4.839 / 4.895 / 4.971 / 4.979), 2bp under the 5.00% line. Core PPI came in at +0.4% against +0.2%, and the retail control group at +0.7% against +0.4% (Finviz). **Every Fed voice that mattered leaned the same way**: Musalem wants "a few more" hikes (CNBC), and Williams said AI spending itself is pushing prices up and implies somewhat higher rates (CNBC). FedWatch puts January at about **85%** (via CNBC). What changed is fear: **VIX 17.39 from 23.25**, the first close under 20 since Dec 3. **DXY 106.29** (+0.74%), with a new 52-week closing high of 106.62 Wednesday.
 
 ---
 
@@ -33,41 +33,41 @@
 
 | Rank | Ticker | Name | Weight | Price | Fri Change | Weekly Change | 52W High | 52W Low | Yield | P/E | Signal |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | NVDA | NVIDIA | ~17.7% | $127.53 | +1.56% | **-8.13%** | $239.24 | $125.53 | 0.78% | 13.7 | 🔴 |
-| 2 | TSM | Taiwan Semiconductor | ~9.9% | $330.97 | +2.07% | **-7.66%** | $485.80 | $276.96 | 1.22% | 21.4 | 🔴 |
-| 3 | AVGO | Broadcom | ~6.4% | $350.80 | **+8.72%** | **+10.60%** | $481.57 | $291.53 | 0.82% | 37.7 | ⚡ |
-| 4 | TXN | Texas Instruments | ~6.4% | $275.85 | +2.25% | -2.25% | $332.28 | $173.49 | 2.20% | 35.8 | ⚠️ |
-| 5 | AMD | AMD | ~5.3% | $420.28 | +3.15% | **-6.84%** | $649.42 | $190.95 | 0.00% | 89.8 | 🔴 |
-| 6 | QCOM | Qualcomm | ~5.0% | $155.65 | +2.43% | -3.90% | $251.02 | $124.07 | 2.36% | 12.3 | 🔴 |
-| 7 | ADI | Analog Devices | ~4.9% | $338.61 | +3.27% | -3.28% | $445.48 | $271.04 | 1.30% | 33.2 | 🔴 |
-| 8 | KLAC | KLA Corp | ~4.5% | $142.10 | +4.29% | -2.44% | $301.71 | $117.20 | 0.65% | 35.7 | 🔴 |
-| 9 | ASML | ASML Holding | ~4.5% | $1,313.11 | +5.30% | -0.77% | $1,989.44 | $1,015.43 | 0.71% | 32.4 | 🔴 |
-| 10 | MU | Micron Technology | ~4.1% | $756.75 | +6.62% | **+4.08%** | $1,213.56 | $225.52 | 0.08% | 10.2 | ⚠️ |
+| 1 | NVDA | NVIDIA | ~17.7% | $141.22 | +2.50% | **+10.73%** | $239.24 | $119.22 | 0.73% | 14.8 | ⚠️ |
+| 2 | TSM | Taiwan Semiconductor | ~9.9% | $355.06 | -0.56% | **+7.28%** | $485.80 | $284.68 | 1.13% | 23.1 | ⚠️ |
+| 3 | AVGO | Broadcom | ~6.4% | $391.05 | +0.51% | **+11.47%** | $481.57 | $291.53 | 0.74% | 41.8 | 🔥 |
+| 4 | TXN | Texas Instruments | ~6.4% | $299.90 | +3.10% | **+8.72%** | $332.28 | $173.49 | 2.09% | 37.7 | 🔥 |
+| 5 | AMD | AMD | ~5.3% | $512.84 | +1.12% | **+22.02%** | $649.42 | $190.95 | 0.00% | 109.6 | 🔥 |
+| 6 | QCOM | Qualcomm | ~5.0% | $168.85 | +0.50% | **+8.48%** | $251.02 | $124.07 | 2.19% | 13.3 | ⚡ |
+| 7 | ADI | Analog Devices | ~4.9% | $367.15 | +1.18% | **+8.43%** | $445.48 | $271.20 | 1.21% | 35.5 | ⚠️ |
+| 8 | KLAC | KLA Corp | ~4.5% | $152.82 | +1.00% | **+7.54%** | $301.71 | $121.51 | 0.61% | 38.4 | ⚡ |
+| 9 | ASML | ASML Holding | ~4.5% | $1,434.43 | +2.74% | **+9.24%** | $1,989.44 | $1,036.31 | 0.67% | 35.4 | ⚠️ |
+| 10 | MU | Micron Technology | ~4.1% | $806.37 | **-6.22%** | **+6.56%** | $1,213.56 | $248.55 | 0.07% | 7.8 | ⚡ |
 
 > 🔥 = New high / strong momentum | ⚡ = Neutral / stable | ⚠️ = Pullback / caution | 🔴 = Breakdown / value trap
 >
-> **Weights:** yfinance SMH fund holdings returned the same top-ten weights as last week; carried, no entries or exits. Fri Change = Friday 2026-12-11 vs Thursday 2026-12-10; Weekly Change = vs Friday 2026-12-04 (every Dec 4 close matched last week's page). 52W high/low from daily closes. **Every top-ten name rose Friday; eight of ten fell on the week.** Eight of ten close under both their 50D and 200D. The exceptions: **AVGO, over its 50D ($334.60) and 4.4% under its 200D ($367.06)**, upgraded to ⚡ on the beat; and **TXN, 2.0% over its 200D ($270.57) and 4.5% under its 50D ($288.90)**. **NVDA's Thursday close ($125.57) was 4 cents over its 52-week closing low ($125.53).** MU moves to ⚠️ (up on the week, still under both averages) into Thursday's report. KLAC's 52W high still looks like a split-adjustment artifact. Outside the top ten: SKHY $128.85 (-2.62%), AMAT $309.87 (-3.65%; -8.9% Thursday), LRCX $182.15 (-7.30%), INTC $54.65 (-6.60%), ARM $156.95 (-2.75%), MRVL $148.86 (-2.01%), WDC $303.89 (-3.72%), **CRWV $40.75 (-15.0%; -7.2% Friday, the only name here that fell Friday; a 52-week closing low)**.
+> **Weights:** yfinance SMH fund holdings returned the same top-ten weights for another week; carried, no entries or exits. Fri Change = Friday 2026-12-18 vs Thursday 2026-12-17; Weekly Change = vs Friday 2026-12-11 (every Dec 11 close matched last week's page). 52W high/low from daily closes. **All ten rose on the week; TSM and MU fell Friday.** **Four of ten are back over both their 50D and 200D (last week: none): AVGO, TXN, AMD, and MU by half a percent.** QCOM and KLAC are over the 50D only. NVDA, TSM, ADI and ASML are still under both. No 🔴 this week. **NVDA's $119.22 Tuesday was a new 52-week closing low.** KLAC's 52W high still looks like a split-adjustment artifact. Outside the top ten: SKHY $132.26 (+2.65%), AMAT $328.26 (+5.93%), LRCX $197.18 (+8.25%), INTC $58.80 (+7.59%), **ARM $195.25 (+24.40%)**, **MRVL $175.20 (+17.69%)**, **WDC $365.10 (+20.14%)**, SNDK $92.32 (+7.86%; -4.4% Friday), **CRWV $55.51 (+36.22%, from $39.55 Monday, 4 cents over its 52-week closing low)**, ORCL $120.46 (+23.96%).
 
-**Sector Split:** One winner with clean customers, memory into its print, everyone else down.
-- **AI/GPU:** NVDA (-8.1%). Filed its 10-Q, flagged possible "material" fines, and a plan to rent out Vera Rubin systems drew a StoneX target cut
-- **Custom Silicon / Networking:** **AVGO (+10.6%; beat, revenue +97%, guided above consensus; Citi's top 2027 chip pick)**, MRVL (-2.0%)
-- **CPU / Compute IP / Handset:** AMD (-6.8%), INTC (-6.6%), QCOM (-3.9%; a Qualcomm executive sees some handset demand reduction next year from memory tightness, Stocktwits headline), ARM (-2.8%)
-- **Memory:** MU (+4.1%), SKHY (-2.6%), WDC (-3.7%). MU reports Thursday
-- **Equipment:** ASML (-0.8%), KLAC (-2.4%), AMAT (-3.7%), LRCX (-7.3%). **The defense bill carrying new China tool curbs stalled in the House** (below)
-- **Analog:** TXN (-2.3%), ADI (-3.3%)
-- **Foundry:** **TSM (-7.7%). November revenue +63.5% Y/Y but down from October** (InvestorsHub, Proactive); Taiwan stocks fell 5% Monday as NVIDIA reviewed chip shipments (Bloomberg)
+**Sector Split:** Everything rose. What had been sold hardest rose most.
+- **AI/GPU:** NVDA (+10.7%). A new low Tuesday, +11.8% Thursday. The China headline helped; the Commerce blacklist came Friday
+- **Custom Silicon / Networking:** AVGO (+11.5%, second straight week of 10%+), MRVL (+17.7%)
+- **CPU / Compute IP / Handset:** **AMD (+22.0%)**, **ARM (+24.4%)**, INTC (+7.6%), QCOM (+8.5%). No company-specific cause found for AMD or ARM
+- **Memory:** MU (+6.6%; beat, then -6.2% Friday), SKHY (+2.7%), WDC (+20.1%), SNDK (+7.9%)
+- **Equipment:** ASML (+9.2%), LRCX (+8.3%), KLAC (+7.5%), AMAT (+5.9%). **The defense bill with the tool curbs failed a second vote** (below)
+- **Analog:** TXN (+8.7%), ADI (+8.4%)
+- **Foundry:** TSM (+7.3%)
 
-**The NVIDIA Read:** Last week I said the 10-Q was the first thing in this story NVIDIA had to sign under securities law. **It filed, with no retrospective change to earlier periods** (Stocktwits headline). That answers the accounting question I asked. It opened two more. **The filing flagged potential "material" fines** (Investing.com headline). And **a plan to rent out Vera Rubin systems instead of selling them** drew a StoneX target cut that put about $31B of revenue in question, and knocked Dell 5% (Stocktwits, Investing.com). NVIDIA also announced new safeguards to block China's access to its chips (IBD), and Huang again frustrated lawmakers (MarketWatch). Taiwan's market fell 5% Monday on reports that NVIDIA was reviewing chip shipments (Bloomberg). **NVDA fell 8.1% to $127.53, 36% under its 200D ($200.23), at 13.7x trailing**, and Thursday's close was 4 cents over the 52-week closing low. At a 17.7% weight it cost SMH about **1.4 points of the -3.1%**: the other 82% of the fund fell about **2.0%**.
+**The Micron Read:** **A record quarter and a 6% drop.** FQ1 revenue **$63.61B** against $62.16B expected, up from $13.64B a year ago; adjusted EPS **$39.93** against $38.44 (company release; Investing.com). DRAM was $46.5B (+330%), NAND $16.6B (+505%). **FQ2 guide $68.0B ± $1.5B**, a hair over the $67.64B consensus, with gross margin flat near 87%. **2027 HBM is sold out, price and volume fixed.** The part the market sold: management said export licensing, data-center rules and financing, and consumer weakness will take a **single-digit percentage off industry memory demand in 2027 and 2028** (Reuters). Morgan Stanley and J.P. Morgan cut targets and kept their overweights. First-half capex came in nearer $24B than $25B, which Micron called timing. MU rose 7.2% into the print, fell 6.2% after it, and still gained on the week.
 
-**The Broadcom Read:** The one clean print of the week. **Revenue up 97%, EPS $3.91 against $3.83, guidance above consensus** (InvestorsHub, Proactive, Yahoo). Citi named it its top chip pick for 2027 (Investing.com). Broadcom also said it won't take standalone neocloud deals unless its top five customers stand behind the demand (Stocktwits headline). That is the week in one sentence: **the market paid for AI revenue backed by the biggest balance sheets and sold AI revenue that needs debt.** AVGO rose 2.0% on Thursday's rout and 8.7% Friday.
+**The China Read:** **Policy pointed two ways in four days.** Beijing said Trump told Xi after the Miami G20 that the US could export more computing chips. **A White House official said there was "no change"** to chip export policy; Trump told Reuters he'd be open to selling "non-elite" chips (The Hill, Yahoo). Chips rallied on the first version. Thursday, Commerce Secretary Lutnick defended NVIDIA's clearances at a fiery Senate hearing. **Friday, Commerce added 47 foreign entities to the Entity List over chip-diversion risk**, including Megaspeed's Indonesian unit, with names in China, Malaysia, the UAE, Japan, France and Brazil (Axios, CBS). That rule is real. The export offer isn't one yet.
 
-**The Export-Control Read:** **The legislation stalled, for now.** The FY2027 defense bill carries the chip package: an 18-month Blackwell export ban (AI Overwatch Act), the MATCH Act's tool curbs aimed at ASML-type equipment, and chip tracking (Chip Security Act) (Reuters, SCMP, Bloomberg Government). **On Dec 10 the House rejected the procedural rule to bring the bill to the floor, with 14 Republicans voting no** (aiweekly, fourweekmba, EUobserver; the reported tally is 224-197 against). **China's Commerce Ministry vowed retaliation and named NVIDIA and ASML** (Bloomberg). ASML warned the industry of knock-on effects from US curbs, and the Dutch trade minister went to Washington to lobby against the bill (Bloomberg, Investing.com). A Stocktwits headline Sunday says the US is closing three China AI-chip loopholes; no agency release was found. The bill is delayed, not dead. **Truce expiry Jan 10.**
+**The Export-Control Read:** **The defense bill failed again.** The second rule vote went down **212–216 on Tuesday**, with four Republicans against, a week after the 197–224 loss (Chip Dispatch). The Blackwell ban (AI Overwatch Act), the MATCH Act tool curbs and chip tracking are stalled with it. The fight is over Iran war language, not chips. Without a deal, the package dies with this Congress on Jan 3 and starts over. **Truce expiry is Jan 10.**
 
-**The Memory Read:** **TrendForce (Dec 1): 3Q26 DRAM revenue rose 24.5% QoQ on extra RDIMM orders from North American cloud providers; it sees 4Q conventional DRAM contract prices up 10–15% and all DRAM including HBM up 15–20%** (TrendForce press release; the December contract report is paywalled and not read). Against that: China's YMTC is reported to plan four new fabs (Stocktwits headline), and Qualcomm sees memory tightness cutting some handset demand. **MU reports Thursday Dec 17 after the close** (Yahoo EPS estimate $38.29; Finviz analyst mean 1.27, target +99%). It rose 4.1% into the print at 10.2x trailing.
+**The Memory Read:** **TrendForce has NAND contract prices falling 0–5% in 1Q27 after rising 8–13% in 4Q** (Nov 19), and sees conventional DRAM increases narrowing through 2027, with declines from 1Q28 in its base case and 4Q27 in its weak-AI case (Nov 27). Reports of its 1Q27 DRAM figure conflict, so none is quoted here. Micron's call fits: HBM locked, consumer soft. SanDisk fell 4.4% Friday.
 
-**The Tape Around It:** Thursday was the week. **The S&P 500 fell about 2.9% the morning after the hike, with only 29 S&P 500 stocks up** (MarketWatch), and chip stocks fell sharply, deepening December and fourth-quarter losses (MarketWatch). Asian and European chip stocks fell on Fed-hike and AI-funding fears (Investing.com, Reuters). Friday oil fell about 6% and tech bounced (Reuters, CNBC). Headlines only for these.
+**The Funding Read:** Last week's wild card was who pays. **Oracle answered Monday night: revenue +38% to $22.1B, EPS $2.04 against about $1.89, and a $20B raise it says funds the build-out through FY2030** (tech page, Oracle IR). Free cash flow was still -$24.4B. ORCL rose 24%, CRWV 36%. The debt-funded names that led the fall led the bounce. UBS warned that short covering and year-end positioning may be amplifying it (Stocktwits headline).
 
-**Cecil Fundamental Read:** Last week I said I couldn't read NVIDIA's E until the 10-Q was filed. **It's filed and nothing was restated, so the accounting asterisk comes off.** Two new ones go on: possible material fines, and a rental model that changes how revenue is booked. At 13.7x trailing it's cheap only if the E holds. **Broadcom is the name I'd own on this week's evidence: revenue nearly doubling, customers who can pay.** TSMC's November revenue was up 63.5% Y/Y and the stock fell 7.7%. That isn't a demand problem; the market is pricing what its customers can afford to borrow.
+**Cecil Fundamental Read:** Last week I said Broadcom was the name I'd own. It's up another 11.5% and 6.2% over its 200D, so I hold the view and don't chase the price. **Micron answered my question: ten times earnings was the middle, not the peak, but the second derivative has turned.** Margins are flat at 87%, and the company itself trimmed the demand outlook. At 7.8x trailing it's cheap on earnings that can't keep compounding like this. TXN has cleared its 50D and stays on my list. NVIDIA at 14.8x is still waiting on the size of its fines.
 
 ---
 
@@ -75,15 +75,15 @@
 
 | Ticker | Name | Market Cap | Price | Weekly Change | Catalyst | Council Read |
 |---|---|---|---|---|---|---|
-| **AOSL** | Alpha & Omega Semiconductor (power) | ~$0.74B | $24.33 | -3.87% | **No company news** (Finviz: 0 items in 72h). Short float 14.9%; analyst mean 2.2, target +20%. | **Best of the five.** Lost 6.8% Monday, then rose four straight days. Just under its 20D ($25.03) and 50D ($25.09); 21% under its 200D. |
-| **DIOD** | Diodes Incorporated (analog/discrete) | ~$3.56B | $77.87 | **-7.50%** | No company news. Analyst mean 1.7, target +48% (Finviz). | Gave back last week's +5.5% and more; back under its 20D ($81.34), 50D and 200D. |
-| **POWI** | Power Integrations (power) | ~$2.26B | $40.37 | -6.03% | No company news. 800-volt DC data-center power came up again this week (Ideal Power, Proactive), not POWI's own news. | 31% under its 200D ($58.40); 14% over its 52W closing low ($35.54). Pays ~2.1%. |
-| **ACLS** | Axcelis Technologies (ion-implant equipment) | ~$3.10B | $100.38 | -4.96% | No company news; no update on the Veeco close. | -7.5% Thursday with the equipment group. **Merger watch: ACLS + VECO ≈ $5.45B, over the $5B line for a third week.** |
-| **ACMR** | ACM Research (wafer-cleaning equipment) | ~$2.67B | $38.20 | **-8.22%** | No company news. **China exposure: the MATCH Act tool curbs stalled with the defense bill Dec 10; China vowed retaliation.** | **Worst of the five.** Closed 3% over its 52W closing low ($37.14); RSI 38.4. |
+| **ICHR** | Ichor Holdings (fluid delivery for chip tools) (**new**) | ~$1.20B | $31.88 | **+23.33%** | **Oppenheimer upgraded to Outperform Dec 16, calling the positioning extreme, while cutting its target to $50 from $80** (GuruFocus, Daily Political). Reports Feb 2. | **The only one with real news.** +18.5% Wednesday, +11.3% Thursday. Still 8% under its 50D and 46% under its 200D: a rebound, not a trend. |
+| **AOSL** | Alpha & Omega Semiconductor (power) | ~$0.85B | $27.96 | **+14.92%** | No company news. Short float 14.9%; analyst target +4%. | Over its 20D ($24.89) and 50D ($24.67), 9.9% under its 200D. Most of the target is used up. |
+| **POWI** | Power Integrations (power) | ~$2.53B | $45.22 | **+12.01%** | Railway gate-driver launch (Dec 9; trade press Dec 18). Minor. | Back over its 50D ($44.15); 22% under its 200D. Pays ~1.9%. |
+| **DIOD** | Diodes Incorporated (analog/discrete) | ~$3.89B | $85.18 | +9.39% | No company news this week. Analyst mean 1.7, target +35%. | **Closest to a full repair:** over its 20D and 50D, 6.4% under its 200D ($90.96). |
+| **ACMR** | ACM Research (wafer-cleaning equipment) | ~$2.91B | $41.53 | +8.72% | No company news. **China exposure: the MATCH Act failed a second vote Dec 15; 47 entities were blacklisted Dec 18.** | **Weakest chart.** New 52W closing low Tuesday ($36.10); 12% under its 50D even after the bounce. |
 
-> **Rotation note:** All five re-verified below $5B on live yfinance market caps (AOSL $0.74B, DIOD $3.56B, POWI $2.26B, ACLS $3.10B, ACMR $2.67B); no rotation. DIOD is the closest to the line, 29% under it. SLAB still graduated (~$7.50B, $224.76, +1.23%; pinned near a pending deal price, Finviz target -2%). Bench (all verified sub-$5B): CEVA (~$0.73B, $25.49, **+1.2%, the only name on the page that rose**), VECO (~$2.35B, $38.48, -2.8%; merging with ACLS), **COHU (~$1.85B, $39.16, -11.7%, the worst; short float 18.0%; reports Jan 28)**, ICHR (~$0.97B, $25.85, -4.7%). None of the five reports before February (Finviz: Feb 4–5).
+> **Rotation note:** All five verified below $5B on live yfinance market caps (ICHR $1.20B, AOSL $0.85B, POWI $2.53B, DIOD $3.89B, ACMR $2.91B). **ICHR moves up from the bench on the upgrade; ACLS moves to the bench** (~$3.27B, $106.00, +5.60%): its own cap is under the line, but ACLS + VECO is now ≈ $5.69B, over $5B for a fourth week. Their latest timing update (Nov 2) has the deal closing by the end of 1Q27, with China's regulator and a new US antitrust filing outstanding. No graduation this week; DIOD is closest, 22% under the line. SLAB stays graduated (~$7.54B, $225.84). Bench, all sub-$5B: CEVA (~$0.79B, $27.55, +8.1%), VECO (~$2.42B, $39.57, +2.8%), COHU (~$2.03B, $42.86, +9.5%; short float 18.0%; reports Jan 28).
 
-**Marky Small-Cap Read:** The five averaged **-6.1% against SMH's -3.1%**, a 3-point lag, and **the five-week run of beating SMH ends.** Like for like it's worse: without NVIDIA the rest of SMH fell about 2.0%, so the small caps lagged by 4 points. No company headlines for any of the five, four weeks running. When rates go up and the tape sells off, high-beta chips without their own news go down the most. That's what happened.
+**Marky Small-Cap Read:** **Last week's five averaged +10.1%, level with SMH's +10.2%.** With ICHR in for ACLS the average is +13.7%, but that's picking the winner after the race, so I score the first number. Last week they fell twice as much as the fund; this week they only matched it on the way up. That's not leadership. Four of the five moved without company news: beta, not stories.
 
 ---
 
@@ -91,21 +91,21 @@
 
 | Level | Price | Significance |
 |---|---|---|
-| 52W High | $668.91 (close) / $671.83 (intraday) | Prior bull peak. 56.6% above |
-| 200-Day MA | $527.15 | 23.4% above. Flat (from $526.97) |
-| 50-Day MA | $506.41 | 18.6% above. Falling (from $524.77); under the 200D since last week's death cross |
-| 20-Day MA | $443.48 | 3.9% above. Falling (from $459.54) |
-| Overhead Resistance | $467.13 – $473.93 | Last week's top band; sold there three weeks running |
-| Near Resistance | $435.76 – $440.79 | **Wednesday's close, Thursday's high ($439.19) and last Friday's close.** Old support, now overhead |
-| Current Price | $427.03 | — |
-| Pivot | $422.91 – $423.32 | Monday's and Tuesday's closes |
-| Near Support | $413.06 – $413.49 | **Thursday's close and Friday's low; held to the cent** |
-| Major Support | $393.88 – $400.06 | Nov 25's intraday low and the Nov 20 close |
-| Structural Low | $339.24 | 52W closing low. 21% below |
+| 52W High | $668.91 (close) / $671.83 (intraday) | Prior bull peak. 42.1% above |
+| 200-Day MA | $528.14 | 12.2% above. Flat (from $527.15) |
+| 50-Day MA | $487.74 | 3.6% above. Falling fast (from $506.41) |
+| Overhead Resistance | $486.75 – $487.74 | **The Nov 13 close and the 50D, at the same price** |
+| Near Resistance | $471.09 – $473.93 | Friday's high and the early-December high. The fund stopped just under it |
+| Current Price | $470.61 | — |
+| Pivot | $467.13 – $469.17 | Early December's closing highs, reclaimed Thursday and Friday |
+| Near Support | $436.10 – $447.86 | **Thursday's gap**, with the 20D ($437.47) inside it |
+| Major Support | $409.41 – $413.06 | This week's low and last week's floor |
+| Lower Support | $393.88 – $400.06 | Nov 25's intraday low and the Nov 20 close |
+| Structural Low | $347.25 | 52W closing low. 26% below |
 
-**Marky Setup Assessment:** **I'm flat. Monday's $415.88 low went through my $418.41 stop, so the half from $460.18 is out at about -9.1%.** On a close basis Thursday's $413.49 would have taken it too. The stop did its job: the fund closed under it Thursday. **Last week's support ($437.07–440.06) is resistance now**: Wednesday stopped under it and Thursday's high was $439.19. The new floor is **$413.06–413.49**, tested twice and held. **Resistance $435.76–440.79, then $467.13–473.93. Support $413.06–413.49, then $393.88–400.06.** RSI 42.5. Bias: **neutral to bearish; flat.** I'd restart a third on a close over $440.79 on volume over the 20D, with a stop under $413.06. A close under $413.06 opens $400.
+**Marky Setup Assessment:** **I'm long a third from Thursday's $468.28.** I asked for a close over $440.79 on volume over the 20D and got it by $27. The price of waiting for confirmation is a bad entry: my stop, a close under $413.06, is 11.8% away. That's why it's a third. **I add only over $487.74, where the 50D and the Nov 13 close meet, on volume.** A close back inside the gap (under $447.86) says the breakout is being sold, and I don't add after that. A full gap fill under $436.10 puts the stop in play. **Resistance $471.09–473.93, then $486.75–487.74. Support $436.10–447.86, then $409.41–413.06.** RSI 53.8, so it's not stretched. Bias: **neutral to bullish; one third long.**
 
-**The relative strength story:** SMH is **+18.6% YTD** and **~+15% over 52 weeks**. It matched SPY (-3.13%). The Nasdaq fell 2.48%, the Dow 3.48%, XLK 2.95%, QQQ 2.11%, IWM 4.55%. SOX (-2.08%) beat SMH by a point: NVIDIA's weight cost SMH again. Defensives didn't help: XLP -3.61%, XLE -6.50%, gold -1.0% (GC=F ~$3,744), HYG $76.12 (-0.3%; Thursday's $75.95 was a 52-week closing low).
+**The relative strength story:** SMH is **+30.7% YTD** and **~+35.5% over 52 weeks**. It beat SPY by 7.1 points. The Nasdaq rose 5.51%, QQQ 5.83%, XLK 7.82%, the Dow 1.19%, IWM 1.35%. SOX beat SMH by a point again. **NVIDIA added about 1.9 points of the 10.2, AMD 1.2 and AVGO 0.7; without NVIDIA the fund still rose about 10%.** What didn't join: homebuilders (ITB) -7.92%, XLP -0.16%, gold -1.8%, HYG $76.04 (-0.1%). **High yield didn't confirm the rally.**
 
 ---
 
@@ -113,20 +113,20 @@
 
 | Factor | Level | Implication for SMH |
 |---|---|---|
-| **Fed Funds** | **4.00–4.25% (hiked 25bp Dec 9, unanimous). 2027 median dot 4.6% (from 4.1%); 2028 4.1%; longer run 3.4% (from 3.2%)** (Finviz calendar) | Higher for longer. Next FOMC late January (not confirmed on the Fed calendar) |
-| 10Y Treasury | **4.883% (-13.9bp W/W; closes 5.004 / 5.004 / 4.937 / 4.929 / 4.883)** | Back under 5.00% on growth worries, not relief. 10Y auction 4.977%, 30Y 5.30% (Finviz) |
-| 5Y / 30Y / 3M | 5Y 4.734% (-12.5bp); 30Y 5.267% (-11.1bp); 3M bill 4.245% | Bull flattener after a hike: the market is pricing slower growth |
-| DXY | **105.51 (+0.58% W/W)**; 52W closing high 105.67 Thursday | Dollar strength persists. No tailwind for chips |
-| VIX | **23.25 (closes 23.26 / 21.83 / 20.73 / 26.23 / 23.25)** | **Over 22 on four of five closes: the fear flag is back** |
-| WTI / Brent | **WTI January $77.20 (-7.2%); Brent (February) $84.77 (-7.5%)** (yfinance Dec 11 bars) | Not a chip factor; lower oil helped Friday's bounce |
-| **AI Capex / Demand / Policy** | **AVGO revenue +97%, guided up; TSMC November +63.5% Y/Y.** NVIDIA rental model questioned. AI-debt worry: TD sees an "AI credit bust" in 2027 (Bloomberg) | Demand is fine; the question is who can fund it at 4.25% |
-| **Memory / HBM / DRAM Pricing** | **TrendForce (Dec 1): 3Q DRAM revenue +24.5% QoQ; 4Q conventional contract +10–15%, all DRAM incl. HBM +15–20%.** YMTC four new fabs (reported) | Prices still rising; supply response forming. MU Dec 17 |
-| **Foundry / Equipment Capacity** | TSMC Nov revenue down from October, +63.5% Y/Y. Terafab, Samsung and TSMC reported to be competing for chip talent | No supply event |
-| **China Export Controls** | **Defense-bill chip package (Blackwell ban, MATCH Act, chip tracking) stalled Dec 10 on a failed rule vote. China vows retaliation, names NVIDIA and ASML.** BIS diversion rule (Nov 17) in force. Truce to Jan 10 | Legislative risk delayed, not removed; retaliation risk added |
+| **Fed Funds** | **4.00–4.25%. January hike ~85% (FedWatch via CNBC)** | Next FOMC ends Jan 27. Williams named AI spending as a reason to hike: the sector is now in the Fed's reaction function |
+| 10Y Treasury | **4.979% (+9.6bp W/W; closes 4.859 / 4.839 / 4.895 / 4.971 / 4.979)** | 2bp under 5.00%. Chips ignored it this week |
+| 5Y / 30Y / 3M | 5Y 4.818% (+8.4bp); 30Y 5.372% (+10.5bp); 3M bill 4.290% (+4.5bp) | The whole curve moved up: firmer data plus hike odds |
+| DXY | **106.29 (+0.74% W/W)**; 52W closing high 106.62 Wednesday | A headwind for reported foreign revenue |
+| VIX | **17.39 (closes 24.61 / 25.40 / 23.77 / 20.38 / 17.39)** | Fear drained in three days |
+| WTI / Brent | **WTI January $81.25 (+5.2%); Brent (February) $90.02 (+6.2%)** | Hormuz attacks put the premium back (issue #278). Not a chip factor yet |
+| **AI Capex / Demand / Policy** | **Oracle funded through FY2030 (its claim); Micron says data-center rules and financing will trim 2027–28 demand** | The funding fear eased. The demand ceiling got its first number from a supplier |
+| **Memory / HBM / DRAM Pricing** | **HBM 2027 sold out (Micron). NAND contract -0–5% in 1Q27 (TrendForce, Nov 19)** | Split market: AI memory locked, consumer memory rolling over |
+| **Foundry / Equipment Capacity** | No new capacity event found | No supply event |
+| **China Export Controls** | **47 entities blacklisted Dec 18. Defense-bill chip package failed again Dec 15 (212–216). Trump–Xi chip offer unconfirmed by the White House.** Truce to Jan 10 | Enforcement tighter, legislation stalled, diplomacy looser |
 
-**Ophelia Verdict:** Last week I stayed reduced and said I'd add nothing before FOMC, Broadcom and CPI. **All three came: CPI was benign, Broadcom was strong, and the Fed was more hawkish than priced.** The dots matter most for chips: a 2027 median at 4.6% raises the cost of the debt behind the AI build-out, and Thursday's rout was the market working that out. The 10-year back under 5.00% would usually help duration-sensitive growth. This week it fell because GDPNow halved, and growth worries don't help cyclicals. **VIX is back over 22.** I stay reduced. Broadcom is the exception I'd accept, because its customers fund themselves.
+**Ophelia Verdict:** Last week I stayed reduced because VIX was over 22 and growth was slipping. VIX is at 17.39, and the consumer data held up. **But the reason growth looks better is the reason rates are going up, and a New York Fed president just said AI spending is part of the inflation problem.** A 10-year 2bp under 5.00% with January 85% priced isn't a backdrop where I chase a 10% week. I move from "no adds" to **"reduced, but I'll accept Marky's third."** Wednesday's PCE and a 10-year that stays under 5.00% would get me further.
 
-**The Bottom Line:** SMH closed at $427.03, **-3.12%**, level with SPY. The Fed hiked and raised its dots; Thursday took 5.1%; Friday got back 3.3%. **NVIDIA -8.1%, Broadcom +10.6%.** Marky's stop was hit Monday. **$413.06–413.49, then $393.88–400.06, are support; $435.76–440.79, then $467.13–473.93, are resistance.** Eight of ten top holdings are under both averages.
+**The Bottom Line:** SMH closed at $470.61, **+10.21%**, after a new December low on Tuesday. All ten top holdings rose. Marky's line broke on volume Thursday and he's long a third. **$436.10–447.86, then $409.41–413.06, are support; $471.09–473.93, then $486.75–487.74, are resistance.** Four of ten top holdings are over both averages, up from none.
 
 ---
 
@@ -134,17 +134,19 @@
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### This Week's Story: The Filing Landed, Then the Fed Did
+### This Week's Story: The Funding Question Got an Answer, and the Shorts Got Squeezed
 
-Last week's wild card was a document. It arrived on time and said less than feared. Then the Fed made the bigger point.
+Last week the market asked who pays for AI at higher rates. This week it got two answers and a rumor, and it bought all three.
 
-**Act I — Paperwork (Mon–Tue).** Taiwan fell 5% Monday on reports that NVIDIA was reviewing chip shipments. **SMH gapped under last week's support and fell 4.0% to $423.32**, taking out Marky's stop intraday. NVIDIA filed its 10-Q with no restatement but flagged possible material fines. GDPNow fell to 1.6% on Tuesday. The 3-year auction cleared at 4.819%, up from 4.627%.
+**Act I — The Low (Mon–Tue).** SMH fell 2.9% and 1.3%, under last week's floor, to **$409.58**. NVIDIA closed at **$119.22, a 52-week closing low**. Oracle had beaten Monday night and said a $20B raise funds its build-out through FY2030. Oracle rose 9.9% Tuesday; the chips it buys didn't. Tuesday night the defense bill and its chip curbs failed a second vote.
 
-**Act II — Two Prints (Wed).** Before the Fed, chips rose: **SMH +3.0% to $435.76.** At 2:00 PM the Fed hiked to 4.00–4.25% and moved the 2027 dot to 4.6%. After the close, **Broadcom beat, revenue +97%, and guided higher.**
+**Act II — The Dinner (Wed).** Beijing said Trump told Xi the US could sell China more chips. The White House said policy hadn't changed. **SMH rose 5.5% anyway**, AMD 9.3%.
 
-**Act III — The Bill (Thu–Fri).** CPI came in on consensus (core +0.2%), and it didn't matter. **The S&P fell about 2.9%; SMH fell 5.1% to $413.49** from a $439.19 morning high; AMAT -8.9%, LRCX -7.2%. Broadcom closed up. The same day, **the House failed to bring the defense bill and its chip curbs to the floor.** Friday oil fell about 6%, and **SMH rose 3.3%**, with AVGO +8.7% and MU +6.6%.
+**Act III — The Breakout (Thu).** **SMH +8.3% to $468.28 on 14.6M shares; NVIDIA +11.8%, AMD +11.6%.** MarketWatch wrote that chip stocks had confirmed a new bull market. UBS wrote that shorts were covering. Both can be true.
 
-**The Bottom Line.** **Last week's questions were about NVIDIA's paperwork. This week's is about money: who pays for AI capacity at higher rates.** The market answered by customer. Broadcom, whose buyers are the biggest balance sheets, rose 10.6%. NVIDIA, now planning to rent rather than sell, fell 8.1%. **Next week: Oracle Monday and Micron Thursday, the year's last two AI-funding tests, with PPI and retail sales between them.**
+**Act IV — The Check (Thu night–Fri).** Micron beat, sold out its 2027 HBM, and said regulation, financing and weak consumers will shave demand through 2028. **MU fell 6.2%. SMH still rose 0.5%.** Commerce blacklisted 47 foreign entities, and the fund absorbed that too.
+
+**The Bottom Line.** A sector that rises on a record-quarter selloff and a blacklist in the same session has buyers. **But this was a squeeze off a new low, into year-end, with credit flat and yields rising.** The test is whether $447.86 holds in a thin holiday week with PCE in the middle of it.
 
 ---
 
@@ -152,64 +154,67 @@ Last week's wild card was a document. It arrived on time and said less than fear
 
 | Company / Event | Ticker | Date | Quarter | Key Metric to Watch |
 |---|---|---|---|---|
-| **Oracle** | ORCL | **Mon Dec 14** (Yahoo) | Q2 FY2027 | AI capex funding and debt; OpenAI concentration. A read-through on GPU demand financing |
-| **November PPI** | — | Tue Dec 15, 8:30 AM ET | — | Headline cons -0.1%, core +0.2% (Finviz) |
-| **November Retail Sales; Industrial Production** | — | Wed Dec 16, 8:30 / 9:15 AM ET | — | Retail cons 0.0%; IP +0.1% (Finviz) |
-| **Micron** | MU | **Thu Dec 17, AMC** | FQ1 2027 | EPS est $38.29 (Yahoo); HBM pricing, 2027 supply, China fab competition |
-| **Defense bill (NDAA) chip package** | — | No new date; the rule vote failed Dec 10 | — | A revised rule would bring back the Blackwell ban and the MATCH Act tool curbs |
-| **US–China trade truce expiry** | — | Jan 10, 2027 | — | Chips, tariffs and rare earths, with retaliation threatened |
+| **November PCE; Q3 GDP (third estimate); durable goods** | — | Wed Dec 23, 8:30 AM ET | — | Core PCE cons +0.2% MoM, 3.3% Y/Y (Finviz). +0.3% or more puts the 10Y back over 5.00% |
+| **Early close / Christmas** | — | Thu Dec 24 (early close) / Fri Dec 25 (closed) | — | Thin volume; treat breakouts and breakdowns with care |
+| **End of the current Congress** | — | Jan 3, 2027 | — | The defense bill's chip package dies without a deal |
+| **US–China trade truce expiry** | — | Jan 10, 2027 | — | Chips, tariffs and rare earths; does the "non-elite" chip offer become a rule? |
 | **TSMC** | TSM | Jan 15, 2027 (Finviz) | Q4 2026 | 2027 capex and AI revenue guide |
-| **NVIDIA** | NVDA | Feb 17, 2027 (Finviz; Yahoo shows Feb 24) | FQ4 2027 | The size of the fines; how rentals change reported revenue |
+| **FOMC** | — | Decision Jan 27, 2027 | — | ~85% priced for a hike |
+| **Cohu** (bench) | COHU | Jan 28, 2027 (Finviz) | Q4 2026 | First small-cap test-equipment read |
+| **Ichor** | ICHR | Feb 2, 2027 (Finviz) | Q4 2026 | Whether orders support the upgrade |
+| **NVIDIA** | NVDA | Feb 17, 2027 (Finviz; Yahoo shows Feb 24) | FQ4 2027 | Size of the fines; rentals; China |
+| **Micron** | MU | Mar 17, 2027 (Finviz; Yahoo shows Mar 24) | FQ2 2027 | $68.0B guide; NAND pricing |
 
-> None of the five small-cap watch names reports before February (COHU, on the bench, Jan 28). Dates are Finviz/Yahoo calendar dates unless a source is named. Done this week: NVIDIA's 10-Q (filed), FOMC, Broadcom, Synopsys, Ciena, November CPI (above). Broadcom's next report Mar 3 (Yahoo).
+> Dates are Finviz/Yahoo calendar dates unless a source is named. AOSL, POWI, DIOD and ACMR report Feb 4–5 (Finviz). Done this week: Oracle, Micron, November PPI, retail sales, industrial production.
 
-**Marky's Binary Event Read:** Last week I said I'd add nothing into Wednesday. I didn't have to decide: the stop took me out Monday. **Next week has two dated binaries: Oracle Monday and Micron Thursday.** Oracle is the name the market treats as the AI-debt weak link; Micron is memory's peak-or-not test at 10x trailing. I stay flat through both and restart only on a close over $440.79.
+**Marky's Binary Event Read:** The chip binaries are done until TSMC on Jan 15. **The next one is macro: PCE Wednesday, then a half day and a holiday.** I hold the third through it and don't add before it.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- Oracle shows funded backlog; Micron beats and guides HBM pricing up for 2027
-- PPI and retail sales soft enough to cap the January hike talk; 10Y holds under 4.90%
-- The NDAA chip package stays stalled into the holidays; no Chinese retaliation step
-- SMH closes over $440.79 on volume, then $467–474
+- Core PCE +0.2% or less; the 10Y stays under 5.00%
+- The $436.10–447.86 gap holds through the holiday week
+- A close over $487.74 on volume, then the 200D at $528.14
+- The White House confirms a "non-elite" chip channel before the Jan 10 truce expiry
 
 ### 🔴 Bear Case
-- Oracle disappoints and the AI-debt worry spreads; NVDA breaks its $123.88 52-week intraday low
-- A revised NDAA rule passes with the Blackwell ban and the MATCH Act; China names a retaliation step against NVIDIA or ASML
-- A hot PPI revives the January hike; VIX over 26
-- A close under $413.06 opens $393.88–400.06
+- Core PCE +0.3% or more; 10Y back over 5.00%; January goes to fully priced
+- A close under $436.10 fills the gap and marks Thursday as a squeeze
+- China answers the 47-entity blacklist with a step against NVIDIA, Micron or ASML
+- Micron's demand warning spreads to other suppliers in January
 
 ### ⚠️ The Wild Card
-**Who pays for the build-out.** For a month the wild card was NVIDIA's governance. The 10-Q settled the accounting. The bigger question now is financing: a Fed that expects to stay at 4.6% through 2027, an NVIDIA that wants to rent its newest systems, and an Oracle that has to fund its data centers with debt. Broadcom's week shows the market can still pay for AI. It is choosing whose AI.
+**The Fed has noticed.** Williams said AI spending is a persistent demand shock that lifts prices and implies higher rates. If that view spreads, every strong AI print becomes a reason to hike. Good news for NVIDIA's order book would be bad news for the cost of the debt that pays for it.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"I waited for the Fed, Broadcom and CPI. CPI was fine, Broadcom was excellent, and the Fed raised its 2027 dot by half a point. That last one costs chips the most, because the build-out runs on borrowed money. The ten-year is under five again, but for the wrong reason: growth estimates halved. VIX is back over twenty-two. I stay reduced. Broadcom is the one exception I'd accept."*
+**Ophelia:** *"Fear is gone: VIX went from twenty-five to seventeen in three days. Yields aren't. The ten-year is two basis points under five, January is eighty-five percent priced, and Williams just blamed AI for inflation. I stay reduced, but I'll accept Marky's third. PCE on Wednesday decides whether I go further."*
 
-**Marky:** *"Monday took out my stop at four eighteen. The half from four sixty is gone, down about nine percent. The stop did its job: Thursday closed at four thirteen. Last week's floor is the ceiling now, four thirty-six to four forty-one. The new floor is four thirteen, tested twice and held. I'm flat. I'd restart a third over four forty-one on volume. Under four thirteen I wait for four hundred."*
+**Marky:** *"Four forty-one broke on volume, so I'm long a third from four sixty-eight. My stop is a close under four thirteen. That's wide, so the size stays small. I add over four eighty-eight, where the fifty-day sits, and not before. If we close back inside Thursday's gap, I stop adding. Holiday tape: don't trust a move on half a day's volume."*
 
-**Cecil:** *"NVIDIA filed and nothing was restated, so the accounting question is closed. Possible fines and a rental model open two new ones. Broadcom nearly doubled revenue with customers who pay cash, and it's the name I'd own. TXN stays on my list, still over its two-hundred-day. Micron Thursday tells us whether ten times earnings is the peak or the middle."*
+**Cecil:** *"Broadcom is up eleven again. I hold the view, I don't chase. Micron sold out next year's HBM and told us demand will be trimmed anyway. Seven point eight times earnings is cheap, but the margin has stopped rising. TXN is over both its averages and pays me two percent to wait."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- yfinance (pulled Sun Dec 13, ~22:15 ET; 2y daily OHLCV, dividend yield, trailing P/E, beta, market cap, total assets, SMH fund top holdings/weights): SMH, NVDA, TSM, AVGO, TXN, AMD, QCOM, ADI, KLAC, ASML, MU, SKHY, AMAT, LRCX, INTC, MRVL, ARM, WDC, CRWV, AOSL, DIOD, POWI, ACLS, ACMR, SLAB, CEVA, COHU, VECO, ICHR, ^SOX, ^GSPC, ^IXIC, ^DJI, SPY, QQQ, IWM, XLK, XLP, XLE, HYG, ^TNX, ^FVX, ^TYX, ^IRX, ^VIX, DX-Y.NYB, CL=F, BZ=F, GC=F. Friday 2026-12-11 closes vs Friday 2026-12-04 (last week's closes matched this pull); 20/50/200D MAs; 14-period Wilder RSI; 52W high/low from closes. Futures and DXY use the Dec 11 bars (a Dec 14 overnight bar was already printing)
-- Finviz economic calendar (Dec 7–11 actuals, consensus, priors; FOMC rate and dot projections) and earnings/enrich (small-cap earnings dates, short float, analyst means, 0 news items in 72h for all ten small caps)
-- Finviz news feed headlines (Dec 5–13; Bloomberg, Reuters, MarketWatch, Investing.com, Stocktwits, Proactive, InvestorsHub, Zacks): Taiwan -5% on NVIDIA shipment review; TSMC November revenue; China vows retaliation over defense-bill curbs; ASML warns of knock-on effects; Dutch minister lobbies Washington; Qualcomm executive on memory tightness; Citi's 2027 chip picks; chip stocks fall sharply Dec 10; Asian and European chip selloffs; US closing three China AI-chip loopholes (Stocktwits, Dec 13). **Headlines only; articles not read**
-- This week's tech page (wiki/tech.md, Dec 11; sources named there): NVIDIA 10-Q filed with no restatement, "material" fines, StoneX on Vera Rubin rentals, Dell -5%, NVIDIA China safeguards (IBD), Broadcom results (InvestorsHub, Proactive, Yahoo), Broadcom's neocloud stance, YMTC fabs, TD "AI credit bust" (Bloomberg), MarketWatch 29-stocks-up count
-- SCMP, Reuters via gvwire/devdiscourse, American Bazaar, Bloomberg Government, EUobserver, aiweekly, fourweekmba (Dec 9–11): the NDAA chip package and the failed Dec 10 rule vote (outlets differ on how they write the tally)
-- TrendForce press release (Dec 1): 3Q26 DRAM revenue and the 4Q contract-price outlook. The December contract-price report is paywalled and not read
-- **Not found this week:** the NVIDIA 10-Q text itself (fine size, rental accounting); an agency release behind the "three loopholes" headline; a date for a revised NDAA rule vote; a specific Chinese retaliation step; TrendForce's December contract prices; any update on the ACLS–VECO close; any company news for the five small caps; SMH's AUM refresh
-- **Major-event note:** no supply shock this week: no production loss, no new rule in force (the legislative package stalled). The regime-flag issue covering both pages is filed from the economic-calendar job
-- **Run note:** this update ran late (scheduled Sat Dec 12 18:33 ET, run Sun Dec 13 evening) after a session interruption
+- yfinance (pulled Sat Dec 19, ~18:45 ET; 2y daily OHLCV, dividend yield, trailing P/E, beta, market cap, total assets, SMH fund top holdings/weights): SMH, its top ten, SKHY, AMAT, LRCX, INTC, MRVL, ARM, WDC, SNDK, CRWV, ORCL, AOSL, DIOD, POWI, ACLS, ACMR, SLAB, CEVA, COHU, VECO, ICHR, ^SOX, ^GSPC, ^IXIC, ^DJI, SPY, QQQ, IWM, XLK, XLP, XLE, ITB, HYG, ^TNX, ^FVX, ^TYX, ^IRX, ^VIX, DX-Y.NYB, CL=F, BZ=F, GC=F. Friday 2026-12-18 closes vs Friday 2026-12-11; 20/50/200D MAs; 14-period Wilder RSI; 52W high/low from closes. SPY's +3.13% is price only; it went ex-dividend $2.337 on Dec 18 (+3.47% adjusted)
+- Micron (Dec 17): company release via StockTitan; Investing.com call transcript summary; Reuters via Investing.com and WTBX (demand headwinds, guidance vs consensus, target cuts). Read as search summaries
+- Commerce Entity List (Dec 18): Axios, CBS News, KOMO/The National Desk. Trump–Xi: The Hill, Yahoo Finance, Daily Herald. Read as search summaries
+- Defense bill: Chip Dispatch (Dec 15; 212–216, article read); aiweekly, FourWeekMBA (Dec 10 vote)
+- TrendForce (Nov 19 NAND, Nov 27 DRAM) via The Inference, MobiFacts, VoltGridNews; the releases themselves were not read
+- Fed: Musalem (CNBC, Bloomberg, Dec 14); Williams (CNBC, Bloomberg, Investing.com, Dec 18); January odds ~85% are FedWatch as cited by CNBC, taken second-hand
+- ICHR: GuruFocus, MarketBeat, Daily Political (Dec 16–18). ACLS/VECO: company timing update (Nov 2)
+- Finviz economic calendar and enrich (earnings dates, short float, analyst means); Finviz news feed headlines (Dec 18–19). This week's tech page (wiki/tech.md, Dec 18) for Oracle, MarketWatch and UBS items
+- **Not found this week:** a company-specific cause for AMD's +22% or ARM's +24%; company news for AOSL, DIOD or ACMR; a White House readout of the Trump–Xi dinner; the size of NVIDIA's fines; TrendForce's own 1Q27 DRAM percentage (reports conflict); SMH's AUM refresh
+- **Major-event note:** no supply shock: no production loss found. The 47-entity blacklist is enforcement against diversion, not a capacity event. It is recorded in the regime issue filed from the economic-calendar job
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-12-13 (data through Fri 2026-12-11 close)*
+*Last updated by Saturday Research Crew: 2026-12-19 (data through Fri 2026-12-18 close)*
 *Next update: Every Saturday 6:33 PM ET*
 *Data sources: yfinance, SIA, market data feeds, company filings, web search*
