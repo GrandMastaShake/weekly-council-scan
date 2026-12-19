@@ -662,3 +662,4 @@
 -- Sector Grid B (Midday) note: the END line above is stamped 23:40 by estimate; PowerShell Get-Date read 22:48 ET when the run finished (run 22:35-22:48 ET). The order of lines is right.
 2026-12-18T23:13:00-05:00 -- Sector Grid C (Afternoon) START -- week ended Fri 2026-12-18; tracks: utilities, energy, communication-services (Fri night run)
 -- GRID C TRACK 1/3: utilities.md pushed (52e122d); XLU +2.77% ($42.97); no trigger (10Y 4.98%, under 5%); CEG +21.1%; no small-cap rotation
+-- GRID C TRACK 2/3: energy.md pushed (b267e7d); XLE +2.09% ($60.05, back over 200-day); trigger issue #278 (reported Iranian Hormuz escalation; WTI Jan ~+$4.40 provisional, under the line); no small-cap rotation
