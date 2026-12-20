@@ -1,7 +1,7 @@
 {
   "schema": "macro-facts/v1",
-  "generated": "2026-12-13",
-  "generated_by": "Saturday Research Crew -- Canary Watch (single-agent late run 2026-12-13 ~22:10 ET, scheduled Sat 2026-12-12 19:39; week ending Fri 2026-12-11 closes; wti/gold from data/market_state.json as_of 2026-12-11; FRED via second network path)",
+  "generated": "2026-12-19",
+  "generated_by": "Saturday Research Crew -- Canary Watch (single-agent run Sat 2026-12-19 ~19:50 ET; week ending Fri 2026-12-18 closes; wti/gold from data/market_state.json as_of 2026-12-18; FRED via the browser path)",
   "notes": "Canonical macro fact table. Wikis and reports CITE these values; they never restate their own macro numbers. Fields marked stale=true are last-known external-feed values -- treat as directional only. Canary Watch regenerates this file every Saturday from the same fetch that writes wiki/canary-watch.md.",
   "policy": {
     "fed_funds_range": {
@@ -15,45 +15,45 @@
       "source": "FOMC 2026-12-09 (+25bp to 4.00-4.25, unanimous; SEP median dot 2027 4.6% from 4.1%, 2028 4.1%, longer run 3.4%) -- wiki/economic-calendar.md (updated 2026-12-13)"
     },
     "next_macro_gate": {
-      "value": "Data week after the Fed: Musalem and G20 open Mon Dec 14 (Oracle AMC); November PPI (cons. -0.1% m/m, core +0.2%) and Empire Tue Dec 15; November retail sales (cons. 0.0%), industrial production and NAHB Wed Dec 16; housing starts, claims, Philly Fed Thu Dec 17 (Micron AMC); UMich final Fri Dec 18. No CPI/NFP/PCE/GDP/FOMC Dec 14-18; November PCE and Q3 GDP third estimate expected the following week",
-      "as_of": "2026-12-13",
-      "source": "wiki/economic-calendar.md (updated 2026-12-13)"
+      "value": "Holiday week, one critical day: Chicago Fed index Mon Dec 21; Conference Board confidence (cons. 101.6), Richmond Fed and 20-year auction Tue Dec 22; November PCE (core cons. +0.2% m/m, 3.3% y/y), Q3 GDP third estimate (cons. 4.3%), durable goods and new home sales Wed Dec 23; jobless claims Thu Dec 24 (stocks close 1:00 PM ET); markets closed Fri Dec 25. No CPI/NFP/FOMC Dec 21-25",
+      "as_of": "2026-12-19",
+      "source": "wiki/economic-calendar.md (updated 2026-12-19)"
     }
   },
   "rates": {
     "ust_3m": {
-      "value": 4.245,
-      "as_of": "2026-12-11",
+      "value": 4.29,
+      "as_of": "2026-12-18",
       "source": "yahoo:^IRX",
       "tolerance_pct": 3
     },
     "ust_2y": {
-      "value": 4.78,
-      "as_of": "2026-12-10",
+      "value": 4.81,
+      "as_of": "2026-12-17",
       "source": "fred:DGS2",
       "tolerance_pct": 4
     },
     "ust_5y": {
-      "value": 4.734,
-      "as_of": "2026-12-11",
+      "value": 4.818,
+      "as_of": "2026-12-18",
       "source": "yahoo:^FVX",
       "tolerance_pct": 2
     },
     "ust_10y": {
-      "value": 4.883,
-      "as_of": "2026-12-11",
+      "value": 4.979,
+      "as_of": "2026-12-18",
       "source": "yahoo:^TNX",
       "tolerance_pct": 2
     },
     "curve_10y_2y_bps": {
-      "value": 10,
+      "value": 17,
       "computed_from": [
         "ust_10y",
         "ust_2y"
       ]
     },
     "curve_10y_3m_bps": {
-      "value": 64,
+      "value": 69,
       "computed_from": [
         "ust_10y",
         "ust_3m"
@@ -62,156 +62,156 @@
   },
   "volatility": {
     "vix": {
-      "value": 23.25,
-      "as_of": "2026-12-11",
+      "value": 17.39,
+      "as_of": "2026-12-18",
       "source": "yahoo:^VIX",
       "tolerance_pct": 5
     }
   },
   "cross_asset": {
     "spy": {
-      "value": 705.29,
-      "as_of": "2026-12-11",
+      "value": 727.39,
+      "as_of": "2026-12-18",
       "source": "yahoo:SPY",
       "tolerance_pct": 1.5
     },
     "dxy": {
-      "value": 105.51,
-      "as_of": "2026-12-11",
+      "value": 106.29,
+      "as_of": "2026-12-18",
       "source": "yahoo:DX-Y.NYB",
       "tolerance_pct": 1
     },
     "eurusd": {
-      "value": 1.0762,
-      "as_of": "2026-12-11",
+      "value": 1.0731,
+      "as_of": "2026-12-18",
       "source": "yahoo:EURUSD=X",
       "tolerance_pct": 1
     },
     "usdjpy": {
-      "value": 161.56,
-      "as_of": "2026-12-11",
+      "value": 161.5,
+      "as_of": "2026-12-18",
       "source": "yahoo:JPY=X",
       "tolerance_pct": 1
     },
     "wti": {
-      "value": 77.2,
-      "as_of": "2026-12-11",
+      "value": 81.25,
+      "as_of": "2026-12-18",
       "source": "yahoo:CLF27.NYM",
       "tolerance_pct": 3
     },
     "gold": {
-      "value": 3720.6,
-      "as_of": "2026-12-11",
+      "value": 3659.1,
+      "as_of": "2026-12-18",
       "source": "yahoo:GCZ26.CMX",
       "tolerance_pct": 2
     },
     "copper": {
-      "value": 5.389,
-      "as_of": "2026-12-11",
+      "value": 5.383,
+      "as_of": "2026-12-18",
       "source": "yahoo:HG=F",
       "tolerance_pct": 2
     },
     "btc": {
-      "value": 46930,
-      "as_of": "2026-12-11",
+      "value": 45703,
+      "as_of": "2026-12-18",
       "source": "yahoo:BTC-USD",
       "tolerance_pct": 5
     },
     "hyg": {
-      "value": 76.12,
-      "as_of": "2026-12-11",
+      "value": 76.04,
+      "as_of": "2026-12-18",
       "source": "yahoo:HYG",
       "tolerance_pct": 1.5
     },
     "lqd": {
-      "value": 103.79,
-      "as_of": "2026-12-11",
+      "value": 103.2,
+      "as_of": "2026-12-18",
       "source": "yahoo:LQD",
       "tolerance_pct": 1.5
     }
   },
   "sector_etf": {
     "XLK": {
-      "close": 156.07,
-      "wow_pct": -2.95,
-      "as_of": "2026-12-11",
+      "close": 168.27,
+      "wow_pct": 7.82,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLK",
       "tolerance_pct": 2
     },
     "XLE": {
-      "close": 58.82,
-      "wow_pct": -6.5,
-      "as_of": "2026-12-11",
+      "close": 60.05,
+      "wow_pct": 2.09,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLE",
       "tolerance_pct": 2
     },
     "XLF": {
-      "close": 54.31,
-      "wow_pct": -3.79,
-      "as_of": "2026-12-11",
+      "close": 54.91,
+      "wow_pct": 1.1,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLF",
       "tolerance_pct": 2
     },
     "XLV": {
-      "close": 179.46,
-      "wow_pct": -3.19,
-      "as_of": "2026-12-11",
+      "close": 178.04,
+      "wow_pct": -0.79,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLV",
       "tolerance_pct": 2
     },
     "XLY": {
-      "close": 115.27,
-      "wow_pct": -3.9,
-      "as_of": "2026-12-11",
+      "close": 117.67,
+      "wow_pct": 2.08,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLY",
       "tolerance_pct": 2
     },
     "XLP": {
-      "close": 89.28,
-      "wow_pct": -3.61,
-      "as_of": "2026-12-11",
+      "close": 89.14,
+      "wow_pct": -0.16,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLP",
       "tolerance_pct": 2
     },
     "XLI": {
-      "close": 163.53,
-      "wow_pct": -4.17,
-      "as_of": "2026-12-11",
+      "close": 165.98,
+      "wow_pct": 1.5,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLI",
       "tolerance_pct": 2
     },
     "XLB": {
-      "close": 49.86,
-      "wow_pct": -5.19,
-      "as_of": "2026-12-11",
+      "close": 48.96,
+      "wow_pct": -1.81,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLB",
       "tolerance_pct": 2
     },
     "XLU": {
-      "close": 41.81,
-      "wow_pct": -5.85,
-      "as_of": "2026-12-11",
+      "close": 42.97,
+      "wow_pct": 2.77,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLU",
       "tolerance_pct": 2
     },
     "XLRE": {
-      "close": 43.57,
-      "wow_pct": -1.78,
-      "as_of": "2026-12-11",
+      "close": 44.3,
+      "wow_pct": 1.68,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLRE",
       "tolerance_pct": 2
     },
     "XLC": {
-      "close": 110.98,
-      "wow_pct": 2.73,
-      "as_of": "2026-12-11",
+      "close": 113.99,
+      "wow_pct": 2.71,
+      "as_of": "2026-12-18",
       "source": "yahoo:XLC",
       "tolerance_pct": 2
     },
     "SMH": {
-      "close": 427.03,
-      "wow_pct": -3.12,
-      "as_of": "2026-12-11",
+      "close": 470.61,
+      "wow_pct": 10.21,
+      "as_of": "2026-12-18",
       "source": "yahoo:SMH",
       "tolerance_pct": 2
     }
