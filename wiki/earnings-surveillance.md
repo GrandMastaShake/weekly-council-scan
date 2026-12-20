@@ -6,87 +6,92 @@
 
 ---
 
-## THIS WEEK'S EARNINGS GAUNTLET (Dec 14 – Dec 18)
+## THIS WEEK'S EARNINGS GAUNTLET (Dec 21 – Dec 25)
 
-> *A 3% DOWN WEEK BEHIND US. The S&P 500 fell 3.16% (7,297.07 to 7,066.17), the VIX closed at 23.25 (21.67 a week ago; 26.23 on Thursday), the 10-year at 4.88% (5.02%) and the SOX -2.1%. The Fed hiked 25 bp on Dec 9 (sector crews' cron.log; not re-sourced here); Thursday was the week's worst session (-2.9%). Headlines blamed AI funding doubts and the hike (Investing.com, IBD weekly reviews); TSLA fell 15.0% as SpaceX talks ended (IBD headline); NVDA fell 8.1% more. **The tracked prints held up: AVGO beat its whisper and rose 10.6% on the week; ADBE and COST beat and slipped.** One $10B+ name met the alert rule: **TOL (-15.4%, -5.5%), issue #268.** **This week: two tracked names, ORCL Mon Dec 14 (AMC) and NKE Thu Dec 17 (AMC), plus MU the same night as NKE, now the largest print of the season's tail ($969B).** Dates and estimates: yfinance `calendar` / `earnings_dates` for the 50 tracked names (sector tracks 1–6 worked in order), Finviz earnings calendar for outside names, Earnings Whispers ticker pages read directly in the built-in browser (read 2026-12-13).*
+> *A 3% UP WEEK BEHIND US. The S&P 500 rose 3.33% (7,066.17 to 7,301.33), taking back the prior week's loss; the VIX closed at 17.39 (23.25 a week ago; 25.40 on Tuesday), the 10-year at 4.98% (4.88%) and the SOX +11.2%. Chips turned on a reported China export signal and Oracle (tech crew, issue #274). **Tracked prints split: ORCL beat its whisper and rose 24.0% on the week; NKE missed its whisper and fell 7.1% to a 13-year low (WSJ headline).** Two $10B+ names met the alert rule: **JBL (+22.5%, +21.0%) and LEN (-44.0% adjusted, -5.5%), issue #280.** **This week: no tracked names.** PAYX and KBH, both Tuesday Dec 22, are the board. U.S. markets are closed Friday Dec 25. Dates and estimates: yfinance `calendar` / `earnings_dates` for the 50 tracked names (sector tracks 1–6 worked in order), Finviz earnings calendar for outside names, Earnings Whispers ticker pages read directly in the built-in browser (read 2026-12-19).*
 
-**Week at a Glance:** 2 tracked (ORCL, NKE), 0 Big 7. **Whispers on all three headline pages:** ORCL $1.97 (+4.8%, unchanged), **MU $39.86 (+4.1%, new)**, **NKE $0.39 (+8.3%, new)**. Richest straddle: **ORCL ±15.0%**, then MU ±11.5%, JBL ±10.1% (thin).
+**Week at a Glance:** 0 tracked, 0 Big 7. **Whispers on both headline pages:** PAYX $1.30 (+0.8%, new), **KBH $1.15 (-3.4%, new; a whisper below consensus)**.
 
 | Date | Company | Ticker | Sector | EPS Est (yfinance consensus, range) | Revenue Est | Key Metric | Council Stake |
 |---|---|---|---|---|---|---|---|
-| **Mon Dec 14 (AMC, 4:10 PM)** | **Oracle** | **ORCL** | **Tech / software (tracked)** | **$1.89 calendar (1.81–2.04); `earnings_dates` $1.89; Finviz $1.89; EW $1.88** | **$21.32B (EW $21.31B)** | **RPO; OCI capex and funding; debt** | **$97.18, -0.4% W/W; -40.9% drift since Sep 10 (EW; was -40.7%). Beat 5/8, ±11.2% (widest mover of the 50). Whisper $1.97 (+4.8%) ✅ unchanged. Straddle ±15.0% to Dec 18 (was ±16.9%), 1.3x its norm; open interest flipped to puts (368 calls / 982 puts at the 97 strike; last week 1,204 calls / 389 puts). Headlines: "Is Oracle Stock Poised for a Rebound" (Zacks), "Investors seek balm in tech earnings after bruising week" (Reuters).** |
-| **Thu Dec 17 (AMC, 4:15 PM)** | **Nike** | **NKE** | **Consumer / apparel (tracked)** | **$0.39 calendar (0.30–0.53); `earnings_dates` $0.37; Finviz $0.38; EW $0.36 (was $0.34)** | **$11.11B (EW $11.11B)** | **Wholesale reset; China; tariffs; margin** | **$34.16, -1.7% W/W; +5.0% drift since Oct 1 (EW). Beat 8/8, ±7.7%. Whisper $0.39 (+8.3%) ✅ new (last week "-"). Straddle ±7.7% to Dec 18 (was ±10.4%), 1.0x its norm ⚠️ wide call quote (0.38–1.97) at the 34 strike; 691 calls / 641 puts.** |
-| Mon Dec 14 (AMC) | Abivax / Kestra / Dave & Buster's | ABVX / KMTS / PLAY | Mixed (outside) | -$0.92 / -$0.61 / -$1.45 | — / $0.03B / $0.45B | — | Same night as ORCL. |
-| Tue Dec 15 (AMC) | HEICO / Nordson / Worthington | HEI / NDSN / WOR | Industrials (outside) | $1.65 / $3.46 / $0.71 | $1.43B / $0.83B / $0.36B | Aerospace aftermarket | HEI ±7.1% ⚠️ 13 puts open; NDSN ±5.9% (Dec 18). |
-| Wed Dec 16 (BMO / AMC) | Jabil / Toro / ABM / Lennar / MillerKnoll | JBL / TTC / ABM / LEN / MLKN | Mixed (outside) | $4.05 / $0.98 / $1.25 / $1.42 / $0.46 | $11.01B / $1.11B / $2.37B / $8.71B / $0.99B | **AI server manufacturing (JBL)**; housing after TOL | JBL ±10.1% ⚠️ 3 calls / 16 puts open; LEN ±7.9% ⚠️ wide call quote. |
-| Thu Dec 17 (BMO) | Accenture / Cintas / General Mills / FactSet / CarMax | ACN / CTAS / GIS / FDS / KMX | Mixed (outside) | $3.94 / $1.37 / $0.93 / $5.01 / $0.42 | $19.35B / $3.03B / $4.71B / $0.64B / $6.62B | IT services; staples | ACN ±9.0%, FDS ±8.2%, GIS ±5.4% ⚠️ strike $1 off price, CTAS ±4.1% ⚠️ 0 calls open (Dec 18). |
-| **Thu Dec 17 (AMC)** | **Micron / BlackBerry / Scholastic** | **MU** / BB / SCHL | **Memory (outside)** / mixed | **$38.32 Finviz (EW $38.28 non-GAAP, was $37.95 GAAP); whisper $39.86 (+4.1%) new** | **$61.87B (EW $62.13B)** | **HBM pricing; AI memory** | **$756.75, +4.1% W/W (+6.6% Friday); -28.2% drift since Sep 30 (EW). Straddle ±11.5% (Dec 18; was ±14.7%; 400 calls / 283 puts). "Micron could bump Nvidia as the S&P 500's top profit grower this year" (MarketWatch headline). Same night as NKE.** |
-| Fri Dec 18 (BMO) | Carnival / Darden / Winnebago | CCL / DRI / WGO | Travel / restaurants / RVs (outside) | $0.22 / $2.26 / $0.33 | $6.47B / $3.27B / $0.65B | — | CCL ±6.4%, DRI ±6.1% (Dec 18, same-day expiry). |
+| **Tue Dec 22 (BMO, 8:30 AM)** | **Paychex** | **PAYX** | Industrials / payroll (outside) | **$1.28 calendar (1.24–1.30); Finviz $1.28; EW $1.29** | **$1.62B (EW $1.64B)** | Small-business hiring; NFP flag still carried | $109.81, -0.7% W/W; +0.1% drift since Sep 23 (EW). Confirmed (EW). Last print: "Missed Expectations, Reaffirms" (EW). Whisper $1.30 ✅ new. Straddle ±8.0% to Jan 15 (was ±9.1%; four weeks, not comparable; 1,410 calls / 434 puts at 110). |
+| **Tue Dec 22 (AMC, 4:10 PM)** | **KB Home** | **KBH** | Homebuilder (outside, $2.4B) | **$1.21 calendar (1.12–1.35); Finviz $1.21; EW $1.19** | **$1.56B (EW $1.53B)** | **Third builder after two alerts (TOL #268, LEN #280); orders, impairments, 2027 guide** | $39.52, -10.0% W/W; -16.2% drift since Sep 22 (EW). Confirmed (EW). **Whisper $1.15 (-3.4%) ✅ new, below the street.** Straddle ±12.1% to Jan 15 (49 calls / 565 puts at 40; four weeks, not comparable). Under $10B, so it cannot trigger the alert rule. |
+| Mon Dec 21 (AMC) | RF Industries | RFIL | Small cap (outside) | $0.20 | $0.02B | — | — |
 
-*Date and estimate changes since last week (yfinance, Finviz, Earnings Whispers, read 2026-12-13):* **NKE** yfinance calendar $0.39 (was $0.38), EW consensus $0.36 (was $0.34; the ⚠️ gap narrows to 2–3 cents), whisper $0.39 new. **MU** EW basis now non-GAAP $38.28 (was GAAP $37.95; flag closed), whisper $39.86 new, Finviz $38.32 (was $38.21). **ORCL** unchanged. **CCL** added to Fri Dec 18 (not on last week's list). **FDX**: not in Finviz's Dec 14–25 pull; yfinance shows Feb 2, 2027 — not checked further.
+*Date and estimate changes since last week (yfinance, Finviz, Earnings Whispers, read 2026-12-19):* **SNX** moves from Dec 23/24 to **Thu Jan 7 BMO, confirmed (EW)**; last week's Finviz date was a placeholder. **FUL** moves from Dec 23/24 to Jan 13 (yfinance) and is gone from Finviz's Dec 21–Jan 15 pull. **UXIN** dropped from the same pull. **KBH** Finviz $1.21 (was $1.22). **FDX** still Feb 2, 2027 (yfinance).
 
-**The Density Verdict:** 🟡 **Medium for the tracked list (ORCL, NKE), high for the market on Thursday Dec 17 (ACN, CTAS, GIS, FDS morning; MU, NKE night).** ORCL is the first tracked test of the debt worry, now with puts outnumbering calls at the strike.
+**The Density Verdict:** 🟢 **Low. Nothing tracked.** KBH is the one print with a question attached: whether the builder misses spread to a third name.
+
 
 ---
 
-## NEXT WEEK'S EARNINGS PREVIEW (Dec 21 – Dec 25)
+## NEXT WEEK'S EARNINGS PREVIEW (Dec 28 – Jan 1)
 
-> *Holiday week, no tracked names. Finviz lists six reporters for Dec 21–25, one over $20B.*
+> *No tracked names. Finviz lists a handful of reporters, all at its 12:00 "time not set" placeholder; yfinance puts the three largest in mid-January. Treat the week as empty until a date is confirmed. U.S. markets are closed Friday Jan 1.*
 
-| Date | Company | Ticker | Sector | EPS Est | Revenue Est | Key Metric | Council Stake |
+| Date (Finviz, unconfirmed ⚠️) | Company | Ticker | Sector | EPS Est | Revenue Est | Key Metric | Council Stake |
 |---|---|---|---|---|---|---|---|
-| Tue Dec 22 (BMO) | Paychex | PAYX | Industrials / payroll (outside) | $1.27 | $1.62B | Small-business hiring | $110.62, -4.9% W/W. Straddle ±9.1% to Jan 15 (four weeks; not comparable). |
-| Tue Dec 22 (AMC) | KB Home | KBH | Homebuilder (outside) | $1.22 | $1.56B | Third builder after TOL and LEN | Chain unreadable (no straddle). |
-| Wed Dec 23 / Thu Dec 24 (time not set) | H.B. Fuller / TD SYNNEX | FUL / SNX | Materials / IT distribution (outside) | $1.47 / $4.70 | $0.95B / $18.91B | — | SNX ±12.5% to Jan 15 ⚠️ thin (6 calls / 33 puts). SNX was an alert name in September (#117). ⚠️ Finviz time placeholder (12:00). |
-| Mon Dec 21 (AMC) | RF Industries / Uxin | RFIL / UXIN | Small caps | $0.20 / — | $0.02B / — | — | — |
+| Tue Dec 29 ⚠️ (yfinance: Jan 13) | Concentrix | CNXC | IT services (outside) | $2.71 Finviz / $2.92 yf | $2.48B | — | $1.8B. |
+| Wed Dec 30 ⚠️ (yfinance: Jan 19) | Progress Software | PRGS | Software (outside) | $1.52 Finviz / $1.37 yf | $0.25B | — | $1.2B; -21.5% W/W, cause not checked. |
+| Fri Jan 1 ⚠️ (market holiday; yfinance: Jan 21) | McCormick | MKC | Staples (outside) | $0.76 Finviz / $0.77 yf | $1.98B | — | $12.7B. The Finviz date cannot be right. |
+| Wed Dec 30 ⚠️ | Bassett / Maison / Idaho Copper / OptiPhi | BSET / MSS / COPR / OPHI | Small caps | $0.13 / $0.64 / -$0.07 / — | $0.08B / $0.02B / — / — | — | — |
 
-**The Density Verdict:** 🟢 **Low. Nothing tracked.**
+**The Density Verdict:** 🟢 **None worth planning around.**
 
-### Beyond the window (tracked)
+### Beyond the window
 
-Nothing tracked between Dec 18 and the next season. The banks open it Jan 12–15 (UNH Jan 12; JPM, WFC, MS, BLK Jan 14; BAC Jan 15), then GS Jan 19, NFLX Jan 19, SCHW and FCX Jan 21, TXN Jan 26. **Next dates for last week's reporters disagree by source ⚠️:** AVGO Mar 3 (yf, $4.26) vs. Mar 10 (EW, expected, $3.67); ADBE Mar 11 (yf, $7.32) vs. Mar 10 (EW, $5.65); COST Mar 4 (yf, $4.92) vs. Mar 11 (EW, $5.06). CRM Feb 24 (yf) vs. Mar 3 (EW) still open.
+**Jan 4–8, outside names over $10B:** RPM Tue Jan 5 (BMO, $1.27 Finviz / $1.25 yf), STZ Wed Jan 6 (AMC, $2.73 / $2.72; straddle ±6.4% to Jan 8 ⚠️ 4 calls / 0 puts open), **SNX Thu Jan 7 (BMO, confirmed, $6.01 yf; EW $5.64 is GAAP)**. PEP shows Jan 8 on Finviz but Feb 10 on yfinance ⚠️. DAL Jan 11 (Finviz) vs. Jan 13 (yfinance) ⚠️.
+
+**Tracked, the season opens Jan 12:** UNH Tue Jan 12 (BMO, $2.39; EW $2.37, expected); JPM Thu Jan 14 (BMO, $5.82; EW $5.91, **confirmed**); WFC ($1.83 calendar), MS ($2.81) and BLK ($15.28) Jan 14; BAC ($1.11) Jan 15; GS Jan 19; **NFLX Jan 21 (yfinance; was Jan 19)**, SCHW and FCX Jan 21; JNJ, BA, V and TXN Jan 26. First straddles: UNH ±7.1%, JPM ±6.1%, both to Jan 15.
+
+⚠️ **Do not use Finviz's January rows for the tracked banks and health names yet.** It puts JPM, WFC, GS, JNJ and UNH all on Jan 13 at the 12:00 placeholder, and its estimates look like last quarter's (UNH $4.14 is the October consensus; yfinance has $2.39).
+
+**Next dates that disagree by source ⚠️ (yfinance vs. Earnings Whispers, "expected"):** ORCL Mar 11 vs. Mar 15; NKE Mar 30 vs. Mar 18; COST Mar 4 vs. Mar 11; the Big 7 set is in the table below. Carried, not re-read on EW: AVGO Mar 3 vs. Mar 10, ADBE Mar 11 vs. Mar 10, CRM Feb 24 vs. Mar 3, DE Feb 11 vs. Feb 24.
+
 
 ---
 
 ## THE BIG 3 (+4): STATUS AND FORWARD LOOK
 
-> *Prices as of the Friday Dec 11 close (yfinance; W/W from dividend-adjusted closes vs. Dec 4). No Big 7 prints until late January. "Big 3" per project scope (MSFT, AAPL, META) shown first. Beat rate and average reaction: yfinance `earnings_dates` + daily closes (8 quarters, AMC/BMO-aware). Consensus: yfinance `earnings_dates` next row; calendar where it differs.*
+> *Prices as of the Friday Dec 18 close (yfinance; W/W from dividend-adjusted closes vs. Dec 11). "Big 3" per project scope (MSFT, AAPL, META) shown first. Beat rate and average reaction: yfinance `earnings_dates` + daily closes (8 quarters, AMC/BMO-aware). Consensus: yfinance, with Earnings Whispers beside it. **All seven EW pages were read this run (2026-12-19): none shows a whisper yet.***
 
-| Company | Ticker | Price (Dec 11) | W/W (vs Dec 4) | Next Earnings | Consensus EPS (yfinance) | Whisper (EW) | Last Print Surprise / Reaction | Beat Rate (8Q) | Avg Earnings-Day Move | Council Read |
+| Company | Ticker | Price (Dec 18) | W/W (vs Dec 11) | Next Earnings (yf / EW) | Consensus EPS (yf / EW) | Whisper (EW) | Last Print Surprise / Reaction | Beat Rate (8Q) | Avg Earnings-Day Move | Council Read |
 |---|---|---|---|---|---|---|---|---|---|---|
-| **Microsoft** | **MSFT** | **$439.91** | **-2.24%** | ~Jan 27, 2027 | Q2 $4.85 (4.78–4.97) | — (not read this run) | $4.89 vs. $4.72 (+3.6%); -0.16% | 8/8 | ±6.3% | *Second down week, smaller. Named an "AI winner" for 2027 by Wedbush's Ives (Stocktwits headline).* |
-| **Apple** | **AAPL** | **$338.65** | **-2.09%** | ~Jan 28, 2027 (yf) / Feb 1 (EW, last read Nov 14) ⚠️ | Q1 $2.92 (2.84–3.18) | — (not read) | $2.10 vs. $1.98 (+6.1%); -1.90% | 8/8 | ±2.5% | *Down with the tape.* |
-| **Meta** | **META** | **$687.34** | **+9.85%** | ~Jan 27, 2027 | Q4 $8.31 `earnings_dates` / $8.72 calendar ⚠️ | — (not read) | GAAP $3.83 vs. $5.42 (-29.3%); -6.98% (Oct 21) 🚨 #178 | 6/8 | ±7.8% | *The best of the seven in a 3% down week; the comm-services crew calls the cause disputed. Not earnings.* |
-| **Alphabet** | **GOOGL** | **$268.85** | **-5.72%** | ~Feb 3, 2027 | Q4 $3.19 / $3.25 calendar | — (not read) | GAAP $2.12 vs. $3.01 (-29.6%); -12.64% (Oct 28) 🚨 #191 | 7/8 | ±5.3% | *Gave back last week's gain and more.* |
-| **Amazon** | **AMZN** | **$252.39** | **-0.84%** | ~Feb 4, 2027 | Q4 $2.39 / $2.49 calendar | — (not read) | $1.89 vs. $1.96 (-3.6%); -1.41% (Oct 29) | 6/8 | ±5.6% | *Held.* |
-| **Tesla** | **TSLA** | **$349.17** | **-14.97%** | ~Jan 27, 2027 | Q4 $0.50 (0.36–0.88) | — (not read) | $0.48 vs. $0.45 (+6.7%); -3.08% (Oct 21) | 3/8 | ±5.4% | 🔥 *The worst of the seven: SpaceX merger talks ended (IBD, Stocktwits headlines). Not earnings; a larger week than any of its last eight prints.* |
-| **NVIDIA** | **NVDA** | **$127.53** | **-8.13%** | **Feb 24, 2027 (yf) / Feb 16 (EW, expected, last read Nov 21) ⚠️** | **Q4 $2.87 (2.54–3.11, low was 2.80); revenue $130.27B (was $130.83B)** | — (none shown on Nov 21) | $2.68 vs. $2.48 (+8.3%); -2.89% (Nov 18) | 8/8 | ±4.3% | 🔥 *Third down week; "Nvidia wipes out all of its gains since Jensen Huang's return as CEO" (MarketWatch), "down 48% from its peak" (Benzinga). New this week: a reported rental model for Vera Rubin that StoneX says shifts $31B of revenue and the low estimate cut to $2.54 (Stocktwits headline); China-loophole rules; Reuters and WSJ on Alice Huang and Megaspeed. **The 10-Q delay (#250) is still the open item; no restatement seen.*** |
+| **Microsoft** | **MSFT** | **$452.15** | **+2.78%** | Jan 27 / Jan 27 ✅ | Q2 $4.85 (4.78–4.97) / $4.86 | — (none shown) | $4.89 vs. $4.72 (+3.6%); -0.16% | 8/8 | ±6.3% | *First up week in three. The only one of the seven whose date agrees across sources. Citi cut its target; an IBD headline has it as a top 2027 pick.* |
+| **Apple** | **AAPL** | **$337.76** | **-0.26%** | Jan 28 / Feb 1 ⚠️ | Q1 $2.92 (2.84–3.18) / $2.94 | — (none shown) | $2.10 vs. $1.98 (+6.1%); -1.90% | 8/8 | ±2.5% | *The only decliner of the seven in a 3% up week.* |
+| **Meta** | **META** | **$712.46** | **+3.73%** | Jan 27 / Jan 20 ⚠️ | Q4 $8.31 `earnings_dates` / $8.72 calendar / $8.12 EW ⚠️ | — (none shown) | GAAP $3.83 vs. $5.42 (-29.3%); -6.98% (Oct 21) 🚨 #178 | 6/8 | ±7.8% | *Two strong weeks in a row (+9.9%, +3.7%). Three consensus figures, none reconciled.* |
+| **Alphabet** | **GOOGL** | **$282.49** | **+5.07%** | Feb 3 / Jan 27 ⚠️ | Q4 $3.19 / $3.25 calendar / $3.11 EW | — (none shown) | GAAP $2.12 vs. $3.01 (-29.6%); -12.64% (Oct 28) 🚨 #191 | 7/8 | ±5.4% | *Won back most of last week's 5.7% loss.* |
+| **Amazon** | **AMZN** | **$264.38** | **+4.75%** | Feb 4 / Jan 28 ⚠️ | Q4 $2.39 / $2.49 calendar / $2.47 EW | — (none shown) | $1.89 vs. $1.96 (-3.6%); -1.41% (Oct 29) | 6/8 | ±5.6% | *+13.7% drift since its print (EW), the best of the seven.* |
+| **Tesla** | **TSLA** | **$393.33** | **+12.65%** | Jan 27 / Jan 20 ⚠️ | Q4 $0.50 (0.36–0.88) / $0.24 EW (GAAP) | — (none shown) | $0.48 vs. $0.45 (+6.7%); -3.08% (Oct 21) | 3/8 | ±5.4% | *Recovered most of the SpaceX-talks drop (-15.0% the week before). Headlines, not earnings, both weeks.* |
+| **NVIDIA** | **NVDA** | **$141.22** | **+10.73%** | Feb 24 / Feb 16 ⚠️ | Q4 $2.87 (2.54–3.11) / $2.87; revenue $130.27B / $131.51B EW | — (none shown) | $2.68 vs. $2.48 (+8.1%); -2.89% (Nov 17) | 8/8 | ±4.3% | 🔥 *Up after three down weeks, +11.8% on Thursday alone; -11.3% since its print (EW). **✅ The late 10-Q is filed: SEC EDGAR lists it with a Dec 9, 2026 filing date. Last week's page wrongly called it still open.** Per Unite.AI's summary (filing text not read here): controls "not effective", no misstatement found, investigations still open.* |
 
-**Whisper note (flag narrowed for the upcoming board, kept everywhere else):** Earnings Whispers ticker pages, read directly 2026-12-13, show whispers for **ORCL ($1.97), NKE ($0.39, new) and MU ($39.86, new)** — every headline page this week. Result pages read for AVGO, ADBE, COST and TOL (headlines only). The Big 7 pages were not read (no Big 7 print before Jan 27). Single public source, not cross-checked against Bloomberg; sentiment fields require a subscription. **Other outside names still require an external feed refresh (Earnings Whispers subscription, Bloomberg).**
+**Whisper note (flag narrowed for the upcoming board, kept everywhere else):** Earnings Whispers ticker pages, read directly 2026-12-19, show whispers for **PAYX ($1.30) and KBH ($1.15)**. None yet for the Big 7, UNH, JPM or SNX. Single public source, not cross-checked against Bloomberg; sentiment fields require a subscription. **Other names still require an external feed refresh (Earnings Whispers subscription, Bloomberg).**
 
-**Implied-move note (flag kept, stand-in only):** No CBOE or Bloomberg feed. Stand-in: at-the-money straddle on the first expiry after each print, Yahoo option chain at the Friday Dec 11 close, as % of price. They cover extra trading days, **overstate the earnings-day move, and need a CBOE refresh the week of each print.**
+**Implied-move note (flag kept, stand-in only):** No CBOE or Bloomberg feed. Stand-in: at-the-money straddle on the first expiry after each print, Yahoo option chain at the Friday Dec 18 close, as % of price. They cover extra trading days, **overstate the earnings-day move, and need a CBOE refresh the week of each print.**
+
 
 ---
 
 ## SECTOR EARNINGS DENSITY
 
-> *Windows: Dec 14 – Dec 18 and Dec 21 – Dec 25. Tracked names in **bold**; outside names in parentheses.*
+> *Windows: Dec 21 – Dec 25 and Dec 28 – Jan 1. Tracked names in **bold** (none); outside names in parentheses; ⚠️ = Finviz placeholder date that yfinance contradicts.*
 
-| Sector | This Week (Dec 14 – Dec 18) | Next Week (Dec 21 – Dec 25) | Density Score |
+| Sector | This Week (Dec 21 – Dec 25) | Next Week (Dec 28 – Jan 1) | Density Score |
 |---|---|---|---|
-| Technology / semis | **ORCL (Dec 14)**; (MU, ACN, JBL, BB, ARQQ, ELVA) | (SNX, RFIL) | 🔴 **High, then low: ORCL and MU** |
-| Communication Services | (ZDGE) | — | 🟢 **None to speak of** |
-| Financials | (FDS) | — | 🟢 **Low, then none** |
-| Healthcare | (ABVX, KMTS, NMTC) | — | 🟢 **Low, then none** |
-| Industrials | (HEI, NDSN, CTAS, TTC, ABM, IA) | (PAYX) | 🟡 **Medium, then low** |
-| Consumer Discretionary | **NKE (Dec 17)**; (LEN, KMX, CCL, DRI, WGO, PLAY, MLKN, VNCE, EH) | (KBH, UXIN) | 🟡 **Medium: NKE, then housing (KBH)** |
-| Consumer Staples | (GIS, AVO, OGI) | — | 🟢 **Low, then none** |
-| Energy | (FCEL) | — | 🟢 **Low** |
-| Materials | (WOR) | (FUL) | 🟢 **Low** |
+| Technology / semis | (RFIL) | (CNXC ⚠️, PRGS ⚠️, OPHI) | 🟢 **Low** |
+| Communication Services | — | — | 🟢 **None** |
+| Financials | — | — | 🟢 **None until Jan 14** |
+| Healthcare | — | — | 🟢 **None until UNH Jan 12** |
+| Industrials | (PAYX) | — | 🟢 **Low** |
+| Consumer Discretionary | (KBH) | (BSET) | 🟡 **Low count, but the housing question sits here** |
+| Consumer Staples | — | (MKC ⚠️, MSS) | 🟢 **Low** |
+| Energy | — | — | 🟢 **None** |
+| Materials | — | (COPR) | 🟢 **None to speak of** |
 | Real Estate | — | — | 🟢 **None** |
 | Utilities / power | — | — | 🟢 **None** |
 
-**The Sector Density Verdict:** ORCL / MU / NKE week, then the holiday lull. After Dec 18 nothing tracked until UNH on Jan 12.
+**The Sector Density Verdict:** Two nearly empty weeks: 0 of 50 tracked names. Density returns Jan 12–15, when six tracked names (UNH, JPM, WFC, MS, BLK, BAC) report in four days.
+
 
 ---
 
@@ -94,135 +99,141 @@ Nothing tracked between Dec 18 and the next season. The banks open it Jan 12–1
 
 ### Upcoming prints: whisper numbers found this week
 
-> *Source: Earnings Whispers ticker pages, read directly in the built-in browser 2026-12-13. Single source, not cross-checked against Bloomberg.*
+> *Source: Earnings Whispers ticker pages, read directly in the built-in browser 2026-12-19. Single source, not cross-checked against Bloomberg.*
 
 | Company | Ticker | Report Date | Consensus (Earnings Whispers) | Consensus (yfinance / Finviz) | Whisper EPS | Whisper vs. Consensus | Read |
 |---|---|---|---|---|---|---|---|
-| **Nike** | **NKE** | **Dec 17** | $0.36 | $0.39 calendar / $0.38 Finviz | **$0.39** | **+$0.03 (+8.3%)** | 🟡 ✅ **New; widest tracked gap in percent, but only at yfinance's own calendar figure** |
-| **Oracle** | **ORCL** | **Dec 14** | $1.88 (non-GAAP) | $1.89 calendar / $1.89 Finviz | **$1.97** | **+$0.09 (+4.8%)** | 🟡 Unchanged; stock -40.9% since its last print (EW) |
-| Micron | MU | Dec 17 | $38.28 (non-GAAP) | $38.32 Finviz / $38.32 calendar | **$39.86** | +$1.58 (+4.1%) | 🟡 ✅ New; outside name |
+| KB Home | KBH | Dec 22 (AMC) | $1.19 | $1.21 / $1.21 | **$1.15** | **-$0.04 (-3.4%)** | 🔴 ✅ New; below every consensus on the page, after two builder misses |
+| Paychex | PAYX | Dec 22 (BMO) | $1.29 | $1.28 / $1.28 | **$1.30** | +$0.01 (+0.8%) | 🟢 ✅ New; a penny |
 
-*Not checked: other outside names. **These still require an external feed (Earnings Whispers subscription, Bloomberg).***
+*No whisper shown yet: the Big 7, UNH, JPM, SNX. Not checked: other names. **These still require an external feed (Earnings Whispers subscription, Bloomberg).***
 
-### Last week's prints (Dec 7 – Dec 11): whisper vs. actual
+### Last week's prints (Dec 14 – Dec 18): whisper vs. actual
 
-> *Whispers captured on this page on 2026-12-05, before the prints. Actuals: yfinance `earnings_dates` (adjusted EPS), Finviz beside them; 1-day reactions match to the hundredth. Result headlines: Earnings Whispers result pages, read 2026-12-13.*
+> *Whispers captured on this page on 2026-12-13, before the prints. Actuals: adjusted EPS; 1-day reactions from yfinance closes match Finviz to the hundredth. Result headlines: Earnings Whispers result pages, read 2026-12-19.*
 
 | Company | Ticker | Report Date | Consensus EPS (EW) | Whisper EPS | Actual EPS | Surprise vs Consensus (yf) | vs. Whisper | Stock Reaction (day; W/W) | Verdict |
 |---|---|---|---|---|---|---|---|---|---|
-| **Broadcom** | **AVGO** | **Dec 9 (AMC)** | $3.82 | $3.89 | **$3.91** | **+2.1%** | **+0.5%** | **+1.99%; +10.6% W/W** | 🟢 **"Beat Expectations, Sees Revenue Above Estimates" (EW). Revenue $35.44B vs. $34.89B (+1.6%). The only tracked name up on the week, and the best week of the 50 (META +9.9% next)** |
-| **Adobe** | **ADBE** | **Dec 9 (AMC)** | $6.32 | $6.36 | **$6.38** | **+0.8%** | **+0.3%** | **-1.96%; -4.9% W/W** | 🟡 **"Beat Expectations, Provides Mixed Guidance" (EW)** |
-| **Costco** | **COST** | **Dec 10 (AMC)** | $4.90 | $4.95 | **$5.66** | **+14.5% (Finviz +14.4%)** | **+14.3%** | **-1.64%; -5.1% W/W** | 🔴 **⚠️ EW headline: "Missed Expectations", although $5.66 tops every consensus on the page — basis flag, unresolved. "Costco Stock Falls As Investors Digest Earnings Beat, Surging Sales" (IBD)** |
+| **Oracle** | **ORCL** | **Dec 14 (AMC)** | $1.88 | $1.97 | **$2.04** | **+7.9% (Finviz +8.1%)** | **+3.6%** | **+9.86%; +24.0% W/W** | 🟢 **"Beat Expectations, Raises Guidance to be Closer to Estimates" (EW). Revenue $22.09B vs. $21.32B (+3.6%). The best week of the 50** |
+| **Nike** | **NKE** | **Dec 17 (AMC)** | $0.36 | $0.39 | **$0.37** | **0.0% (Finviz -4.1% on $0.39)** | **-5.1%** | **-6.65%; -7.1% W/W** | 🔴 **"Missed Expectations, Reaffirms" (EW). Revenue $11.02B vs. $11.11B (-0.8%). Greater China -29% (issue #276)** |
+| Micron (outside) | MU | Dec 17 (AMC) | $38.28 | $39.86 | **$39.93** | +3.7% (Finviz) | +0.2% | -6.22%; +6.6% W/W | 🟡 "Beat Expectations, Guides Above Estimates" (EW), and sold |
 
 > 🟢 **Sandbag confirmed** = consensus beat + stock rally
 > 🔴 **Trap / miss confirmed** = the number or the narrative drove an adverse move
 > 🟡 **Mixed / partial** = miss or beat on one line, muted or delayed reaction
 
-**Marky's Interpretation:** Three whispers captured in advance; the whisper was closer than the street on all three. Running tally: 46 of 66. As a stock signal it worked once (AVGO, a small whisper beat and a 10.6% week) and failed twice (ADBE beat its whisper and fell; COST beat by 14% and fell). I had no lean on any of the three; that held. This week's widest gap is NKE at +8.3%, a three-cent gap on a 39-cent number, so I give it little weight. ORCL's +4.8% is unchanged for two weeks while the open interest flipped to puts.
+**✅ How Earnings Whispers scores a "miss" (closes last week's COST flag).** The percentage on its result pages fits the surprise against the *whisper*, not the consensus (my inference; EW does not say so on the page): ORCL +3.6%, NKE -5.1% and MU +0.2% all reproduce from the table above. COST shows -0.4%, which is $4.93 against the $4.95 whisper. Costco's $5.66 included $0.73 of disclosed one-time items ($0.26 tariff refunds, $0.34 special-dividend tax benefit, $0.13 stock-compensation tax benefit; press coverage, 8-K not read), and $5.66 less $0.73 is $4.93. **So last week's "+14.3% vs. whisper" for COST should read -0.4%, and the +14.5% surprise was one-time items.**
+
+**Marky's Interpretation:** Three whispers captured in advance; the whisper was closer than the street on ORCL and MU, the street closer on NKE. Running tally: 48 of 69 (COST still counts for the whisper on the $4.93 basis: two cents off against three). As a stock signal the direction worked on both tracked names: ORCL beat it and rose, NKE missed it and fell. MU beat it and fell. One week, three names; I do not read more into it. KBH's whisper sits under consensus; I have kept no record of how those resolve.
+
 
 ---
 
 ## HISTORICAL BEAT RATES
 
-> *8-quarter window via yfinance `earnings_dates`; average earnings-day move = mean absolute close-to-close reaction (AMC: report-day close → next close; BMO: prior close → report-day close). Strict beat = reported EPS above estimate; yfinance's reported EPS can be GAAP (flagged). Refreshed 2026-12-13 for all 50 tracked names; shown for the two-week board, last week's reporters and names whose figure changed.*
+> *8-quarter window via yfinance `earnings_dates`; average earnings-day move = mean absolute close-to-close reaction (AMC: report-day close → next close; BMO: prior close → report-day close). Strict beat = reported EPS above estimate; yfinance's reported EPS can be GAAP (flagged). Refreshed 2026-12-19 for all 50 tracked names.*
 
 | Company | Ticker | Beat Rate (8Q) | Avg Earnings-Day Move | Latest Print / Note |
 |---|---|---|---|---|
-| **Oracle** | **ORCL** | **62.5% (5/8)** | ±11.2% | Sep 10 +10.5%, -1.7%. Widest mover of the 50 |
-| **Nike** | **NKE** | **100.0% (8/8)** | ±7.7% | Oct 1 +9.9% yf (EW: in line, guides below), -3.6% |
 | *Reported last week (new print in the window):* | | | |
-| **Broadcom** | **AVGO** | **100.0% (8/8)** | ±9.8% (was ±10.8%) | Dec 9 +2.1%, +2.0%. ⚠️ `earnings_dates` still carries an empty Sep 2 row (the stale-row flag is now behind the latest print, not ahead of it) |
-| **Adobe** | **ADBE** | **100.0% (8/8)** | ±4.9% (was ±6.4%) | Dec 9 +0.8%, -2.0% |
-| **Costco** | **COST** | **75.0% (6/8)** | ±2.8% (was ±2.6%) | Dec 10 +14.5%, -1.6% |
-| *Reported in October – early December (unchanged this run):* | | | |
-| **Microsoft / Apple / Alphabet / Meta / Amazon / Tesla / NVIDIA** | **MSFT / AAPL / GOOGL / META / AMZN / TSLA / NVDA** | 8/8 / 8/8 / 7/8 / 6/8 / 6/8 / 3/8 / 8/8 | ±6.3% / ±2.5% / ±5.3% / ±7.8% / ±5.6% / ±5.4% / ±4.3% | — |
-| **Salesforce / AMD / Qualcomm / Texas Instruments** | **CRM / AMD / QCOM / TXN** | 8/8 / 6/8 / 7/8 / 6/8 | ±6.0% / ±7.6% / ±7.5% / ±8.4% | CRM -8.7%, AMD -6.8% W/W, not prints |
-| **UnitedHealth / Eli Lilly / J&J / AbbVie / Merck / Pfizer / Thermo / Abbott** | **UNH / LLY / JNJ / ABBV / MRK / PFE / TMO / ABT** | 5/8 / 7/8 / 7/8 / 7/8 / 8/8 / 8/8 / 8/8 / 3/8 | ±8.0% / ±8.1% / ±2.3% / ±2.9% / ±2.5% / ±2.3% / ±5.0% / ±5.4% | UNH reports first, Jan 12 |
-| **Banks and payments: JPM / BAC / WFC / GS / MS / BLK / SCHW / V / MA** | **JPM / BAC / WFC / GS / MS / BLK / SCHW / V / MA** | 6/8 / 7/8 / 6/8 / 8/8 / 8/8 / 8/8 / 7/8 / 8/8 / 8/8 | ±2.1% / ±2.7% / ±4.5% / ±3.3% / ±3.1% / ±4.1% / ±2.3% / ±1.9% / ±2.5% | Next prints Jan 14–28; WFC -6.2% W/W |
-| **Home Depot / McDonald's / Starbucks / Target / Walmart** | **HD / MCD / SBUX / TGT / WMT** | 4/8 / 5/8 / 4/8 / 7/8 / 6/8 | ±2.3% / ±2.8% / ±3.5% / ±4.5% / ±4.6% | TGT -7.1%, SBUX -6.0% W/W, not prints |
-| **Exxon / Chevron / Caterpillar / Deere / Boeing / Honeywell / Linde / Freeport** | **XOM / CVX / CAT / DE / BA / HON / LIN / FCX** | 7/8 / 7/8 / 6/8 / 6/8 / 4/8 / 8/8 / 8/8 / 8/8 | ±1.2% / ±2.2% / ±5.6% / ±5.8% / ±4.9% / ±4.9% / ±2.1% / ±3.8% | CAT -9.6%, CVX -6.5%, XOM -6.0% W/W, not prints |
-| **Netflix / Disney / AT&T / Verizon** | **NFLX / DIS / T / VZ** | 6/8 / 8/8 / 6/8 / 7/8 | ±6.4% / ±5.5% / ±3.2% / ±3.8% | NFLX +6.7% W/W, not a print |
+| **Oracle** | **ORCL** | **75.0% (6/8)** (was 5/8) | ±11.6% (was ±11.2%) | Dec 14 +7.9%, +9.9%. Still the widest mover of the 50 |
+| **Nike** | **NKE** | **87.5% (7/8)** (was 8/8) | ±8.5% (was ±7.7%) | Dec 17 $0.37 vs. $0.37 on yfinance: in line, so not a strict beat; -6.7% |
+| *Reported the week before (unchanged):* | | | |
+| **Broadcom / Adobe / Costco** | **AVGO / ADBE / COST** | 8/8 / 8/8 / 6/8 | ±9.8% / ±4.9% / ±2.8% | AVGO +11.5% W/W, not a print. ⚠️ COST's Dec 10 beat counts $0.73 of one-time items; on $4.93 it is a one-cent miss (5/8). AVGO's empty Sep 2 row persists |
+| *Reported in October – early December (no new prints this run):* | | | |
+| **Microsoft / Apple / Alphabet / Meta / Amazon / Tesla / NVIDIA** | **MSFT / AAPL / GOOGL / META / AMZN / TSLA / NVDA** | 8/8 / 8/8 / 7/8 / 6/8 / 6/8 / 3/8 / 8/8 | ±6.3% / ±2.5% / ±5.4% / ±7.8% / ±5.6% / ±5.4% / ±4.3% | — |
+| **Salesforce / AMD / Qualcomm / Texas Instruments** | **CRM / AMD / QCOM / TXN** | 8/8 / 6/8 / 7/8 / 6/8 | ±6.0% / ±7.6% / ±7.5% / ±8.4% | AMD +22.0%, TXN +8.7%, QCOM +8.5%, CRM -3.9% W/W, not prints |
+| **UnitedHealth / Eli Lilly / J&J / AbbVie / Merck / Pfizer / Thermo / Abbott** | **UNH / LLY / JNJ / ABBV / MRK / PFE / TMO / ABT** | 5/8 / 7/8 / 7/8 / 7/8 / 8/8 / 8/8 / 8/8 / 3/8 | ±8.0% / ±8.1% / ±2.3% / ±2.9% / ±2.5% / ±2.3% / ±5.0% / ±5.4% | UNH reports first, Jan 12. PFE -7.3% W/W, the worst of the 50: guided 2027 lower (issue #275), not a print |
+| **Banks and payments: JPM / BAC / WFC / GS / MS / BLK / SCHW / V / MA** | **JPM / BAC / WFC / GS / MS / BLK / SCHW / V / MA** | 6/8 / 7/8 / 6/8 / 8/8 / 8/8 / 8/8 / 7/8 / 8/8 / 8/8 | ±2.1% / ±2.7% / ±4.5% / ±3.3% / ±3.1% / ±4.1% / ±2.3% / ±1.9% / ±2.5% | Next prints Jan 14–28. GS +3.8%, MS and WFC +3.7% W/W |
+| **Home Depot / McDonald's / Starbucks / Target / Walmart** | **HD / MCD / SBUX / TGT / WMT** | 4/8 / 5/8 / 4/8 / 7/8 / 6/8 | ±2.3% / ±2.8% / ±3.5% / ±4.5% / ±4.6% | HD -4.0% W/W, not a print |
+| **Exxon / Chevron / Caterpillar / Deere / Boeing / Honeywell / Linde / Freeport** | **XOM / CVX / CAT / DE / BA / HON / LIN / FCX** | 7/8 / 7/8 / 6/8 / 6/8 / 4/8 / 8/8 / 8/8 / 8/8 | ±1.2% / ±2.2% / ±5.6% / ±5.8% / ±4.9% / ±4.9% / ±2.1% / ±3.8% | CAT +7.8%, BA -2.2% W/W, not prints |
+| **Netflix / Disney / AT&T / Verizon** | **NFLX / DIS / T / VZ** | 6/8 / 8/8 / 6/8 / 7/8 | ±6.4% / ±5.5% / ±3.2% / ±3.8% | NFLX date moves to Jan 21 (was Jan 19). T +4.8%, VZ +4.6% W/W, not prints |
 
-**Cecil's Interpretation:** Three tracked names reported; all three beat and the beat rates held (AVGO and ADBE 8/8, COST 6/8). Across Finviz's 13 $10B+ reporters for Dec 7–11, **11 beat (85%)**, up from 80%, and the average day was **+2.5%** in a week the index fell 3.2%. The spread: CHWY +28.3% (on a beat of 0.2%) and SAIL +11.1% at one end, CIEN -11.6% (a 9% miss) and AZO -6.7% (a 6.5% beat) at the other.
+**Cecil's Interpretation:** Two tracked names reported: one beat, one in line at best. Across Finviz's 13 $10B+ reporters for Dec 14–18 (HEI's two share classes counted once), **10 beat (77%)**, down from 85%; the misses were LEN, NKE and DRI. The average day was **+1.6%** in a week the index rose 3.3%, and without JBL's +21.0% it was about zero. Beating was not enough: MU, HEI, ACN and FDS all beat and fell.
+
 
 ---
 
 ## IMPLIED MOVES
 
-> *Live implied moves from CBOE, Bloomberg or OPRA are still not available; that flag stays. Stand-in: at-the-money straddle (call mid + put mid, as % of price) on the first listed expiry after the print, Yahoo Finance option chain at the Friday Dec 11 close. Limits: delayed retail quotes; covers every trading day to expiry, not only the print; thin open interest noted. Treat each as an upper bound and confirm against CBOE before sizing. **"Hist. Avg Move" is realized (yfinance, 8 quarters).***
+> *Live implied moves from CBOE, Bloomberg or OPRA are still not available; that flag stays. Stand-in: at-the-money straddle (call mid + put mid, as % of price) on the first listed expiry after the print, Yahoo Finance option chain at the Friday Dec 18 close. Limits: delayed retail quotes; covers every trading day to expiry, not only the print; thin open interest noted. Treat each as an upper bound and confirm against CBOE before sizing. **"Hist. Avg Move" is realized (yfinance, 8 quarters).***
 
 ### Upcoming
 
 | Company | Ticker | Report Date | Straddle-Implied Move (expiry) | Last Week's Figure | Hist. Avg Move (8Q, realized) | Signal |
 |---|---|---|---|---|---|---|
-| **Oracle** | **ORCL** | **Dec 14** | ±15.0% (Dec 18) | ±16.9% | ±11.2% | 🔴 1.3x, the richest tracked straddle; the book flipped from 3:1 calls to 3:1 puts at the strike |
-| **Nike** | **NKE** | **Dec 17** | ±7.7% (Dec 18) ⚠️ wide call quote | ±10.4% | ±7.7% | 🟢 1.0x; came in 2.7 points |
-| MU | MU | Dec 17 | ±11.5% (Dec 18) | ±14.7% | — | Largest outside print |
-| ACN / FDS / GIS / CTAS | — | Dec 17 (BMO) | ±9.0% / ±8.2% / ±5.4% ⚠️ / ±4.1% ⚠️ (Dec 18) | ±10.1% / — / ±7.0% / ±6.5% | — | GIS strike $1 off price; CTAS 0 calls open |
-| JBL / LEN | JBL / LEN | Dec 16 | ±10.1% ⚠️ / ±7.9% ⚠️ (Dec 18) | ±11.5% / ±9.0% | — | JBL 3 calls / 16 puts open; LEN wide call quote |
-| HEI / NDSN | HEI / NDSN | Dec 15 | ±7.1% ⚠️ / ±5.9% (Dec 18) | ±8.0% / — | — | HEI 13 puts open |
-| CCL / DRI | CCL / DRI | Dec 18 | ±6.4% / ±6.1% (Dec 18, same-day) | — / ±6.6% | — | Same-day expiry: closest to a one-day price |
-| PAYX / SNX | PAYX / SNX | Dec 22 / Dec 24 | ±9.1% / ±12.5% ⚠️ (Jan 15) | — | — | Four-week expiries; not comparable |
-
-The straddles came in again (0.5 to 2.7 points on the names carried) while the VIX rose from 21.67 to 23.25: the first week the Yahoo quotes moved against the index's volatility. Partly expiry: last week's figures included five or more sessions after some prints; this week's Dec 18 expiry sits closer to the ORCL, NKE and MU dates.
+| KB Home | KBH | Dec 22 | ±12.1% (Jan 15) | unreadable | — | Four-week expiry, not comparable; 49 calls / 565 puts open |
+| Paychex | PAYX | Dec 22 | ±8.0% (Jan 15) | ±9.1% | — | Four-week expiry, not comparable |
+| Constellation Brands | STZ | Jan 6 | ±6.4% (Jan 8) ⚠️ 4 / 0 open | — | — | Almost no open interest |
+| TD SYNNEX | SNX | Jan 7 | ±10.2% (Jan 15) ⚠️ 7 / 0 open | ±12.5% (old date) | — | Alert name in September (#117) |
+| **UnitedHealth** | **UNH** | **Jan 12** | ±7.1% (Jan 15) | — | ±8.0% | 🟢 0.9x, with almost four weeks in the price; liquid (12,011 / 6,116 open) |
+| **JPMorgan** | **JPM** | **Jan 14** | ±6.1% (Jan 15) | — | ±2.1% | Four weeks of market risk in the quote; the ratio means nothing yet |
 
 ### Last week: what was priced vs. what happened
 
-> *Straddles as printed on this page at the Dec 4 close. Realized: 1-day reaction, Finviz; tracked names verified against yfinance closes.*
+> *Straddles as printed on this page at the Dec 11 close (all Dec 18 expiry). Realized: 1-day reaction, Finviz; tracked names verified against yfinance closes.*
 
-| Company | Ticker | Report Date | Straddle-Implied (Dec 4 close) | Realized Move (day) | Multiple of Priced | Signal |
+| Company | Ticker | Report Date | Straddle-Implied (Dec 11 close) | Realized Move (day) | Multiple of Priced | Signal |
 |---|---|---|---|---|---|---|
-| Synopsys | SNPS | Dec 8 | ±10.1% ⚠️ 1 / 1 open | +8.94% | 0.89x | 🟡 Closest to its price |
-| Ciena | CIEN | Dec 10 | ±15.3% ⚠️ 5 / 5 open | -11.61% | 0.76x | 🟡 |
-| **Costco** | **COST** | Dec 10 | ±3.7% | -1.64% | 0.44x | 🟢 |
-| Lululemon | LULU | Dec 8 | ±11.3% | +3.66% | 0.32x | 🟢 |
-| **Adobe** | **ADBE** | Dec 9 | ±10.2% | -1.96% | 0.19x | 🟢 |
-| **Broadcom** | **AVGO** | Dec 9 | ±10.8% | +1.99% | 0.18x | 🟢 (but +10.6% on the week) |
-| AZO / TOL / CASY | AZO / TOL / CASY | Dec 7–8 | ±6.4% / ±7.1% / ±9.3% (Dec 18) | -6.74% / -5.48% / +2.42% | n/a | Two-week expiries; not comparable |
+| **Jabil** | **JBL** | Dec 16 | ±10.1% ⚠️ 3 / 16 open | **+20.99%** | **2.08x** | 🔴 **Outside, by double** |
+| Carnival | CCL | Dec 18 | ±6.4% | +6.51% | 1.02x | 🔴 At its price |
+| Darden | DRI | Dec 18 | ±6.1% | +5.99% | 0.98x | 🟡 At its price |
+| Cintas | CTAS | Dec 17 | ±4.1% ⚠️ 0 calls | +3.58% | 0.87x | 🟡 |
+| **Nike** | **NKE** | Dec 17 | ±7.7% ⚠️ wide quote | -6.65% | 0.86x | 🟡 |
+| HEICO | HEI | Dec 15 | ±7.1% ⚠️ thin | -5.86% | 0.83x | 🟡 |
+| Lennar | LEN | Dec 16 | ±7.9% ⚠️ wide quote | -5.49% | 0.69x | 🟢 (-15.7% on the week) |
+| **Oracle** | **ORCL** | Dec 14 | ±15.0% | +9.86% | 0.66x | 🟢 on the day; **+24.0% on the week went through it** |
+| Micron | MU | Dec 17 | ±11.5% | -6.22% | 0.54x | 🟢 |
+| Accenture / Nordson | ACN / NDSN | Dec 17 / Dec 15 | ±9.0% / ±5.9% | -3.13% / +2.04% | 0.35x / 0.35x | 🟢 |
+| General Mills / FactSet | GIS / FDS | Dec 17 | ±5.4% ⚠️ / ±8.2% | +1.68% / -2.38% | 0.31x / 0.29x | 🟢 |
 
-**Marky's Interpretation:** Six comparable straddles; the stock stayed inside all six. Average realized move 5.0% against 10.2% priced: 49%, up from last week's record-low 24%. The two closest calls were both on thin books (SNPS 0.89x, CIEN 0.76x). The week's largest $10B+ moves were again in names I did not price: CHWY +28.3%, SAIL +11.1%.
+**Marky's Interpretation:** Thirteen comparable straddles; eleven held, two did not (JBL by double, CCL by a hair). Average realized move 6.2% against 8.0% priced: 77%, the highest of the last three weeks (24%, 49%). Without JBL it is 63%.
 
-**My call, scored:** I said AVGO at 1.0x was the only tracked straddle not above its norm and I had no lean; it moved 0.18x on the day and 10.6% on the week, so the straddle was right about the print and blind to the week. I said ORCL's call-heavy book was not a lean; it is now put-heavy, which I also do not lean on. For this week: ORCL 1.3x its norm, NKE 1.0x on a wide quote. No lean on either print.
+**My call, scored:** I had no lean on ORCL or NKE, so there is nothing to score. Worth recording: ORCL's book had flipped to 982 puts against 368 calls at the strike, and the stock rose 24%. Had I followed the flip I would have been wrong. No lean on KBH or PAYX; their quotes carry four weeks of time.
+
 
 ---
 
-## NOTABLE SURPRISES — SINCE THE LAST UPDATE (Dec 7 – Dec 11)
+## NOTABLE SURPRISES — SINCE THE LAST UPDATE (Dec 14 – Dec 18)
 
-> *EPS/price data via the Finviz earnings calendar for Dec 7 – Dec 11 (79 rows in one pull, not truncated; adjusted EPS, 1-day reaction). Tracked rows show yfinance figures with Finviz beside them. Narrative: Finviz news headlines (headlines only; articles not opened) and Earnings Whispers result headlines. The alert rule is beat/miss above 15% with a move above 5%, $10B+ names.*
+> *EPS/price data via the Finviz earnings calendar for Dec 14 – Dec 18 (50 rows in one pull, not truncated; adjusted EPS, 1-day reaction). Tracked rows show yfinance figures with Finviz beside them. Narrative: company releases and press coverage where named, otherwise Finviz news headlines (headlines only). The alert rule is beat/miss above 15% with a move above 5%, $10B+ names.*
 
 | Company | Ticker | Date | EPS Est | Reported | Surprise | Stock Reaction | Council Lesson |
 |---|---|---|---|---|---|---|---|
-| **Toll Brothers** | **TOL** | **Dec 7 (AMC)** | **$4.86** | **$4.11** | **-15.4%** | **-5.48% next session** | 🚨 **ALERT-TRIGGERING ($12.7B), issue #268.** Revenue +3.5%; "Missed Consensus Estimates, Sees Revenue Below Estimates" (EW). LEN Dec 16 and KBH Dec 22 next. |
-| **Broadcom** | **AVGO** | **Dec 9 (AMC)** | **$3.83 (Finviz $3.83)** | **$3.91** | **+2.1% (Finviz +2.1%)** | **+1.99% next session; +10.6% W/W; close $350.80** | **TRACKED.** Revenue $35.44B vs. $34.89B. "Sees Revenue Above Estimates" (EW). Beat the $3.89 whisper by 0.5%. "AI infrastructure wins while consumer and software guidance disappoints" (Investing.com weekly headline). |
-| **Costco** | **COST** | **Dec 10 (AMC)** | **$4.94 (Finviz $4.95)** | **$5.66** | **+14.5% (Finviz +14.4%)** | **-1.64% next session; -5.1% W/W; close $1,048.88** | **TRACKED. Not alert-triggering: EPS leg 0.5 points short, move leg not met.** Revenue $75.77B vs. $74.90B (+1.2%). ⚠️ EW scores it "Missed Expectations" (basis unresolved; a one-time item is possible but not sourced). |
-| **Adobe** | **ADBE** | **Dec 9 (AMC)** | **$6.33 (Finviz $6.33)** | **$6.38** | **+0.8%** | **-1.96% next session; -4.9% W/W; close $207.89** | **TRACKED.** "Provides Mixed Guidance" (EW). Revenue +0.5%. |
-| **Chewy** | **CHWY** | **Dec 9 (BMO)** | **$0.19** | **$0.19** | **+0.2%** | **+28.25%** | **Invisible to the rule.** The largest $10B+ reaction of the week, on an in-line quarter; a $200M buyback from BC Partners the same week (Investing.com headline). |
-| **Ciena** | **CIEN** | **Dec 10 (BMO)** | **$2.08** | **$1.89** | **-9.0%** | **-11.61%** | **Invisible to the rule.** The largest $10B+ decline; optical-for-AI missed on EPS with revenue +2.3%. |
-| **SailPoint / Synopsys / AutoZone** | **SAIL / SNPS / AZO** | **Dec 8** | **$0.08 / $4.12 / $35.21** | **$0.08 / $4.42 / $37.51** | **+0.3% / +7.2% / +6.5%** | **+11.12% / +8.94% / -6.74%** | **Invisible to the rule:** under the EPS line, over the move line. |
-| **Lululemon** | **LULU** | **Dec 8 (AMC)** | **$1.11 Finviz (yf $2.21 ⚠️)** | **$1.74** | **+56.1%** | **+3.66%** | EPS leg met, move leg not ($10.8B). The $1.01–$2.21 basis flag stays open. |
-| **Sunbelt / Casey's / GameStop** | **SUNB / CASY / GME** | **Dec 8** | **$1.26 / $5.75 / $0.30** | **$1.42 / $5.95 / $0.30** | **+12.3% / +3.5% / +1.7%** | **+3.93% / +2.42% / -0.31%** | Quiet $10B+ beats. |
-| **AeroVironment / Navan / RH / Birkenstock / Stitch Fix / Lovesac / Methode** | **AVAV / NAVN / RH / BIRK / SFIX / LOVE / MEI** | **Dec 8–10** | — | — | **+113.5% / +37.2% / -124.3% / +11.6% / +60.6% / -35.8% / -156.5%** | **+33.84% / +17.70% / -22.61% / -23.05% / +55.41% / -50.26% / -57.42%** | Under the $10B line ($6.9B / $8.5B / $1.2B / $4.2B / $0.4B / $0.1B / $0.2B). |
-| **NTSK / S / GWRE / RBRK** | **NTSK / S / GWRE / RBRK** | **Nov 30 – Dec 3** | — | — | **+69.7% / +20.1% / +17.0% / +228.1%** | **+30.76% / +19.98% / -7.95% / -13.60%** | ✅ **Carried from #252: closed.** |
+| **Jabil** | **JBL** | **Dec 16 (BMO)** | **$4.05** | **$4.96** | **+22.5%** | **+20.99%; +34.3% W/W; close $312.96** | 🚨 **ALERT-TRIGGERING ($32.1B), issue #280.** Revenue $12.55B vs. $11.01B (+13.9%). FY27 core EPS guide $22.25 (was $17.55), revenue $50.4B (was $44.5B), AI revenue about $27.6B (Benzinga). |
+| **Lennar** | **LEN** | **Dec 16 (AMC)** | **$1.41** | **$0.79 adjusted / $0.06 GAAP ⚠️** | **-44.0% adjusted (Finviz -95.7% on GAAP)** | **-5.49% next session; -15.7% W/W; close $64.02** | 🚨 **ALERT-TRIGGERING ($15.2B) on either basis, issue #280.** Release: $163M impairments, $66M mark-to-market loss; orders -20%; gross margin 12.2%; revenue $7.65B vs. $8.71B. "Sees Revenue Below Estimates" (EW). |
+| **Oracle** | **ORCL** | **Dec 14 (AMC)** | **$1.89 (Finviz $1.89)** | **$2.04** | **+7.9% (Finviz +8.1%)** | **+9.86% next session; +24.0% W/W; close $120.46** | **TRACKED. Not alert-triggering (EPS leg).** Revenue +38%; free cash flow -$24.4B; a $20B raise it says funds the build-out through FY2030; RPO dipped to $638B (tech crew, Oracle IR). |
+| **Nike** | **NKE** | **Dec 17 (AMC)** | **$0.37 (Finviz $0.39)** | **$0.37** | **0.0% (Finviz -4.1%)** | **-6.65% next session; -7.1% W/W; close $31.75** | **TRACKED. Not alert-triggering (EPS leg).** Lowest close in 13 years (WSJ headline); hiring freeze reported by Bloomberg. Issue #276. |
+| **Micron** | **MU** | **Dec 17 (AMC)** | **$38.50** | **$39.93** | **+3.7%** | **-6.22% next session; +6.6% W/W** | **Invisible to the rule.** Beat and raised: Q2 guide $68.0B / $43.50 against $67.38B / $42.25 (S&P consensus via Stock Analysis); other coverage calls the revenue guide short of some estimates. Headlines blame NAND softness and costs. |
+| **CarMax** | **KMX** | **Dec 17 (BMO)** | **$0.42** | **$0.76** | **+81.0%** | **+13.90%; +16.3% W/W** | Both legs met, **under the $10B line ($8.5B)**. Not an alert. |
+| **Carnival / Darden / HEICO** | **CCL / DRI / HEI** | **Dec 15–18** | **$0.22 / $2.26 / $1.65** | **$0.24 / $2.21 / $1.77** | **+8.1% / -2.2% / +7.4%** | **+6.51% / +5.99% / -5.86%** | **Invisible to the rule:** under the EPS line, over the move line. DRI rose on a miss (sales outlook and an Uber Eats deal, per headlines). |
+| **Accenture / General Mills / FactSet / Cintas / Nordson** | **ACN / GIS / FDS / CTAS / NDSN** | **Dec 15–17** | **$3.94 / $0.94 / $5.01 / $1.37 / $3.46** | **$4.02 / $1.06 / $5.25 / $1.41 / $3.52** | **+2.1% / +13.4% / +4.8% / +3.2% / +1.8%** | **-3.13% / +1.68% / -2.38% / +3.58% / +2.04%** | Quiet $10B+ beats. |
+| **Worthington / BlackBerry / Abivax / Dave & Buster's / MillerKnoll** | **WOR / BB / ABVX / PLAY / MLKN** | **Dec 14–17** | — | — | **+26.9% / +80.0% / +5.1% / -12.8% / -5.6%** | **+19.61% / +8.63% / +8.47% / +18.63% / -21.45%** | Under the $10B line ($3.3B / $7.5B / $6.7B / $0.3B / $0.9B). |
+| **Toll Brothers** | **TOL** | **Dec 7 (carried, #268)** | — | — | — | **-5.7% W/W** | Follow-through: builders fell together (DHI -9.1%, PHM -7.9%, KBH -10.0%, LEN -15.7%) in a 3% up week. |
 
 ### The Key Lesson
 
-**The prints held up better than the tape.** Three tracked names beat; AVGO rose 10.6% on the week while the S&P fell 3.2%, ADBE and COST slipped with the market. Among $10B+ reporters 11 of 13 beat (85%) and the average day was +2.5%. One name met the rule: TOL, a 15.4% miss, down 5.5%, with housing reading the Fed hike. The week's largest moves (CHWY +28%, CIEN -12%, SAIL +11%) again sat under the EPS line. **One GitHub issue opened this run (#268)**, after #252, #241, #224, #209, #200, #191, #178, #170, #160, #128, #117, #107, #102 and #101.
+**Guidance paid, and housing broke.** JBL raised its full-year EPS guide by 27% and rose 21%. MU also guided above consensus and fell 6%, after running 16% in the two sessions before. Two homebuilders have now tripped the alert in two weeks, and the group fell 6–16% while the index gained 3.3%. KBH on Tuesday is the third reading. **One GitHub issue opened this run (#280)**, after #268, #252, #241, #224, #209, #200, #191, #178, #170, #160, #128, #117, #107, #102 and #101.
+
 
 ---
 
-## NOTABLE SURPRISES — PRIOR WEEKS (Aug 26 – Dec 4)
+## NOTABLE SURPRISES — PRIOR WEEKS (Aug 26 – Dec 11)
 
-> *Kept for continuity. Full tables: 39b48ef / 09c4fa9 (Nov 30 – Dec 4), a2007fb (Nov 23–27), d09f17e (Nov 16–20), the 2026-11-14 commit (Nov 9–13), 659ae6d (Nov 2–6), e72ac43 (Oct 26–30), 35356bf (Oct 19–23), the 2026-10-18 commit (Oct 12–16), the 2026-10-11/12 commit (Oct 5–9), the 2026-10-03 commit (Sep 28 – Oct 2), 96e64fd (Sep 21–25), the 2026-09-19 commit (Sep 14–18 + Sep 9–11 backfill) and b790c1d (Sep 7–11).*
+> *Kept for continuity. Full tables: the 2026-12-13 commit (Dec 7–11), 39b48ef / 09c4fa9 (Nov 30 – Dec 4), a2007fb (Nov 23–27), d09f17e (Nov 16–20), the 2026-11-14 commit (Nov 9–13), 659ae6d (Nov 2–6), e72ac43 (Oct 26–30), 35356bf (Oct 19–23), the 2026-10-18 commit (Oct 12–16), the 2026-10-11/12 commit (Oct 5–9), the 2026-10-03 commit (Sep 28 – Oct 2), 96e64fd (Sep 21–25), the 2026-09-19 commit (Sep 14–18 + Sep 9–11 backfill) and b790c1d (Sep 7–11).*
 
 | Company | Ticker | Date | Surprise | Stock Reaction | Council Lesson |
 |---|---|---|---|---|---|
+| **Toll Brothers** | **TOL** | **Dec 7 (AMC)** | **-15.4%** | **-5.48%** | 🚨 Issue #268: first builder alert; LEN followed nine days later |
+| **Broadcom / Adobe / Costco** | **AVGO / ADBE / COST** | **Dec 9–10 (AMC)** | **+2.1% / +0.8% / +14.5% (about 0% excluding one-time items ✅)** | **+1.99% / -1.96% / -1.64%; +10.6% / -4.9% / -5.1% W/W** | Tracked; AVGO then +11.5% more |
+| **Chewy / Ciena / SailPoint / Synopsys / AutoZone** | **CHWY / CIEN / SAIL / SNPS / AZO** | **Dec 8–10** | **+0.2% / -9.0% / +0.3% / +7.2% / +6.5%** | **+28.25% / -11.61% / +11.12% / +8.94% / -6.74%** | Invisible to the rule |
 | **Salesforce** | **CRM** | **Dec 2 (AMC)** | **+20.1%** | **-4.93%; -9.1% W/W, then -8.7%** | Tracked; beat street and whisper, guided below; 0.07 points short of the move leg |
 | **Netskope / SentinelOne / Guidewire / Rubrik** | **NTSK / S / GWRE / RBRK** | **Nov 30 – Dec 3** | **+69.7% / +20.1% / +17.0% / +228.1%** | **+30.76% / +19.98% / -7.95% / -13.60%** | 🚨 Issue #252: software split by guidance |
 | **MongoDB / DocuSign / Hormel** | **MDB / DOCU / HRL** | **Dec 1–3** | **+4.3% / +5.9% / -8.6%** | **-19.38% / +15.07% / -11.60%** | Invisible to the rule |
 | **Deere** | **DE** | **Nov 25 (BMO)** | **-4.0%** | **+4.44%; +7.4% W/W** | Tracked; missed street and whisper, guided below, rose (#234) |
 | **DKS / DLTR / NTNX / SYM / LI** | **DKS / DLTR / NTNX / SYM / LI** | **Nov 23–25** | **+37.3% / +27.1% / +19.9% / +23.8% / +83.3%** | **+14.59% / +11.18% / -15.19% / +6.92% / +11.03%** | 🚨 Issue #241 |
 | **HPE / Analog Devices / Dell** | **HPE / ADI / DELL** | **Nov 23–24** | **+11.5% / +4.2% / +43.3%** | **-16.31% / -17.37% / +0.60%** | Invisible to the rule: AI-hardware beats sold or ignored |
-| **NVIDIA** | **NVDA** | **Nov 17 (AMC)** | **+8.5%** | **-2.89% next session; then -22.9%, +19.9%, -7.6%, -8.1% W/W** | Beat on every line; the weeks were decided by headlines (#214, #223, #232, #250) |
+| **NVIDIA** | **NVDA** | **Nov 17 (AMC)** | **+8.5%** | **-2.89% next session; then -22.9%, +19.9%, -7.6%, -8.1%, +10.7% W/W** | Beat on every line; the weeks were decided by headlines (#214, #223, #232, #250) |
 | **Intuit / BJ's / Baidu** | **INTU / BJ / BIDU** | **Nov 16–19** | **+18.2% / +37.3% / +15.2% adj** | **-12.77% / -5.35% / -5.37%** | 🚨 Issue #224: three beats sold |
 | **Target** | **TGT** | **Nov 18 (BMO)** | **+27.4% yf (basis ⚠️)** | **+4.01%** | EW scored a 0.9% whisper miss |
 | **Williams-Sonoma** | **WSM** | **Nov 19 (BMO)** | **-0.05%** | **-15.16%** | Invisible to the rule |
@@ -245,29 +256,32 @@ The straddles came in again (0.5 to 2.7 points on the names carried) while the V
 
 ---
 
-## COUNCIL READ — The Prints Held, the Tape Did Not; Oracle Reports Into a Put-Heavy Book
+## COUNCIL READ — Oracle Paid, Nike Did Not, and Housing Is Now a Pattern
 
-**Ophelia:** *"The index fell 3.2% on a Fed hike and AI-funding doubts, and the tracked reporters were not the reason. AVGO beat its whisper by half a percent, guided revenue above, and rose 10.6% on the week, the only tracked print the market paid. ADBE beat and gave mixed guidance; COST beat by 14% on a page that Earnings Whispers scores as a miss, and both slipped with the tape. The week's real moves were outside the list and outside the rule: CHWY +28% on an in-line quarter, CIEN -12%, and TOL, the one alert, a 15% miss for a homebuilder with the 10-year still near 4.9%. The Big 7 story is not earnings at all: TSLA -15% on the end of the SpaceX talks, NVDA -8% to below where it stood before Huang's return, META +10% against everything. This week ORCL reports into a 40.9% decline since its last print, the same +4.8% whisper as a week ago, and an options book that has turned from calls to puts. MU, the same night as NKE, carries a +4.1% whisper into a 28% post-print drift."*
+**Ophelia:** *"The index took back its 3% and the two tracked prints went opposite ways. Oracle beat its whisper, said a $20B raise funds the build-out, and rose 24% on the week with free cash flow at minus $24 billion. Nike met a low bar, missed its whisper, and closed at a 13-year low. The week's larger earnings news was outside the list. Jabil lifted its full-year guide by 27% on AI hardware and rose 21% in a day. Lennar earned $0.79 against $1.41, took $163 million of impairments, and said orders fell 20%. That is the second builder alert in two weeks, and the group fell 6 to 16% while the index rose. With the 10-year back at 4.98% I read housing as a rate story, not a company story. KB Home reports Tuesday after the close with a whisper under the street. After that there is nothing tracked until UnitedHealth on January 12."*
 
-**Marky:** *"Three whispers; three closer than the street. 46 of 66 overall. Six comparable straddles, all six inside, 49% of priced realized. My scored calls are above: AVGO right on the day, blind to the week; ORCL's book flipped and I still do not lean. For this week: ORCL 1.3x its norm, NKE 1.0x on a wide quote. No lean on either print."*
+**Marky:** *"Two whispers of three closer than the street; 48 of 69 overall. Thirteen comparable straddles, eleven inside, 77% of priced realized; JBL went through its price by double. No lean was on, so nothing to score, but the put-heavy Oracle book I flagged would have been the wrong side of a 24% week. No lean on KBH or PAYX."*
 
-**Cecil:** *"Grading framework holds. Process notes. (1) **Alert issue #268 opened this run.** One $10B+ name met both legs: TOL (-15.4% / -5.48%), not tracked. COST (+14.5% yf, +14.4% Finviz / -1.64%) missed the EPS leg by half a point and the move leg outright. Closed from #252: NTSK, S, GWRE, RBRK, no follow-through flagged. (2) **The rule missed the week's largest moves again.** CHWY (+28.3% on +0.2%), CIEN (-11.6% on -9.0%), SAIL (+11.1% on +0.3%), SNPS (+8.9% on +7.2%), AZO (-6.7% on +6.5%). Fourth week of evidence for a reaction-only clause. (3) **Basis flags.** Closed: MU's GAAP consensus on EW (now $38.28 non-GAAP); NKE's EW gap narrows ($0.36 vs. $0.38–0.39). New: COST scored a miss by EW on a $5.66 print; next dates for AVGO (Mar 3 yf vs. Mar 10 EW), ADBE (Mar 11 vs. Mar 10) and COST (Mar 4 vs. Mar 11), with EW next-quarter consensus under yfinance's on all three (AVGO $3.67 vs. $4.26, ADBE $5.65 vs. $7.32 — a GAAP basis likely, not confirmed). Open: LULU ($1.11 Finviz vs. $2.21 yfinance, now behind the print); AVGO's empty Sep 2 row in `earnings_dates`; NVDA next date (Feb 24 vs. Feb 16); META Q4 ($8.31 vs. $8.72); AAPL next date (Jan 28 vs. Feb 1); DE next date (Feb 11 vs. Feb 24); CRM next date (Feb 24 vs. Mar 3); CRWD and ZS Nov 23 dates still unreconciled. (4) **NVDA filing.** The Q3 10-Q delay (#250) is still open; the Nov 17 figures here are press-release figures. NVDA's consensus low fell to $2.54 this week. Flagged, not acted on. (5) **Feed.** Whispers on all 3 upcoming pages read (ORCL, NKE, MU); 4 result pages read for headlines. CBOE and Bloomberg flags stay. (6) **Data handling.** Finviz Dec 7–11 came in one pull of 79 rows, Dec 14–25 in one pull of 43, neither truncated. KBH's option chain returned no usable open interest (no straddle). (7) **Timing. LATE RUN:** scheduled Saturday Dec 12, 7:03 PM ET; ran Sunday Dec 13, about 9:40–10:40 PM ET, after the 8:26 PM Synthesis read — Synthesis will have read the Dec 5 page. Data are Friday Dec 11 closes, Yahoo option chains as of that close, Earnings Whispers as of Sunday evening."*
+**Cecil:** *"Grading framework holds. Process notes. (1) **Alert issue #280 opened this run.** Two $10B+ names met both legs: JBL (+22.5% / +20.99%) and LEN (-44.0% adjusted / -5.49%), neither tracked. KMX met both legs at $8.5B, under the line. (2) **Corrections to last week's page.** NVDA's 10-Q was filed Dec 9 (SEC EDGAR filing index), four days before that page called it still open. The delay behind issue #250 is resolved; the control weaknesses and investigations are not. COST's 14.5% beat carried $0.73 of one-time items, and against its whisper it was -0.4%, not +14.3%. (3) **The rule.** Six $10B+ names moved over 5% without meeting the EPS leg: ORCL, NKE, MU, CCL, DRI and HEI. Fifth week of evidence for a reaction-only clause; the owner's decision. (4) **Basis flags.** Closed: COST; NKE's consensus gap (now behind the print). New: LEN (Finviz books GAAP $0.06 as adjusted); four more Big 7 date gaps between yfinance and EW (META, GOOGL, AMZN and TSLA, each a week apart; AAPL and NVDA carried); Finviz's January rows for tracked names look stale. Open: META Q4 (three figures); AVGO's empty Sep 2 row; next dates for ORCL, NKE, COST, AVGO, ADBE, CRM, DE; LULU basis; CRWD and ZS Nov 23 dates. (5) **Feed.** 18 EW pages read; whispers on 2 (KBH, PAYX). CBOE and Bloomberg flags stay. (6) **Timing.** On schedule, Saturday Dec 19, from 7:15 PM ET. Data are Friday Dec 18 closes."*
+
 
 ---
 
 ## SOURCES & REFERENCES
 
-- yfinance (`Ticker.calendar`, `Ticker.get_earnings_dates`, `download` daily closes through Fri 2026-12-11, `Ticker.option_chain` and `history` at the Dec 11 close): primary source for the 50 tracked names (sector tracks 1–6 worked in order) and 15 straddles (2 tracked, 13 outside). Beat rates, average moves (8 quarters, AMC/BMO-aware) and straddles computed from these pulls. AVGO, ADBE and COST 1-day reactions match Finviz to the hundredth. Index levels (^GSPC, ^VIX, ^TNX, ^SOX) from the same pull.
-- Finviz earnings calendar: Dec 7 – Dec 11 (79 rows; adjusted and GAAP EPS, revenue, 1-day reaction) for the alert scan; Dec 14 – Dec 25 (43 rows) for outside names, dates and estimates. Finviz session times are normalized (8:30 / 16:30; 12:00 where the time is not set).
-- Finviz news headlines, Dec 11–13, read as headlines only: Reuters, MarketWatch, WSJ, IBD, Investing.com, Zacks, Stocktwits, Benzinga, MediaPost.
-- Earnings Whispers ticker pages, read directly in the built-in browser 2026-12-13 (single source): upcoming [ORCL](https://www.earningswhispers.com/stocks/orcl), [NKE](https://www.earningswhispers.com/stocks/nke), [MU](https://www.earningswhispers.com/stocks/mu) (whispers on 3 of 3); result headlines for [AVGO](https://www.earningswhispers.com/stocks/avgo), [ADBE](https://www.earningswhispers.com/stocks/adbe), [COST](https://www.earningswhispers.com/stocks/cost), [TOL](https://www.earningswhispers.com/stocks/tol).
-- Intra-Council cross-checks: cron.log for the week's crew runs (Fed hike Dec 9, sector triggers #265–#267); issue #250 (NVDA 10-Q delay); prior alerts #252, #241, #224, #209, #200, #191, #178, #170, #160.
+- yfinance (`Ticker.calendar`, `Ticker.get_earnings_dates`, `download` daily closes through Fri 2026-12-18, `Ticker.option_chain` at the Dec 18 close): primary source for the 50 tracked names (sector tracks 1–6 worked in order) and the straddles. Beat rates, average moves (8 quarters, AMC/BMO-aware) and straddles computed from these pulls. ORCL and NKE 1-day reactions match Finviz to the hundredth. Index levels (^GSPC, ^VIX, ^TNX, ^SOX) from the same source.
+- Finviz earnings calendar: Dec 14 – Dec 18 (50 rows) for the alert scan; Dec 21 – Jan 15 (97 rows) for outside names. Session times are normalized (8:30 / 16:30; 12:00 where the time is not set). Finviz news headlines, Dec 16–19, read as headlines only.
+- Earnings Whispers ticker pages, read directly 2026-12-19 (single source): upcoming [PAYX](https://www.earningswhispers.com/stocks/payx), [KBH](https://www.earningswhispers.com/stocks/kbh), [SNX](https://www.earningswhispers.com/stocks/snx), [UNH](https://www.earningswhispers.com/stocks/unh), [JPM](https://www.earningswhispers.com/stocks/jpm) and the seven Big 7 pages; results [ORCL](https://www.earningswhispers.com/stocks/orcl), [NKE](https://www.earningswhispers.com/stocks/nke), [MU](https://www.earningswhispers.com/stocks/mu), [JBL](https://www.earningswhispers.com/stocks/jbl), [LEN](https://www.earningswhispers.com/stocks/len), [COST](https://www.earningswhispers.com/stocks/cost).
+- Lennar Q4 release ([PR Newswire via Earnings Whispers](https://www.earningswhispers.com/article/LEN/2612161651), read). Micron guide and consensus ([Stock Analysis](https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/), read). Jabil guidance ([Benzinga](https://www.benzinga.com/node/64225618)) and Costco one-time items ([Stock Analysis](https://stockanalysis.com/news/costco-q1-fy2027-earnings/) and others): search summaries, articles not opened.
+- NVIDIA 10-Q: [SEC EDGAR filing index](https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001045810&type=10-Q&dateb=&owner=include&count=10) (filed 2026-12-09, accession 0001045810-26-000101; first-hand). Contents from [Unite.AI](https://www.unite.ai/nvidia-files-delayed-10-q-with-reporting-controls-still-ineffective/), second-hand.
+- Intra-Council cross-checks: wiki/tech.md (Oracle), issues #274 (tech), #275 (Pfizer), #276 (Nike), #250 (NVDA 10-Q); prior alerts #268, #252, #241, #224, #209, #200, #191, #178, #170, #160.
 - CBOE: options implied volatility and implied moves. ⚠️ Still no feed. Straddle stand-ins above need confirmation.
 - Bloomberg: whisper numbers, guidance tracking. ⚠️ No feed; needs external refresh.
-- Earnings Whispers: ⚠️ Partial fill from public ticker pages; outside names beyond the 7 pages read were not checked, and sentiment fields require a subscription.
+- Earnings Whispers: ⚠️ Partial fill from public ticker pages; names beyond the pages read were not checked, and sentiment fields require a subscription.
+
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-12-13 (LATE: scheduled Sat 2026-12-12 7:03 PM ET, ran Sun evening; single-agent sequential run, no sub-agents; week ending Friday 2026-12-11 closes; covering This Week Dec 14 – Dec 18 + Next Week Preview Dec 21–25)*
+*Last updated by Saturday Research Crew: 2026-12-19 (Saturday evening ET, on schedule; single-agent sequential run, no sub-agents; week ending Friday 2026-12-18 closes; covering This Week Dec 21 – Dec 25 + Next Week Preview Dec 28 – Jan 1)*
 *Next update: Every Saturday evening ET*
-*Data sources: yfinance (primary, including option chains), Finviz earnings calendar and news headlines (alert scan, outside names), Earnings Whispers public pages (3 whispers, single source), CBOE / Bloomberg (no feed, flagged for external refresh)*
+*Data sources: yfinance (primary, including option chains), Finviz earnings calendar and news headlines (alert scan, outside names), Earnings Whispers public pages (2 whispers, single source), SEC EDGAR (NVDA filing date), CBOE / Bloomberg (no feed, flagged for external refresh)*
