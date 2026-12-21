@@ -23,10 +23,10 @@
      "exposure_source": "Talen Energy 10-K FY2025, Item 1: independent power producer whose fleet includes the Susquehanna nuclear plant; serves data center demand",
      "member": false,
      "bench": "IWM",
-     "runup": -0.04991711012072919,
+     "runup": null,
      "priced": false,
-     "signed_5": 0.03653911061266257,
-     "signed_20": null
+     "signed_5": NaN,
+     "signed_20": NaN
     },
     {
      "ticker": "LEU",
@@ -40,7 +40,10 @@
      "exposure_source": "Centrus Energy 10-K FY2025, Item 1: supplies low-enriched uranium to nuclear utilities",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": null,
+     "priced": false,
+     "signed_5": NaN,
+     "signed_20": NaN
     },
     {
      "ticker": "CENX",
@@ -54,10 +57,10 @@
      "exposure_source": "Century Aluminum 10-K FY2025, Item 1: its Kentucky smelters run on market-based power contracts",
      "member": false,
      "bench": "IWM",
-     "runup": -0.020517340561259645,
+     "runup": null,
      "priced": false,
-     "signed_5": 0.08319855957033373,
-     "signed_20": null
+     "signed_5": NaN,
+     "signed_20": NaN
     },
     {
      "ticker": "MIR",
@@ -72,10 +75,10 @@
      "exposure_source": "Mirion Technologies 10-K FY2025, Item 1: Nuclear & Safety solutions are in more than 98% of nuclear power plants globally",
      "member": false,
      "bench": "IWM",
-     "runup": -0.030943459282994912,
+     "runup": null,
      "priced": false,
-     "signed_5": 0.022537330350433704,
-     "signed_20": null
+     "signed_5": NaN,
+     "signed_20": NaN
     },
     {
      "ticker": "MSEX",
@@ -89,10 +92,10 @@
      "exposure_source": "Middlesex Water 10-K FY2025, Item 1: owns and operates regulated water utility and wastewater systems in New Jersey and Delaware",
      "member": false,
      "bench": "IWM",
-     "runup": 0.022902437380784013,
+     "runup": null,
      "priced": false,
-     "signed_5": 0.026481721381321877,
-     "signed_20": null
+     "signed_5": NaN,
+     "signed_20": NaN
     }
    ]
   },
@@ -206,10 +209,10 @@
      "exposure_source": "International Seaways 10-K FY2025, Item 1: owns and operates crude and product tankers, VLCCs included",
      "member": false,
      "bench": "IWM",
-     "runup": -0.00442289798621065,
+     "runup": -0.004422896532484177,
      "priced": false,
-     "signed_5": -0.012220331199431889,
-     "signed_20": null
+     "signed_5": -0.012220316526179942,
+     "signed_20": -0.03784402724431413
     },
     {
      "ticker": "KTOS",
@@ -223,10 +226,10 @@
      "exposure_source": "Kratos 10-K FY2025, Item 1: Unmanned Systems is a reporting segment (target drones and tactical unmanned aircraft)",
      "member": false,
      "bench": "IWM",
-     "runup": -0.06916795880877813,
+     "runup": -0.06916795735505166,
      "priced": false,
-     "signed_5": -0.0781073887374405,
-     "signed_20": null
+     "signed_5": -0.07810737406418855,
+     "signed_20": 0.07760457441290003
     },
     {
      "ticker": "VG",
@@ -241,10 +244,10 @@
      "exposure_source": "Venture Global 10-K FY2025, Item 1: US LNG producer that sells commissioning cargos outside its long-term contracts",
      "member": false,
      "bench": "IWM",
-     "runup": -0.03982476442792293,
+     "runup": -0.03982474232427469,
      "priced": false,
-     "signed_5": -0.038488872812588504,
-     "signed_20": null
+     "signed_5": -0.03848882664820785,
+     "signed_20": -0.1421985358287977
     },
     {
      "ticker": "LXU",
@@ -259,10 +262,10 @@
      "exposure_source": "LSB Industries 10-K FY2025, Item 1: makes ammonia, UAN and other nitrogen products from natural gas at US plants",
      "member": false,
      "bench": "IWM",
-     "runup": -0.05222653816036038,
+     "runup": -0.05222653670663391,
      "priced": false,
-     "signed_5": -0.16196033079439753,
-     "signed_20": null
+     "signed_5": -0.1619603161211456,
+     "signed_20": -0.0897189595251141
     }
    ]
   },
@@ -289,10 +292,10 @@
      "exposure_source": "AMD 10-K FY2025, Item 1: offers AI accelerators, CPUs and GPUs for data centers",
      "member": true,
      "bench": "SPY",
-     "runup": -0.11574670288160482,
+     "runup": -0.11574668883380412,
      "priced": false,
-     "signed_5": -0.09273922983997307,
-     "signed_20": null
+     "signed_5": -0.09273919554455023,
+     "signed_20": -0.12062923024029815
     },
     {
      "ticker": "MRVL",
@@ -306,10 +309,10 @@
      "exposure_source": "Marvell 10-K FY2026 (January year), Item 1 and Item 1A: makes custom and semi-custom products for data center customers",
      "member": true,
      "bench": "SPY",
-     "runup": -0.09340587528447786,
+     "runup": -0.09340586123667716,
      "priced": false,
-     "signed_5": -0.0145472303618146,
-     "signed_20": null
+     "signed_5": -0.014547196066391765,
+     "signed_20": 0.060547133901833194
     },
     {
      "ticker": "TER",
@@ -323,10 +326,10 @@
      "exposure_source": "Teradyne 10-K FY2025, Item 7: semiconductor test growth from AI in networking and vertically integrated producer compute",
      "member": true,
      "bench": "SPY",
-     "runup": -0.09808025008584786,
+     "runup": -0.09808023603804716,
      "priced": false,
-     "signed_5": 0.02017348260097873,
-     "signed_20": null
+     "signed_5": 0.020173516896401567,
+     "signed_20": -0.0008144177993332224
     },
     {
      "ticker": "CRWV",
@@ -340,10 +343,10 @@
      "exposure_source": "CoreWeave 10-K FY2025, Item 1 and Item 1A: deploys NVIDIA GB200 and GB300 systems first; supply chain risk names NVIDIA",
      "member": false,
      "bench": "IWM",
-     "runup": -0.09897496367325198,
+     "runup": -0.09897496221952551,
      "priced": true,
-     "signed_5": 0.004442889194461341,
-     "signed_20": null
+     "signed_5": 0.0044428745212093945,
+     "signed_20": 0.11721473367229096
     },
     {
      "ticker": "SANM",
@@ -358,10 +361,10 @@
      "exposure_source": "Sanmina 10-K FY2025 (September year), Item 1A and notes: acquired the data center infrastructure manufacturing business of ZT Systems from AMD",
      "member": false,
      "bench": "IWM",
-     "runup": -0.045057333570831415,
+     "runup": -0.04505733211710494,
      "priced": false,
-     "signed_5": 0.0036245998192895312,
-     "signed_20": null
+     "signed_5": 0.003624614492541478,
+     "signed_20": 0.07670990678269851
     },
     {
      "ticker": "APLD",
@@ -376,10 +379,10 @@
      "exposure_source": "Applied Digital 10-K FY2026 (May year), Item 1 and notes: data center leases with CoreWeave for 250 MW and more at Polaris Forge 1",
      "member": false,
      "bench": "IWM",
-     "runup": -0.12007014317665943,
+     "runup": -0.12007014172293295,
      "priced": true,
-     "signed_5": 0.03224323394822082,
-     "signed_20": null
+     "signed_5": 0.03224321927496887,
+     "signed_20": 0.2381759418143854
     }
    ]
   },
@@ -497,9 +500,9 @@
      "exposure_source": "Pilgrim's Pride 10-K FY2025, Item 1: one of the largest chicken producers, fresh and prepared",
      "member": false,
      "bench": "IWM",
-     "runup": 0.0924823188831625,
+     "runup": 0.09248231159097908,
      "priced": true,
-     "signed_5": -0.002902905478816775,
+     "signed_5": -0.0029028364480776503,
      "signed_20": null
     },
     {
@@ -514,9 +517,9 @@
      "exposure_source": "Texas Roadhouse 10-K FY2025, Item 1A and Item 7: beef is the largest component of its commodity basket",
      "member": false,
      "bench": "IWM",
-     "runup": 0.03277367532252984,
+     "runup": 0.032773668030346426,
      "priced": false,
-     "signed_5": -0.017857688708861952,
+     "signed_5": -0.017857757739601077,
      "signed_20": null
     },
     {
@@ -532,9 +535,9 @@
      "exposure_source": "Elanco Animal Health 10-K FY2025, Item 1: Farm Animal products include cattle vaccines, implants and feed additives",
      "member": false,
      "bench": "IWM",
-     "runup": 0.03657764974375721,
+     "runup": 0.0365776424515738,
      "priced": true,
-     "signed_5": -0.03257715542870787,
+     "signed_5": -0.032577086397968746,
      "signed_20": null
     }
    ]
@@ -566,9 +569,9 @@
      "exposure_source": "Arhaus 10-K FY2025, Item 1: premium home furnishings sold through showrooms and online",
      "member": false,
      "bench": "IWM",
-     "runup": -0.008638333203813464,
+     "runup": -0.008638358069756658,
      "priced": false,
-     "signed_5": 0.0465436405858457,
+     "signed_5": 0.04654357155510658,
      "signed_20": null
     },
     {
@@ -597,9 +600,9 @@
      "exposure_source": "Hooker Furnishings 10-K FY2026 (January year), Item 1: designs, imports and makes residential furniture sold to retailers",
      "member": false,
      "bench": "IWM",
-     "runup": -0.008116653925921646,
+     "runup": -0.008116648565374196,
      "priced": false,
-     "signed_5": -0.025840901231915403,
+     "signed_5": -0.02584095123647545,
      "signed_20": null
     }
    ]
@@ -628,9 +631,9 @@
      "exposure_source": "Virtu Financial 10-K FY2025, Item 1 and Item 1A: market making revenue depends on trading volumes and volatility",
      "member": false,
      "bench": "IWM",
-     "runup": -0.018850037460230173,
+     "runup": -0.018850058947660342,
      "priced": false,
-     "signed_5": -0.007876036350688898,
+     "signed_5": -0.007875967319949773,
      "signed_20": null
     },
     {
@@ -645,9 +648,9 @@
      "exposure_source": "Tradeweb Markets 10-K FY2025, Item 1: electronic marketplaces for rates products including U.S. Treasuries, paid by volume",
      "member": false,
      "bench": "IWM",
-     "runup": 0.02580402432987361,
+     "runup": 0.02580400284244344,
      "priced": false,
-     "signed_5": -0.012253239787583858,
+     "signed_5": -0.012253170756844733,
      "signed_20": null
     },
     {
@@ -662,9 +665,9 @@
      "exposure_source": "Federated Hermes 10-K FY2025, Item 1: money market assets are the majority of its managed assets",
      "member": false,
      "bench": "IWM",
-     "runup": 0.006827521914958834,
+     "runup": 0.0068275004275286655,
      "priced": false,
-     "signed_5": -0.002096516916892721,
+     "signed_5": -0.0020964478861535962,
      "signed_20": null
     },
     {
@@ -679,9 +682,9 @@
      "exposure_source": "Evercore 10-K FY2025, Item 1: Investment Banking and Equities segment earns advisory and underwriting fees",
      "member": false,
      "bench": "IWM",
-     "runup": -0.019214118834891436,
+     "runup": -0.019214140322321605,
      "priced": false,
-     "signed_5": 0.016966368916345287,
+     "signed_5": 0.016966299885606162,
      "signed_20": null
     },
     {
@@ -697,9 +700,9 @@
      "exposure_source": "Carlyle Group 10-K FY2025, Item 1 and Item 1A: performance allocations are realized when fund investments are sold",
      "member": false,
      "bench": "IWM",
-     "runup": -0.015530497475673144,
+     "runup": -0.015530518963103312,
      "priced": false,
-     "signed_5": -0.04458562337547467,
+     "signed_5": -0.044585692406213795,
      "signed_20": null
     }
    ]
@@ -812,9 +815,9 @@
      "exposure_source": "Alignment Healthcare 10-K FY2025, Item 1: its business is Medicare Advantage plans",
      "member": false,
      "bench": "IWM",
-     "runup": 0.008801798433301311,
+     "runup": 0.008801776945871143,
      "priced": false,
-     "signed_5": -0.05357683935319324,
+     "signed_5": -0.053576908383932365,
      "signed_20": null
     },
     {
@@ -829,9 +832,9 @@
      "exposure_source": "agilon health 10-K FY2025, Item 1: partners with physician groups in risk arrangements paid from Medicare Advantage plan premiums",
      "member": false,
      "bench": "IWM",
-     "runup": 0.03706994859568047,
+     "runup": 0.0370699271082503,
      "priced": false,
-     "signed_5": -0.0013094527370054454,
+     "signed_5": -0.0013095217677445703,
      "signed_20": null
     },
     {
@@ -847,9 +850,9 @@
      "exposure_source": "eHealth 10-K FY2025, Item 1: most revenue is commissions from carriers on Medicare Advantage enrollments",
      "member": false,
      "bench": "IWM",
-     "runup": 0.05821355238686787,
+     "runup": 0.058213530899437704,
      "priced": false,
-     "signed_5": 0.085559572962427,
+     "signed_5": 0.08555950393168787,
      "signed_20": null
     }
    ]
@@ -965,9 +968,9 @@
      "exposure_source": "Seneca Foods 10-K FY2026 (March year), Item 1: packaged vegetables and fruit, mostly canned, sold to grocers",
      "member": false,
      "bench": "IWM",
-     "runup": 0.0363228498413235,
+     "runup": 0.03632282835389333,
      "priced": true,
-     "signed_5": -0.02069805975671679,
+     "signed_5": -0.020697990725977666,
      "signed_20": null
     },
     {
@@ -982,9 +985,9 @@
      "exposure_source": "Northwest Natural Holding 10-K FY2025, Item 1: regulated natural gas distribution in Oregon and southwest Washington",
      "member": false,
      "bench": "IWM",
-     "runup": 0.032134534903278666,
+     "runup": 0.0321345134158485,
      "priced": true,
-     "signed_5": -0.02507947079036832,
+     "signed_5": -0.025079401759629194,
      "signed_20": null
     },
     {
@@ -1000,9 +1003,9 @@
      "exposure_source": "Silgan Holdings 10-K FY2025, Item 1: the largest maker of metal food containers in North America",
      "member": false,
      "bench": "IWM",
-     "runup": 0.023530780904526538,
+     "runup": 0.02353075941709637,
      "priced": false,
-     "signed_5": 0.0347463591685504,
+     "signed_5": 0.034746428199289525,
      "signed_20": null
     },
     {
@@ -1018,9 +1021,9 @@
      "exposure_source": "Malibu Boats 10-K FY2026 (June year), Item 1: designs and makes recreational powerboats sold through dealers",
      "member": false,
      "bench": "IWM",
-     "runup": -0.006744364183021934,
+     "runup": -0.006744385670452102,
      "priced": false,
-     "signed_5": -0.0062288933269016855,
+     "signed_5": -0.00622896235764081,
      "signed_20": null
     }
    ]
@@ -1053,9 +1056,9 @@
      "exposure_source": "Sanmina 10-K FY2025, Item 1: contract manufacturing of computing, storage and networking systems for OEMs",
      "member": false,
      "bench": "IWM",
-     "runup": -0.02781140682021288,
+     "runup": -0.027811353701010955,
      "priced": false,
-     "signed_5": 0.030996124282865134,
+     "signed_5": 0.03099610107336548,
      "signed_20": null
     },
     {
@@ -1071,9 +1074,9 @@
      "exposure_source": "Applied Optoelectronics 10-K FY2025, Item 1: optical transceivers sold to data center operators",
      "member": false,
      "bench": "IWM",
-     "runup": 0.1750786399505866,
+     "runup": 0.17507869306978852,
      "priced": true,
-     "signed_5": -0.07048202745417564,
+     "signed_5": -0.0704820506636753,
      "signed_20": null
     }
    ]
@@ -1105,9 +1108,9 @@
      "exposure_source": "Vishay Intertechnology 10-K FY2025, Item 1: discrete semiconductors and passive components for industrial and automotive markets",
      "member": false,
      "bench": "IWM",
-     "runup": -0.06415015979382133,
+     "runup": -0.06415010797021747,
      "priced": true,
-     "signed_5": -0.011775428341723293,
+     "signed_5": -0.011775405132223637,
      "signed_20": null
     },
     {
@@ -1123,9 +1126,9 @@
      "exposure_source": "Axcelis Technologies 10-K FY2025, Item 1: ion implantation systems, with power and mature-process devices a large share of demand",
      "member": false,
      "bench": "IWM",
-     "runup": -0.005417215493269012,
+     "runup": -0.005417163669665159,
      "priced": false,
-     "signed_5": 0.006726931547551551,
+     "signed_5": 0.006726954757051207,
      "signed_20": null
     },
     {
@@ -1141,9 +1144,9 @@
      "exposure_source": "Cohu 10-K FY2025, Item 1: semiconductor test and handling equipment, with automotive and industrial a major end market",
      "member": false,
      "bench": "IWM",
-     "runup": -0.09745176562381275,
+     "runup": -0.0974517138002089,
      "priced": true,
-     "signed_5": -0.1144202484802419,
+     "signed_5": -0.11442022527074225,
      "signed_20": null
     }
    ]
@@ -1173,9 +1176,9 @@
      "exposure_source": "PBF Energy 10-K FY2025, Item 1: independent refiner with East Coast, Gulf Coast, Mid-Continent and West Coast refineries",
      "member": false,
      "bench": "IWM",
-     "runup": 0.0017614528020852838,
+     "runup": 0.0017614235933798295,
      "priced": false,
-     "signed_5": 0.05508973948407636,
+     "signed_5": 0.055089716274576706,
      "signed_20": null
     },
     {
@@ -1190,9 +1193,9 @@
      "exposure_source": "Scorpio Tankers Form 20-F FY2025, Item 4: owns and operates a fleet of product tankers",
      "member": false,
      "bench": "IWM",
-     "runup": -0.015662664135853488,
+     "runup": -0.015662693344558942,
      "priced": false,
-     "signed_5": -0.03228825144668024,
+     "signed_5": -0.032288274656179894,
      "signed_20": null
     },
     {
@@ -1208,9 +1211,9 @@
      "exposure_source": "JetBlue Airways 10-K FY2025, Items 1 and 7: aircraft fuel is one of its largest operating expenses and is mostly unhedged",
      "member": false,
      "bench": "IWM",
-     "runup": -0.007716855817846424,
+     "runup": -0.0077168850265518785,
      "priced": false,
-     "signed_5": -0.025052755487193323,
+     "signed_5": -0.025052732277693668,
      "signed_20": null
     }
    ]
@@ -1297,9 +1300,9 @@
      "exposure_source": "Amkor Technology 10-K FY2025, Item 1: outsourced semiconductor packaging and test, including advanced packaging for computing and AI devices",
      "member": false,
      "bench": "IWM",
-     "runup": 0.05384362388154629,
+     "runup": 0.05384359467284083,
      "priced": true,
-     "signed_5": -0.05866199399485317,
+     "signed_5": -0.05866201720435282,
      "signed_20": null
     },
     {
@@ -1315,9 +1318,9 @@
      "exposure_source": "Credo Technology 10-K FY2025, Item 1: active electrical cables and SerDes connectivity chips for data center networks",
      "member": false,
      "bench": "IWM",
-     "runup": 0.06386792741567837,
+     "runup": 0.06386789820697292,
      "priced": true,
-     "signed_5": -0.1481029081649453,
+     "signed_5": -0.14810293137444497,
      "signed_20": null
     },
     {
@@ -1333,9 +1336,9 @@
      "exposure_source": "Modine Manufacturing 10-K FY2025, Item 1: Climate Solutions segment sells data center cooling systems",
      "member": false,
      "bench": "IWM",
-     "runup": 0.014780283165636288,
+     "runup": 0.014780253956930833,
      "priced": false,
-     "signed_5": -0.006761806908760271,
+     "signed_5": -0.006761830118259926,
      "signed_20": null
     },
     {
@@ -1351,9 +1354,9 @@
      "exposure_source": "ACM Research 10-K FY2025, Item 1: wafer cleaning and processing tools sold mainly to chipmakers in mainland China",
      "member": false,
      "bench": "IWM",
-     "runup": 0.059655450583229186,
+     "runup": 0.05965542137452373,
      "priced": false,
-     "signed_5": 0.0973383628691018,
+     "signed_5": 0.09733838607860146,
      "signed_20": null
     }
    ]
@@ -1500,9 +1503,9 @@
      "exposure_source": "AstraZeneca Form 20-F FY2025, Item 4: Saphnelo (anifrolumab) approved in systemic lupus, in trials for cutaneous lupus",
      "member": false,
      "bench": "IWM",
-     "runup": 0.018815830815297585,
+     "runup": 0.018815816708208755,
      "priced": false,
-     "signed_5": -0.017459532873924655,
+     "signed_5": -0.01745954347868739,
      "signed_20": null
     },
     {
@@ -1517,9 +1520,9 @@
      "exposure_source": "Cabaletta Bio 10-K FY2025, Item 1: rese-cel CAR-T in systemic lupus and lupus nephritis",
      "member": false,
      "bench": "IWM",
-     "runup": -0.04662307871470328,
+     "runup": -0.04662309282179211,
      "priced": false,
-     "signed_5": -0.11450170697617845,
+     "signed_5": -0.11450169637141572,
      "signed_20": null
     },
     {
@@ -1534,9 +1537,9 @@
      "exposure_source": "Kyverna Therapeutics 10-K FY2025, Item 1: KYV-101 CAR-T in lupus nephritis and other autoimmune disease",
      "member": false,
      "bench": "IWM",
-     "runup": -0.05200060883252644,
+     "runup": -0.05200062293961527,
      "priced": false,
-     "signed_5": 0.02101152389078642,
+     "signed_5": 0.021011534495549156,
      "signed_20": null
     }
    ]
@@ -1568,9 +1571,9 @@
      "exposure_source": "Senseonics 10-K FY2025, Item 1: Eversense implantable continuous glucose monitor",
      "member": false,
      "bench": "IWM",
-     "runup": -0.059267671542094114,
+     "runup": -0.059267685649182944,
      "priced": true,
-     "signed_5": -0.28577740411149866,
+     "signed_5": -0.2857774147162614,
      "signed_20": null
     },
     {
@@ -1585,9 +1588,9 @@
      "exposure_source": "AdaptHealth 10-K FY2025, Item 1: diabetes supplies including CGMs sold to Medicare and insured patients",
      "member": false,
      "bench": "IWM",
-     "runup": 0.022288831582082502,
+     "runup": 0.022288817474993672,
      "priced": false,
-     "signed_5": 0.027329431015541084,
+     "signed_5": 0.02732942041077835,
      "signed_20": null
     }
    ]
@@ -1616,9 +1619,9 @@
      "exposure_source": "SEALSQ Corp Form 20-F FY2025, Item 4: secure semiconductors and post-quantum cryptography chips",
      "member": false,
      "bench": "IWM",
-     "runup": -0.04203714884473564,
+     "runup": -0.04203709861974814,
      "priced": false,
-     "signed_5": -0.025394175810372066,
+     "signed_5": -0.02539416520560933,
      "signed_20": null
     },
     {
@@ -1633,9 +1636,9 @@
      "exposure_source": "Rambus 10-K FY2025, Item 1: silicon IP including security IP and quantum-safe cryptography cores",
      "member": false,
      "bench": "IWM",
-     "runup": -0.07343308857369668,
+     "runup": -0.07343303834870918,
      "priced": false,
-     "signed_5": 0.10864174849372499,
+     "signed_5": 0.10864175909848772,
      "signed_20": null
     },
     {
@@ -1651,9 +1654,9 @@
      "exposure_source": "CleanSpark 10-K FY2025 (Sept FY), Item 1: bitcoin mining operations in the US",
      "member": false,
      "bench": "IWM",
-     "runup": -0.1107934000441152,
+     "runup": -0.1107933498191277,
      "priced": true,
-     "signed_5": 0.009327282097239764,
+     "signed_5": 0.00932727149247703,
      "signed_20": null
     },
     {
@@ -1669,9 +1672,9 @@
      "exposure_source": "Coeur Mining 10-K FY2025, Item 1: gold and silver mines in the US, Mexico and Canada",
      "member": false,
      "bench": "IWM",
-     "runup": 0.02310574566294532,
+     "runup": 0.023105795887932823,
      "priced": false,
-     "signed_5": 0.008816890507584052,
+     "signed_5": 0.008816901112346787,
      "signed_20": null
     }
    ]
@@ -1700,9 +1703,9 @@
      "exposure_source": "Ranpak Holdings 10-K FY2025, Item 1: paper-based protective packaging systems for e-commerce shippers",
      "member": false,
      "bench": "IWM",
-     "runup": -0.04475934845259655,
+     "runup": -0.044759298227609046,
      "priced": false,
-     "signed_5": -0.0058524412193664554,
+     "signed_5": -0.005852430614603721,
      "signed_20": null
     },
     {
@@ -1717,9 +1720,9 @@
      "exposure_source": "GXO Logistics 10-K FY2025, Item 1: contract logistics, e-commerce fulfillment and reverse logistics",
      "member": false,
      "bench": "IWM",
-     "runup": 0.0011158140895942692,
+     "runup": 0.0011158643145817715,
      "priced": false,
-     "signed_5": -0.009723451588167564,
+     "signed_5": -0.00972344098340483,
      "signed_20": null
     },
     {
@@ -1734,9 +1737,9 @@
      "exposure_source": "Macerich 10-K FY2025, Item 1: owner and operator of regional malls in the US",
      "member": false,
      "bench": "IWM",
-     "runup": 0.023271982646312805,
+     "runup": 0.023272053841654428,
      "priced": false,
-     "signed_5": 0.009887233976602072,
+     "signed_5": 0.009887231624610138,
      "signed_20": null
     }
    ]
@@ -1938,16 +1941,502 @@
      "no_data": true
     }
    ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "TSLA",
+    "day": "2026-12-07",
+    "direction": "down",
+    "move_vs_spy": -0.094,
+    "volume_x": 2.3,
+    "sector": "Consumer Discretionary",
+    "sub_industry": "Automobile Manufacturers",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-14",
+   "lag": 5,
+   "links": [
+    {
+     "ticker": "FLY",
+     "type": "substitute",
+     "degree": 2,
+     "chain": [
+      "Tesla falls 9% vs SPY as it ends merger talks with SpaceX",
+      "newly listed launch companies bought as SpaceX stand-ins lose the deal enthusiasm"
+     ],
+     "expected": -1,
+     "exposure_source": "Firefly Aerospace 10-K FY2025, Item 1: small and medium launch vehicles and lunar landers",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.03002054219669681,
+     "priced": true,
+     "signed_5": -0.05016300599555357,
+     "signed_20": null
+    },
+    {
+     "ticker": "RDW",
+     "type": "substitute",
+     "degree": 2,
+     "chain": [
+      "Tesla falls 9% vs SPY as it ends merger talks with SpaceX",
+      "listed space-infrastructure names bought on SpaceX deal hopes lose that support"
+     ],
+     "expected": -1,
+     "exposure_source": "Redwire 10-K FY2025, Item 1: space infrastructure components and spacecraft for government and commercial customers",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.02072261801947739,
+     "priced": false,
+     "signed_5": 0.022554362787298055,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "APP",
+    "day": "2026-12-08",
+    "direction": "up",
+    "move_vs_spy": 0.1095,
+    "volume_x": 2.34,
+    "sector": "Communication Services",
+    "sub_industry": "Advertising",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-14",
+   "lag": 4,
+   "links": [
+    {
+     "ticker": "U",
+     "type": "competitor",
+     "degree": 2,
+     "chain": [
+      "AppLovin jumps 11% vs SPY on heavy volume, read as share gains in mobile performance ads",
+      "a rival mobile ad network competing for the same app-install budgets loses share"
+     ],
+     "expected": -1,
+     "exposure_source": "Unity Software 10-K FY2025, Item 1: Grow Solutions ad network and mediation, competes with AppLovin",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.07457278667308043,
+     "priced": false,
+     "signed_5": 0.06788717507361475,
+     "signed_20": null
+    },
+    {
+     "ticker": "APPS",
+     "type": "competitor",
+     "degree": 2,
+     "chain": [
+      "AppLovin jumps 11% vs SPY on heavy volume, read as share gains in mobile performance ads",
+      "a smaller mobile app-distribution and ad platform competes for the same budgets"
+     ],
+     "expected": -1,
+     "exposure_source": "Digital Turbine 10-K FY2025 (March FY), Item 1: on-device app distribution and mobile ad platform",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.096369654853386,
+     "priced": false,
+     "signed_5": -0.061210449039313275,
+     "signed_20": null
+    },
+    {
+     "ticker": "PLTK",
+     "type": "cost",
+     "degree": 3,
+     "chain": [
+      "AppLovin jumps 11% vs SPY on heavy volume, read as pricing power in mobile performance ads",
+      "the ad network's take on app-install spend rises",
+      "mobile game publishers pay more to acquire each player"
+     ],
+     "expected": -1,
+     "exposure_source": "Playtika Holding 10-K FY2025, Item 7: performance marketing to acquire players is a major expense of its mobile games",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.07609075591801451,
+     "priced": false,
+     "signed_5": 0.13263615985084665,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-11",
+    "slug": "ai-data-center-pause-who-pays",
+    "headline": "Who Pays for AI?: Nscale's Monarch AI data-center project was paused and a $25B data-center sale was shelved. Caterpillar -9.6%, GE Vernova -12.8%, NVIDIA -8.1%; Broadcom, selling to the richest tech giants, +10.6%.",
+    "source": "README Market Brief 2026-12-12"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-14",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "BE",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "a large debt-funded AI data center project is paused and a big data center sale is shelved",
+      "fewer loan-funded data centers order on-site power systems"
+     ],
+     "expected": -1,
+     "exposure_source": "Bloom Energy 10-K FY2025, Item 1: solid-oxide fuel cell on-site power, sold to data centers among others",
+     "member": true,
+     "bench": "SPY",
+     "runup": -0.026780427267871998,
+     "priced": false,
+     "signed_5": -0.17497771041812182,
+     "signed_20": null
+    },
+    {
+     "ticker": "IESC",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "a large debt-funded AI data center project is paused and a big data center sale is shelved",
+      "developers slow or defer new data center halls",
+      "electrical contractors and builders of data center power gear see fewer new jobs"
+     ],
+     "expected": -1,
+     "exposure_source": "IES Holdings 10-K FY2025 (Sept FY), Item 1: electrical infrastructure and contracting work including data centers",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.008968162037968574,
+     "priced": false,
+     "signed_5": -0.03382003624291596,
+     "signed_20": null
+    },
+    {
+     "ticker": "MOD",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "a large debt-funded AI data center project is paused and a big data center sale is shelved",
+      "developers slow or defer new data center halls",
+      "fewer halls order chillers and air handlers for server cooling"
+     ],
+     "expected": -1,
+     "exposure_source": "Modine Manufacturing 10-K FY2025 (March FY), Item 1: Climate Solutions segment sells data center cooling equipment",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.003331767217127468,
+     "priced": false,
+     "signed_5": 0.016405975046712373,
+     "signed_20": null
+    },
+    {
+     "ticker": "CRDO",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "investors sort AI spending by whether the buyer pays cash or needs loans",
+      "cash-rich hyperscalers keep building their own AI clusters",
+      "a supplier of server connectivity cables sold mainly to hyperscalers keeps its orders"
+     ],
+     "expected": 1,
+     "exposure_source": "Credo Technology 10-K FY2025 (April FY), Item 1: active electrical cables and connectivity chips, large hyperscaler customers",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.021884436415086195,
+     "priced": false,
+     "signed_5": 0.16630622613186907,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-11",
+    "slug": "bonds-smell-slowdown-home-sales-fall",
+    "headline": "Bonds Smell a Slowdown: the 10-year yield fell to 4.88% from 5.02%; the growth estimate halved to 1.5%; home sales fell to 3.49M; junk-bond risk premiums widened to the widest of this run.",
+    "source": "README Market Brief 2026-12-12"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-14",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "RMAX",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "existing home sales fall to 3.49M as growth slows",
+      "fewer transactions per agent and fewer agents in franchised brokerages"
+     ],
+     "expected": -1,
+     "exposure_source": "RE/MAX Holdings 10-K FY2025, Item 1: franchisor of real estate brokerages and mortgage brokerages, fees tied to agents",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "STC",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "existing home sales fall to 3.49M as growth slows",
+      "fewer closings need title insurance and escrow services"
+     ],
+     "expected": -1,
+     "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "ETD",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "existing home sales fall to 3.49M as growth slows",
+      "fewer households move into new homes",
+      "fewer big furniture purchases that follow a move"
+     ],
+     "expected": -1,
+     "exposure_source": "Ethan Allen Interiors 10-K FY2025 (June FY), Item 1: designs, makes and retails home furnishings",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "NNN",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "the 10-year Treasury yield falls to 4.88% from 5.02%",
+      "long-term borrowing costs fall for owners of long-lease property financed with fixed-rate debt"
+     ],
+     "expected": 1,
+     "exposure_source": "NNN REIT 10-K FY2025, Item 1: owns single-tenant net lease retail properties on long-term leases",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-11",
+    "slug": "fed-hiked-promised-more",
+    "headline": "The Fed Hiked and Promised More: rates up 0.25% to 4.00-4.25%; the Fed's own forecast for the end of 2027 jumped to 4.6% from 4.1%. Inflation came in on target the next day.",
+    "source": "README Market Brief 2026-12-12"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-14",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "LGIH",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "the Fed hikes and signals a higher rate path into 2027",
+      "mortgage rates stay high and entry-level buyers cannot qualify, so starter-home orders slow"
+     ],
+     "expected": -1,
+     "exposure_source": "LGI Homes 10-K FY2025, Item 1: builds entry-level homes for first-time buyers, most financed with mortgages",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "RKT",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "the Fed hikes and signals a higher rate path into 2027",
+      "refinancing stays uneconomic for most borrowers and purchase loans stay scarce"
+     ],
+     "expected": -1,
+     "exposure_source": "Rocket Companies 10-K FY2025, Item 1: mortgage origination and servicing is its main business",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "TREE",
+     "type": "customer",
+     "degree": 3,
+     "chain": [
+      "the Fed hikes and signals a higher rate path into 2027",
+      "mortgage and consumer loan volumes stay low",
+      "lenders cut the marketing they buy from online loan marketplaces"
+     ],
+     "expected": -1,
+     "exposure_source": "LendingTree 10-K FY2025, Item 1: online marketplace paid by lenders for consumer loan inquiries",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "EZPW",
+     "type": "substitute",
+     "degree": 3,
+     "chain": [
+      "the Fed hikes and signals a higher rate path into 2027",
+      "banks and card issuers tighten credit to riskier households",
+      "cash-short households turn to pawn loans instead"
+     ],
+     "expected": 1,
+     "exposure_source": "EZCORP 10-K FY2025 (Sept FY), Item 1: pawn loans and pre-owned goods stores in the US and Latin America",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-11",
+    "slug": "oil-war-premium-came-out",
+    "headline": "Oil's War Premium Came Out: oil fell 7.2% to $77.20 on reports the Iran conflict may wind down, plus rising U.S. supplies. Energy stocks fell 6.5%.",
+    "source": "README Market Brief 2026-12-12"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-14",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "ULCC",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "oil falls 7.2% to $77 as the Iran war premium comes out",
+      "jet fuel costs fall for a low-fare airline where fuel is a top expense"
+     ],
+     "expected": 1,
+     "exposure_source": "Frontier Group 10-K FY2025, Item 7: aircraft fuel is one of its largest operating expenses; ultra low-cost carrier",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "ARKO",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "oil falls 7.2% to $77 as the Iran war premium comes out",
+      "wholesale gasoline falls faster than pump prices, widening retail fuel margins"
+     ],
+     "expected": 1,
+     "exposure_source": "ARKO Corp 10-K FY2025, Item 1: operates convenience stores and fuel stations, retail fuel is its largest revenue line",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "INSW",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "reports say the Iran conflict may wind down",
+      "fewer tankers are diverted or idled by war risk, so tanker supply loosens and day rates fall"
+     ],
+     "expected": -1,
+     "exposure_source": "International Seaways 10-K FY2025, Item 1: owns crude and product tankers, many trading in the spot market",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "SND",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "oil falls 7.2% to $77 as the Iran war premium comes out",
+      "producers trim 2027 drilling and completion plans",
+      "fewer frac jobs need proppant sand"
+     ],
+     "expected": -1,
+     "exposure_source": "Smart Sand 10-K FY2025, Item 1: supplies frac sand to oil and gas well completions",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-11",
+    "slug": "tesla-ends-spacex-merger-talks",
+    "headline": "Tesla Walks Away: Tesla ended merger talks with SpaceX; the stock fell 15%, its worst week since July. Tesla is almost a fifth of the consumer stock fund, so it dragged the whole group.",
+    "source": "README Market Brief 2026-12-12"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-14",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "SATS",
+     "type": "complement",
+     "degree": 2,
+     "chain": [
+      "Tesla ends merger talks with SpaceX",
+      "no public-market price for SpaceX shares arrives, so value held in SpaceX stock stays unmarked"
+     ],
+     "expected": -1,
+     "exposure_source": "EchoStar 10-K FY2025, Item 1 and Note on spectrum sale: sold spectrum licenses to SpaceX for cash and SpaceX stock",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.017308661301480233,
+     "priced": false,
+     "signed_5": -0.07734675974143856,
+     "signed_20": null
+    },
+    {
+     "ticker": "RKLB",
+     "type": "substitute",
+     "degree": 2,
+     "chain": [
+      "Tesla ends merger talks with SpaceX",
+      "listed launch companies that traded as stand-ins for SpaceX lose the deal enthusiasm"
+     ],
+     "expected": -1,
+     "exposure_source": "Rocket Lab 10-K FY2025, Item 1: launch services and space systems, a listed competitor in SpaceX's launch market",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.011314395535216737,
+     "priced": false,
+     "signed_5": -0.02152310396634971,
+     "signed_20": null
+    },
+    {
+     "ticker": "LUNR",
+     "type": "substitute",
+     "degree": 2,
+     "chain": [
+      "Tesla ends merger talks with SpaceX",
+      "listed space companies that traded as stand-ins for SpaceX lose the deal enthusiasm"
+     ],
+     "expected": -1,
+     "exposure_source": "Intuitive Machines 10-K FY2025, Item 1: lunar landers, data transmission and space infrastructure services",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.0432741135813115,
+     "priced": true,
+     "signed_5": -0.12111414407772791,
+     "signed_20": null
+    }
+   ]
   }
  ],
  "pending": [
-  "2026-12-07_TSLA",
-  "2026-12-08_APP",
-  "2026-12-11_ai-data-center-pause-who-pays",
-  "2026-12-11_bonds-smell-slowdown-home-sales-fall",
-  "2026-12-11_fed-hiked-promised-more",
-  "2026-12-11_oil-war-premium-came-out",
-  "2026-12-11_tesla-ends-spacex-merger-talks"
+  "2026-12-16_JBL",
+  "2026-12-17_LEN",
+  "2026-12-18_fed-not-done-yields-near-five",
+  "2026-12-18_housing-starts-permits-fall",
+  "2026-12-18_nike-low-brands-lose-shoppers",
+  "2026-12-18_oil-war-premium-came-back",
+  "2026-12-18_oracle-funds-ai-buildout"
  ],
  "late": []
 }

@@ -6,31 +6,31 @@ the numbers are the link's return over its benchmark (SPY for S&P 500 names, IWM
 open after the map was committed, signed by that expectation. `lab/forward_runoff.py` regenerates this page;
 edits by hand are overwritten.
 
-Maps scored: 26. Waiting on their window: 7. Not scored (invalid, uncommitted or edited after entry): 0.
+Maps scored: 33. Waiting on their window: 7. Not scored (invalid, uncommitted or edited after entry): 0.
 
 | Group | 5 sessions: mean (t) | links / triggers | 20 sessions: mean (t) | links / triggers |
 |---|---|---|---|---|
-| **Two or more steps out (decisive)** | -0.89% (-1.06) | 47 / 16 | -- (--) | 0 / 0 |
-| One step (the obvious name) | -4.76% (-1.27) | 8 / 8 | -- (--) | 0 / 0 |
-| Two steps | -0.64% (-0.73) | 27 / 15 | -- (--) | 0 / 0 |
-| Three or four steps | -1.30% (-0.90) | 20 / 12 | -- (--) | 0 / 0 |
-| Two or more steps, story triggers | +0.02% (+0.02) | 37 / 10 | -- (--) | 0 / 0 |
-| Two or more steps, stock triggers | -2.40% (-2.06) | 10 / 6 | -- (--) | 0 / 0 |
-| Two or more steps, expected to outperform (buys) | -1.60% (-1.63) | 30 / 12 | -- (--) | 0 / 0 |
-| Two or more steps, expected to underperform (avoids) | +1.11% (+0.93) | 17 / 13 | -- (--) | 0 / 0 |
-| Two or more steps, outside the S&P 500 | -0.86% (-1.02) | 45 / 16 | -- (--) | 0 / 0 |
-| Two or more steps, S&P 500 names | +0.28% (--) | 2 / 1 | -- (--) | 0 / 0 |
-| Two or more steps, no run-up before entry | +0.43% (+0.51) | 37 / 16 | -- (--) | 0 / 0 |
-| Two or more steps, already run 3% its way | -4.52% (-2.28) | 10 / 7 | -- (--) | 0 / 0 |
+| **Two or more steps out (decisive)** | -- (-1.56) | 60 / 20 | -- (--) | 13 / 3 |
+| One step (the obvious name) | -- (-1.45) | 8 / 8 | -- (--) | 2 / 2 |
+| Two steps | -- (-1.98) | 36 / 19 | -- (--) | 8 / 3 |
+| Three or four steps | -- (+0.01) | 24 / 14 | -- (--) | 5 / 3 |
+| Two or more steps, story triggers | -- (-1.03) | 45 / 12 | -- (--) | 13 / 3 |
+| Two or more steps, stock triggers | -1.39% (-1.14) | 15 / 8 | -- (--) | 0 / 0 |
+| Two or more steps, expected to outperform (buys) | -- (-0.23) | 32 / 13 | -- (--) | 10 / 3 |
+| Two or more steps, expected to underperform (avoids) | -- (-0.25) | 28 / 17 | -- (--) | 3 / 2 |
+| Two or more steps, outside the S&P 500 | -- (-1.06) | 57 / 20 | -- (--) | 11 / 3 |
+| Two or more steps, S&P 500 names | -8.61% (--) | 3 / 2 | +2.99% (--) | 2 / 1 |
+| Two or more steps, no run-up before entry | -- (+0.26) | 48 / 20 | -- (--) | 11 / 3 |
+| Two or more steps, already run 3% its way | -5.42% (-3.13) | 12 / 9 | +17.77% (--) | 2 / 1 |
 
 Means are over triggers (each trigger is the mean of its links); t is over triggers.
 
 | Trigger | Day | Entry | Sessions from the story | Links (steps) | Signed, 5 sessions | Signed, 20 sessions |
 |---|---|---|---|---|---|---|
-| defensives-staples-utilities-breakout | 2026-11-13 | 2026-11-17 | 2 | TLN (1), LEU (2), CENX (2), MIR (3), MSEX (2) | +4.22% | -- |
+| defensives-staples-utilities-breakout | 2026-11-13 | 2026-11-17 | 2 | TLN (1), LEU (2), CENX (2), MIR (3), MSEX (2) | -- | -- |
 | hot-cpi-december-hike | 2026-11-13 | 2026-11-17 | 2 | LPLA (2), PCTY (2), CACC (2), GO (3), EZPW (3) | -- | -- |
-| iran-tension-tankers-hit | 2026-11-13 | 2026-11-17 | 2 | INSW (2), KTOS (2), VG (3), LXU (3) | -7.27% | -- |
-| nvidia-ceo-huang-resigns | 2026-11-13 | 2026-11-17 | 2 | AMD (1), MRVL (2), TER (2), CRWV (2), SANM (3), APLD (3) | -0.78% | -- |
+| iran-tension-tankers-hit | 2026-11-13 | 2026-11-17 | 2 | INSW (2), KTOS (2), VG (3), LXU (3) | -7.27% | -4.80% |
+| nvidia-ceo-huang-resigns | 2026-11-13 | 2026-11-17 | 2 | AMD (1), MRVL (2), TER (2), CRWV (2), SANM (3), APLD (3) | -0.78% | +6.19% |
 | ten-year-yield-crosses-five | 2026-11-13 | 2026-11-17 | 2 | ORC (2), BOH (2), STC (3), FND (3), FG (3) | -- | -- |
 | TSN up | 2026-11-16 | 2026-11-23 | 5 | PPC (1), TXRH (2), ELAN (3) | -1.78% | -- |
 | WSM down | 2026-11-19 | 2026-11-23 | 2 | ARHS (1), LEG (2), HOFT (2) | +1.04% | -- |
@@ -53,6 +53,13 @@ Means are over triggers (each trigger is the mean of its links); t is over trigg
 | jobs-fell-surveys-strong-yields-5 | 2026-12-04 | 2026-12-07 | 1 | KFRC (2), MSM (2), STC (3) | -- | -- |
 | nvidia-late-filing-control-weakness | 2026-12-04 | 2026-12-07 | 1 | WK (2), DFIN (2), FCN (2), SMCI (2) | -- | -- |
 | openai-revenue-miss-ai-bills | 2026-12-04 | 2026-12-07 | 1 | CRWV (1), APLD (3), OWL (2), POWL (3) | -- | -- |
+| TSLA down | 2026-12-07 | 2026-12-14 | 5 | FLY (2), RDW (2) | -1.38% | -- |
+| APP up | 2026-12-08 | 2026-12-14 | 4 | U (2), APPS (2), PLTK (3) | +4.64% | -- |
+| ai-data-center-pause-who-pays | 2026-12-11 | 2026-12-14 | 1 | BE (2), IESC (3), MOD (3), CRDO (3) | -0.65% | -- |
+| bonds-smell-slowdown-home-sales-fall | 2026-12-11 | 2026-12-14 | 1 | RMAX (2), STC (2), ETD (3), NNN (2) | -- | -- |
+| fed-hiked-promised-more | 2026-12-11 | 2026-12-14 | 1 | LGIH (2), RKT (2), TREE (3), EZPW (3) | -- | -- |
+| oil-war-premium-came-out | 2026-12-11 | 2026-12-14 | 1 | ULCC (2), ARKO (2), INSW (2), SND (3) | -- | -- |
+| tesla-ends-spacex-merger-talks | 2026-12-11 | 2026-12-14 | 1 | SATS (2), RKLB (2), LUNR (2) | -7.33% | -- |
 
 The registered reading waits for 60 scored links two or more steps out, from at least 20 triggers, on the
 20-session number: confirmed at +1.0% or more with t of 2 or more; rejected at zero or below with 100 links.
