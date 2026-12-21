@@ -97,5 +97,38 @@
   ],
   "logged": "2026-12-13T22:52:58-05:00",
   "late": false
+ },
+ {
+  "friday": "2026-12-18",
+  "applies_to_week_of": "2026-12-21",
+  "names": [
+   {
+    "ticker": "ROST",
+    "desk": "Ophelia",
+    "reason": "The calendar reads the consumer as split, goods brands breaking while services and bargains held, and Ross rose 4.7% on the side that held."
+   },
+   {
+    "ticker": "CAT",
+    "desk": "Ophelia",
+    "reason": "Industrials' Ophelia lifted machinery to neutral on Barclays and Philly's capex index, and Caterpillar rose 7.8% on the Barclays upgrade."
+   },
+   {
+    "ticker": "PLD",
+    "desk": "Cecil",
+    "reason": "Prologis is back over its 50-day at $128.86, 17.5% under target, and it is Cecil's only add on the Grid."
+   },
+   {
+    "ticker": "ETN",
+    "desk": "Cecil",
+    "reason": "Eaton at 20.5x is first on Cecil's industrials list of cheap names, not started at $306.34 and not chased at $335."
+   },
+   {
+    "ticker": "AMD",
+    "desk": "Marky",
+    "reason": "Marky's desk bought a third of SMH on Thursday's close over $440.79 on rising volume, and AMD led the chip move at +22.0%."
+   }
+  ],
+  "logged": "2026-12-20T22:38:42-05:00",
+  "late": false
  }
 ]
