@@ -1,0 +1,474 @@
+{
+ "pass": 70,
+ "run": "2026-12-21",
+ "from": "2000-08-25",
+ "to": "2026-07-17",
+ "weeks": 1351,
+ "weeks_by_flags_up": {
+  "0": 134,
+  "1": 762,
+  "2": 425,
+  "3": 30,
+  "4": 0
+ },
+ "verdict": "does not hold",
+ "verdict_from": "two or more",
+ "readB_two_or_more": {
+  "weeks": 1351,
+  "defensive_share": 0.33678756476683935,
+  "after_defensive_pct": 0.20027936819552186,
+  "after_the_rest_pct": 0.17267404609898132,
+  "difference_pct": 0.027605322096540534,
+  "t": 0.18241308619301114,
+  "halves_difference_pct": [
+   -0.01596421640394336,
+   0.17749335105164132
+  ],
+  "worst_tenth_share_after_defensive": 0.4852941176470588,
+  "switch": {
+   "a_year_pct": 4.76763484321614,
+   "largest_drawdown_pct": -39.033791431243145,
+   "end_value": 3.3396720970313027
+  },
+  "constant_mix": {
+   "a_year_pct": 5.774751113980203,
+   "largest_drawdown_pct": -39.68063124938613,
+   "end_value": 4.278368975506922
+  },
+  "spy": {
+   "a_year_pct": 8.259272850813225,
+   "largest_drawdown_pct": -54.61304400175631,
+   "end_value": 7.804428124551331
+  },
+  "average_exposure": 0.6632124352331606,
+  "switches": 156,
+  "reads_the_market": false,
+  "protects": false,
+  "verdict": "does not hold"
+ },
+ "readB_one_or_more": {
+  "weeks": 1351,
+  "defensive_share": 0.9008142116950407,
+  "after_defensive_pct": 0.19198324821639295,
+  "after_the_rest_pct": 0.09104063249477208,
+  "difference_pct": 0.10094261572162087,
+  "t": 0.5471277234559694,
+  "halves_difference_pct": [
+   null,
+   0.2554892115827898
+  ],
+  "worst_tenth_share_after_defensive": 0.9264705882352942,
+  "switch": {
+   "a_year_pct": 0.23119870286825162,
+   "largest_drawdown_pct": -24.25909824087926,
+   "end_value": 1.0616145423816732
+  },
+  "constant_mix": {
+   "a_year_pct": 0.9308949386762411,
+   "largest_drawdown_pct": -6.869622951787047,
+   "end_value": 1.2711277049935557
+  },
+  "spy": {
+   "a_year_pct": 8.259272850813225,
+   "largest_drawdown_pct": -54.61304400175631,
+   "end_value": 7.804428124551331
+  },
+  "average_exposure": 0.09918578830495928,
+  "switches": 39,
+  "reads_the_market": false,
+  "protects": false,
+  "verdict": "does not hold"
+ },
+ "readD_each_flag": {
+  "vix": {
+   "weeks": 1351,
+   "defensive_share": 0.35529237601776464,
+   "after_defensive_pct": 0.2939087782992796,
+   "after_the_rest_pct": 0.12028340327209586,
+   "difference_pct": 0.17362537502718373,
+   "t": 1.139265525885079,
+   "halves_difference_pct": [
+    -0.09798824163543614,
+    0.6231787035479087
+   ],
+   "worst_tenth_share_after_defensive": 0.5808823529411765,
+   "switch": {
+    "a_year_pct": 3.095128114647072,
+    "largest_drawdown_pct": -25.09128910474516,
+    "end_value": 2.2016621926919826
+   },
+   "constant_mix": {
+    "a_year_pct": 5.6288936237582465,
+    "largest_drawdown_pct": -38.764701972447426,
+    "end_value": 4.128213594581528
+   },
+   "spy": {
+    "a_year_pct": 8.259272850813225,
+    "largest_drawdown_pct": -54.61304400175631,
+    "end_value": 7.804428124551331
+   },
+   "average_exposure": 0.6447076239822354,
+   "switches": 132,
+   "reads_the_market": false,
+   "protects": false,
+   "verdict": "does not hold"
+  },
+  "ten": {
+   "weeks": 1351,
+   "defensive_share": 0.0614359733530718,
+   "after_defensive_pct": -0.39274670454703614,
+   "after_the_rest_pct": 0.2195907210654998,
+   "difference_pct": -0.612337425612536,
+   "t": -3.1383309039636367,
+   "halves_difference_pct": [
+    -0.5485363939627443,
+    null
+   ],
+   "worst_tenth_share_after_defensive": 0.07352941176470588,
+   "switch": {
+    "a_year_pct": 9.627815313028787,
+    "largest_drawdown_pct": -54.61304400175635,
+    "end_value": 10.804239766519421
+   },
+   "constant_mix": {
+    "a_year_pct": 7.830798636809666,
+    "largest_drawdown_pct": -52.126278982909504,
+    "end_value": 7.042862021656684
+   },
+   "spy": {
+    "a_year_pct": 8.259272850813225,
+    "largest_drawdown_pct": -54.61304400175631,
+    "end_value": 7.804428124551331
+   },
+   "average_exposure": 0.9385640266469282,
+   "switches": 17,
+   "reads_the_market": false,
+   "protects": false,
+   "verdict": "does not hold"
+  },
+  "oil": {
+   "weeks": 1351,
+   "defensive_share": 0.08290155440414508,
+   "after_defensive_pct": -0.029275008320636182,
+   "after_the_rest_pct": 0.20106687551699837,
+   "difference_pct": -0.23034188383763454,
+   "t": -1.0813722742067131,
+   "halves_difference_pct": [
+    -0.31244738629170626,
+    -0.1283118742051547
+   ],
+   "worst_tenth_share_after_defensive": 0.125,
+   "switch": {
+    "a_year_pct": 8.389547456805868,
+    "largest_drawdown_pct": -45.93395027170656,
+    "end_value": 8.051262038604031
+   },
+   "constant_mix": {
+    "a_year_pct": 7.678424005505158,
+    "largest_drawdown_pct": -51.23324694418333,
+    "end_value": 6.7896692485963674
+   },
+   "spy": {
+    "a_year_pct": 8.259272850813225,
+    "largest_drawdown_pct": -54.61304400175631,
+    "end_value": 7.804428124551331
+   },
+   "average_exposure": 0.917098445595855,
+   "switches": 32,
+   "reads_the_market": false,
+   "protects": false,
+   "verdict": "does not hold"
+  },
+  "dxy": {
+   "weeks": 1351,
+   "defensive_share": 0.7601776461880089,
+   "after_defensive_pct": 0.2135611904814576,
+   "after_the_rest_pct": 0.08183862718886657,
+   "difference_pct": 0.13172256329259105,
+   "t": 0.7670814134182944,
+   "halves_difference_pct": [
+    0.5675694284551487,
+    -0.15736663793856606
+   ],
+   "worst_tenth_share_after_defensive": 0.6838235294117647,
+   "switch": {
+    "a_year_pct": 0.41797261133609265,
+    "largest_drawdown_pct": -45.451547095270875,
+    "end_value": 1.1140392416843663
+   },
+   "constant_mix": {
+    "a_year_pct": 2.2123013148634962,
+    "largest_drawdown_pct": -16.030209541895047,
+    "end_value": 1.76217028325021
+   },
+   "spy": {
+    "a_year_pct": 8.259272850813225,
+    "largest_drawdown_pct": -54.61304400175631,
+    "end_value": 7.804428124551331
+   },
+   "average_exposure": 0.23982235381199113,
+   "switches": 40,
+   "reads_the_market": false,
+   "protects": false,
+   "verdict": "does not hold"
+  }
+ },
+ "readA_record": [
+  {
+   "friday": "2026-07-31",
+   "flags_up": 2,
+   "issue": 24,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 3.5112319502434985,
+   "spy_next_open_to_close_pct": 3.1783717756410645,
+   "council_invested": 1.0,
+   "council_alpha_pct": -3.75
+  },
+  {
+   "friday": "2026-08-07",
+   "flags_up": 3,
+   "issue": 35,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 0.39832047289432015,
+   "spy_next_open_to_close_pct": 0.4840953944849291,
+   "council_invested": null,
+   "council_alpha_pct": null
+  },
+  {
+   "friday": "2026-08-14",
+   "flags_up": 3,
+   "issue": null,
+   "carried": true,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -1.3679648695766544,
+   "spy_next_open_to_close_pct": -1.347629806620676,
+   "council_invested": 0.604,
+   "council_alpha_pct": -1.95
+  },
+  {
+   "friday": "2026-08-21",
+   "flags_up": 3,
+   "issue": 62,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 0.4740651855262845,
+   "spy_next_open_to_close_pct": 0.597557904828494,
+   "council_invested": 0.399,
+   "council_alpha_pct": -0.38
+  },
+  {
+   "friday": "2026-08-28",
+   "flags_up": 3,
+   "issue": null,
+   "carried": true,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 0.1091842253210018,
+   "spy_next_open_to_close_pct": 0.3727207138674915,
+   "council_invested": 0.266,
+   "council_alpha_pct": -0.41
+  },
+  {
+   "friday": "2026-09-04",
+   "flags_up": 3,
+   "issue": 87,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -0.7660463407305418,
+   "spy_next_open_to_close_pct": -0.62152951741834,
+   "council_invested": 0.266,
+   "council_alpha_pct": 0.76
+  },
+  {
+   "friday": "2026-09-11",
+   "flags_up": 3,
+   "issue": null,
+   "carried": true,
+   "call": "defensive",
+   "price_flags_up": 2,
+   "spy_next_close_to_close_pct": -0.09271100951069311,
+   "spy_next_open_to_close_pct": 0.6036136595549246,
+   "council_invested": 0.598,
+   "council_alpha_pct": 0.57
+  },
+  {
+   "friday": "2026-09-18",
+   "flags_up": 2,
+   "issue": 106,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 1.2682316081696232,
+   "spy_next_open_to_close_pct": 0.6655801264065841,
+   "council_invested": 0.522,
+   "council_alpha_pct": -0.26
+  },
+  {
+   "friday": "2026-09-25",
+   "flags_up": 2,
+   "issue": 113,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -0.22168453413580202,
+   "spy_next_open_to_close_pct": 0.16789389012776823,
+   "council_invested": 0.8,
+   "council_alpha_pct": -1.32
+  },
+  {
+   "friday": "2026-10-02",
+   "flags_up": 3,
+   "issue": 127,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 1.1602774615627753,
+   "spy_next_open_to_close_pct": 1.1537049196013616,
+   "council_invested": 0.8,
+   "council_alpha_pct": -2.51
+  },
+  {
+   "friday": "2026-10-09",
+   "flags_up": 3,
+   "issue": 159,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -1.9677085551085716,
+   "spy_next_open_to_close_pct": -1.9941457732251422,
+   "council_invested": 0.8,
+   "council_alpha_pct": -3.17
+  },
+  {
+   "friday": "2026-10-16",
+   "flags_up": 3,
+   "issue": 171,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 2,
+   "spy_next_close_to_close_pct": -0.42974218677920284,
+   "spy_next_open_to_close_pct": -0.9462594500342147,
+   "council_invested": 0.837,
+   "council_alpha_pct": 3.07
+  },
+  {
+   "friday": "2026-10-23",
+   "flags_up": 2,
+   "issue": 179,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -0.5592348974307604,
+   "spy_next_open_to_close_pct": -0.8566765671844667,
+   "council_invested": 0.824,
+   "council_alpha_pct": 2.1
+  },
+  {
+   "friday": "2026-10-30",
+   "flags_up": 3,
+   "issue": 190,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -2.7033793923726623,
+   "spy_next_open_to_close_pct": -3.1812541458613786,
+   "council_invested": 0.7999999999999999,
+   "council_alpha_pct": 3.68
+  },
+  {
+   "friday": "2026-11-06",
+   "flags_up": 2,
+   "issue": 201,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 2.5948959021945717,
+   "spy_next_open_to_close_pct": 1.6739686234178874,
+   "council_invested": 0.838,
+   "council_alpha_pct": -0.76
+  },
+  {
+   "friday": "2026-11-13",
+   "flags_up": 2,
+   "issue": 208,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -8.558137375315889,
+   "spy_next_open_to_close_pct": -7.98362112247143,
+   "council_invested": 0.827,
+   "council_alpha_pct": 6.18
+  },
+  {
+   "friday": "2026-11-20",
+   "flags_up": 2,
+   "issue": 223,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 5.582701789479549,
+   "spy_next_open_to_close_pct": 0.5508530200355466,
+   "council_invested": 0.8,
+   "council_alpha_pct": 1.92
+  },
+  {
+   "friday": "2026-11-27",
+   "flags_up": 2,
+   "issue": 240,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -0.0329493391509339,
+   "spy_next_open_to_close_pct": -0.5124115232114645,
+   "council_invested": 0.802,
+   "council_alpha_pct": -1.63
+  },
+  {
+   "friday": "2026-12-04",
+   "flags_up": 3,
+   "issue": 251,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": -3.130159229974383,
+   "spy_next_open_to_close_pct": -2.6998320049600566,
+   "council_invested": 0.85,
+   "council_alpha_pct": 0.01
+  },
+  {
+   "friday": "2026-12-11",
+   "flags_up": 2,
+   "issue": 269,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": 3.4697153192343233,
+   "spy_next_open_to_close_pct": 3.1392145399272486,
+   "council_invested": 0.822,
+   "council_alpha_pct": -3.45
+  },
+  {
+   "friday": "2026-12-18",
+   "flags_up": 3,
+   "issue": 279,
+   "carried": false,
+   "call": "defensive",
+   "price_flags_up": 1,
+   "spy_next_close_to_close_pct": null,
+   "spy_next_open_to_close_pct": null,
+   "council_invested": null,
+   "council_alpha_pct": null
+  }
+ ],
+ "readA_exposure": {
+  "weeks": 21,
+  "invested_vs_spy_week_correlation": -0.038325482381329816
+ }
+}

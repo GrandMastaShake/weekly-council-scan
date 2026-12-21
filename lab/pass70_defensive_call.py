@@ -180,10 +180,12 @@ def record(rows_by_last):
         f = date.fromisoformat(friday)
         wk = next((hist[(f + timedelta(days=k)).isoformat()] for k in range(1, 8) if (f + timedelta(days=k)).isoformat() in hist), None)
         r = rows_by_last.get(friday)
+        if r and date.fromisoformat(r["next_last"]).weekday() != 4:
+            r = dict(r, next=None, next_inside=None)      # the following week has not closed: no number
         out.append({"friday": friday, "flags_up": n, "issue": issue, "carried": issue is None, "call": "defensive" if n >= 2 else "trending",
                     "price_flags_up": r["n"] if r else None,
-                    "spy_next_close_to_close_pct": 100 * r["next"] if r else None,
-                    "spy_next_open_to_close_pct": 100 * r["next_inside"] if r else None,
+                    "spy_next_close_to_close_pct": 100 * r["next"] if r and r["next"] is not None else None,
+                    "spy_next_open_to_close_pct": 100 * r["next_inside"] if r and r["next_inside"] is not None else None,
                     "council_invested": wk.get("total_weight") if wk else None, "council_alpha_pct": wk.get("alpha") if wk else None})
     inv = [(h.get("total_weight"), h.get("spy_return")) for h in hist.values() if h.get("total_weight") is not None and h.get("spy_return") is not None]
     mx, my = p69.mean([a for a, _ in inv]), p69.mean([b for _, b in inv])
