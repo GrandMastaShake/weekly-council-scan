@@ -138,7 +138,7 @@ Net: **long XLC (full), XLY, XLRE, XLE (half), XLK, SMH and XLI (a third each); 
 | **KBH** | $39.52 | Tue Dec 22 AMC | -10.0% W/W; whisper below the street; 565 puts to 49 calls at the 40 strike |
 | **PAYX** | $109.81 | Tue Dec 22 BMO; whisper $1.30 | Small-business hiring while the NFP flag is carried |
 | **NVDA** | $141.22 | 52W closing low **$119.22** (Tue); 200-day $198.41 | +11.8% Thursday; Commerce's 47-entity blacklist came Friday |
-| **MU** | $806.37 | Thursday's pre-print close; Friday -6.2% | Over both averages by half a percent; SanDisk -4.4% Friday |
+| **MU** | $806.37 | Fell 6.2% Friday after Thursday night's print | Over both averages by half a percent; SanDisk -4.4% Friday |
 | **ORCL** | $120.46 | — | +24.0%; Cecil does not chase; RPO conversion is the test |
 | **GOOGL** | $282.49 | 52W closing low **$262.57** (Tue) | Losing it is XLC's bear case; still under its 50-day ($297.30) |
 | **CEG** | $273.67 | 200-day $272.43; hold $258 on a pullback | +21.1% with no contract found |
@@ -192,7 +192,7 @@ facts.json wins on every row; the sector pages' numbers are recorded here, not r
 
 ### B. Same factor, opposite reads
 
-1. **The 10-year up 10bp to 4.98%: ignored, or the whole story?** Tech and semis: "chips rallied against the bond market." Financials: "the shape banks need" (2s10s +17), yet cautious. Real estate: fund +1.68%, normal size, "short leash." Utilities: rose 2.8% while its regulated core fell. Staples, healthcare, materials: "the bond-proxy problem with no safety bid." Calendar: "the likeliest flag to go up." **Seven funds rose with the factor that is the bear case on five pages.**
+1. **The 10-year up 10bp to 4.98%: ignored, or the whole story?** Tech and semis: "chips rallied against the bond market." Financials: "the shape banks need" (2s10s +17), yet cautious. Real estate: fund +1.68%, normal size, "short leash." Utilities: rose 2.8% while its regulated core fell. Staples, healthcare, materials: "the bond-proxy problem with no safety bid." Calendar: "the likeliest flag to go up." **Nine funds rose with the factor that is the bear case on five pages.**
 2. **AI funding: answered or deferred?** Tech: Oracle "answered for itself"; semis: "the funding fear eased." Industrials: the rebound came "with no new answer on who finances the projects." Real estate: "the tape, not a deal." Utilities: no contract found behind CEG's 21%. Financials: Morgan Stanley says the AI bond boom may peak next year. Micron says financing will trim 2027–28 demand. Williams makes the spending itself a rate risk.
 3. **The consumer: firm or failing?** Calendar: "The consumer is fine." Discretionary: neutral "because the data improved." Against it: Nike at a 13-year low, the food makers "broke," advertisers less willing, and the sentiment gain confined to stockholders.
 4. **Mortgage rates.** Discretionary, materials and real estate cite **Freddie's 7.15%, down from 7.23%** as slight help; financials and the calendar cite **MBA's 7.32%** and "origination stays depressed." The builders fell 6–16% either way. **Real estate's page never mentions starts or permits**, in the week the calendar raised a housing flag.
