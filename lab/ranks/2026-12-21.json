@@ -1,0 +1,193 @@
+{
+ "week": "2026-12-21",
+ "recorded_at": "2026-12-21T08:50:20-05:00",
+ "model": "claude-fable-5-2",
+ "desks": {
+  "Cecil": [
+   {
+    "rank": 1,
+    "ticker": "VICI",
+    "p": 54,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "GLPI",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 3,
+    "ticker": "EOG",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "CPT",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 5,
+    "ticker": "PSX",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "EIX",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "HON",
+    "p": 49,
+    "engine": true
+   },
+   {
+    "rank": 8,
+    "ticker": "YUM",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "HST",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "TXT",
+    "p": 47,
+    "engine": false
+   }
+  ],
+  "Marky": [
+   {
+    "rank": 1,
+    "ticker": "TDG",
+    "p": 53,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "META",
+    "p": 52,
+    "engine": false
+   },
+   {
+    "rank": 3,
+    "ticker": "NXPI",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 4,
+    "ticker": "MSI",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "GE",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 6,
+    "ticker": "AMZN",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "EQIX",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "PWR",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "SNPS",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "CPAY",
+    "p": 48,
+    "engine": false
+   }
+  ],
+  "Ophelia": [
+   {
+    "rank": 1,
+    "ticker": "AMT",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "EQIX",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 3,
+    "ticker": "CCI",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 4,
+    "ticker": "DLR",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "SBAC",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 6,
+    "ticker": "IRM",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "PLD",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "WELL",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "VTR",
+    "p": 47,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "UDR",
+    "p": 46,
+    "engine": false
+   }
+  ]
+ }
+}
