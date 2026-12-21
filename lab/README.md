@@ -8626,3 +8626,171 @@ read: about 50%.
 
     lab/flags_ledger.json      # the rows, append-only (the script and its tests are committed before the first row)
     lab/FLAGS.md               # the page lab/forward_flags.py rewrites
+
+## Pass 69 -- the weekend gap: what the Monday-open to Friday-close clock leaves out (registered 2026-12-21 before any run)
+
+The owner asked on 2026-12-21 for a review of the whole watch period.
+One unregistered look was run that day and is declared here as seen
+data, not a finding: over the Council's 21 closed weeks (2026-07-20 to
+2026-12-14) SPY lost 10.6% inside the scored windows (Monday's open to
+Friday's close, compounded) and lost 2.8% held straight through. The
+8.7 points between the windows are twenty weekends and the one week
+with no book (2026-08-10); 5.0 of them are the single gap from
+2026-11-20's close to 2026-11-23's open. Every book in the repo is
+scored on the same clock, so alpha is not distorted. The absolute
+result is: a book that is flat from Friday's close to Monday's open does
+not earn that stretch. Nothing in the lab measures it. None of those 21
+weeks decides anything below.
+
+**The clock.** A *week* is a calendar week with at least one session.
+*Inside* is the first session's open to the last session's close.
+*The gap* is the last session's close to the next week's first open.
+Dividend-adjusted daily bars from the price provider.
+
+**Read 1, decisive: SPY, 1993-02 to 2026-07-17** (the Friday before the
+Council's first week). The mean gap per week, its Newey-West t (4
+lags), the share of weeks it was positive, and the same for three equal
+thirds of the weeks. Beside it: the mean inside return, and the
+compound return of "gaps only" and "inside only".
+
+**Read 2, decisive: fourteen funds over the same end date**, each from
+its first full year: the eleven SPDR sector funds, QQQ, IWM and DIA.
+The same numbers per fund, and the count of funds whose gap mean is
+positive in all three of its thirds.
+
+**Read 3, shown and not judged: the watch period in context.** Where
+the 21-week stretch sits among every 21-week stretch of SPY since 1993,
+on the compounded gap return and on gap less inside.
+
+**Read 4, shown and not judged: the booked picks' own gaps.** For every
+Council position in `portfolio/history` and every Arena position in
+`arena/*.yaml` (pooled, no player named): the gap into the entry (the
+close before the entry day to the entry day's open) and the gap after
+the exit (the week's last close to the next open), each less SPY's on
+the same days. It asks whether the picks gapped more than the market
+before they were bought, and what selling on Friday gave up. Seen
+weeks.
+
+**Lines (fixed).** *The gap pays* if SPY's mean gap has a Newey-West t
+of 2 or more over the whole history, is positive in all three thirds,
+and at least ten of the fourteen funds are positive in all three of
+theirs. *The gap costs* on the same test with the sign reversed.
+Otherwise *the gap is not a reliable return*: the watch period's 8.7
+points are then read as one stretch, not as a property of the clock.
+
+**What follows.** If the gap pays, the proposal to the owner is a
+shadow line beside the official book: the same names and weights held
+from Monday's open to the next Monday's open, scored forward on its
+own. No rule of the Council's is changed on this pass, and the official
+book is not rewritten.
+
+**Limits.** A weekend in this test includes holiday weekends and
+whatever news fell in them; it is market exposure, not selection. The
+funds overlap SPY heavily, so fourteen funds are far fewer than
+fourteen independent looks. The engines read Friday's close, but the
+Council's desks also read weekend pages, so a Friday-close entry was
+never available to the real book: the alternative clock is
+open-to-open, not close-to-close. The price provider's adjusted opens
+before about 2000 are thinner than its closes.
+
+**Predictions.** (1) SPY's mean gap is between -0.02% and +0.08% a week
+and its t is under 2: about 60%. (2) It is not positive in all three
+thirds: about 55%. (3) The verdict is "not a reliable return": about
+65%. (4) The watch period's compounded gap is in the top 5% of 21-week
+stretches: about 70%. (5) The booked picks' entry gaps are within 0.3
+points of SPY's on average: about 60%.
+
+    python lab/pass69_weekend_gap.py           # writes lab/results/pass69_weekend_gap.json
+
+## Pass 70 -- the defensive call: does the regime flag count say anything about the week that follows? (registered 2026-12-21 before any run)
+
+From the same review. Pass 66 follows the Council's call forward: the
+Saturday regime issue counts flags, and two or more up is a defensive
+week. Declared as seen: the count has been two or more in every regime
+issue since 2026-08-01 (issue #24), nineteen stated counts, none under
+two. Over the five calls Pass 66 has logged, SPY rose 5.4% while the
+call read defensive each week. A call that never changes cannot be
+scored as a switch on its own record, and five weeks say nothing. What
+can be tested is the mechanical core of the count on history the
+thresholds were not chosen on.
+
+**The flags that can be rebuilt.** Eight flags are on the board today.
+Four are market prices and can be rebuilt point-in-time from daily
+closes, on the board's own wording as of the week ended 2026-12-18:
+
+- *VIX > 22*: raised by any close over 22; cleared by a full week of
+  closes under 22.
+- *10Y > 5.00%*: the week's last close of the ten-year yield over 5.00%.
+- *Oil > $100*: the week's last close of front-month WTI over $100.
+- *DXY < 100*: the week's last close of the dollar index under 100.
+
+The other four (payrolls, CPI, retail sales, housing) need first-print
+data releases. The lab's free source for them refused the request on
+2026-12-21, and its series are revised, not first prints. They are left
+out and that is a limit, not a choice of convenience.
+
+**Read A, shown and not judged: the record.** Every regime issue from
+2026-08-01 with its stated count (a week with no issue carries the last
+count and is marked), the call, SPY's following week on both clocks,
+and the Council's invested share and alpha that week. Beside it, the
+correlation between the Council's invested share and SPY's week over
+the 21 closed weeks.
+
+**Read B, decisive: the four price flags, weekly, from the first week
+all four series exist (2000-08) to 2026-07-17.** The count N on each
+week's last close. Two calls are scored: *defensive at two or more*
+(the Council's threshold) and *defensive at one or more* (reported
+beside it; with four flags instead of eight, one of four is the nearer
+match in how often it fires). For each: the share of weeks called
+defensive; SPY's mean return over the following week (last close to
+last close) after defensive weeks and after the rest; the difference
+and its Newey-West t (4 lags); the same in two halves; and the share of
+SPY's worst tenth of weeks that followed a defensive call against the
+share of all weeks so called.
+
+**Read C, decisive: the call as a switch.** SPY held in a week that
+follows a trending call, cash at zero in a week that follows a
+defensive one, 0.10% charged on each change. Against two controls: SPY
+held throughout, and a constant mix holding SPY at the switch line's
+own average exposure (the fair control: Passes 8 and 32 found that
+cash alone buys most of what a rule appears to).
+
+**Read D, shown and not judged: each flag alone**, the same numbers as
+Read B.
+
+**Lines (fixed), on the call at two or more.** *The call reads the
+market* if SPY's mean following week after defensive calls is lower
+than after the rest by 0.15 points or more, with a Newey-West t of -2
+or lower and a lower mean in both halves. *The call protects* if the
+switch line's largest drawdown is shallower than the constant mix's by
+6 points or more with a compound return no more than 1 point a year
+under it. If it fires in fewer than 5% of weeks it *cannot be read* and
+the verdict falls to the call at one or more, on the same lines.
+Otherwise *the call does not hold*.
+
+**What follows.** Nothing changes in the Council's rules on this pass.
+If the call does not hold, the proposal to the owner is to stop
+treating the count as a posture and keep it as a list of things to
+read; Pass 66's forward line keeps running either way. If it holds, the
+proposal is to log N on these four flags beside the Council's count
+each week.
+
+**Limits.** Four flags of eight: the result is about the price flags,
+not the whole board. The thresholds are absolute levels written in
+2026 (a dollar index under 100 was true for most of 2003 to 2014, a
+ten-year over 5% for almost none of it), so on history the count
+partly measures the era. The board's wording has changed since August
+(the rates flag began as "10Y < 4.3%"); the wording tested is this
+month's. The Council's desks do more with a defensive week than hold
+cash, and this tests none of that.
+
+**Predictions.** (1) The call at two or more fires in under 15% of
+weeks: about 65%. (2) Neither call reads the market by the line: about
+80%. (3) The mean following week after a defensive call is higher, not
+lower, on the call at one or more: about 55% (high-VIX weeks are
+followed by rebounds). (4) The switch line does not protect by the
+line against the constant mix: about 70%. (5) The correlation between
+the Council's invested share and SPY's week is between -0.3 and +0.3:
+about 75%.
+
+    python lab/pass70_defensive_call.py        # writes lab/results/pass70_defensive_call.json
