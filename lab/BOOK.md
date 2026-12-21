@@ -5,20 +5,20 @@ Orders are written on Friday's close and filled at Monday's open; 0.10% a side i
 
 | Book | Weeks | Value (from 100) | Return | SPY over the same weeks | Largest drawdown | Names | Cash |
 |---|---|---|---|---|---|---|---|
-| cap of three | 4 | 100.00 | +0.0% | +2.2% | 0.0% | 0 | 100% |
-| cap of three, pause of eight weeks | 4 | 100.00 | +0.0% | +2.2% | 0.0% | 0 | 100% |
+| cap of three | 5 | 100.00 | +0.0% | +5.4% | 0.0% | 0 | 100% |
+| cap of three, pause of eight weeks | 5 | 100.00 | +0.0% | +5.4% | 0.0% | 0 | 100% |
 
 ## cap of three
 
 No holdings yet.
 
-Orders for the open of 2026-12-14 (decided on 2026-12-11): sell nothing; buy nothing (cold market).
+Orders for the open of 2026-12-21 (decided on 2026-12-18): sell nothing; buy nothing (cold market).
 
 ## cap of three, pause of eight weeks
 
 No holdings yet.
 
-Orders for the open of 2026-12-14 (decided on 2026-12-11): sell nothing; buy nothing (cold market).
+Orders for the open of 2026-12-21 (decided on 2026-12-18): sell nothing; buy nothing (cold market).
 
-Week ending 2026-12-11: 70 names on the screen; market cold; highest trend strength: MRNA, S, NTSK, GKOS, BIIB, KYMR, TGT, GILD, PAYC, PTC.
+Week ending 2026-12-18: 70 names on the screen; market cold; highest trend strength: NTSK, MRNA, S, HNGE, GKOS, PANW, KYMR, BIIB, CBOE, CPAY.
 

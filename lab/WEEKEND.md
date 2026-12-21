@@ -5,6 +5,16 @@ Lab only: not the Council's picks and not advice. Never booked, never in the Are
 
 Scored weeks so far: **2**. Nothing is read before 40.
 
+## Week of 2026-12-21
+
+- **ROST** (Ophelia): The calendar reads the consumer as split, goods brands breaking while services and bargains held, and Ross rose 4.7% on the side that held.
+- **CAT** (Ophelia): Industrials' Ophelia lifted machinery to neutral on Barclays and Philly's capex index, and Caterpillar rose 7.8% on the Barclays upgrade.
+- **PLD** (Cecil): Prologis is back over its 50-day at $128.86, 17.5% under target, and it is Cecil's only add on the Grid.
+- **ETN** (Cecil): Eaton at 20.5x is first on Cecil's industrials list of cheap names, not started at $306.34 and not chased at $335.
+- **AMD** (Marky): Marky's desk bought a third of SMH on Thursday's close over $440.79 on rising volume, and AMD led the chip move at +22.0%.
+
+Logged 2026-12-20T22:38:42-05:00.
+
 ## Week of 2026-12-14
 
 - **META** (Marky): Meta rose 9.9% to its highest close since Oct 21, back over its 200-day and 50-day, with Friday up 5.9% on 22.2M shares against a 15.3M 20-day, carrying the XLC fund Marky holds at full size.
