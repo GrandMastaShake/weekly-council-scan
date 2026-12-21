@@ -4,6 +4,23 @@
 
 ## Entries
 
+### Week of 2026-12-21
+
+Booked: VICI 20.9% / TDG 19.9% / AMT 18.8% / HON 13.1% / NXPI 12.1% (15.2% cash -- the pipeline's 15% cash floor on a Tightening stance with 3 regime flags raised or carried, Housing raised, VIX > 22 and NFP < 150K carried, and the Canary at HIGH CAUTION; the book came to 84.8% invested, inside the owner's 20% cash cap, so nothing was raised; the XLF and XLV re-entry block, in its second week, removed ALL, PGR and BIIB from the engine's first book; fund lines XLRE 39.7% / XLI 33.0% / SMH 12.1%; a four-session holiday week; see shadow-book.md). Ophelia's rejected candidates:
+
+| Ticker | Ophelia Score | Confidence | Reason for Exclusion |
+|---|---|---|---|
+| CCI | 54 | 62.6 | Her #2 -- outranked, not blocked: the consensus took AMT from her three and four names from the other two desks. $90.03, +5.16% on the week, 5.6% over its 50-day, 22.9x trailing / 31.3x forward, 4.72% yield on a 103% payout, next print Jan 21 |
+| SBAC | 53 | 56.2 | Her #3 -- outranked. $188.20, +4.38% on the week, 0.2% under its 200-day, 20.3x trailing / 23.1x forward, next print Feb 2 |
+
+Her first name (AMT) is booked, so there are two rejections this week, both tower REITs on the booked name's own line.
+
+Also mirrored here (not Ophelia's, logged for the same counterfactual): **CPT** (Cecil #3, score 81, conf 72.3) -- outranked; **GE** (Marky #3, score 81, conf 66.1) -- outranked. Blocked by the re-entry rule (the engine's first run, Shadow B): **ALL** (Cecil #1, score 94, conf 86.4), **PGR** (Cecil #2, 90, 78.1), **BIIB** (Marky #2, 84, 81.4). No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
+
+counterfactual: to be computed (Monday 2026-12-28, date-pinned Mon 2026-12-21 close -> Thu 2026-12-24 close, the week's last session; the CCI / SBAC basket, and CPT / GE each, vs the official booked week).
+
+---
+
 ### Week of 2026-12-14
 
 Booked: RBLX 20.7% / VICI 19.7% / MSI 16.1% / CSCO 13.3% / HON 12.4% (17.8% cash -- the pipeline's 15% cash floor on a Tightening stance with 2 raised regime flags, VIX > 22 re-raised and NFP < 150K carried, and the Canary at ELEVATED; the book came to 82.2% invested, inside the owner's 20% cash cap, so nothing was raised; the XLF and XLV re-entry block removed ALL, TROW, PGR, V and AMGN from the engine's first book; sector lines XLK 29.4% / XLC 20.7% / XLRE 19.7% / XLI 12.4%; see shadow-book.md). Ophelia's rejected candidates:

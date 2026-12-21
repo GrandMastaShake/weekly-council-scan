@@ -18,6 +18,22 @@
 
 ## Entries
 
+### Week of 2026-12-21 -- RE-ENTRY BLOCK on XLF and XLV, second week (neither fund closed back over its line); the book is the engine rerun without Financials and Healthcare; 39.7% on the XLRE line into Wednesday's PCE; a four-session week; no code change at STEP 00
+
+**Trigger:** the Dec 14 block ends when a fund closes back over its fired line with its desk back in. XLF's best close last week was $54.91 against $56.03 and XLV's was $178.40 against $181.30; both desks are flat. The engine's first run (ALL, TDG, AMT, BIIB, PGR) therefore holds three blocked names (ALL, PGR on XLF; BIIB on XLV). Vote weights Cecil 32.3% / Ophelia 36.5% / Marky 31.1%.
+
+**Code update, recorded here because the spec asks for it:** STEP 00 compared 22 pipeline files with GitHub main (sha af0198b) and changed none. The real scan ran once; the blocked book is a rerun of the same code on a copy of the state directory with Financials and Healthcare names passed over at ranking.
+
+**Booked (official):** VICI 20.9% / TDG 19.9% / AMT 18.8% / HON 13.1% / NXPI 12.1% / cash 15.2%.
+
+**Shadow B (the engine's first book, block lifted):** ALL 21.2% / TDG 19.4% / AMT 18.4% / BIIB 12.9% / PGR 12.8% / cash 15.2%. A second measurement of what the block costs or saves; the first, last week, cost 0.64pp.
+
+**Overlap:** TDG and AMT (both books, at slightly different weights); VICI, HON, NXPI (official only); ALL, BIIB, PGR (Shadow B only).
+
+**Resolution:** to be computed 2026-12-28 (date-pinned Mon 2026-12-21 close -> Thu 2026-12-24 close, the week's last session; per-pick, the shadow, the official book on the same basis; XLRE vs $43.19, XLI vs $155.81, SMH vs $413.06; XLF vs $56.03 and XLV vs $181.30 for the block; the 10Y vs 5.00%; VIX vs 22; SPY vs $735.89). **Three questions, written before the answers are known:** (1) Does Shadow B beat the official book a second time, and does XLF close back over $56.03 or XLV over $181.30? (2) Does XLRE close under $43.19 with VICI and AMT both on it, and what did Wednesday's core PCE and the 10-year do that day? (3) HON, booked again five days after its stop: does the -5% stop fire a second time, and does the name finish above or below it?
+
+---
+
 ### Week of 2026-12-14 -- RE-ENTRY BLOCK on XLF and XLV (both fired Thursday, neither recovered); the book is the engine rerun without Financials and Healthcare; the top weight (RBLX) is uncovered after a 19.8% week; no code change at STEP 00
 
 **Trigger:** the Dec 7 report set the rule (a fired sector line blocks its names the next Monday). XLF closed under $56.03 on Thursday and Friday ($54.31) and XLV under $181.30 on Thursday and Friday ($179.46); neither fund is back over its line and the desks are flat or at core size. The engine's first run (RBLX, ALL, AMGN, CSCO, TROW) therefore holds three blocked names (ALL, TROW on XLF; AMGN on XLV), and the same rule blocks every promotion on either line. Vote weights Cecil 33.6% / Ophelia 36.4% / Marky 30.0%.
