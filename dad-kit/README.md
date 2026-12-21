@@ -16,7 +16,7 @@ files, and only when Dad asks.
 | File | What it is | Where it goes |
 |---|---|---|
 | `START_HERE.md` | Dad's guide: what Claude is good at, what to watch for, first things to try | Print it, or send it to him |
-| `profile-preferences.txt` | Account-wide instructions (bottom line first, plain English, no invented numbers) | Settings -> Instructions for Claude |
+| `profile-preferences.txt` | Account-wide instructions (bottom line first, plain English, no invented numbers) | Settings -> Your Claude -> Instructions |
 | `projects/stocks/instructions.md` | Stocks project instructions | Stocks project -> instructions |
 | `projects/stocks/my-investing-profile.md` | His goals, limits and style, to fill in with him | Stocks project -> files |
 | `projects/golf-course/instructions.md` | Golf project instructions | Golf project -> instructions |
@@ -24,7 +24,7 @@ files, and only when Dad asks.
 | `projects/golf-course/about-the-course.md` | The course, his role, who's who, other events, to fill in with him | Golf project -> files |
 | `skills/stock-research/` | Stock briefs, earnings checks, trade plans, portfolio check-ups, market read, weekly review, and the Council's lessons | Uploaded as `dist/stock-research.zip` |
 | `skills/golf-course-ops/` | The league (pairings, scorecard photos, standings, handicaps, subs, skins, the weekly email, season schedule), plus task lists, schedules, events, maintenance, notices, budgets | Uploaded as `dist/golf-course-ops.zip` |
-| `build_kit.py` | Builds the two skill zips and the three workbooks into `dist/` | Run it on your machine |
+| `build_kit.py` | Builds the two skill zips, the three workbooks and one bundle of everything into `dist/` | Run it on your machine |
 
 ## Build
 
@@ -41,27 +41,36 @@ That writes to `dad-kit/dist/` (not committed; it is all derived):
   Subs (counts their rounds), Money (running balance)
 - `Golf Course Organizer.xlsx` -- Tasks, Schedule, Events, Sponsors,
   Maintenance Log, Equipment, Inventory, Contacts
+- `dads-claude-kit.zip` -- everything setup day needs in one download:
+  this README, his guide, the text to paste, the project files and the
+  five files above, laid out as this folder is, so every path below is a
+  path inside it
 
-The zips build without openpyxl; only the workbooks need it. The script
+The skill zips build without openpyxl; the workbooks and the bundle need
+it. The script
 checks each skill against claude.ai's upload rules first and refuses to
 build if one would be rejected. `tests/test_dad_kit.py` runs the same checks
 in CI, plus ASCII on every kit file.
 
 ## Set it up with him (about 30 minutes)
 
-Do this sitting next to him, on his account. Menus move around; if one is
-not where this says, ask Claude "where do I find [setting]?"
+Do this sitting next to him, on his account. Menus move around, and
+claude.ai was part way through a new layout when these were last checked
+against its help pages (2026-12-21), so each step names both. If neither is
+there, ask Claude "where do I find [setting]?"
 
-1. **Instructions for Claude.** Click his initials (bottom left) ->
-   Settings -> "Instructions for Claude". Paste `profile-preferences.txt`
-   and fix the [Windows PC / Mac / iPhone / Android] bracket.
-2. **Capabilities.** Settings -> Capabilities: make sure "Code execution
-   and file creation" is on (the skills and spreadsheets need it). Memory and
-   web search are on by default on every plan, Free included; check nobody
-   turned them off.
-3. **Skills.** Customize -> Skills -> "+" -> Create skill -> Upload a
-   skill. Upload `stock-research.zip`, then `golf-course-ops.zip`. Make sure
-   both show as enabled.
+1. **Instructions.** Click his initials (bottom left) -> Settings -> "Your
+   Claude" -> "Instructions". (Older layout: Settings -> "Account" ->
+   "Instructions for Claude".) Paste `profile-preferences.txt` and fix the
+   [Windows PC / Mac / iPhone / Android] bracket.
+2. **Capabilities.** Settings -> Capabilities: make sure "Create and edit
+   files" is on (older layout: "Code execution and file creation"). The
+   skills and spreadsheets need it. Memory and web search are included on
+   every plan, Free too; check nobody turned them off.
+3. **Skills.** Click "Plugins" in the sidebar -> "Add" -> "Upload plugin".
+   (If his sidebar still says "Customize": Customize -> Skills -> "+" ->
+   "Create skill" -> "Upload a skill".) Upload `stock-research.zip`, then
+   `golf-course-ops.zip`. Make sure both show as enabled.
 4. **Stocks project.** Projects -> New project, name it "Stocks". Paste
    `projects/stocks/instructions.md` into the project instructions. Fill in
    `my-investing-profile.md` with him (his limits matter most: max loss per
@@ -88,13 +97,14 @@ not where this says, ask Claude "where do I find [setting]?"
 
 He is starting on Free. Everything in this kit works there: projects (Free
 allows five; this uses two), skills, file creation and code, web search,
-memory and connectors. What Free limits is volume: usage refills on a
-rolling five-hour window, and making files or reading a stack of scorecard
-photos uses more of it than a plain question. START_HERE tells him how to
+memory and connectors. What Free limits is volume: there is a limit every
+five hours and another every week, and making files or reading a stack of
+scorecard photos uses more of it than a plain question. START_HERE tells him how to
 stretch it (a new chat per job, attach only what the job needs).
 
-Pro ($20 a month in the US) adds more usage per window, priority at busy
-times, more room for project files, and Claude Code. Same account, same
+Pro ($20 a month in the US, or $17 a month billed yearly) adds more usage
+under both limits, priority at busy times, more models, more room for
+project files, and Claude Code. Same account, same
 projects and skills; nothing here needs redoing when he upgrades. The test
 that tells you it is time: he hits the limit entering scores on league
 night.
@@ -102,7 +112,8 @@ night.
 ## Updating
 
 Edit the files here, run `build_kit.py`, and re-upload the changed skill on
-his account (remove the old version in Customize -> Skills first). Project
+his account (remove the old version first, where he uploaded it: Plugins,
+or Customize -> Skills). Project
 instructions and files are edited in the project itself; keep the copies
 here in step so the next rebuild does not undo a fix.
 

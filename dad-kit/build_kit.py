@@ -7,6 +7,10 @@ Produces:
       One per skill. claude.ai wants the skill folder as the zip's root and
       the folder name equal to the skill's `name`, so both are checked
       before anything is written.
+  dist/dads-claude-kit.zip
+      Everything setup day needs in one download: the guides, the text to
+      paste, the project files and the five files below, laid out as this
+      folder is. Built only when the workbooks are.
   dist/Investing Journal.xlsx, dist/League Manager.xlsx,
   dist/Golf Course Organizer.xlsx
       Blank starter workbooks. Needs openpyxl (pip install openpyxl); the
@@ -29,8 +33,9 @@ DIST = KIT / "dist"
 
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 NAME_MAX = 64
-# claude.ai's upload form caps the description at 200 characters, tighter
-# than the 1024 the API allows. The tighter limit is the one that bites.
+# claude.ai's help page gave 200 characters for a description when the kit
+# was written (2026-10) and 1,024 by 2026-12. The kit keeps to the tighter
+# one: he may be on either layout, and a short description triggers fine.
 DESCRIPTION_MAX = 200
 
 
@@ -395,6 +400,29 @@ def build_workbooks(out_dir: Path) -> list[Path]:
     ]
 
 
+BUNDLE = "dads-claude-kit"
+
+
+def build_bundle(out_dir: Path) -> Path:
+    """One zip of everything setup day needs, laid out as this folder is, so
+    every path README.md names is a path inside it. The skills go in as
+    their upload zips, not as source, and this script stays out: nothing in
+    the bundle is for running."""
+    target = out_dir / f"{BUNDLE}.zip"
+    members = []
+    for path in sorted(KIT.rglob("*")):
+        rel = path.relative_to(KIT)
+        if path.is_file() and path.suffix in {".md", ".txt"} and rel.parts[0] not in {"skills", "dist"}:
+            members.append((path, rel.as_posix()))
+    for path in sorted(out_dir.iterdir()):
+        if path.is_file() and path != target and path.suffix in {".zip", ".xlsx"}:
+            members.append((path, f"dist/{path.name}"))
+    with zipfile.ZipFile(target, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for path, arcname in members:
+            zf.write(path, f"{BUNDLE}/{arcname}")
+    return target
+
+
 def main() -> int:
     problems = [p for d in skill_dirs() for p in check_skill(d)]
     if problems:
@@ -409,10 +437,11 @@ def main() -> int:
     try:
         import openpyxl  # noqa: F401
     except ImportError:
-        print("skipped the workbooks: openpyxl is not installed (pip install openpyxl)")
+        print("skipped the workbooks and the bundle: openpyxl is not installed (pip install openpyxl)")
         return 0
     for path in build_workbooks(DIST):
         print(f"built {path.relative_to(KIT.parent)}")
+    print(f"built {build_bundle(DIST).relative_to(KIT.parent)}")
     return 0
 
 
