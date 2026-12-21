@@ -1,27 +1,27 @@
 {
-  "total_weeks": 20,
-  "avg_weekly_return": -0.72,
-  "avg_spy_return": -0.62,
-  "avg_alpha": -0.1,
-  "hit_rate": 0.48,
-  "sharpe_4w": -3.96,
+  "total_weeks": 21,
+  "avg_weekly_return": -0.7,
+  "avg_spy_return": -0.44,
+  "avg_alpha": -0.26,
+  "hit_rate": 0.47,
+  "sharpe_4w": -2.7,
   "max_drawdown": 14.22,
   "agent_summary": {
     "Marky": {
-      "avg_return": -0.94,
-      "hit_rate": 0.41,
-      "total_picks": 29
+      "avg_return": -0.86,
+      "hit_rate": 0.43,
+      "total_picks": 30
     },
     "Cecil": {
-      "avg_return": -0.5,
-      "hit_rate": 0.48,
-      "total_picks": 33
+      "avg_return": -0.64,
+      "hit_rate": 0.46,
+      "total_picks": 35
     },
     "Ophelia": {
-      "avg_return": -1.39,
+      "avg_return": -1.11,
       "hit_rate": 0.54,
-      "total_picks": 24
+      "total_picks": 26
     }
   },
-  "last_updated": "2026-12-13 22:36:37"
+  "last_updated": "2026-12-21 08:28:11"
 }

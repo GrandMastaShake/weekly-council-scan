@@ -1,5 +1,5 @@
 week: '2026-12-14'
-status: open
+status: closed
 positions:
 - ticker: RBLX
   weight: 0.207
@@ -13,11 +13,14 @@ positions:
   stop_loss: 69.85
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 69.5
+  exit_date: '2026-12-15'
+  exit_reason: stop_loss
+  pnl_pct: -5.47
+  entry_price_adjusted: 73.5250015258789
+  stop_fill: gap_open
+  return_basis: total_return_same_snapshot
 - ticker: VICI
   weight: 0.19699999999999998
   sponsor: Cecil
@@ -30,11 +33,13 @@ positions:
   stop_loss: 22.92
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 23.479999542236328
+  exit_date: '2026-12-18'
+  exit_reason: week_end
+  pnl_pct: -0.78
+  entry_price_adjusted: 23.665377052853806
+  return_basis: total_return_same_snapshot
 - ticker: MSI
   weight: 0.161
   sponsor: Marky
@@ -47,11 +52,13 @@ positions:
   stop_loss: 522.99
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 558.3800048828125
+  exit_date: '2026-12-18'
+  exit_reason: week_end
+  pnl_pct: 1.67
+  entry_price_adjusted: 549.1898268214605
+  return_basis: total_return_same_snapshot
 - ticker: CSCO
   weight: 0.133
   sponsor: Ophelia
@@ -64,11 +71,13 @@ positions:
   stop_loss: 113.12
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 130.97000122070312
+  exit_date: '2026-12-18'
+  exit_reason: week_end
+  pnl_pct: 9.99
+  entry_price_adjusted: 119.06999969482422
+  return_basis: total_return_same_snapshot
 - ticker: HON
   weight: 0.124
   sponsor: Cecil
@@ -81,11 +90,14 @@ positions:
   stop_loss: 219.33
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 216.6999969482422
+  exit_date: '2026-12-16'
+  exit_reason: stop_loss
+  pnl_pct: -5.0
+  entry_price_adjusted: 228.11000061035156
+  stop_fill: gap_open
+  return_basis: total_return_same_snapshot
 spy_entry: 707.5499877929688
 spy_entry_source: open
 vix_at_entry: 23.25
@@ -94,3 +106,14 @@ fed_stance: Tightening. The FOMC hiked 25bp to 4.00-4.25% on 2026-12-09, unanimo
   policy.fed_stance = "Hike", policy.fed_funds_range; wiki/economic-calendar.md).
 total_weight: 0.822
 cash_weight: 0.17800000000000005
+spy_entry_adjusted: 705.2506826749686
+spy_return_basis: total_return_same_snapshot
+stops_fired:
+- RBLX
+- HON
+weighted_return: -0.31
+spy_return: 3.14
+alpha: -3.45
+spy_exit: 727.3900146484375
+close_date: '2026-12-18'
+hit_rate: 0.4
