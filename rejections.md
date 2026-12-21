@@ -16,7 +16,7 @@ Her first two names (RBLX, CSCO) are booked, so there is one rejection this week
 
 Also mirrored here (not Ophelia's, logged for the same counterfactual): **YUM** (Cecil #3, score 78, conf 65.2) -- outranked; $169.13, a 52-week closing high; **MMM** (Marky #2, score 91, conf 64.5) -- outranked; $186.55; **DD** (Marky #3, score 91, conf 68.3) -- outranked; $154.78. Blocked by the re-entry rule (the engine's first run, shadow B): **ALL** (Cecil #1, 80.2), **TROW** (Cecil #2, 73.8), **PGR** (Cecil #3, 69.8), **AMGN** (Marky #1, 76.0), **V** (Marky #2, 69.0). No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
 
-counterfactual: to be computed (Monday 2026-12-21, date-pinned Mon 2026-12-14 close -> Fri 2026-12-18 close; AVGO, and YUM / MMM / DD each, vs the official booked week).
+counterfactual (computed 2026-12-21, date-pinned Mon 2026-12-14 close -> Fri 2026-12-18 close, five sessions): **AVGO +12.33%** ($348.12 -> $391.05), a one-name basket, vs the official booked week **+1.53%** on the same hold-to-Friday basis (Tracker-measured from validated Monday opens on the adjusted snapshot: -0.31% vs SPY +3.14%, alpha -3.45%, hit rate 40%; two CORE stops fired, both through a gap (RBLX -5.47% at Tuesday's $69.50 open, under its $69.85 stop; HON -5.00% on Wednesday, entry restated to $228.11 by the tracker's adjusted snapshot, stop $216.70); CSCO +9.99%, MSI +1.67%, VICI -0.78%) -- **delta +10.80pp**. Mirrored names: **YUM -2.84%**, delta -4.37pp; **MMM +2.16%**, delta +0.63pp; **DD +1.94%**, delta +0.41pp. Blocked names: ALL +2.58%, TROW -0.82%, PGR +2.71%, AMGN +0.15% (V not fetched). SPY +4.30% on the same basis.
 
 ---
 
