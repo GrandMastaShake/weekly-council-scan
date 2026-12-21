@@ -52,8 +52,8 @@ hands back the whole updated file; save it over the old one.
 ## Your plan
 
 You are starting on the free plan, which can do everything in this setup.
-What it limits is how much you can do in one stretch: usage refills on a
-rolling five-hour window. To make it go further:
+What it limits is how much you can do: there is a limit every five hours
+and another every week. To make it go further:
 
 - Start a **new chat for each job** ("enter week 5", "stock brief on X").
   Long chats cost more with every message.

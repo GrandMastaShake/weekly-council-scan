@@ -114,3 +114,25 @@ def test_workbooks_build_with_their_formulas(tmp_path):
 
     journal = openpyxl.load_workbook(paths["Investing Journal.xlsx"])
     assert journal["Holdings"]["M2"].value.startswith("=IF(AND(J2")
+
+
+def test_bundle_holds_every_path_the_setup_steps_name(tmp_path):
+    """The bundle is what gets carried to his computer, and README.md inside
+    it is followed from there: a path the steps name that the zip lacks is
+    found out at his desk."""
+    pytest.importorskip("openpyxl")
+    for skill_dir in SKILLS:
+        build_kit.zip_skill(skill_dir, tmp_path)
+    build_kit.build_workbooks(tmp_path)
+    with zipfile.ZipFile(build_kit.build_bundle(tmp_path)) as zf:
+        names = set(zf.namelist())
+
+    wanted = [
+        "README.md", "START_HERE.md", "profile-preferences.txt",
+        "projects/stocks/instructions.md", "projects/stocks/my-investing-profile.md",
+        "projects/golf-course/instructions.md", "projects/golf-course/about-the-league.md",
+        "projects/golf-course/about-the-course.md",
+        "dist/stock-research.zip", "dist/golf-course-ops.zip",
+        "dist/Investing Journal.xlsx", "dist/League Manager.xlsx", "dist/Golf Course Organizer.xlsx",
+    ]
+    assert names == {f"dads-claude-kit/{w}" for w in wanted}
