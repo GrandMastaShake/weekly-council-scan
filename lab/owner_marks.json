@@ -1003,6 +1003,106 @@
    "source": "proposed by the trend-strength rank (forward book, week ending 2026-11-20), judged by the owner",
    "trend_strength_rank": 10,
    "note": "'They all look pretty good'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "NTSK",
+   "call": "potential",
+   "last_close": 39.29,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 1,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "MRNA",
+   "call": "potential",
+   "last_close": 240.76,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 2,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "S",
+   "call": "potential",
+   "last_close": 34.01,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 3,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "HNGE",
+   "call": "potential",
+   "last_close": 131.15,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 4,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "GKOS",
+   "call": "potential",
+   "last_close": 267.19,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 5,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "PANW",
+   "call": "potential",
+   "last_close": 487.45,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 6,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "KYMR",
+   "call": "potential",
+   "last_close": 159.3,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 7,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "BIIB",
+   "call": "potential",
+   "last_close": 298.74,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 8,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "CBOE",
+   "call": "potential",
+   "last_close": 370.69,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 9,
+   "note": "'They all look good!'"
+  },
+  {
+   "marked": "2026-12-21",
+   "enter_open_of": "2026-12-21",
+   "ticker": "CPAY",
+   "call": "potential",
+   "last_close": 471.49,
+   "source": "proposed by the trend-strength rank (forward book, week ending 2026-12-18), judged by the owner",
+   "trend_strength_rank": 10,
+   "note": "'They all look good!'"
   }
  ]
 }
