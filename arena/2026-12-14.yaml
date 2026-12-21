@@ -82,10 +82,13 @@ players:
     entry_price_source: open
     exit_price: 712.46
     return_pct: 3.62
-  - ticker: NFSX
+  - ticker: NFXS
+    entered_as: NFSX
     weight: 0.05
-    entry_price: null
-    entry_price_source: null
+    entry_price: 23.72
+    entry_price_source: open
+    exit_price: 23.926
+    return_pct: 0.87
   - ticker: PSQ
     weight: 0.1
     entry_price: 28.34
@@ -110,3 +113,6 @@ players:
     entry_price_source: open
     exit_price: 18.45
     return_pct: -11.93
+  weekly_return_pct: -2.25
+  alpha_vs_spy_pct: -5.39
+  correction: 'Entered as NFSX, a transposition of NFXS (Direxion Daily NFLX Bear 1X). No bar exists for NFSX, so the close on 2026-12-21 left the pick unpriced and the standings scored its 5% as cash (-2.29%). Corrected to NFXS on the owner''s word, priced on the same Monday open and Friday close as every other pick.'
