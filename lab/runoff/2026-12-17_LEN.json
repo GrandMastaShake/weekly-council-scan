@@ -1,0 +1,64 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "LEN",
+  "day": "2026-12-17",
+  "direction": "down",
+  "move_vs_spy": -0.0879,
+  "volume_x": 3.91,
+  "sector": "Consumer Discretionary",
+  "sub_industry": "Homebuilding",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-20T22:30:25-05:00",
+ "links": [
+  {
+   "ticker": "MRP",
+   "type": "customer",
+   "degree": 2,
+   "chain": [
+    "Lennar earns about half of what was expected and its stock falls",
+    "the country's second-largest builder slows the pace at which it takes down optioned homesites"
+   ],
+   "expected": -1,
+   "exposure_source": "Millrose Properties 10-K FY2025, Item 1: holds homesites under option contracts, with Lennar its main counterparty"
+  },
+  {
+   "ticker": "FOR",
+   "type": "customer",
+   "degree": 3,
+   "chain": [
+    "Lennar earns about half of what was expected as it cuts prices to sell homes",
+    "large builders slow land and lot purchases to protect margins",
+    "a residential lot developer sells fewer finished lots to builders"
+   ],
+   "expected": -1,
+   "exposure_source": "Forestar Group 10-K FY2025, Item 1: develops residential lots and sells them to homebuilders"
+  },
+  {
+   "ticker": "JELD",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Lennar's weak quarter shows builders selling fewer homes at lower margins",
+    "builders start fewer homes and push suppliers for lower prices",
+    "door and window makers ship less to new construction at thinner margins"
+   ],
+   "expected": -1,
+   "exposure_source": "JELD-WEN 10-K FY2025, Item 1: makes interior and exterior doors and windows for new construction and repair"
+  },
+  {
+   "ticker": "LP",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Lennar's weak quarter shows builders selling fewer homes at lower margins",
+    "builders start fewer homes",
+    "demand for OSB sheathing and engineered siding for new homes falls"
+   ],
+   "expected": -1,
+   "exposure_source": "Louisiana-Pacific 10-K FY2025, Item 1: siding and oriented strand board used largely in new home construction"
+  }
+ ]
+}

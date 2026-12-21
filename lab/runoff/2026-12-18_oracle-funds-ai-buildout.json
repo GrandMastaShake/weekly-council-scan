@@ -1,0 +1,74 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-18",
+  "slug": "oracle-funds-ai-buildout",
+  "headline": "AI Got Its Funding Answer (Sort Of): Oracle's sales rose 38% and it said a $20B fundraise covers its AI build-out through 2030, even though it burned $24B in cash. Oracle +24%, NVIDIA +10.7%, GE Vernova +19%, Constellation Energy +21%",
+  "source": "README Market Brief 2026-12-19"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-20T22:30:25-05:00",
+ "links": [
+  {
+   "ticker": "POWL",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Oracle says a $20B raise funds its AI data-center build-out through 2030",
+    "planned AI data-center sites stay on schedule instead of being paused",
+    "custom switchgear and power-distribution equipment for those sites keeps being ordered"
+   ],
+   "expected": 1,
+   "exposure_source": "Powell Industries 10-K FY2025, Item 1: custom-engineered equipment for the distribution and control of electrical energy, including data center markets"
+  },
+  {
+   "ticker": "STRL",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Oracle says a $20B raise funds its AI data-center build-out through 2030",
+    "planned AI data-center sites stay on schedule instead of being paused",
+    "site preparation and underground work for large data-center campuses continues"
+   ],
+   "expected": 1,
+   "exposure_source": "Sterling Infrastructure 10-K FY2025, Item 1: E-Infrastructure Solutions segment does large site development for data centers"
+  },
+  {
+   "ticker": "AAON",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Oracle says a $20B raise funds its AI data-center build-out through 2030",
+    "funded AI halls get built with dense GPU racks that run hot",
+    "operators buy liquid-cooling and data-center air-handling equipment"
+   ],
+   "expected": 1,
+   "exposure_source": "AAON 10-K FY2025, Item 1: BASX-branded data center cooling solutions, including liquid cooling"
+  },
+  {
+   "ticker": "LEU",
+   "type": "demand",
+   "degree": 4,
+   "chain": [
+    "Oracle's answer revives the AI build-out and Constellation rises 21% on power demand",
+    "data-center owners sign long contracts for around-the-clock nuclear power",
+    "nuclear owners extend licenses and uprate reactors to sell more power",
+    "utilities need more enriched uranium fuel and enrichment services"
+   ],
+   "expected": 1,
+   "exposure_source": "Centrus Energy 10-K FY2025, Item 1: supplies low-enriched uranium and enrichment services to nuclear utilities"
+  },
+  {
+   "ticker": "CENX",
+   "type": "cost",
+   "degree": 3,
+   "chain": [
+    "Oracle's funded build-out keeps AI data centers bidding for power",
+    "large data-center power contracts tighten regional electricity supply and raise prices",
+    "an aluminum smelter, whose largest cost is electricity, pays more for power"
+   ],
+   "expected": -1,
+   "exposure_source": "Century Aluminum 10-K FY2025, Item 1 and Item 7: primary aluminum smelters; electric power is one of its largest cost components"
+  }
+ ]
+}

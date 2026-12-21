@@ -1,0 +1,59 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-18",
+  "slug": "nike-low-brands-lose-shoppers",
+  "headline": "Nike at a 13-Year Low: sales fell 11%, China sales fell 29%, and the stock dropped 7%. General Mills, Campbell's and Hershey also fell 5-9%",
+  "source": "README Market Brief 2026-12-19"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-20T22:30:25-05:00",
+ "links": [
+  {
+   "ticker": "SCVL",
+   "type": "customer",
+   "degree": 2,
+   "chain": [
+    "Nike sales fall 11% and the brand is losing customers",
+    "a family footwear chain whose largest vendor is Nike sells fewer of its key products"
+   ],
+   "expected": -1,
+   "exposure_source": "Shoe Carnival 10-K FY2025, Item 1: family footwear retailer; Nike is its largest vendor"
+  },
+  {
+   "ticker": "BURL",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Nike sales fall 11%, leaving brands and wholesalers with surplus stock",
+    "brands sell excess branded goods to off-price chains at deep discounts",
+    "off-price retailers buy branded apparel and footwear cheaper and widen margins"
+   ],
+   "expected": 1,
+   "exposure_source": "Burlington Stores 10-K FY2025, Item 1: off-price retailer of branded apparel, footwear and home goods"
+  },
+  {
+   "ticker": "DECK",
+   "type": "competitor",
+   "degree": 2,
+   "chain": [
+    "Nike loses customers as its sales fall 11%",
+    "runners and sneaker buyers shift to challenger running brands such as HOKA"
+   ],
+   "expected": 1,
+   "exposure_source": "Deckers Brands 10-K FY2025, Item 1: owns HOKA performance running footwear and UGG"
+  },
+  {
+   "ticker": "THS",
+   "type": "substitute",
+   "degree": 3,
+   "chain": [
+    "General Mills, Campbell's and Hershey fall as famous brands lose shoppers",
+    "pickier shoppers trade down from branded packaged food to store brands",
+    "a private-label food maker gets more volume from grocers"
+   ],
+   "expected": 1,
+   "exposure_source": "TreeHouse Foods 10-K FY2025, Item 1: largest US maker of private-label packaged foods and beverages"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-18",
+  "slug": "housing-starts-permits-fall",
+  "headline": "Housing Is Cracking: new home starts and permits both fell to 1.191M, permits the lowest since April 2020. Lennar missed badly and fell 16%; homebuilders as a group fell 8%; Home Depot and Lowe's fell 4%",
+  "source": "README Market Brief 2026-12-19"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-20T22:30:25-05:00",
+ "links": [
+  {
+   "ticker": "IBP",
+   "type": "customer",
+   "degree": 2,
+   "chain": [
+    "building permits fall to the lowest since April 2020",
+    "fewer new single-family homes are framed and need insulation installed"
+   ],
+   "expected": -1,
+   "exposure_source": "Installed Building Products 10-K FY2025, Item 1: installs insulation and other products, mainly in new residential construction"
+  },
+  {
+   "ticker": "PCH",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "building permits fall to the lowest since April 2020",
+    "fewer new homes are framed next year",
+    "softwood lumber demand and prices weaken for sawmill operators"
+   ],
+   "expected": -1,
+   "exposure_source": "PotlatchDeltic 10-K FY2025, Item 1: Wood Products segment manufactures and sells lumber"
+  },
+  {
+   "ticker": "STC",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "starts and permits fall and Lennar misses on weak home sales",
+    "fewer new and existing home sales reach closing",
+    "fewer title insurance policies and escrow closings are written"
+   ],
+   "expected": -1,
+   "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services"
+  },
+  {
+   "ticker": "AMH",
+   "type": "substitute",
+   "degree": 3,
+   "chain": [
+    "mortgage rates over 7% and permits at 2020 lows choke new home supply",
+    "households who cannot buy keep renting single-family homes",
+    "single-family rental occupancy and rents hold up"
+   ],
+   "expected": 1,
+   "exposure_source": "American Homes 4 Rent 10-K FY2025, Item 1: owns and leases single-family rental homes"
+  },
+  {
+   "ticker": "CVCO",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "site-built new homes fall and stay unaffordable at 7% mortgage rates",
+    "price-sensitive buyers shift toward cheaper factory-built homes"
+   ],
+   "expected": 1,
+   "exposure_source": "Cavco Industries 10-K FY2025, Item 1: designs and builds factory-built manufactured and modular homes"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "trigger": {
+  "kind": "stock",
+  "ticker": "JBL",
+  "day": "2026-12-16",
+  "direction": "up",
+  "move_vs_spy": 0.1989,
+  "volume_x": 4.01,
+  "sector": "Information Technology",
+  "sub_industry": "Electronic Manufacturing Services",
+  "also_triggered": []
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-20T22:30:25-05:00",
+ "links": [
+  {
+   "ticker": "FLEX",
+   "type": "competitor",
+   "degree": 1,
+   "chain": [
+    "Jabil jumps 20% after beating its quarter and raising its outlook on AI data-center demand"
+   ],
+   "expected": 1,
+   "exposure_source": "Flex 10-K FY2025, Item 1: contract manufacturer with cloud and data center infrastructure products"
+  },
+  {
+   "ticker": "BELFB",
+   "type": "supplier",
+   "degree": 2,
+   "chain": [
+    "Jabil beats and raises on strong AI data-center hardware builds",
+    "more servers and racks built need power supplies, magnetics and connectors"
+   ],
+   "expected": 1,
+   "exposure_source": "Bel Fuse 10-K FY2025, Item 1: power solutions, connectivity and magnetic components for networking and data center markets"
+  },
+  {
+   "ticker": "MOD",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Jabil beats and raises on strong AI data-center hardware builds",
+    "hyperscalers deploy more high-density GPU racks",
+    "high-density halls need more chillers and data-center cooling units"
+   ],
+   "expected": 1,
+   "exposure_source": "Modine Manufacturing 10-K FY2025, Item 1: Climate Solutions segment makes data center cooling products"
+  },
+  {
+   "ticker": "NVT",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Jabil beats and raises on strong AI data-center hardware builds",
+    "hyperscalers deploy more high-density GPU racks",
+    "those racks need enclosures, liquid-cooling manifolds and power distribution"
+   ],
+   "expected": 1,
+   "exposure_source": "nVent Electric 10-K FY2025, Item 1: enclosures, liquid cooling and electrical connection products for data centers"
+  }
+ ]
+}

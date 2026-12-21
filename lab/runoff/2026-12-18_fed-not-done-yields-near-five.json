@@ -1,0 +1,61 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-18",
+  "slug": "fed-not-done-yields-near-five",
+  "headline": "The Fed Isn't Done: wholesale inflation came in at +0.4% (double the forecast), import prices rose 0.8%, and two Fed officials called for more hikes. The 10-year yield rose to 4.98%; a January hike is about 85% expected",
+  "source": "README Market Brief 2026-12-19"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-20T22:30:25-05:00",
+ "links": [
+  {
+   "ticker": "RKT",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "hot wholesale inflation pushes the 10-year Treasury yield to 4.98%",
+    "mortgage rates, priced off the 10-year, move higher",
+    "refinance and purchase loan applications fall"
+   ],
+   "expected": -1,
+   "exposure_source": "Rocket Companies 10-K FY2025, Item 1: mortgage origination and servicing is its core business"
+  },
+  {
+   "ticker": "HZO",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "Fed officials call for more hikes and a January hike is about 85% expected",
+    "consumer loan rates for big discretionary purchases rise",
+    "boat buyers who finance their purchase pull back"
+   ],
+   "expected": -1,
+   "exposure_source": "MarineMax 10-K FY2025, Item 1: largest US recreational boat and yacht retailer; arranges customer financing"
+  },
+  {
+   "ticker": "RUN",
+   "type": "cost",
+   "degree": 3,
+   "chain": [
+    "the 10-year yield climbs to 4.98% and more hikes are signalled",
+    "the cost of capital used to fund residential solar leases rises",
+    "a home-solar lessor's project economics and growth narrow"
+   ],
+   "expected": -1,
+   "exposure_source": "Sunrun 10-K FY2025, Item 1 and Item 1A: residential solar leases and power purchase agreements funded with tax equity and debt"
+  },
+  {
+   "ticker": "LPLA",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "a January Fed hike becomes about 85% expected",
+    "short-term rates paid on bank sweep deposits rise",
+    "a broker-dealer earns more on client cash held in its sweep programs"
+   ],
+   "expected": 1,
+   "exposure_source": "LPL Financial 10-K FY2025, Item 1 and Item 7: client cash sweep programs are a major revenue source"
+  }
+ ]
+}
