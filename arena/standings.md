@@ -6,14 +6,16 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 
 | Player | Weeks | Avg Weekly Return | Avg Alpha vs SPY | Head-to-Head vs Council | Best Week |
 |---|---|---|---|---|---|
-| GrandMastaShake | 18 | -0.31% | +0.41% | 8-10 | +3.40% (2026-09-21) |
-| Umassalum | 16 | -1.57% | -0.87% | 9-7 | +2.52% (2026-08-03) |
-| 🏛️ The Council | 19 | -0.67% | -0.13% | -- | +2.47% (2026-11-23) |
+| GrandMastaShake | 19 | -0.15% | +0.37% | 9-10 | +3.40% (2026-09-21) |
+| Umassalum | 17 | -1.62% | -1.14% | 9-8 | +2.52% (2026-08-03) |
+| 🏛️ The Council | 20 | -0.65% | -0.30% | -- | +2.47% (2026-11-23) |
 
 ## Weekly Results
 
 | Week | Player | Weekly Return | Alpha vs SPY | Council Return | Week Winner |
 |---|---|---|---|---|---|
+| 2026-12-14 | GrandMastaShake | +2.75% | -0.39% | -0.31% | 🏆 GrandMastaShake |
+| 2026-12-14 | Umassalum | -2.29% | -5.43% | -0.31% | 🏆 GrandMastaShake |
 | 2026-12-07 | GrandMastaShake | -3.30% | -0.60% | -2.69% | 🏆 Umassalum |
 | 2026-12-07 | Umassalum | +1.85% | +4.55% | -2.69% | 🏆 Umassalum |
 | 2026-11-30 | GrandMastaShake | +1.26% | +1.77% | -2.14% | 🏆 GrandMastaShake |
@@ -48,6 +50,8 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 | 2026-08-10 | GrandMastaShake | +1.83% | +1.35% | 0.00% (cash -- ENGINE ABORT) | 🏆 GrandMastaShake |
 | 2026-08-03 | Umassalum | +2.52% | -0.66% | -1.03% | 🏆 Umassalum |
 | 2026-07-27 | GrandMastaShake | +0.61% | +0.33% | -1.52% | 🏆 GrandMastaShake |
+
+**Basis note (2026-12-14, closed 2026-12-21):** every book is on the same basis -- validated Monday 2026-12-14 opens -> Friday 2026-12-18 close, five sessions, on the adjusted snapshot (SPY $705.25 adjusted from its $707.55 open -> $727.39, +3.14%; the Tracker's SPY window is identical). **GrandMastaShake +2.75%, alpha -0.39%, wins the week** (NTSK +18.56%, S +8.48%, MRNA +4.10%, GKOS +3.65%, BIIB -0.43%; 40% invested; his record against the Council goes to 9-10). **The Council -0.31%, alpha -3.45%** (CSCO +9.99%, MSI +1.67%, VICI -0.78%; RBLX -5.47% on a gap open Tuesday and HON -5.00% on a gap open Wednesday, both stopped; 82.2% invested; second of three). **Umassalum -2.29%, alpha -5.43%** (SPCX +6.36%, META +3.62%, BITI +1.96%, GLD -1.34%, GGLS -4.55%, BTAL -5.07%, PSQ -5.47%, SCO -6.98%, VIXY -11.93%; 65% entered; his record against the Council goes to 9-8). **NFSX (5% of his entry) has no price-source bar: the ingest script left it unpriced and wrote no weekly return for him, so his -2.29% is the sum of the nine priced lines with NFSX's 5% scored as cash -- the scorer's choice this morning, not a ruling, and not a field in arena/2026-12-14.yaml.** Entry prices on the adjusted snapshot differ from the lock-time lines by cents (NTSK $33.40 -> $33.14, META $687.08 -> $687.56, BIIB $300.00 -> $300.02). All-time averages are recomputed from the weekly rows: the Council's 20-week average return is -0.65%; its average alpha is -0.30% over the 19 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 
 **Basis note (2026-12-07, closed 2026-12-14):** every book is on the same basis -- validated Monday 2026-12-07 opens -> Friday 2026-12-11 close, five sessions (Arena SPY $724.86 -> $705.29, -2.70%; the Tracker's SPY window is identical). **Umassalum +1.85%, alpha +4.55%, wins the week** (META +7.72%, SPCX +9.95%, VIXY +8.11%, DUST +5.82% against TSLA -5.84%, AAPL -2.92%, BTAL -0.66%, BITI -0.49%; 65% invested; his record against the Council goes to 9-7). **The Council -2.69%, alpha +0.01%** (BIIB +0.44%, REGN +2.18%; ALL -5.00%, TROW -5.00% and TGT -7.15% all stopped Thursday; 85.0% invested; second of three, level with SPY). **GrandMastaShake -3.30%, alpha -0.60%** (BIIB +0.44%; GKOS -4.81%, VTRS -6.20%, PAYC -6.27%, R -7.85%, TGT -8.10%; 55% invested; his record against the Council goes to 8-10). Arena entry prices on the adjusted snapshot differ from the lock-time lines by cents (BIIB $300.99 -> $300.51, VTRS $20.44 -> $20.47). All-time averages are recomputed from the weekly rows: the Council's 19-week average return is -0.67%; its average alpha is -0.13% over the 18 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 
