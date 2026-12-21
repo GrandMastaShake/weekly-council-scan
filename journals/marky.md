@@ -1225,3 +1225,49 @@ I also concede that the Council gave me one name this week and it is the one in 
 - [ ] Cash rule -- 17.8% cash. The floor set it; the cap allowed it.
 
 -- **Marky**, The Technician
+
+
+## WEEK OF 2026-12-21
+
+### Tape Read
+| Factor | Level | Signal |
+|--------|-------|--------|
+| SPY | $727.39, **+3.13% W/W**, 1.2% under its 200D, 2.0% under its 50D; RSI 51.5 | A squeeze off Wednesday's low ($687.76). Not a turn until it closes over $735.89 |
+| VIX | **17.39**; 25.40 Tuesday | Two closes under 22 after three over. A close under 20 has held for one session |
+| XLK / SMH | $168.27 (+7.82%) / $470.61 (+10.21%) | Long a third each, from $165.48 and $468.28. Both still under their 50D |
+| XLI | $165.98, +1.50% | Long a third from $162.47; two closes over $166.44 for the second |
+| XLF / XLV | $54.91 / $178.04 | Flat both. XLF needs a close over $56.18; XLV two closes over $181.40 |
+
+### Last Week, Scored
+- **MSI** booked 16.1% -> **+1.67%**. One for one, about 0.27 of a point for the book.
+- **The level I carried beside the fund:** MSI's $539.45 never broke on a close (lowest $542.11; Wednesday's low was $533.02 intraday). **The fund's line, XLK $153.46, broke on Monday ($153.19) and Tuesday ($152.00) and the name finished up.** The stock's level held and the fund's line gave a false signal. Second week in which the honest line was on the stock.
+- **No clause this week.** The sign clause is out. Nothing replaces it yet.
+
+### Picks (Booked)
+1. **TDG** -- 82.3 -- **BOOKED 19.9%.** "Strong momentum breaking above the 12-week MA" -- above it all week ($1,169.43), a level, not a crossing. $1,268.50, -1.34% on the week, 7.2% over its 50D, 5.5% over its 200D, 12.5% under its 52-week closing high, RSI 60.6. Volume 116% / 113% / 126% / 75% / 189% of the 20-day; Friday was expiration. Trigger: an XLI close under $155.81, 6.1% away. **Further than the stop, so my own level: a close under $1,236.03, last week's lowest close.**
+2. **NXPI** -- 75.1 -- **BOOKED 12.1%.** "Low volatility uptrend with clean price action" after +13.7% from Monday's close to Friday's. That label is wrong and I say so. $273.59, 8.9% over its 50D, 17.8% under its 52-week closing high, RSI 57.7. Volume 79% / 54% / 89% / 98% / 150%: the two big days ran under average volume. Trigger: an SMH close under $413.06, 12.2% away. **My own level: a close under $258.73, Thursday's low.**
+3. **GE** -- 66.1 -- **not booked, outranked.** The engine's own words are a breakout with volume fading.
+- **Blocked this week:** BIIB (81.4), my second in the first run, on the XLV line. My desk is flat XLV. I concede it.
+
+**Booked for Marky: 32.0%.** Vote weight 31.1%, up from 30.0%.
+
+### The Concession (owned)
+The old scar does not repeat: I am long XLI and SMH, a third each, and both names are in funds I hold. I state it because I said I would state it either way.
+
+What I concede is the size against the position. My desks hold thirds. The Council books TDG at 19.9% and NXPI at 12.1% on the strength of my engine's scores, and my own desk would not be at full size in either fund until XLI makes two closes over $166.44 and SMH closes over $487.74.
+
+I concede NXPI's volume. A 13.7% move on below-average volume is a squeeze. My rule wants volume on the breakout day and Thursday had 98%.
+
+TDG was stopped out of this book on Nov 19 at the level. It is back at the top of my list a month later.
+
+### Lesson Learned
+**When the fund's line and the stock's level disagree, the stock's level has been right two weeks out of two.** TGT's level broke and the fund's did not; MSI's level held and the fund's broke. Two is not five. I carry both again this week on both names and report the count each Monday until it reaches five, in either direction.
+
+### Golden Rules Check
+- [x] DXY > 101 + 10Y > 4.5% -- DXY **106.29**, 10Y 4.979%. Both lit, thirteenth week. No commodity name of mine.
+- [ ] "Good news = sell" -- no: Oracle's and Cisco's weeks were bought; Micron's print was sold 6.2% on Friday. Mixed.
+- [x] 3+ canaries/regime flags -- **3 raised or carried** (Housing, VIX > 22 on the rule, NFP); Canary HIGH CAUTION. Lit.
+- [ ] VIX < 16 + bad breadth -- no: VIX 17.39, breadth 41.7% over the 50-day. Close on both halves.
+- [ ] Cash rule -- 15.2% cash. The floor set it. With three flags lit I would hold more.
+
+-- **Marky**, The Technician

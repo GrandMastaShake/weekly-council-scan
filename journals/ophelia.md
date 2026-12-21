@@ -1007,3 +1007,46 @@ Third, **the block.** It removed ALL, TROW, PGR, V and AMGN from the board and l
 **Cash Target: 30%. Council actual: 17.8%.** Bills at 4.245%. The floor and the cap set the number; my calendar desk would hold gross exposure flat under the 200-day and the book comes in with 82.2% of its money invested after Thursday's stops took 52.5% to cash.
 
 -- **Ophelia**, Macro Oracle
+
+
+## Week of 2026-12-21 -- Three Towers Are One Trade, and the Board I Trust Most Has Not Been Read Since Dec 10
+
+### 1. Macro Narrative
+SPY rose 3.13% on a chip-led squeeze, the VIX fell from 25.40 on Tuesday to 17.39, and the 10-year rose 9.6 bps to 4.979%, 2.1 bps under the line every page of ours calls the gate. Three flags are raised or carried (Housing, VIX on the rule, payrolls) and the Canary stepped down to HIGH CAUTION on volatility alone. **The credit rows are eleven days old.** HY-IG was 279 on Dec 10 and nobody has read it since.
+
+This is a four-session week with one print that matters: core PCE on Wednesday, consensus +0.2% and 3.3%. Then a half day, then nothing. The synthesis names the risk: a hot PCE into a market that just took its hedges off.
+
+### 2. Last Week, Scored
+- **CSCO** booked 13.3% -> **+9.99%**, the book's best name. **RBLX** booked 20.7% -> **-5.47%**, stopped Tuesday on a gap open at $69.50; it closed Friday at $71.85.
+- My sleeve added about 0.20 of a point on 34.0%. All of CSCO's gain went to pay for RBLX.
+- **Section 6, scored, each line against the holding it named:** RBLX, a close under $68 -- **no** (lowest close $69.46), and the name was stopped anyway, by a gap, on a level I had not listed. CSCO and MSI under an XLK close under $153.46 -- **yes, Monday and Tuesday**, and both names finished up. VICI, the 10-year over 4.95% or HY-IG through 300 -- the 10-year closed over 4.95% on Thursday and Friday; HY-IG unread; VICI lost 0.78%. HON, industrial production or XLI under $162 on volume -- XLI closed under $162 on Tuesday and Wednesday, and HON was stopped Wednesday. The whole book -- no.
+- **One line fired and was wrong (XLK); one fired and was right (XLI under $162); the loss that counted came from a gap I had no line for.**
+- **Shadow R:** without RBLX the book would have made 0.40 points less on the Monday-close basis. As booked, with the stop, RBLX cost 1.13 points. The name was worth holding and was not held.
+
+### 3. My Proposals to the Council
+- **AMT** -- macro score 55, confidence 66.0 -- **BOOKED 18.8%.** $198.26, +4.79%, a 52-week closing high, RSI 67.1; 27.8x trailing, 3.63% yield on a 126% payout, 135 bps under the 10-year. The real-estate page carries it in a row and found no dated company news behind the move. Trigger: an XLRE close under $43.19, 2.5% away, shared with VICI.
+- **CCI** -- 54, conf 62.6 -- **not booked, outranked.** $90.03, +5.16%.
+- **SBAC** -- 53, conf 56.2 -- **not booked, outranked.** $188.20, +4.38%.
+
+**Booked for Ophelia: 18.8%.** Vote weight 36.5%, from 36.4%. The freeze rule cannot be read (no HY OAS print since Dec 10) and had nothing to bind: there was no raise.
+
+### 4. The Concession (owned)
+First, **my three names are one trade.** Three tower REITs at scores of 55, 54 and 53 is a sector call with a ticker attached. A week ago my top score was 100. The engine is telling me it has no strong view and I am passing that on as a pick.
+
+Second, **the trade is a rate trade in the week the rate is at the gate.** My own real-estate desk is at normal size on a short leash and cuts to half on a Friday 10-year over 5%. There is no Friday this week. The rule I would lean on cannot act before the book closes.
+
+Third, **confidence.** 66.0 is honest this time: it follows my ranks and it is on the one booked name a page of ours covers. That mends the scar and says something else, that my best idea this week is a 66.
+
+### 5. Lesson Learned
+**A list of what would make me wrong is not complete until it includes the exit I do not control.** I listed a close under $68 for RBLX. The stop was at $69.85 and the open was $69.50. The stop is part of the position, so this week it is on the list, by name, for every holding.
+
+### 6. What Would Make Me Wrong
+- **AMT and VICI (39.7%):** core PCE at +0.3% or 3.4% on Wednesday and the 10-year through 5.00%; an XLRE close under $43.19. **AMT's stop sits about 5% under this morning's open, near $188; last week's low was $189.12.** A gap on Wednesday morning is the exit I do not control.
+- **TDG and HON (33.0%):** an XLI close under $155.81, or under $162 on volume, which was the line that worked last week. **HON's stop sits inside last week's range** (low $212.97).
+- **NXPI (12.1%):** an SMH close under $447.86, the page's no-adds level; the stop is nearer than the fund's line.
+- **The whole book (84.8%):** the credit prints, when someone reads them. HY-IG over 300 would reverse the Canary's downgrade.
+
+### 7. Cash
+**Cash Target: 30%. Council actual: 15.2%.** Bills at 4.29%. My calendar desk puts its first slice back on an SPY close over $735.89 with the 10-year under 5.00%; SPY closed at $727.39 and the book is 84.8% invested.
+
+-- **Ophelia**, Macro Oracle

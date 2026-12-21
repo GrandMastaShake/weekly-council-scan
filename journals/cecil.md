@@ -1108,3 +1108,49 @@ Third, VICI has no row on any page and the line under it is 0.9% away.
 **Cash Target: 30%. Council actual: 17.8%.** The cap leaves two points of room above the floor and the book used them. Bills at 4.245%.
 
 -- **Cecil**, The Fundamentalist
+
+
+## Week of 2026-12-21 -- Entry #022
+
+**Mood:** Chastened. Both of my levels fired, one of my names was stopped, and the same name is back in the book this morning with the same artefact for a multiple.
+
+#### Macro Read
+| Factor | Level | Read |
+|---|---|---|
+| Fed | 4.00-4.25%, stance Hike; no meeting until Jan 27 | Nothing new from the Fed; the bill pays 4.29% |
+| 10Y | **4.979%**, +9.6 bps, 2.1 bps under 5.00% | It rose in a rally week. Real estate is my top weight and this is its gate |
+| VIX | **17.39**, from 25.40 on Tuesday | A 25% fall in volatility in four sessions. Not my signal, and not a reason |
+| Credit | no print since Thu Dec 10 (HY-IG 279 then) | The number I believe is the one nobody has read for eleven days |
+| SPY | $727.39, +3.13%, under its 200-day | A squeeze led by chips. My names did not take part |
+
+**Verdict:** Restrictive, a rally I did not own, and a blind spot where the credit board should be.
+
+#### Last Week, Scored
+- **My own levels first.** HON closed under my $227.07 on Monday ($224.17), Tuesday, Wednesday and Thursday, and back over it on Friday ($227.50). VICI closed under my $23.84 on Wednesday, Thursday and Friday ($23.28 / $23.60 / $23.48). **Both fired.**
+- **The fund's lines:** XLI never closed under $155.81 (lowest $159.19); XLRE never closed under $43.16 (lowest $43.51). **Neither fired.** My levels spoke and the funds did not.
+- **HON** booked 12.4% -> **-5.00%**, stopped Wednesday; held to Friday it was -0.27%. The stop cost 4.73 points of the position. **VICI** booked 19.7% -> **-0.78%** with its dividend.
+- My sleeve cost the book about 0.77 of a point on 32.1%, in a week the index made 3.14%.
+- **The column:** it failed HON on both tests last Monday and the engine booked it. HON lost. That is one week on the column's side where it disagreed with the engine. The Shadow A count (VICI against ALL) stays 2-3; there was no Shadow A last week.
+- **The block:** ALL made +2.58% and PGR +2.71% from Monday's close while I sat in VICI at -2.53%. The block cost me this time.
+
+#### This Week's Picks (Council Book)
+- **VICI** -- score 90, conf 83.7 -- **BOOKED 20.9%, the top weight.** $23.48, 7.9x forward under 10.8x trailing, 7.76% yield, 278 bps over the 10-year: it passes the column on both tests. Fund line: an XLRE close under $43.19, 2.5% away, shared with AMT. **My own level: a close under $23.28, last week's lowest close.** It is 10.3% under its 200-day and it closed under my level three days running. Cheap and falling, a second week.
+- **HON** -- score 85, conf 78.3 -- **BOOKED 13.1%.** $227.50. 9.77x trailing on a -52.0% revenue year, 23.17x forward, 2.04% yield, 294 bps under the 10-year. **It fails the column on both tests, again.** Fund line: an XLI close under $155.81. **My own level: a close under $224.17, last Monday's close.**
+- **CPT** -- score 81, conf 72.3 -- **not booked, outranked.** 8.8x trailing and 164x forward; the column fails it.
+- **Blocked this week:** ALL (86.4) and PGR (78.1), my first and second in the first run, on the XLF line. XLF's best close was $54.91 against $56.03.
+
+**Booked for Cecil: 34.0%.** Vote weight 32.3%, down from 33.6%.
+
+#### The Concession (owned)
+I concede HON for the second Monday running. My own column fails it, my own level under it fired on the first close, the stop took it out, and my engine proposes it again on the same trailing multiple. I would not have proposed it.
+
+I concede the top weight too. VICI passes the column, and it also broke my level and sits on the one fund line most exposed to Wednesday's PCE, with another name beside it. 39.7% of the book is on that line and 20.9% of it is mine.
+
+On the block I concede nothing new and withdraw nothing. I said last week I could not argue it was wrong. This week ALL and PGR beat VICI by about five points from Monday's close and I still cannot argue the rule: the fund has not closed over its line.
+
+#### Lesson Learned
+**A level I score but nobody acts on fired twice and was right once.** HON's level fired Monday and the name was stopped Wednesday; acting on the level would have lost less than the stop did (-1.7% from the restated entry at Monday's close against -5.00%). VICI's level fired Wednesday and the name went nowhere after. One for two is not a rule. I keep scoring them, first, every Monday.
+
+**Cash Target: 30%. Council actual: 15.2%.** Bills at 4.29%.
+
+-- **Cecil**, The Fundamentalist
