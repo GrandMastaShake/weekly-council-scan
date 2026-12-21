@@ -1,0 +1,84 @@
+week: '2026-12-21'
+lock: 2026-12-21 08:50 ET
+entry_date: '2026-12-21'
+exit_date: '2026-12-25'
+status: open
+benchmark:
+  ticker: SPY
+  entry_price: 731.34
+  entry_price_source: open
+players:
+- player: GrandMastaShake
+  valid: true
+  total_weight: 0.4
+  cash_weight: 0.6
+  picks:
+  - ticker: NTSK
+    weight: 0.08
+    entry_price: 38.5
+    entry_price_source: open
+  - ticker: MRNA
+    weight: 0.08
+    entry_price: 243.5
+    entry_price_source: open
+  - ticker: S
+    weight: 0.08
+    entry_price: 34.47
+    entry_price_source: open
+  - ticker: HNGE
+    weight: 0.08
+    entry_price: 131.5
+    entry_price_source: open
+  - ticker: GKOS
+    weight: 0.08
+    entry_price: 269.54
+    entry_price_source: close_open_rejected
+    open_rejected:
+      open: 267.35
+      high: 270.19
+      low: 268.01
+- player: Umassalum
+  valid: true
+  total_weight: 0.55
+  cash_weight: 0.45
+  picks:
+  - ticker: AAPD
+    weight: 0.05
+    entry_price: 10.23
+    entry_price_source: open
+  - ticker: BTAL
+    weight: 0.05
+    entry_price: 12.935
+    entry_price_source: open
+  - ticker: EPV
+    weight: 0.05
+    entry_price: 19.99
+    entry_price_source: open
+  - ticker: GGLS
+    weight: 0.05
+    entry_price: 65.83
+    entry_price_source: open
+  - ticker: LQD
+    weight: 0.05
+    entry_price: 102.99
+    entry_price_source: open
+  - ticker: METD
+    weight: 0.05
+    entry_price: 12.5
+    entry_price_source: open
+  - ticker: NFLX
+    weight: 0.05
+    entry_price: 61.88
+    entry_price_source: open
+  - ticker: PSQ
+    weight: 0.05
+    entry_price: 26.66
+    entry_price_source: open
+  - ticker: SPCX
+    weight: 0.05
+    entry_price: 154.9
+    entry_price_source: open
+  - ticker: VIXY
+    weight: 0.1
+    entry_price: 18.14
+    entry_price_source: open
