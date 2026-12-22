@@ -8945,3 +8945,512 @@ things to watch, and do not size the book on the count. Nothing is
 changed here; Pass 66's forward line keeps running.
 
     lab/results/pass70_defensive_call.json
+
+## Pass 71 -- idle money: the stops' proceeds and the cash sleeve, in SPY (registered 2026-12-21 before any run)
+
+A web scan of strategies with checkable records (2026-12-21) put one
+idea first: stop leaving money idle. Every live fund it found that
+times the market, follows a trend rule or rotates (seventeen, their
+returns worked out by a third party from fund prices) is behind SPY
+over its own life. The Council leaves money idle in two places: the
+cash sleeve (15.2% this week; the owner's cap is 20%; 26% on average
+over the 21 closed weeks) and the weight a fired stop frees, which
+sits in cash to Friday (eight stops in the seven weeks since the -5%
+rule was enforced on 2026-11-02).
+
+What the lab already knows, so that this pass does not ask it again:
+
+- Pass 33: over the first sixteen weeks cash added 1.10 points against
+  SPY and low beta 2.98, because SPY fell. On the record so far idle
+  money helped.
+- Pass 69: SPY's week on this clock has averaged +0.195% since 1993
+  (t 3.85). A sleeve of 15% to 20% gives up 0.03% to 0.04% a week on
+  that record, 1.5 to 2 points a year. No 40-week record can read a
+  mean that small. It is arithmetic, and it is stated here so that
+  nothing below is mistaken for a test of it.
+- Pass 70: a book held 66% in SPY all the time made 5.77% a year
+  against 8.26% held, with a largest drawdown of 39.7% against 54.6%.
+  The sleeve is a risk dial with that price.
+- Pass 32: on random fives the -5% stop costs about what the same cash
+  would and trims the worst weeks better than cash does. It passed on
+  the tail and on nothing else.
+- FORWARD.md's "at exposure" column is the book's alpha with its cash
+  in SPY, as a weekly mean, and FLAGS.md shows the book less its beta
+  times SPY. Neither carries a line, a cumulative figure or the stops.
+
+So two things are open: whether a stop's proceeds are better in SPY
+than in cash to Friday, which history can answer, and whether the size
+of the sleeve from week to week says anything, which only a forward
+record can.
+
+**Read A, decisive: the stop's proceeds on random fives.** Pass 32
+exactly: the same bars (today's S&P 500 list and SPY, daily,
+auto-adjusted, from 2006-06-01, with its survivorship caveat), the
+same weeks (2007-01-01 .. 2026-11-09), eligibility, 200 random
+equal-weight fives a week and seed, and the tracker's -5% rule as Pass
+32 coded it. Three arms on the same draws:
+
+- *plain*: no stop.
+- *cash*: the enforced rule. The stopped weight sits in cash to
+  Friday. This arm must reproduce Pass 32's -5% row (mean +0.209% a
+  week, weekly SD 2.56%, worst 5% of book-weeks -4.66%, fires on 15.6%
+  of name-weeks) to the last digit shown there, or the run stops and
+  says why.
+- *SPY*: the proceeds of a stop that fills on session d buy SPY at
+  that session's close and are sold at the week's last close. A stop
+  on the last session buys nothing.
+
+Shown beside them: SPY bought at the next session's open instead, and
+the SPY arm with 0.10% charged on each purchase.
+
+Reported per arm as in Pass 32: mean, weekly SD, worst 5% of
+book-weeks, worst book-week, D_ret and D_tail against its own
+cash-matched plain book, halves, weeks SPY rose and fell, and 2008-09
+to 2009-03. The paired weekly difference, SPY arm less cash arm, one
+number a week (the mean of the 200 draws): mean, Newey-West t (4
+lags), halves. Per fired stop, over every eligible name-week and not
+only the drawn ones: SPY's return from the stop session's close to the
+week's last close, its mean and the share above zero, by the session
+of the week the stop fired on.
+
+**Lines for Read A (fixed).**
+
+1. Each stop arm is labelled by Pass 32's rule against its own
+   cash-matched plain book: *earns its place*, *fails* or *a cash
+   dial*.
+2. The comparison, taken in this order. *SPY gives the stop's tail
+   back* if the SPY arm's worst 5% is not shallower than its
+   cash-matched plain book's by a tenth (the clause the enforced stop
+   passed on). Otherwise *SPY is the better home for the proceeds* if
+   the paired difference is above zero with a Newey-West t of 2 or
+   more and above zero in both halves. Otherwise *no difference worth
+   a rule*.
+
+**Read B, forward: three lines on the official book**, from the week
+of 2026-12-28. This registration was written after the open of
+2026-12-21, so that week is not scored. For each closed week in
+`portfolio/history/`, from the official file and SPY's daily bars:
+
+- *as booked*: `weighted_return`.
+- *cash in SPY*: as booked plus `cash_weight` times `spy_return`.
+- *cash and stops in SPY*: that, plus, for each position whose
+  `exit_reason` is `stop_loss`, its weight times (1 + its `pnl_pct`
+  as a fraction) times SPY's return from the close of its `exit_date`
+  to the week's last close.
+
+`lab/forward_idle.py` rewrites `lab/IDLE.md` from those files. Nothing
+is logged before the open, so a late run scores the same and there is
+no ledger. The page carries each line's cumulative return, largest
+drawdown, mean week against SPY, and the weeks it beat SPY when SPY
+rose and when it fell. The 21 closed weeks to 2026-12-14 are shown
+once, in the results, as seen data; they are not scored.
+
+**One read at 40 scored weeks** (about the week ending 2027-10-01 if
+none is skipped), and nothing before it. *The sleeve's timing*: with c
+the week's cash share and c-bar its mean over the scored weeks,
+T = (c-bar - c) x SPY's week. That is what the changing sleeve earned
+over a sleeve of the same average size that never changed. *The sleeve
+times the market* if T's mean is above zero with a Newey-West t of 2
+or more. If c's standard deviation over the scored weeks is under one
+point it *cannot be read*. Otherwise *the sleeve does not time the
+market*.
+
+Shown and not judged: the cost or gain of the sleeve itself (cash in
+SPY less as booked), whose sign over 40 weeks will be the market's;
+and the proceeds of the Council's own stops, beside Read A.
+
+**What follows.** Nothing changes in the book on this pass. If SPY
+gives the tail back, the proceeds stay in cash and that question is
+closed. If SPY is the better home, the proposal to the owner is the
+third line kept as a shadow; the rule stays his. If the sleeve does
+not time the market at 40 weeks, the proposal is a sleeve of one fixed
+size, which he picks, zero included, on the cost and the drawdown
+stated above.
+
+**Limits.** Read A is random names from the survivors' list: the
+failures are missing, which flatters holding and understates what a
+stop saves. SPY is bought at a close after an intraday fill, so the
+hours between are in cash; the next-open line shows how much that
+choice matters. The Council's stops fire on names it chose in a
+defensive stretch, eight of them so far, and Read A says nothing about
+those. The forward read needs the sleeve to move: under the 20% cap it
+has sat between 15% and 20% for twelve weeks and may be too flat to
+read. Cash earns zero in the lab; a Treasury bill rate near 4% a year
+would make the sleeve about three quarters of a point a year cheaper
+than stated.
+
+**Predictions.** (1) The cash arm reproduces Pass 32's row: about 90%.
+(2) The SPY arm's mean week is above the cash arm's: about 70%; with a
+Newey-West t of 2 or more: about 30%. (3) SPY gives the stop's tail
+back: about 55%. (4) After a stop, SPY's mean return to the week's
+last close is between -0.10% and +0.15%: about 70%. (5) At 40 weeks
+the sleeve does not time the market, or cannot be read: about 90%.
+
+    python lab/pass71_idle_money.py          # Read A; writes lab/results/pass71_idle_money.json
+    python lab/pass71_idle_money.py smoke
+    python lab/forward_idle.py               # Read B; rewrites lab/IDLE.md
+
+## Pass 72 -- sector calls: the fired sector line as a block, on 27 years of sector funds, and the book's sector tilt forward (registered 2026-12-21 before any run)
+
+From the same scan. Four live sector-rotation funds, run by different
+managers on different methods, are 1.4 to 2.7 points a year behind SPY
+over 7 to 20 years, and the one fund that switches the S&P 500 on its
+200-day average has made what a 60/40 fund made. The scan's list said
+to score the Council's "sector side bets" against SPY. That was my
+loose description of the Council to the scan: the Council books no
+sector funds. It makes sector calls in three other ways.
+
+1. *The sector line.* Each pick carries a line on a sector fund: a
+   close under a level the desk names, often the fund's 50-day
+   average. Since the report of 2026-12-07 a fired line blocks that
+   sector's names from the next Monday until the fund closes back over
+   the line with its desk back in. XLF and XLV have been blocked for
+   two weeks. In the first week the block changed the book, it cost
+   0.64 points against the book it replaced (`shadow-book.md`); the
+   second is open. Whether the block should have an end date is an
+   open question of the owner's.
+2. *The tilt.* The sectors the booked names sit in. Pass 33 put the
+   sector term at +1.55 points over sixteen weeks (t 0.31).
+3. *The macro desk's map.* Pass 25: on 27 years of sector funds the
+   anchor has no signal, and last week's winning sectors give a little
+   back. Pass 59: in the ten-slot book, refusing the four lagging
+   sectors cleared its line and buying only the four leaders did not.
+
+The block is a trend rule on a sector fund, the kind of rule the live
+funds above run, and it is two weeks old. History can test its
+mechanical core. The tilt and the macro desk's picks can only be read
+forward.
+
+**Read A, decisive: the block on the sector funds.** The eleven SPDR
+sector funds and SPY, dividend-adjusted daily bars as in Pass 25 (nine
+funds from 1998-12, XLRE from 2015-10, XLC from 2018-06), Mondays from
+1999-03-15 through 2026-12-14. The stand-in for the desk's line, fixed
+here: a fund *fires* on the first close under its 50-day average (the
+mean of its last 50 closes) after a close at or over it; the line is
+that day's average, held fixed; the fund is *blocked* from the next
+Monday; the block ends at the first close back over the line, and a
+new block needs a new fire. A fund-week is blocked if the fund is
+blocked on the last close before that Monday.
+
+The target is the fund's return from Monday's open to Friday's close
+less SPY's on the same clock. Each week with at least one blocked and
+one unblocked fund gives one number: the mean target of the blocked
+funds less the mean target of the unblocked ones. Reported: its mean,
+Newey-West t (4 lags), Pass 25's three eras (1999-2008, 2009-2017,
+2018-2026) and the share of fund-weeks blocked. The same by how long
+the block has run (week 1, 2, 3-4, 5-8, 9-13, 14 or more). The blocks
+themselves: how many, the median length in weeks, the share longer
+than 4, 8, 13 and 52 weeks, the longest, and the fund's return less
+SPY's over the whole block (the first blocked Monday's open to the
+close that ends it).
+
+Shown and not judged: the same with the line at the 20-day, 100-day
+and 200-day average; the plain state (under the moving 50-day average
+on the last close, no fixed line); and the names. From Pass 32's bars
+(today's S&P 500 list, 2007 on, with its survivorship caveat), each
+week's equal-weight mean of the names in blocked sectors less that of
+the names in unblocked ones, on the same target, with sectors from
+`universe_sp500_full_2026-09-22.csv`.
+
+**Lines for Read A (fixed).** *The block reads the sector* if blocked
+funds trail unblocked ones by 0.10 points a week or more, with a
+Newey-West t of -2 or lower, and trail in all three eras. *The block
+is backwards* if they lead by 0.10 or more with a t of +2 or higher.
+Otherwise *the block does not read the sector*.
+
+**Read B, forward: the book's sector tilt and the macro desk's
+picks**, from the week of 2026-12-28. For each closed week in
+`portfolio/history/`: each booked position's sector fund (the SPDR
+fund of its GICS sector in `universe_sp500_full_2026-09-22.csv`; a
+name outside that file is mapped by hand and listed, as in Pass 33)
+and that fund's week less SPY's, Monday's open to Friday's close.
+`lab/forward_sector.py` rewrites `lab/SECTOR.md` from the official
+files and the bars; there is no ledger.
+
+**Two reads at 40 scored weeks**, and nothing before. Two reads are
+two looks, so the bar is 2.24.
+
+1. *The tilt.* X is the booked weights times each name's sector fund
+   less SPY, over the invested weight. *Sector calls add* if X's mean
+   has a Newey-West t of +2.24 or higher; *they cost* at -2.24 or
+   lower; otherwise *the tilt is noise*.
+2. *The macro desk's picks.* Each week Ophelia has a booked pick: the
+   weighted mean of her picks' booked `pnl_pct` less SPY's week. With
+   at least 25 such weeks, *her picks trail the index* at a t of -2.24
+   or lower and *lead it* at +2.24 or higher; otherwise they are *not
+   told apart from the index*.
+
+Shown and not judged, for each desk: picks, pick less SPY, sector fund
+less SPY, pick less sector fund.
+
+Declared as seen, and none of it scored here: Ophelia's booked picks
+were 2.33 points a pick behind SPY at Pass 33 (18 picks, t -1.63) and
+0.88 behind on my count of 2026-12-21 (26 picks, t -0.73). The
+engine-only forward rows are mixed (her engine alone +0.60% a week
+against SPY over twelve weeks; the engines' book without her 0.21% a
+week better than with her over thirteen), and her first four scored
+weeks of ranks lean her way.
+
+**What follows.** Nothing changes in the Council's rules on this pass.
+If the block does not read the sector, or is backwards, the proposal
+to the owner is that a fired line stays on the page as a note and
+stops blocking names, or blocks them for a stated number of weeks that
+Read A's by-week table would have to support. `shadow-book.md` keeps
+measuring it either way. If it reads the sector, the block stays and
+the proposal is to log it where a script can score it. At 40 weeks: if
+sector calls cost, a shadow book at the index's sector weights; if the
+macro desk's picks trail, a shadow book with her weight in SPY. Either
+would be registered then, on its own.
+
+**Limits.** Funds, not names: the block removes names, and a sector's
+names need not move with its cap-weighted fund, some of which are
+dominated by two or three companies. The desks set their lines by hand
+and "its desk back in" is a judgement; a 50-day average held fixed is
+a stand-in for both. The bars are dividend-adjusted, so a line here
+sits a little under the one on a price chart. The names read uses
+today's members and today's sector labels on the past. Before 2015 and
+2018 real estate and communication names had no fund of their own.
+Forward, five names give a noisy tilt: 40 weeks can show a tilt that
+hurts and is unlikely to show one that helps.
+
+**Predictions.** (1) The block does not read the sector: about 80%.
+(2) The mean weekly difference is between -0.05 and +0.05 points:
+about 60%; above zero (blocked funds a little ahead): about 55%. (3)
+The median block lasts three weeks or fewer: about 55%. (4) The
+longest block runs more than two years: about 85%; more than a tenth
+of blocks outlast 13 weeks: about 50%. (5) The names read has the
+funds' sign: about 65%. (6) Neither forward read clears 2.24 at 40
+weeks: about 80%.
+
+    python lab/pass72_sector_block.py        # Read A; writes lab/results/pass72_sector_block.json
+    python lab/pass72_sector_block.py smoke
+    python lab/forward_sector.py             # Read B; rewrites lab/SECTOR.md
+
+## Pass 71 results -- SPY gives the stop's tail back; a stop's proceeds stay in cash
+
+Run 2026-12-21, after the registration and then the script were
+committed. 1,037 weeks (2007-01-01 .. 2026-11-09), 200 random fives a
+week, 503 names, 365,802 name-weeks.
+
+**The check.** The cash arm reproduced Pass 32's -5% row to the last
+digit shown there (+0.209% a week, weekly SD 2.56%, worst 5% -4.66%,
+fires on 15.6% of name-weeks), and matched Pass 32's saved numbers
+with no gap at all. The draws are the same draws.
+
+**Read A, the three arms** (D_ret and D_tail are against each arm's
+own cash-matched plain book, in points a week).
+
+| Arm | Mean week | Weekly SD | Worst 5% | Worst week | D_ret (t) | Halves | D_tail | Tail clause | Label |
+|---|---|---|---|---|---|---|---|---|---|
+| Plain, no stop | +0.267% | 2.98% | -6.57% | -29.0% | | | | | |
+| Cash (the enforced rule) | +0.209% | 2.56% | -4.66% | -11.4% | -0.020 (-0.89) | -0.044 / +0.004 | +0.98 | yes | earns its place |
+| SPY at the stop session's close | +0.214% | 2.77% | -5.84% | -19.7% | -0.034 (-2.88) | -0.073 / +0.003 | +0.26 | no | a cash dial |
+| SPY at the next open (shown) | +0.198% | 2.75% | -5.77% | -21.3% | -0.048 (-3.35) | -0.084 / -0.012 | +0.29 | no | fails |
+| SPY less 0.10% a purchase (shown) | +0.202% | 2.78% | -5.90% | -19.8% | -0.047 (-3.91) | -0.086 / -0.009 | +0.23 | no | fails |
+
+Against the plain book, per week: the cash arm gave up 0.249 in weeks
+SPY rose, saved 0.197 in weeks it fell and 0.092 in 2008-09 to
+2009-03. The SPY arm gave up 0.115, saved 0.028, and lost 0.353 in
+those seven months.
+
+**The paired difference, SPY arm less cash arm.**
+
+| | Mean a week | Newey-West t | Halves | Weeks SPY rose | Weeks SPY fell | 2008-09 to 2009-03 |
+|---|---|---|---|---|---|---|
+| SPY at the close | +0.005 | +0.22 | -0.010 / +0.020 | +0.134 | -0.168 | -0.444 |
+| SPY at the next open (shown) | -0.011 | -0.56 | -0.024 / +0.002 | +0.108 | -0.170 | -0.630 |
+| SPY less 0.10% (shown) | -0.007 | -0.36 | -0.023 / +0.008 | +0.127 | -0.187 | -0.496 |
+
+The SPY arm was ahead of the cash arm in 652 weeks and behind in 371,
+and the 371 were larger.
+
+**After a stop**, every one of the 57,039 that fired: SPY from the
+stop session's close to the week's last close.
+
+| Stops | Count | Mean | Above zero |
+|---|---|---|---|
+| All | 57,039 | +0.062% | 43% |
+| In weeks SPY rose | 18,874 | +1.502% | 76% |
+| In weeks SPY fell | 38,165 | -0.651% | 27% |
+| Fired on session 1 | 6,454 | +0.635% | 57% |
+| Session 2 | 12,381 | -0.061% | 53% |
+| Session 3 | 13,419 | -0.085% | 55% |
+| Session 4 | 15,130 | +0.088% | 46% |
+| Session 5 (buys nothing) | 9,655 | 0 | -- |
+
+**The lines.** (1) The cash arm *earns its place*, as in Pass 32. The
+SPY arm is *a cash dial*: it loses to its cash-matched plain book
+(-0.034 a week, t -2.88), the halves disagree in sign, and it does not
+pass the tail clause. (2) **SPY gives the stop's tail back.** Its
+worst 5% is -5.84% against -6.11% for the plain book cut to the same
+weekly SD: 0.26 shallower where 0.61 (a tenth) was needed. That clause
+comes first and decides. The second would not have passed either: the
+paired difference is +0.005 a week with a t of 0.22.
+
+In plain words: the stop takes 1.91 points off the worst 5% of weeks.
+Putting its proceeds in SPY to Friday gives 1.18 of that back, about
+three fifths, and earns half a hundredth of a point a week for it. Two
+stops in three fire in a week SPY falls, and in those weeks SPY kept
+falling after the stop (-0.65% on average). The stop was kept in Pass
+32 for the tail and for nothing else, so this is the wrong trade.
+
+**Read B, seen data (shown once, not scored).** The 21 closed weeks to
+2026-12-14, from the official files.
+
+| Line | Cumulative | Largest drawdown | Mean week against SPY | Beat SPY when it rose | Beat SPY when it fell |
+|---|---|---|---|---|---|
+| As booked | -13.62% | -13.76% | -0.19% | 1 of 10 | 7 of 11 |
+| Cash in SPY | -15.68% | -15.89% | -0.30% | 2 of 10 | 6 of 11 |
+| Cash and stops in SPY | -14.94% | -16.60% | -0.26% | 2 of 10 | 6 of 11 |
+| SPY | -10.26% | -15.14% | | | |
+
+The sleeve was worth 2.06 points over these weeks because SPY fell,
+which is Pass 33's finding again. Its timing number T averaged -0.018%
+a week (t -0.34) on a cash share that averaged 26.4% with a standard
+deviation of 21.5 points: nothing. The eight stops: SPY from the
+stop's close to the week's last close averaged +0.80% and rose after
+five, adding 0.74 points to the third line. Nearly all of that is one
+week (2026-12-14: RBLX on the 15th, +5.98%; HON on the 16th, +4.83%),
+and the week of 2026-11-16 went the other way (TDG on the 19th,
+-3.64%). Eight stops in two weeks say nothing against 57,039.
+
+**Predictions.** (1) The cash arm reproduces Pass 32: right. (2) The
+SPY arm's mean week is above the cash arm's: right, by 0.005; with a t
+of 2 or more (I gave that 30%): no. (3) SPY gives the tail back:
+right. (4) SPY's mean after a stop is between -0.10% and +0.15%:
+right, +0.062%. (5) Open until 40 scored weeks. Four of four scored.
+
+**What follows, as registered.** The proceeds stay in cash and that
+question is closed. Nothing is proposed and nothing changes in the
+book. `lab/IDLE.md` starts with the week of 2026-12-28 and carries the
+one read still open, the sleeve's timing, at 40 scored weeks.
+
+    lab/results/pass71_idle_money.json
+
+## Pass 72 results -- the block does not read the sector: blocked funds did not trail, and a line held fixed kept six fund-weeks in ten blocked
+
+Run 2026-12-21, after the registration and then the script were
+committed. Bars through 2026-12-18; 1,449 Mondays from 1999-03-15;
+14,048 fund-weeks. A second count of the 50-day block, written
+separately, gave the same fund-weeks, the same share blocked and the
+same weekly difference.
+
+**Read A, the 50-day block (decisive).** 61.2% of fund-weeks were
+blocked. 1,209 weeks had at least one blocked and one unblocked fund.
+Blocked funds made +0.008% a week against SPY and unblocked ones
+-0.025%.
+
+| | Blocked less unblocked, points a week | Newey-West t | Weeks |
+|---|---|---|---|
+| All | +0.060 | +1.35 | 1,209 |
+| 1999-2008 | -0.002 | -0.03 | 395 |
+| 2009-2017 | +0.092 | +1.61 | 370 |
+| 2018-2026 | +0.087 | +1.06 | 444 |
+| First half / second half | +0.028 / +0.091 | | |
+
+By how long the block has run:
+
+| Week of the block | Blocked less unblocked | Newey-West t | Weeks |
+|---|---|---|---|
+| 1 | -0.101 | -1.17 | 443 |
+| 2 | +0.105 | +0.71 | 247 |
+| 3-4 | +0.063 | +0.55 | 289 |
+| 5-8 | +0.262 | +2.29 | 342 |
+| 9-13 | +0.157 | +1.12 | 280 |
+| 14 or more | +0.052 | +0.92 | 1,147 |
+
+**The blocks.** The line fired 1,397 times. 521 of those were over
+before the next Monday and never blocked a week. Of the 876 that
+blocked at least one Monday (6 still on at the last bar): the median
+ran 1 week and the mean 9.8; 26% ran longer than 4 weeks, 16% longer
+than 8, 10.7% longer than 13 and 3.4% longer than a year. The longest
+was technology (XLK): 856 weeks, from the Monday of 2000-04-17 to its
+close of 2016-09-06. Over the whole of a finished block (870), the
+fund less SPY averaged -0.26% with a median of +0.34%, and was behind
+in 39% of them.
+
+**Shown, not judged.**
+
+| Line | Fund-weeks blocked | Blocked less unblocked | Newey-West t | Median block | Longer than 13 weeks | Longest |
+|---|---|---|---|---|---|---|
+| 20-day average | 72.4% | +0.041 | +0.92 | 2 weeks | 11.9% | XLK, 873 weeks |
+| 50-day (decisive) | 61.2% | +0.060 | +1.35 | 1 | 10.7% | XLK, 856 |
+| 100-day | 51.6% | +0.094 | +2.03 | 1 | 10.4% | XLK, 812 |
+| 200-day | 42.8% | +0.064 | +1.25 | 1 | 9.9% | XLK, 812 |
+
+The plain state, under the moving 50-day average with no fixed line:
+36.4% of fund-weeks, and funds under it made 0.038 a week more than
+funds over it (t +0.68; 1,071 weeks). The names, 503 of them from
+2007: names in blocked sectors made 0.076 a week more than names in
+unblocked ones (t +1.70; 881 weeks; halves +0.052 / +0.100).
+
+**The line.** To read the sector, blocked funds had to trail by 0.10 a
+week with a t of -2 or lower in all three eras. They led by 0.06 (t
++1.35) and trailed in one era only, by 0.002. To be backwards they had
+to lead by 0.10 with a t of +2: the 50-day did not, and the 100-day
+(+0.094, t +2.03) is shown only and falls just short on size. **The
+block does not read the sector.**
+
+In plain words, two things. A sector fund that has closed under its
+line and not yet won it back did not do worse than the others the next
+week; on every line tried it did slightly better, which is Pass 25's
+weekly reversal seen from another side. And a line held fixed is not a
+short pause. Half the blocks are over in a week, but one in ten runs
+past a quarter, and those few hold most of the blocked time: six
+fund-weeks in ten, and technology for sixteen years. Only the first
+week of a block leans the block's way (-0.10, t -1.17), and that is
+not a result.
+
+**Read B, seen data (shown once, not scored).** The 21 closed weeks to
+2026-12-14. The tilt averaged +0.18% a week (t +0.38). Ophelia's
+booked picks averaged -0.51% a week against SPY over her 16 weeks with
+a pick (t -0.43).
+
+| Desk | Picks | Pick less SPY | Sector fund less SPY | Pick less sector fund |
+|---|---|---|---|---|
+| Cecil | 35 | +0.04% | +0.06% | -0.01% |
+| Marky | 30 | -0.04% | +1.03% | -1.07% |
+| Ophelia | 26 | -0.88% | -0.02% | -0.85% |
+
+On the record so far the sectors the desks chose were level with SPY
+or ahead of it, and the shortfall of Marky's and Ophelia's picks is
+against their own sector funds: the names, not the sectors. That is
+seen data and one look. RBLX is outside the S&P 500 file and is mapped
+by hand to Communication Services, beside SYM and ZS from Pass 33.
+
+**Predictions.** (1) The block does not read the sector: right. (2)
+The weekly difference is within 0.05 of zero: wrong, +0.060; above
+zero: right. (3) The median block lasts three weeks or fewer: right,
+one. (4) The longest runs more than two years: right, sixteen; more
+than a tenth outlast 13 weeks: right on the count the script fixed
+before the run (10.7% of the 876 that blocked a Monday), and it would
+be wrong counted over all 1,397 fires (6.7%). (5) The names read has
+the funds' sign: right. (6) Open until 40 scored weeks. Six of the
+seven scored parts.
+
+**What it says, and the proposal to the owner.** As registered: a
+fired sector line stays on the page as a note and stops blocking
+names. The by-week table does not support a block of a stated number
+of weeks either: no bucket reaches the bar, and the buckets after the
+first lean the other way. This is his call and nothing is changed
+here; `shadow-book.md` keeps measuring the block that is on. The
+limits stand: these are funds, not names, and a 50-day average held
+fixed is a stand-in for lines the desks set by hand and lift by
+judgement. What the history adds to his open question is the shape of
+the risk: with no end date, a line that fires near a top can keep a
+sector out for years.
+
+    lab/results/pass72_sector_block.json
+
+### Pass 71 and Pass 72 -- the forward pages (2026-12-21)
+
+`lab/forward_idle.py` writes `lab/IDLE.md` and `lab/forward_sector.py`
+writes `lab/SECTOR.md`. Both read only closed weeks in
+`portfolio/history/` from the week of 2026-12-28 and daily bars for
+the eleven sector funds and SPY, keep no ledger, and are pinned by
+`tests/test_forward_idle.py` and `tests/test_forward_sector.py`. Each
+takes its read once, on the first 40 scored weeks. Both pages were
+written today with no scored week. Neither script is in any scheduled
+task yet; a run at any later date scores the same weeks the same way.
+A booked name outside the S&P 500 file holds its week on `SECTOR.md`
+until it is mapped by hand in the script.
