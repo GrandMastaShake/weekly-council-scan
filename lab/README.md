@@ -9454,3 +9454,39 @@ written today with no scored week. Neither script is in any scheduled
 task yet; a run at any later date scores the same weeks the same way.
 A booked name outside the S&P 500 file holds its week on `SECTOR.md`
 until it is mapped by hand in the script.
+
+### Pass 72 -- the owner's ruling (2026-12-22)
+
+The owner took the proposal as registered: a fired sector line stays
+on the page as a note and stops blocking names. It holds from the scan
+of 2026-12-28.
+
+**What changes.** STEP 2's trigger check no longer blocks a name on a
+sector-fund line, whether the line is already violated at booking or
+fired in an earlier week, and no promotion is refused on one. The
+re-entry block on XLF ($56.03) and XLV ($181.30) ends. The books of
+2026-12-14 and 2026-12-21 stand as booked.
+
+**What does not.** The trigger check still blocks on a trigger that is
+not a sector-fund line: a rate, the dollar, the name's own price
+level. The -5% CORE stop is the book's only exit. `exit-shadow.md`
+goes on writing and scoring every thesis leg, and the report names
+each booked pick whose sector line has fired. `shadow-book.md` keeps
+logging the book the block would have made, as registered ("keeps
+measuring it either way"), so the two weeks on record (-0.64 points
+for the block in the first, the second open) are not the last. Read B
+is untouched: `lab/SECTOR.md` scores the tilt from the week of
+2026-12-28 and is read once, at 40 scored weeks.
+
+**What the ruling rests on, stated at its size.** Read A says the block
+does not read the sector: blocked funds were 0.060 points a week ahead
+of unblocked ones, t +1.35, short of the bar in both directions. That
+is a reason to stop paying for the block. It is not evidence that
+lifting it adds return, and it is funds, not names.
+
+**Where it is written.** The header of `exit-shadow.md`,
+`portfolio/README.md`, and check 7 of the Monday Council's task card.
+
+**A correction to the note above.** Both forward scripts have been in
+the Monday forward task since 2026-12-21, after this page said neither
+was in a scheduled task.

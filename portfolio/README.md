@@ -77,7 +77,7 @@ python portfolio/tracker.py --metrics
 - Anything else exits at Friday close with reason `"week_end"`.
 - `--arm-stops DATE` gives an open week booked before the rule its tiers and stops (used once, for 2026-11-02). Weeks before that in `history/` carry `stop_loss: null` and are scored as they were.
 
-The thesis-invalidation lines (sector closes) are **not** stops in the book: they stay re-entry blocks, scored in `exit-shadow.md`.
+The thesis-invalidation lines (sector closes) are **not** stops in the book, and from the scan of 2026-12-28 they are not re-entry blocks either (the owner's ruling of 2026-12-22, after lab Pass 72): a fired sector line is a note in the report and blocks no name. The lines are still scored in `exit-shadow.md`.
 
 ## Data Sources
 
