@@ -123,7 +123,7 @@
 | **WTI / Brent** | $80.93 / $90.80 (Thu Dec 24 bars, CL=F / BZ=F) vs WTI $81.25 settled Dec 18 (CLF27) | Tuesday's bars were $84.34 / $93.90; not checked against settlements |
 | **Sugar** | **17.50¢ (-1.4%)**, Thu bar, SB=F vs 17.75¢ | Contract month not checked |
 | **Grains** | Corn $4.46 (+1.0%), wheat $5.50 (flat), Thu bars, ZC=F / ZW=F | Contract months not checked |
-| **Coffee / Cocoa** | Coffee $2.93 (-0.4%) on Thursday's KC=F bar after $2.80 Tuesday and $2.95 Wednesday; cocoa: the feed returned no bars | The Wednesday coffee jump came on about five times the 20-day volume in the continuous symbol, so it may be a roll; not used. Cocoa not used |
+| **Coffee / Cocoa** | Coffee $2.93 (-0.4%) on Thursday's KC=F bar after $2.80 Tuesday and $2.95 Wednesday; cocoa: the feed returned no bars | The latest KC=F bar shows about five times the 20-day volume in the continuous symbol, so the Wednesday jump may be a roll; not used. Cocoa not used |
 | **GLP-1 / private label / shrinkflation** | Not re-sourced this week | — |
 | SPY (context) | $740.23, +1.77%; VIX **14.82** | Lowest VIX close since Sep 22 |
 
