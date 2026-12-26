@@ -144,7 +144,7 @@ Last week this page called the legislation stalled and the diplomacy looser. Bot
 
 **Act III — The Truce (Wed).** PCE landed in line, housing and durables landed badly, and the 10-year went to 5.028%. Then, late in the session, **Treasury extended the trade truce to July 10**. NVIDIA rose 4.4%. SMH held $436.88 and closed +1.76%. The tool makers rose less than 1%.
 
-**Act IV — The Half Day (Thu).** The Dow rose 430 points and the S&P 0.7% on truce optimism. **SMH fell 0.67% on 4.5M shares.** Thirteen of the fifteen names tracked here outside NVIDIA and Qualcomm closed lower.
+**Act IV — The Half Day (Thu).** The Dow rose 430 points and the S&P 0.7% on truce optimism. **SMH fell 0.67% on 4.5M shares.** Fourteen of the twenty chip and AI names tracked on this page closed lower.
 
 **The Bottom Line.** Last week's rally needed two things to be true: that policy was loosening and that the squeeze had real buyers behind it. **Policy tightened by unanimous vote, and the buyers didn't show up at $453.** What the bulls have left is a gap floor that held by 78 cents and a president who hasn't signed. The test now is the signature, and what Beijing does the day after.
 
