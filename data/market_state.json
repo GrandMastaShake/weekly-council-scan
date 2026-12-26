@@ -81,8 +81,8 @@
     "fed_funds_range_as_of": "2026-12-09",
     "fed_stance": "Hike",
     "fed_stance_as_of": "2026-12-09",
-    "next_macro_gate": "Data week after the Fed: Musalem and G20 open Mon Dec 14 (Oracle AMC); November PPI (cons. -0.1% m/m, core +0.2%) and Empire Tue Dec 15; November retail sales (cons. 0.0%), industrial production and NAHB Wed Dec 16; housing starts, claims, Philly Fed Thu Dec 17 (Micron AMC); UMich final Fri Dec 18. No CPI/NFP/PCE/GDP/FOMC Dec 14-18; November PCE and Q3 GDP third estimate expected the following week",
-    "next_macro_gate_as_of": "2026-12-13"
+    "next_macro_gate": "Holiday week, one critical day: Chicago Fed index Mon Dec 21; Conference Board confidence (cons. 101.6), Richmond Fed and 20-year auction Tue Dec 22; November PCE (core cons. +0.2% m/m, 3.3% y/y), Q3 GDP third estimate (cons. 4.3%), durable goods and new home sales Wed Dec 23; jobless claims Thu Dec 24 (stocks close 1:00 PM ET); markets closed Fri Dec 25. No CPI/NFP/FOMC Dec 21-25",
+    "next_macro_gate_as_of": "2026-12-19"
   },
   "rates": {
     "US10Y": {
@@ -224,8 +224,8 @@
   "upcoming": [
     {
       "binary": null,
-      "event": "Data week after the Fed: Musalem and G20 open Mon Dec 14 (Oracle AMC); November PPI (cons. -0.1% m/m, core +0.2%) and Empire Tue Dec 15; November retail sales (cons. 0.0%), industrial production and NAHB Wed Dec 16; housing starts, claims, Philly Fed Thu Dec 17 (Micron AMC); UMich final Fri Dec 18. No CPI/NFP/PCE/GDP/FOMC Dec 14-18; November PCE and Q3 GDP third estimate expected the following week",
-      "when": "2026-12-13"
+      "event": "Holiday week, one critical day: Chicago Fed index Mon Dec 21; Conference Board confidence (cons. 101.6), Richmond Fed and 20-year auction Tue Dec 22; November PCE (core cons. +0.2% m/m, 3.3% y/y), Q3 GDP third estimate (cons. 4.3%), durable goods and new home sales Wed Dec 23; jobless claims Thu Dec 24 (stocks close 1:00 PM ET); markets closed Fri Dec 25. No CPI/NFP/FOMC Dec 21-25",
+      "when": "2026-12-19"
     }
   ],
   "vol": {
