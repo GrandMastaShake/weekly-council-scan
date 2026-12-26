@@ -2,7 +2,7 @@
 
 > **Sector:** Utilities | **ETF:** Utilities Select Sector SPDR (XLU) | **Expense Ratio:** 0.08%
 >
-> *"XLU got back 2.8% to $42.97, less than half of last week's 5.9% loss, and it lagged the index again: SPY rose 3.5%. The bounce was not in the bond proxies. The 10-year rose 10 basis points to 4.98%, and SO, DUK, ED and WEC all fell. It was in the AI-power names: CEG +21.1%, its second-best week in two years of bars, on a Morgan Stanley target raise and Thursday's chip rally. PG&E +8.3% and Edison +5.1% with no court ruling; the California liability fight is waiting on the new legislative session. The fund closed seven cents under its 50-day. Marky stays flat."* — Ophelia
+> *"A four-session week, and XLU rose in all four: +2.5% to $43.69, ahead of SPY's +1.8%. Every one of the 23 names on this page rose. Two things happened in the AI-power trade. Monday, Vistra signed Amazon to a 20-year contract for the whole 1,872 MW Beaver Valley nuclear plant (Vistra 8-K) and the stock rose 6.5% that day. Tuesday, PJM's 2029/30 capacity auction cleared at the price cap again, $337.83 per MW-day, and came up about 16,300 MW short of its reliability requirement (PJM). The bond market did not help: the 10-year closed over 5% on all four days and ended at 5.03%. The fund closed back over its 50-day Monday and its 200-day Wednesday. Marky is long again. Trigger met on the Amazon contract."* — Ophelia
 
 ---
 
@@ -10,21 +10,23 @@
 
 | Metric | Current | 1W Ago | Change |
 |---|---|---|---|
-| Price | **$42.97** | $41.81 | **+2.77%** — under the 50-day ($43.04) by 7 cents, under the 200-day ($43.72) |
-| 52W Range | $39.25 – $46.75 (adjusted closes) | $39.25 – $46.75 | Unchanged |
+| Price | **$43.69** | $42.62 (adjusted; page $42.97) | **+2.51%** — over the 20-day ($43.00), 50-day ($42.84) and 200-day ($43.33) |
+| 52W Range | $38.93 – $46.37 (adjusted closes) | $39.25 – $46.75 | Restated lower by the Dec 21 dividend ($0.35) |
 | AUM | $23.3B (Yahoo totalAssets) | $23.3B | Unchanged field; not a flow measure |
-| YTD Return | **+2.8%** (price basis, adjusted bars) | 0.0% | — |
-| 1Y Return | +2.4% (adjusted bars) | -0.1% | — |
-| P/E Ratio | 17.9 (trailing, Yahoo) | 17.4 | Price |
-| Dividend Yield | 2.78% (Yahoo; field did not move) | 2.78% | Carry gap vs 4.98% 10Y **-220bp** (from -210bp) |
-| Beta | 0.31 (Yahoo 3-year) | not returned | Field returned this week |
-| Avg Daily Volume | **25.9M this week** (20D 23.5M) | 23.4M | Mon 30.2M, Tue 27.9M, Wed 22.5M, Thu 25.0M, Fri 23.7M |
+| YTD Return | **+5.3%** (adjusted bars) | +2.8% | — |
+| 1Y Return | +5.0% (adjusted bars) | +2.4% | — |
+| P/E Ratio | 18.2 (trailing, Yahoo) | 17.9 | Price |
+| Dividend Yield | 2.78% (Yahoo; field did not move) | 2.78% | Carry gap vs 5.03% 10Y **-225bp** (from -220bp) |
+| Beta | 0.31 (Yahoo 3-year) | 0.31 | — |
+| Avg Daily Volume | **12.2M this week** (20D 20.5M) | 25.9M | Mon 15.4M, Tue 14.4M, Wed 12.4M, Thu 6.4M (half day) |
 
-Week path: Mon $42.15, Tue **$41.89**, Wed $41.96, Thu $42.72, Fri **$42.97**. High $43.14 (Fri, intraday), low $41.67 (Wed intraday, under last week's $41.78 low). Five sessions; up four of five.
+Week path: Mon $42.84, Tue $43.09, Wed $43.35, Thu **$43.69**. High $43.71 (Thu), low $42.46 (Mon). Four sessions (Thursday a half day; closed Friday Dec 25); up all four, and seven higher closes in a row since Dec 15. Thursday's close is the highest since Dec 7.
 
-**Marky Tape Read:** Flat, still. Tuesday's $41.89 was the low close; Wednesday undercut last week's $41.78 low intraday (**$41.67**) and closed back at $41.96. Thursday's index rally lifted it to $42.72, Friday to $42.97, but the 50-day rose too ($42.87 → **$43.04**), so the close is seven cents under it. My rule was a close back over the 50-day; I did not get it. RSI **48.9** from 33.8. Support: $41.67 (week low), $39.25 (52-week low). Resistance: $43.04 (50-day), $43.29 (20-day), $43.72 (200-day). Bias: **neutral, flat.** A close over $43.04 puts the starter back on, stop under $41.67.
+**Restatement:** XLU went ex-dividend Dec 21 ($0.35), so the adjusted bars sit about 0.8% under last week's page: the Dec 18 close is **$42.62** (page $42.97), last week's 50-day $42.69 (page $43.04), last week's low $41.33 (page $41.67). The weekly change is measured on the adjusted Dec 18 bar.
 
-**Ophelia Macro Read:** Rates went the wrong way and the fund rose anyway, on equity risk appetite. The 10-year closed **4.98%** (+10bp; Mon 4.86, Tue 4.84, Wed 4.89, Thu 4.97, Fri 4.98), under 5% — no new break (standing #206). The 30-year **5.37%** (+10bp), the 5-year **4.82%** (+9bp), bills **4.29%** (+5bp, a 52-week closing high Friday). The index story was Thursday: S&P **+3.19%**, Nasdaq +4.1%, chips +8.7%, all eleven sectors up (portfolio-terminal, Company Chronicle). SPY **+3.47%** on adjusted bars ($727.39; prior restated to $703.00 for the Dec 18 dividend). VIX **17.39** from 23.25. Natural gas, January contract (NGF27): settled bar **$3.97 → $3.57 Fri evening, about -10%**, provisional (no roll; Thursday's settled bar $3.61). DXY **106.44** Fri evening (provisional); Wednesday's 106.62 was a 52-week closing high.
+**Marky Tape Read:** **Long again.** The rule was a close back over the 50-day. Friday missed by seven cents; Monday's $42.84 cleared it ($42.72 that day), so the starter went on at **$42.84**. Wednesday closed over the 200-day by two cents ($43.35 vs $43.33) and Thursday by 36 cents, which is the full signal, so I added to full at **$43.69**; average **$43.27**. I know the volume: 12.2M a day against a 20-day of 20.5M, and Thursday was a half session. So the stop is tight: a close back under the 50-day (**$42.84**). RSI **59.5** from 48.9. Support: $43.33 (200-day), $43.00 (20-day), $42.84 (50-day). Resistance: $44.29 (Dec 3, the December high close), $46.37 (52-week closing high). Bias: **constructive while over the 200-day.**
+
+**Ophelia Macro Read:** Rates went the wrong way again and the fund rose anyway. The 10-year closed **5.03%** (+5bp; Mon 5.01, Tue 5.01, Wed 5.03, Thu 5.03) — over 5% at all four closes, the first since Dec 8 (TheStreet). That is a re-break of the line, already carried by standing issue #206. The 30-year **5.43%** (+6bp), the 5-year **4.86%** (+4bp), bills **4.33%** (+4bp). Wednesday's data: November PCE inflation 3.8% (from 3.9%), core **3.4%**, the highest since late 2023, as expected; new home sales fell 11.1% to 562,000, the lowest since September 2022 (StockAnalysis, Fox Business, Dec 23). Commentary still has a January hike in play; the Fed decides Jan 27. SPY **+1.77%** to $740.23; VIX **14.82** from 17.39. Natural gas, January contract (NGF27): **$3.57 → $3.44**, -3.6% (Thu Dec 24 bar, not checked against the exchange settlement; no roll). DXY **106.06** (Thu bar) from 106.29.
 
 ---
 
@@ -32,61 +34,63 @@ Week path: Mon $42.15, Tue **$41.89**, Wed $41.96, Thu $42.72, Fri **$42.97**. H
 
 | Rank | Ticker | Name | Weight | Price | 1W Change | Yield | Fwd P/E | Mean Target (Implied) | Signal |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | NEE | NextEra Energy | 13.0% | $82.24 | +2.75% | 3.1% | 18.8 | $95.05 (+15.6%) | ⚠️ |
-| 2 | SO | Southern Company | 8.0% | $91.78 | -0.75% | 3.3% | 18.5 | $98.75 (+7.6%) | ⚡ |
-| 3 | DUK | Duke Energy | 7.5% | $125.48 | -1.08% | 3.5% | 17.5 | $135.39 (+7.9%) | ⚡ |
-| 4 | CEG | Constellation Energy | 5.8% | $273.67 | **+21.13%** | 0.6% | 20.5 | $333.41 (+21.8%) | 🔥 |
-| 5 | AEP | American Electric | 5.1% | $124.00 | +2.34% | 3.1% | 18.0 | $141.86 (+14.4%) | ⚡ |
-| 6 | D | Dominion Energy | 4.4% | $65.38 | +2.61% | 4.1% | 17.1 | $71.17 (+8.9%) | ⚠️ |
-| 7 | SRE | Sempra | 3.8% | $78.00 | +1.75% | 3.3% | 14.2 | $97.11 (+24.5%) | ⚠️ |
-| 8 | XEL | Xcel Energy | 3.7% | $77.96 | +3.24% | 3.1% | 17.1 | $90.90 (+16.6%) | ⚡ |
-| 9 | ETR | Entergy | 3.7% | $103.16 | +2.71% | 2.6% | 20.2 | $122.48 (+18.7%) | ⚠️ |
-| 10 | EXC | Exelon | 3.5% | $43.43 | -0.39% | 3.9% | 14.4 | $47.76 (+10.0%) | ⚡ |
-| — | VST | Vistra | (outside top 10) | $139.86 | **+11.49%** | 0.7% | 14.2 | $198.10 (+41.6%) | 🔥 |
-| — | EIX | Edison Int'l | (outside top 10) | $63.70 | +5.08% | 5.9% | 9.8 | $63.82 (+0.2%) | ⚠️ |
-| — | PCG | PG&E | (outside top 10) | $14.72 | **+8.31%** | 2.0% | 8.2 | $18.03 (+22.5%) | ⚠️ |
-| — | PPL | PPL Corp | (outside top 10) | $32.83 | +0.15% | 3.5% | 15.5 | $40.44 (+23.2%) | ⚡ |
-| — | DTE | DTE Energy | (outside top 10) | $134.67 | +1.88% | 3.5% | 16.8 | $153.70 (+14.1%) | ⚡ |
-| — | ES | Eversource | (outside top 10) | $69.81 | +2.28% | 4.6% | 14.2 | $73.20 (+4.9%) | ⚡ |
-| — | ED | ConEd | (outside top 10) | $114.96 | -1.37% | 3.1% | 17.7 | $114.32 (-0.6%) | ⚡ |
-| — | WEC | WEC Energy | (outside top 10) | $114.63 | -0.37% | 3.6% | 19.0 | $122.28 (+6.7%) | ⚡ |
+| 1 | NEE | NextEra Energy | 13.0% | $83.95 | +2.08% | 3.0% | 19.2 | $95.05 (+13.2%) | ⚠️ |
+| 2 | SO | Southern Company | 8.0% | $94.38 | +2.83% | 3.2% | 19.1 | $98.75 (+4.6%) | ⚡ |
+| 3 | DUK | Duke Energy | 7.5% | $129.14 | +2.92% | 3.4% | 18.0 | $135.50 (+4.9%) | ⚡ |
+| 4 | CEG | Constellation Energy | 5.8% | $280.65 | +2.55% | 0.6% | 21.0 | $334.45 (+19.2%) | 🔥 |
+| 5 | AEP | American Electric | 5.1% | $126.73 | +2.20% | 3.1% | 18.4 | $141.86 (+11.9%) | ⚡ |
+| 6 | D | Dominion Energy | 4.4% | $66.98 | +2.45% | 4.0% | 17.5 | $70.92 (+5.9%) | ⚠️ |
+| 7 | SRE | Sempra | 3.8% | $79.34 | +1.72% | 3.3% | 14.5 | $96.95 (+22.2%) | ⚠️ |
+| 8 | XEL | Xcel Energy | 3.7% | $80.22 | +2.90% | 3.0% | 17.6 | $90.90 (+13.3%) | ⚡ |
+| 9 | ETR | Entergy | 3.7% | $106.73 | +3.46% | 2.6% | 20.9 | $122.90 (+15.2%) | ⚡ |
+| 10 | EXC | Exelon | 3.5% | $44.05 | +1.43% | 3.8% | 14.6 | $47.82 (+8.6%) | ⚡ |
+| — | VST | Vistra | (outside top 10) | $148.74 | **+6.51%** | 0.6% | 15.1 | $198.92 (+33.7%) | 🔥 |
+| — | EIX | Edison Int'l | (outside top 10) | $64.84 | +1.79% | 5.7% | 10.0 | $63.82 (-1.6%) | ⚠️ |
+| — | PCG | PG&E | (outside top 10) | $15.01 | +1.97% | 2.0% | 8.3 | $18.16 (+21.0%) | ⚠️ |
+| — | PPL | PPL Corp | (outside top 10) | $33.46 | +1.92% | 3.4% | 15.8 | $40.44 (+20.9%) | ⚡ |
+| — | DTE | DTE Energy | (outside top 10) | $137.79 | +3.27% | 3.4% | 17.4 | $153.70 (+11.5%) | ⚡ |
+| — | ES | Eversource | (outside top 10) | $70.31 | +0.72% | 4.5% | 14.3 | $73.20 (+4.1%) | ⚡ |
+| — | ED | ConEd | (outside top 10) | $118.09 | +2.72% | 3.0% | 18.2 | $114.32 (-3.2%) | ⚡ |
+| — | WEC | WEC Energy | (outside top 10) | $117.86 | +2.82% | 3.5% | 19.5 | $122.28 (+3.7%) | ⚡ |
 
 > 🔥 = Catalyst-driven momentum | ⚡ = Neutral / stable | ⚠️ = Volatile / narrative-driven | 🔴 = Breakdown / event risk
-> Prices are Fri Dec 18 closes (last bar verified as Dec 18 on every name, no repair pull needed); weekly changes vs settled Fri Dec 11 daily-bar closes. **Restated prior close (dividend adjustment in the bars): ES $68.25 (page $69.04).** Weights: Yahoo funds_data returned the **same ten names and weights as Dec 11** (NEE 12.99%, SO 7.96%, DUK 7.48%, CEG 5.79%, AEP 5.07%, D 4.39%, SRE 3.78%, XEL 3.70%, ETR 3.69%, EXC 3.47%).
+> Prices are Thu Dec 24 closes (half day; last bar verified as Dec 24 on every name, no repair pull needed); weekly changes vs settled Fri Dec 18 daily-bar closes. **Restated prior closes (dividend adjustments in the bars): DTE $133.43 (page $134.67), VST $139.64 (page $139.86).** Weights: Yahoo funds_data returned the **same ten names and weights as Dec 18** (NEE 12.99%, SO 7.96%, DUK 7.48%, CEG 5.79%, AEP 5.07%, D 4.39%, SRE 3.78%, XEL 3.70%, ETR 3.69%, EXC 3.47%).
 
-**Thirteen of eighteen rose; the five that fell are the quiet regulated names** — SO, DUK, EXC, ED, WEC. This was a risk-on bounce, and the names bought last month as shelter were the ones sold.
+**All eighteen rose, and so did all five small caps.** Last week the quiet regulated names fell while the AI pair ran; this week they caught up. SO, DUK, ED, WEC and XEL each gained 2.7% to 2.9% with the 10-year over 5%, so this was not a rate bid.
 
-**CEG +21.1% to $273.67**, its second-best week in the two years of bars pulled (best +21.8%), highest close since Nov 16, and back over its 200-day ($272.43) by $1.24 a week after a 52-week closing low. It rose every day: +4.3%, +2.8%, +4.0%, +6.4%, +2.1%. Gurufocus reported a Morgan Stanley target raise to $400 this week (day not pinned); Thursday's +6.4% came with the chip rally (Nvidia +11.75%). Volume 9.5M Friday, double its 20-day. **VST +11.5% to $139.86**, highest close since Oct 29, still under its 200-day ($147.47). No company filing or contract found for either.
+**VST +6.5% to $148.74**, its highest close since Oct 21 and back over its 200-day ($147.00). All of it came Monday (+6.5% to $148.67): Vistra's 8-K says Amazon will take **1,872 MW from Beaver Valley for 20 years**, starting Jan 1, 2027 and ramping fully by Jan 1, 2029. A separate funding agreement has Amazon paying to study a 12-unit, 960 MW X-energy small-reactor plant at the site (Vistra 8-K; Power Magazine). No price was disclosed. The stock then went sideways for three days.
 
-**PCG +8.3% (its second-best week in two years) and EIX +5.1%** with no court ruling found. PCG traded 41–53M shares Monday to Wednesday against a 20-day of 29M. A Dec 15 Bloomberg Government brief says the liability question goes back to lawmakers when the new session opens; that is the only dated item. EIX now sits at its mean target.
+**CEG +2.6% to $280.65**, holding last week's 21% gain; it closed over its 200-day ($271.77) all four days. No company item found. **PJM's auction is the read-through for both:** the cap again ($337.83/MW-day), 131,466 MW procured, about 16,300 MW short of the reliability requirement (PJM release, Dec 22; Utility Dive).
 
-Over their 200-day: SO, DUK, CEG, D, XEL, ES, ED, WEC. Under: NEE, AEP, SRE, ETR, EXC, VST, EIX, PCG, PPL, DTE.
+**EIX +1.8% and PCG +2.0%**, each at its highest close since Aug 28, the last session before the legislature shelved the liability bill. No court ruling and no bill dated this week was found. EIX is now 1.6% over its mean target.
 
-**Cecil Fundamental Read:** VST from $152.02 is $139.86, **-8.0%**, up from -17.5% last week; held, no add; $112.89 stays the line. DTE from $128.22 is $134.67, +5.0%, held. SRE at 14.2x with 24.5% to target, still under its 50-day ($80.14); on the list, not bought. The quiet regulated names fell on a rally week. That is the tape I said I would buy on, but I want the 10-year to stop climbing first.
+Over their 200-day: SO, DUK, CEG, D, XEL, VST, DTE (by 22 cents), ES, ED, WEC. Under: NEE, AEP (by 12 cents), SRE, ETR, EXC, EIX, PCG, PPL.
+
+**Cecil Fundamental Read:** VST from $152.02 is $148.74, **-2.2%** (from -8.0%); held. A 20-year contract for a whole plant is the kind of earnings I can count, but the price was not disclosed, so I do not add on the headline. DTE from $128.22 is $137.79, **+7.5%**, held. SRE at 14.5x with 22% to target is still under its 50-day ($79.94); on the list, not bought. I said I wanted the 10-year to stop climbing before paying for the regulated names. It did not stop, and they rose 3% anyway. I missed that move and I am not chasing it at 18–19x.
 
 ---
 
 ## SMALL/MID-CAP WATCH
 
-> *Sub-$5B names. ALE and PNM remain delisted via M&A; NWE merged into Black Hills Nov 13 (now Bright Horizon Energy, HZN, not eligible). All five names below re-verified under $5B. No rotation this week. All five fell on a week the large caps rose.*
+> *Sub-$5B names. ALE and PNM remain delisted via M&A; NWE merged into Black Hills Nov 13 (now Bright Horizon Energy, HZN, not eligible). All five names below re-verified under $5B at the Dec 24 close. No rotation this week. All five rose, each by less than the fund.*
 
 | Ticker | Name | Price | 1W Change | Market Cap | Fwd P/E | Yield | Signal |
 |---|---|---|---|---|---|---|---|
-| OTTR | Otter Tail | $72.26 | -0.77% | **$3.03B** ✓ | 13.9x | 3.2% | 🔴 |
-| UTL | Unitil Corp | $53.58 | -0.61% | **$0.99B** ✓ | 15.3x | 3.5% | ⚡ |
-| AVA | Avista Corp | $35.77 | **-3.90%** | **$3.00B** ✓ | 12.8x | 5.5% | ⚠️ |
-| MGEE | MGE Energy | $74.68 | -2.67% | **$2.82B** ✓ | 17.5x | 2.7% | ⚡ |
-| NWN | Northwest Natural | $47.59 | **-4.69%** | **$2.01B** ✓ | 14.5x | 4.2% | ⚠️ |
+| OTTR | Otter Tail | $73.33 | +1.48% | **$3.08B** ✓ | 14.1x | 3.2% | 🔴 |
+| UTL | Unitil Corp | $54.62 | +1.94% | **$1.01B** ✓ | 15.6x | 3.5% | ⚡ |
+| AVA | Avista Corp | $36.66 | +2.49% | **$3.07B** ✓ | 13.2x | 5.4% | ⚠️ |
+| MGEE | MGE Energy | $75.98 | +1.74% | **$2.87B** ✓ | 17.8x | 2.7% | ⚡ |
+| NWN | Northwest Natural | $48.67 | +2.27% | **$2.05B** ✓ | 14.8x | 4.1% | ⚠️ |
 
-**OTTR ($3.03B):** -0.8% to $72.26 after a **52-week closing low Tuesday ($70.27)**; under its 50-day ($80.86) and 200-day ($86.10); RSI 36.0. Catalyst: Minnesota PUC docket 25-359 (about $44.8M, 17.7% request) still carries a Feb 23, 2027 order deadline; a search again found no ALJ report and no item dated this week. Council read: still the weakest chart of the five; no add.
+**OTTR ($3.08B):** +1.5% to $73.33, three dollars over the Dec 15 52-week closing low ($70.27); under its 50-day ($79.62) and 200-day ($85.83); RSI 42.0. Catalyst: the Minnesota PUC page for the electric rate case lists the judge's report as due Nov 9 and the order deadline as Feb 23, 2027; the report itself was not found, and nothing is dated this week. Council read: still the weakest chart of the five; no add.
 
-**AVA ($3.00B):** -3.9% to $35.77, its lowest close since Oct 19; RSI **27.5**, the most oversold name on the page; 11% under its $40.17 mean target. Newest company item found is the Nov 4 Q3 release (2026 utility EPS guidance $2.52–$2.72 confirmed, midpoint expected). Nothing dated this week. Council read: 5.5% at 12.8x; Cecil watches, the tape says wait.
+**AVA ($3.07B):** +2.5% to $36.66; RSI back to 40.2 from 27.5; still under all three averages (200-day $38.51) and 9% under its $40.17 mean target. Nothing dated this week found. Council read: 5.4% at 13.2x; Cecil watches for a close over the 20-day ($37.79).
 
-**MGEE ($2.82B):** -2.7% to $74.68, back under its 200-day ($76.33). Mean target $81.08 (page $81.75). No new item found. Council read: held, not added.
+**MGEE ($2.87B):** +1.7% to $75.98, 34 cents under its 200-day ($76.32). No new item found. Council read: held, not added.
 
-**UTL ($0.99B):** -0.6% to $53.58, still over its 200-day ($52.34); the cap is now just under $1.0B. Newest item found is the Nov 2 Q3 release (Aquarion water integration on plan). Council read: carried; the steadiest of the five.
+**UTL ($1.01B):** +1.9% to $54.62, over its 200-day ($52.39), three cents under its 50-day. No new item found. Council read: carried; the steadiest of the five.
 
-**NWN ($2.01B):** -4.7% to $47.59, the worst of the five and back under its 200-day ($49.73). No item dated this week found. Council read: 4.2% at 14.5x keeps it on Cecil's list; the 200-day loss says not yet.
+**NWN ($2.05B):** +2.3% to $48.67, still under its 200-day ($49.69). No item dated this week found. Council read: 4.1% at 14.8x keeps it on Cecil's list; not yet.
 
 ---
 
@@ -94,18 +98,22 @@ Over their 200-day: SO, DUK, CEG, D, XEL, ES, ED, WEC. Under: NEE, AEP, SRE, ETR
 
 | Level | Price | Significance |
 |---|---|---|
-| 52W High | $46.75 (adjusted close) | — |
-| 200-Day MA | **$43.72** | Falling slowly; the full signal |
-| 20-Day MA | $43.29 | Resistance |
-| 50-Day MA | **$43.04** | Rising; **7 cents over Friday's close** — the re-entry line |
-| Current Price | **$42.97** | Fri 12/18 close; +2.77% W/W |
-| Week Low | $41.67 | Wednesday intraday |
-| 52W Low | $39.25 | The line that voids everything |
-| RSI(14) | 48.9 | From 33.8 |
+| 52W High | $46.37 (adjusted close) | Feb 27 |
+| December high close | $44.29 | Dec 3; first resistance |
+| Current Price | **$43.69** | Thu 12/24 close; +2.51% W/W; highest since Dec 7 |
+| 200-Day MA | **$43.33** | Falling slowly; **cleared Wednesday by 2 cents, Thursday by 36** |
+| Marky average | $43.27 | Starter $42.84 Monday, added $43.69 Thursday |
+| 20-Day MA | $43.00 | Support |
+| 50-Day MA | **$42.84** | Rising; cleared Monday — **the stop (close basis)** |
+| Week Low | $42.46 | Monday intraday |
+| 52W Low | $38.93 (adjusted) | Sep 28 |
+| RSI(14) | 59.5 | From 48.9 |
 
-**Marky Setup Assessment:** Flat. Re-entry on a close over $43.04 with a stop under $41.67; a close over the 200-day ($43.72) is the full signal. The pair: CEG $273.67 is back over its 20-day ($246.48), 50-day ($258.57) and 200-day ($272.43) — a full repair in one week, but on a single week's rally, so I want it to hold $258 on a pullback. VST $139.86 is over its 20-day ($128.78) and 50-day ($135.37), under its 200-day ($147.47).
+All levels are on dividend-adjusted bars; last week's page levels sit about 0.8% higher (see the restatement note above).
 
-**The correlation story:** Third straight week the fund ignored the bond market. Yields rose 10bp and XLU rose 2.8%; last week yields fell 14bp and it fell 5.9%. It is trading as a low-beta equity with an AI-power sleeve, and this week the sleeve did the work.
+**Marky Setup Assessment:** Full from $43.27, stop on a close under $42.84. Seven up closes in a row is stretched for this fund, and the volume was holiday volume, so I expect a retest of the 200-day ($43.33) in the first full week; holding it there is what I need to see. The pair: CEG $280.65 held over its 200-day ($271.77) all week and its 50-day ($257.72) is now well below. VST $148.74 reclaimed its 200-day ($147.00) Monday on news and held it for three more closes.
+
+**The correlation story:** Fourth straight week the fund ignored the bond market. The 10-year rose 5bp to 5.03% and XLU rose 2.5%. This week there was a reason that is not rates: a 20-year contract for a whole nuclear plant and a capacity auction at the cap, both of which say power is scarce and buyers will pay for it.
 
 ---
 
@@ -113,114 +121,118 @@ Over their 200-day: SO, DUK, CEG, D, XEL, ES, ED, WEC. Under: NEE, AEP, SRE, ETR
 
 | Factor | Level | Implication for XLU |
 |---|---|---|
-| 10Y Treasury | **4.98% Fri close** (+10bp W/W) | Two basis points from 5% but under it; no new break. #206 stands. Carry gap -220bp |
-| 30Y / 5Y / 3-Month | 5.37% (+10bp) / 4.82% (+9bp) / 4.29% (+5bp) | Bills at a 52-week closing high Friday |
+| 10Y Treasury | **5.03% Thu close** (+5bp W/W); over 5% at all four closes | **Re-break of 5%**, first closes over it since Dec 8; covered by standing #206. Carry gap -225bp |
+| 30Y / 5Y / 3-Month | 5.43% (+6bp) / 4.86% (+4bp) / 4.33% (+4bp) | The whole curve higher |
 | 2Y | Not returned by yfinance this week | — |
-| Fed Posture | Hiked 25bp Dec 9 to 4.00–4.25%; projections show two more hikes in 2027 (last week's sources). No Fed action this week | No rate tailwind |
-| Inflation | Annual inflation 3.7%, core 2.9% (LPL, Dec 11) | Hikes stay on the table |
-| Equity risk | SPY $727.39 (**+3.47%** adj.); Thursday S&P +3.19%, all 11 sectors up; VIX **17.39** (-5.9 pts) | Risk-on; shelter money rotated back out |
-| AI / data centers | CEG +21.1%, VST +11.5%; Nvidia +11.75% Thursday | The merchant leg repaired |
-| **Data Center Demand** | No new tracked-utility–hyperscaler supply agreement found dated this week | **Trigger not met** |
-| **PJM / FERC** | Backstop suspended; PJM's amended proposal targets a Mar 1, 2027 start (PJM Inside Lines). The 2029/30 capacity auction was scheduled for December 2026; **no results found** | Not confirmed this week |
-| Natural Gas | January (NGF27) **$3.97 settled → $3.57 Fri evening** (about -10%); Thu settled bar $3.61 | Provisional; lower fuel cost helps the gas-heavy names |
-| DXY | 106.44 Fri evening (provisional); 106.62 Wed, a 52-week closing high | Strong dollar |
-| **Wildfire Liability** | **EIX: no ruling dated after Oct 28 found**; inverse condemnation stands; first bellwether trial set for **Jan 25, 2027**. **PCG: no court ruling found**; a Dec 15 Bloomberg Government brief says shareholder protection from fire costs goes back to lawmakers in the new session after Newsom's August push failed. PCG has said it may separate its gas business (date of that report not confirmed) | No new liability event; #197 stands |
-| M&A | **NEE–D:** no December brief or order found. SCC deadline reported as **Jan 11** (Utility Dive) or Jan 15 (another source); staff opposed the deal as structured Nov 6; the companies accepted 101 of 117 proposed conditions | Being decided within a month |
+| Fed Posture | 4.00–4.25% after the Dec 9 hike; next decision **Jan 27**; a January hike is still in play in commentary (Dec 23) | No rate tailwind |
+| Inflation | November PCE 3.8% (from 3.9%); core **3.4%**, highest since late 2023, as expected (Dec 23) | Hikes stay on the table |
+| Housing | New home sales -11.1% to 562,000, lowest since Sep 2022 (Census, via Fox Business) | Growth soft, prices firm |
+| Equity risk | SPY $740.23 (**+1.77%**); S&P 7,349 Monday, a fourth straight gain (TheStreet); VIX **14.82** | Risk-on; XLU beat the index |
+| **Data Center Demand** | **Vistra–Amazon (Dec 21): 20-year contract for 1,872 MW from Beaver Valley, starting Jan 1, 2027, full by Jan 1, 2029; Amazon funds a study of a 960 MW X-energy plant at the site (Vistra 8-K). Price not disclosed** | **Trigger met** |
+| **PJM / FERC** | **2029/30 capacity auction (Dec 22): cleared at the cap, $337.83/MW-day; 131,466 MW procured; about 16,300 MW short of the reliability requirement; PJM estimates $594/MW-day without the cap** (PJM; Utility Dive). Backstop: amended proposal targets a Mar 1, 2027 start (carried) | Scarcity priced at the cap for the delivery year starting June 2029 |
+| Natural Gas | January (NGF27) **$3.57 → $3.44** (-3.6%), Thu Dec 24 bar | Not checked against the exchange settlement |
+| DXY | 106.06 (Thu bar) from 106.29 | Strong dollar, little changed |
+| **Wildfire Liability** | **EIX: no ruling dated this week found.** Inverse condemnation stands (Oct 28). **Trial date conflict:** the Daily Journal (Nov 3) reports the judge moved the first Eaton bellwether from Jan 25 to **Mar 8, 2027**; this page has carried Jan 25 from Courthouse News. Not checked against the court docket. **PCG: no ruling or bill found**; Bloomberg Government (Dec 15): the next governor inherits the liability-cap debate; PG&E's gas-separation review and $2B of deferred 2027 work stand | No new liability event; #197 stands |
+| M&A | **NEE–D:** no SCC order found. Deadline Jan 11 (Virginia Mercury) or Jan 15 (another report); without a ruling the deal is approved by law. Staff opposed it as structured; the companies took 101 of 117 conditions | Decided within three weeks |
 
-**Ophelia Verdict:** **Neutral; still flat the fund.** A rally led by the merchant pair and California's two fire names, while the regulated core fell with yields rising, is not the bond-proxy bid that makes me want the sector. The 10-year at 4.98% is a hair from a re-break of 5%. **No trigger:** XLU +2.77% (under 5%), no earnings, no PPA found, no wildfire ruling, no new 10-year break.
+**Ophelia Verdict:** **Neutral, leaning constructive on the merchant and PJM names; still wary of the regulated core.** I will not call a bond-proxy rally with the 10-year over 5% and core PCE at a three-year high. What changed is the evidence on power scarcity: one contract and one auction in two days. **Trigger met** on the data-center contract (Vistra–Amazon). Not met: XLU +2.51% (under 5%), no earnings, no wildfire ruling. The 10-year's re-break of 5% is logged under #206, not as a new issue.
 
 ---
 ## THE WEEKLY NARRATIVE — What's Actually Moving XLU
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### Week of December 14 – 18, 2026: The AI Sleeve Does the Lifting
+### Week of December 21 – 24, 2026: Power Is Scarce, and Someone Signed for It
 
-XLU rose **2.8% to $42.97**, getting back less than half of last week's 5.9% loss. The S&P 500 rose 3.5%, so the utilities still trailed.
+The market was open four days this week and closed early Thursday for Christmas Eve. XLU rose on all four, gaining **2.5% to $43.69**. The S&P 500 fund rose 1.8%, so utilities beat the market.
 
-**The market came back hard on Thursday.** The S&P 500 jumped 3.2%, its second-best day of the year, led by chip stocks; Nvidia rose almost 12%. Every sector rose that day.
+**Amazon bought a nuclear plant's output.** On Monday, Vistra said Amazon will buy all the power from its Beaver Valley nuclear plant in Pennsylvania, 1,872 megawatts, for 20 years starting January 1. Amazon will also pay to study building small reactors at the same site. Vistra's stock rose 6.5% that day. The price Amazon pays was not disclosed.
 
-**The AI power names led the utilities.** Constellation Energy, which made a one-year low a week ago, rose 21% and climbed back above its 200-day average. It rose every day of the week. A Morgan Stanley price-target increase to $400 was reported. Vistra rose 11.5%.
+**The grid operator's auction hit its ceiling again.** PJM runs the power grid from New Jersey to Illinois. Each year it holds an auction to pay power plants to be available a few years ahead. Tuesday's auction, for the year starting June 2029, cleared at the highest price allowed and still came up about 16,300 megawatts short of what PJM says it needs. That is good for companies that own plants there and bad for customers' bills.
 
-**The traditional utilities went the other way.** Southern, Duke, Con Edison, WEC and Exelon all fell. The 10-year Treasury yield rose to 4.98%, which works against utilities because their dividends look less attractive next to bonds. All five small utilities on this page fell too.
+**Everything rose.** All 18 large utilities and all five small ones on this page gained. The traditional utilities that fell last week (Southern, Duke, Con Edison) each rose nearly 3%.
 
-**California's fire names bounced without news.** PG&E rose 8.3% and Edison 5.1%. No court ruling came out. The question of who pays for utility-caused wildfires goes back to the legislature in the new session, and Edison's first Eaton Fire trial starts January 25.
+**Interest rates did not help.** The 10-year Treasury yield closed above 5% every day, which normally hurts utilities. Inflation data on Wednesday came in high, as expected.
+
+**California was quiet.** No court ruling or new bill came out on wildfire liability. One report says Edison's first Eaton Fire trial moved from January to March 8.
 
 **Watch next:** Virginia regulators must rule on NextEra's purchase of Dominion by mid-January.
 
-**The Bottom Line:** This was a bounce, not a turn. The fund finished seven cents under its 50-day average, so Marky stays out. The next signal is a close above $43.04.
+**The Bottom Line:** The fund closed back above its 50-day and 200-day averages, so Marky bought back in. Trading was thin because of the holiday; the first full week will show whether the move holds.
 
 ---
 
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
 
-Company dates are Yahoo Finance calendar dates pulled Dec 18; not company-confirmed.
+Company dates are Yahoo Finance calendar dates pulled Dec 25; not company-confirmed. No date moved this week.
 
 | Catalyst | Date | What to Watch |
 |---|---|---|
-| PJM 2029/30 capacity auction results | Scheduled December 2026; not found | Whether it clears at the cap again |
-| **Virginia SCC decision on NEE–D** | **By Jan 11, 2027** (Utility Dive; one source says Jan 15) | Approve, reject or add conditions |
-| California legislature reconvenes | January 2027 | Wildfire liability bill, second try |
-| **Eaton Fire first bellwether trial** | **Jan 25, 2027** (Courthouse News) | Inverse condemnation at trial |
+| Vistra–Amazon Beaver Valley contract starts | Jan 1, 2027 (Vistra 8-K) | Full ramp by Jan 1, 2029 |
+| California legislature reconvenes; new governor | January 2027 | Wildfire liability bill, second try |
+| **Virginia SCC decision on NEE–D** | **By Jan 11, 2027** (Virginia Mercury; one source says Jan 15) | Approve, reject or add conditions |
+| **Fed decision** | **Jan 27, 2027** | A hike is still in play |
 | **NEE Q4** | Jan 27, 2027 (Yahoo) | First of the Q4 cycle |
 | WEC / XEL Q4 | Feb 2 / Feb 4, 2027 (Yahoo) | Data-center load (XEL) |
 | UTL / DUK Q4 | Feb 8 / Feb 9, 2027 (Yahoo) | Large-load pipeline (DUK) |
-| ETR / EXC / PCG / ES Q4 | Feb 11, 2027 (Yahoo) | — |
+| ETR / EXC / PCG / ES Q4 | Feb 11, 2027 (Yahoo) | PJM auction read-through (EXC) |
 | DTE / EIX / ED / OTTR / PPL Q4 | Feb 16 / Feb 17 / Feb 18 / Feb 18 / Feb 19, 2027 (Yahoo) | Wildfire reserve (EIX) |
 | D Q4 | Feb 22, 2027 (Yahoo) | Merger update |
-| OTTR Minnesota order deadline | Feb 23, 2027 (PUC page) | ALJ report still not found |
-| CEG Q4 / SO, AEP, SRE, VST Q4 | Feb 24 / Feb 25, 2027 (Yahoo; AEP moved from Feb 11) | Merchant pricing, contracts |
+| OTTR Minnesota order deadline | Feb 23, 2027 (PUC page) | Judge's report not found |
+| MGEE / CEG / AVA Q4 | Feb 23 / Feb 24 / Feb 24, 2027 (Yahoo) | Merchant pricing, contracts (CEG) |
+| SO, AEP, SRE, VST, NWN Q4 | Feb 25, 2027 (Yahoo) | Beaver Valley contract terms (VST) |
 | **PJM backstop** | Amended proposal targets Mar 1, 2027 start | FERC acceptance |
+| **Eaton Fire first bellwether trial** | **Mar 8, 2027** (Daily Journal, Nov 3) or Jan 25 (Courthouse News, earlier) | Inverse condemnation at trial; date not checked on the docket |
 
-**Marky's Binary Event Read:** Nothing company-level before the Jan 11 Virginia decision. The tape decides: the 50-day ($43.04) above, the week low ($41.67) below.
+**Marky's Binary Event Read:** Nothing company-level before the Virginia decision. The tape decides: the 200-day ($43.33) and the 50-day stop ($42.84) below, $44.29 above.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- **A close over the 50-day ($43.04)** → Marky's starter; over the 200-day ($43.72) is the full signal
-- **CEG holds over its 200-day** → the AI-power leg is repaired, not just bounced
-- **Virginia approves NEE–D with workable conditions** → NEE, the 13% weight, gets a catalyst
-- **Regulated names at 14–18x forward** draw value money if the 10-year turns down
+- **The 200-day ($43.33) holds on a retest in a full-volume week** → the reclaim is real; $44.29 next
+- **More contracts like Beaver Valley** → the merchant names earn their multiples on signed revenue
+- **Virginia approves NEE–D with workable conditions** → NEE, the 13% weight and still under its 200-day, gets a catalyst
+- **PJM scarcity** supports the generators through the 2029/30 delivery year
 
 ### 🔴 Bear Case
-- **The 10-year re-breaks 5%** → the regulated core keeps sliding, as SO, DUK and ED did this week
-- **Under $41.67** → nothing until the $39.25 52-week low
-- **Thursday's chip rally fades** → CEG and VST give back a 21% and 11% week
-- **California** — no bill and the Jan 25 trial on inverse condemnation → PCG and EIX give back the bounce
+- **A close under the 50-day ($42.84)** → Marky is out and the reclaim was a holiday drift
+- **The 10-year keeps climbing from 5.03% and the Fed hikes Jan 27** → the regulated core gives back a 3% week it got with no help from rates
+- **Auction politics:** a clear at the cap with a 16 GW shortfall invites more intervention on prices (the cap itself is one)
+- **California** — no bill and a trial on inverse condemnation → PCG and EIX give back the run to their highest closes since August
 
 ### ⚠️ The Wild Card
-**Virginia's ruling.** Staff opposed the deal as structured; the companies took 101 of 117 conditions. A rejection or a rate freeze lands on the fund's top weight (NEE) and on D in the same session.
+**Virginia's ruling.** Staff opposed the deal as structured and the governor wants a six-year rate freeze (Virginia Business). A rejection or a freeze lands on the fund's top weight (NEE) and on D in the same session.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Neutral, flat the fund. The bounce came from the AI pair and the fire names; the regulated core fell with the 10-year at 4.98%. No trigger: +2.77%, no ruling, no PPA, no new rate break."*
+**Ophelia:** *"Neutral, leaning constructive on the power-scarcity names. Trigger met: Amazon signed for 1,872 MW at Beaver Valley for 20 years. PJM cleared at the cap, 16 GW short. The 10-year is back over 5% (#206) and core PCE is 3.4%, so I do not chase the regulated core."*
 
-**Marky:** *"Flat. Seven cents short of the 50-day. Long a starter on a close over $43.04, stop under $41.67."*
+**Marky:** *"Long full from $43.27: starter Monday at $42.84 over the 50-day, added Thursday at $43.69 over the 200-day. Thin holiday volume, so the stop is a close under $42.84."*
 
-**Cecil:** *"VST -8.0% from $152.02, held. DTE +5.0%, held. SRE at 14.2x with 24.5% to target, still on the list. AVA at 12.8x and 5.5% with RSI 27.5 is the cheapest thing here; I want the yield move to stop before I pay up for any of them."*
+**Cecil:** *"VST -2.2% from $152.02, held; contract good, price unknown, no add. DTE +7.5%, held. SRE at 14.5x with 22% to target, still on the list. I waited for yields and missed 3% in the regulated names; not chasing at 18–19x. AVA at 13.2x and 5.4% is still the cheapest thing here."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 18, 2026, ~23:15 ET): XLU, 18 large caps, 5 small caps, daily bars through the Fri Dec 18 close (auto-adjusted; last bar verified as Dec 18); weekly changes vs settled Fri Dec 11 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLU top-10 via funds_data; Yahoo calendar dates; ^TNX, ^TYX, ^FVX, ^IRX, ^VIX, SPY; NG=F, NGF27 and DX-Y.NYB are Friday-evening reads
-- Portfolio-terminal, The Company Chronicle (Dec 17, 2026): S&P +3.19%, Nasdaq +4.14%, semis +8.65%, Nvidia +11.75%, all sectors up. LPL (Dec 11, 2026): inflation 3.7%, core 2.9%
-- Gurufocus (Dec 2026): Morgan Stanley CEG target to $400; CEG +6.4% Dec 17
-- Bloomberg Government California Brief (Dec 15, 2026): wildfire liability returns to the new session; PG&E gas separation review. Insurance Journal, Claims Journal (Oct 28, 2026): Eaton inverse condemnation ruling; Courthouse News: Jan 25, 2027 bellwether
-- Utility Dive, Virginia Mercury, GCN (Nov 2026): NEE–D staff recommendation, 101 of 117 conditions, SCC deadline
-- PJM Inside Lines, PJM 2029/30 planning parameters (Sep 2026): backstop amended to a Mar 1, 2027 start; December auction schedule
-- Company releases (Nov 2026): Avista Q3, Unitil Q3. Minnesota PUC docket 25-359 page: OTTR schedule
-- Not sourced this week: the exact day of the Morgan Stanley CEG note; any VST, PCG or EIX company item; any EIX/PCG court ruling; the NEE–D brief dates; the OTTR ALJ report; PJM 2029/30 auction results; the 2Y; settled natural gas and DXY; XLU fund flows
-- **Cross-references: #166 (data-center deals), #197 (Eaton ruling / Texas), #206 (10Y over 5%). No new issue this run.**
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 25, 2026, ~23:15 ET): XLU, 18 large caps, 5 small caps, daily bars through the Thu Dec 24 close (auto-adjusted; last bar verified as Dec 24; no Friday bar, market closed); weekly changes vs settled Fri Dec 18 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLU top-10 via funds_data; Yahoo calendar dates; ^TNX, ^TYX, ^FVX, ^IRX, ^VIX, SPY; NGF27 and DX-Y.NYB are Thu Dec 24 bars
+- Vistra Form 8-K and release (Dec 21, 2026); Power Magazine, StockAnalysis, Trefis (Dec 21–22, 2026): Amazon–Beaver Valley 20-year contract (1,872 MW), X-energy 960 MW study, VST +6.5%
+- PJM release and 2029/30 BRA results report (Dec 22, 2026); Utility Dive: clearing price $337.83/MW-day, 131,466 MW, shortfall, uncapped estimate
+- TheStreet (Dec 21 and Dec 23, 2026): S&P closes, 10-year over 5% for the first time since Dec 8. StockAnalysis, Fox Business, Newsquawk (Dec 23, 2026): November PCE, new home sales, Fed date
+- Daily Journal (Nov 3, 2026): Eaton bellwether moved to Mar 8, 2027. Insurance Journal, Claims Journal (Oct 28, 2026): inverse condemnation ruling. Bloomberg Government California Brief (Dec 15, 2026): liability debate, PG&E gas review
+- Virginia Mercury (Nov 25, 2026), GCN, Virginia Business: NEE–D hearings, deadline, staff position, governor's rate-freeze demand
+- Minnesota PUC rate-case page: OTTR schedule (judge's report due Nov 9; order by Feb 23, 2027)
+- Not sourced this week: the Eaton trial date on the court docket; any EIX/PCG ruling or bill; any CEG company item; the NEE–D post-hearing briefs; the OTTR judge's report; any small-cap item dated this week; the 2Y; exchange settlements for natural gas and DXY; the contract price at Beaver Valley; XLU fund flows
+- **Cross-references: #166 (data-center deals), #197 (Eaton ruling / Texas), #206 (10Y over 5%). New issue this run: Vistra–Amazon Beaver Valley contract and the PJM auction at the cap.**
 
 ---
 
-> **Corrections to last week's page, logged here.** (1) Restated prior close from a dividend adjustment in the bars: ES $68.25 (page $69.04). (2) Last week's natural-gas level ($4.00) was a Friday-evening read; the Dec 11 settled bar is $3.97. (3) AEP's Q4 date moved on Yahoo to Feb 25 (page Feb 11). (4) The NEE–D SCC deadline is given as Jan 15 by one source; the page keeps Jan 11 and flags both.
+> **Corrections to last week's page, logged here.** (1) XLU went ex-dividend Dec 21 ($0.35); the adjusted Dec 18 close is $42.62 (page $42.97) and every carried level is about 0.8% lower. Restated prior closes: DTE $133.43 (page $134.67), VST $139.64 (page $139.86). (2) Last week's page said no PJM 2029/30 auction results were found; they were published Dec 22. (3) The page has carried Jan 25, 2027 for the first Eaton bellwether trial; a Nov 3 Daily Journal report says it was moved to Mar 8, 2027. Both are shown until the docket is checked. (4) Last week's DXY (106.44) was a Friday-evening read; the Dec 18 bar is 106.29.
 
-*Last updated by Saturday Research Crew: 2026-12-18 (data as of Fri 2026-12-18 close; natural gas and DXY are Fri-evening reads; Grid C run, Fri night)*
+*Last updated by Saturday Research Crew: 2026-12-25 (data as of Thu 2026-12-24 close, a half day; market closed Fri Dec 25; natural gas and DXY are Thu Dec 24 bars; Grid C run, Fri night)*
 *Next update: Every Saturday 11:29 AM ET*
 *Data sources: Yahoo Finance, EIA, FERC, market data feeds, company earnings releases*
