@@ -3,85 +3,90 @@
 > Automated stock scan reports from the **Market Consciousness Orchestra** — a rule-based AI trinity (Cecil, Marky, and Ophelia) that analyzes live market data and debates weekly portfolio picks.
 
 <!-- MARKET BRIEF START -->
-## 🌡️ Market Brief — Week of 2026-12-19
+## 🌡️ Market Brief — Week of 2026-12-26
 
-> *Auto-updated by the Synthesis Agent every Saturday. Data as of Friday Dec 18 close. This week's brief ran late (Sunday night, Dec 20) because Saturday's session was interrupted; all fifteen research pages were updated on time before it was written.*
+> *Auto-updated by the Synthesis Agent every Saturday. Holiday week: data as of the Thursday Dec 24 close (a half day); markets were closed Friday Dec 25.*
 
 ### The Headline
 
-Stocks rose **3.1%** on the week after hitting a new low on Tuesday, with almost all of the gain coming Wednesday through Friday in the best three-day run since April 2025. Computer-chip stocks led by a mile (**+10.2%**) after Oracle said it has the money lined up for its AI build-out and China said the U.S. might sell it more chips. The counter-story is that not much else agreed: the 10-year Treasury yield climbed back to **4.98%**, a hair under 5%, because wholesale inflation ran hot (**+0.4%**) and two Fed officials said they want more rate hikes, and home building fell to its slowest pace since 2020. The VIX fear gauge dropped from **25.40** on Tuesday to **17.39** on Friday, its first close under 20 in two weeks. The corporate bombshells: Oracle jumped **24%**, Nike fell to a **13-year low** after sales dropped 11%, and homebuilder Lennar fell **16%** after earning about half of what was expected.
+**⚠️ Stale inputs this week: the repo's data feed wrote no file for the holiday week, so `data/market_state.json` is still as of Dec 18, and the oil ($81.25) and gold ($3,659.10) prices in this brief are last week's (Dec 18), labeled wherever they appear.** Stocks rose **1.8%** in four trading days and the S&P 500 fund closed back above its long-term average for the first time since mid-November, with the gains spread across far more stocks than the week before. The counter-story is that the leaders of that week got hit: Congress passed a bill tightening computer-chip sales to China without a single no vote, and chip stocks fell **4.7%** while almost everything else went up. Underneath, the 10-year Treasury yield closed above **5%** all four days (**5.03%**), new home sales fell **11%**, factory orders fell, and consumer confidence had its biggest drop since 2021, even as holiday spending came in the strongest since 2022. The VIX fear gauge fell to **14.82**, its calmest close since September. The corporate bombshells: Amazon signed a 20-year deal for all the power from a Vistra nuclear plant, the rating agency S&P cut NVIDIA's credit rating a notch, and Disney's new Avengers film passed $1 billion in six days.
 
 ### Index Check
 
 | Index | Level | Move | Story |
 |-------|-------|------|-------|
-| S&P 500 | $727.39 (SPY) | +3.1% | Down 2.4% by Tuesday, up 5.6% from there; still 1.2% under its long-term average ($735.89) |
-| Nasdaq 100 | $677.90 (QQQ) | +5.8% | The chip rally lives here: NVIDIA +10.7%, AMD +22%, Broadcom +11.5% |
-| Dow Jones | $495.34 (DIA) | +1.0% | Caterpillar rose 7.8%; Boeing and Home Depot fell |
-| Russell 2000 | $266.81 (IWM) | +1.4% | Smaller companies got less than half the rally; small banks fell again |
-| VIX | 17.39 | -25.2% | Over 20 Monday to Thursday, then the calmest close since early December |
+| S&P 500 | $740.23 (SPY) | +1.8% | Up three days of four; back over its long-term average ($737.04) by about three dollars, on a half day |
+| Nasdaq 100 | $680.84 (QQQ) | +0.4% | Held back by chips: AMD -6%, Micron -6%, the chip-tool makers -9%; Apple and Microsoft rose |
+| Dow Jones | $504.53 (DIA) | +1.9% | The Dow closed over 50,000 Wednesday; Visa, Cisco and Caterpillar helped |
+| Russell 2000 | $268.07 (IWM) | +0.5% | Small companies rose a quarter as much as big ones; small banks lagged again |
+| VIX | 14.82 | -14.8% | Under 18 every day; the calmest close since Sep 22 |
 
-> **Dad Translation:** The market got back what it lost the week before, but most of it came from one corner: the chip makers. The average stock rose about half as much as the headline number.
+*The committed data feed has no file for this holiday week (its index block is as of Dec 18), so these are Thursday Dec 24 closes: SPY and VIX from macro/facts.json, QQQ, DIA and IWM from a fresh Yahoo pull, price only, four sessions.*
+
+> **Dad Translation:** The market went up in a short holiday week, and this time most stocks joined in instead of just a few. The one group that fell was the chip makers, which had led the week before.
 
 ### What's Moving Markets — The Big Stories
 
 | Story | What Happened | Why It Matters | Dad Translation |
 |-------|---------------|----------------|-----------------|
-| 🤖 **AI Got Its Funding Answer (Sort Of)** | Oracle's sales rose **38%** and it said a $20B fundraise covers its AI build-out through 2030, even though it burned $24B in cash. Oracle **+24%**, NVIDIA **+10.7%**, GE Vernova **+19%**, Constellation Energy **+21%** | The same stocks that fell together last week on "who pays for AI?" rose together on one company's answer | Last week everyone worried about who pays the AI bill. One big customer said "we've got it covered," and the whole group bounced. |
-| 🏦 **The Fed Isn't Done** | Wholesale inflation came in at **+0.4%** (double the forecast), import prices rose **0.8%**, and two Fed officials called for more hikes. The 10-year yield rose to **4.98%**; a January hike is about 85% expected | Higher rates are the one thing that could undo the rally, and the 10-year is two-hundredths of a point from 5% | Prices in the pipeline are creeping up again, so the Fed is talking about raising rates more. |
-| 🏠 **Housing Is Cracking** | New home starts and permits both fell to **1.191M**, permits the lowest since April 2020. Lennar missed badly and fell **16%**; homebuilders as a group fell **8%**; Home Depot and Lowe's fell 4% | Mortgage rates over 7% are doing to housing what the Fed wants done to the whole economy | Home building is slowing down fast. Shoppers are still spending, but not on houses. |
-| ⛽ **Oil's War Premium Came Back** | Oil rose **5.2%** to **$81.25** on reports Iran stepped up attacks on ships near the Strait of Hormuz. Energy stocks rose **2.1%** | The premium left last week and returned this week; neither report is fully confirmed | Gas prices could tick back up. The news out of the Gulf keeps flipping. |
-| 👟 **Nike at a 13-Year Low** | Sales fell **11%**, China sales fell **29%**, and the stock dropped **7%**. General Mills, Campbell's and Hershey also fell 5–9% | The overall shopping numbers look fine, but famous brands are losing customers | People are still shopping, just pickier about what they buy. |
+| 🖥️ **Congress Clamps Down on Chips** | The House passed a chip export-control bill **331–0** after a unanimous Senate vote. Chip-equipment makers fell **9%**, AMD **6%**; the chip fund fell **4.7%**. S&P also cut NVIDIA's credit rating. The President hasn't signed yet, and China is threatening to respond | Until now these limits were decisions an administration could relax. A law is harder to undo, and it reaches repair work on machines already in China | The government voted to sell fewer advanced chips and chip-making machines to China. Companies that sell there got marked down. |
+| 🏦 **The 10-Year Is Back Over 5%** | The 10-year yield closed above 5% all four days (**5.03%**). The Fed's favorite inflation gauge came in at **3.4%**, a three-year high. A January rate hike is about 85% expected | Higher rates are the main thing that could undo the rally, and the Fed's meeting notes come out Wednesday | Borrowing costs crept back above a line a lot of investors watch, and the Fed still looks set to raise rates again. |
+| 🏠 **Housing and Factories Weakened** | New home sales fell **11%** to 562,000, the sixth housing report in a row to miss. Factory orders fell **1.6%**. One Fed estimate of this quarter's growth dropped to **0.8%** from 1.5% | The economy is slowing while inflation isn't, which is the hardest mix for the Fed | Fewer people are buying new homes and businesses ordered less. The economy is losing some steam. |
+| 🛍️ **Shoppers Say One Thing and Do Another** | Consumer confidence fell **10 points** to 92.2, the biggest drop since 2021. The same day Mastercard said holiday sales rose **5.7%**, the best since 2022. Visa and Mastercard stocks hit two-year highs; Target fell 5% | One of those two readings will be wrong about January | People told pollsters they feel worse, then went out and spent anyway. |
+| ⚡ **Amazon Buys a Nuclear Plant's Power** | Amazon signed a **20-year** contract for all **1,872 megawatts** from Vistra's Beaver Valley plant; Vistra rose **6.5%**. The grid auction for the mid-Atlantic hit its price cap and still came up short | Real, signed proof that data centers need more power than the grid has. Price wasn't disclosed | Amazon locked up a whole nuclear plant for 20 years to run its computers. Power is getting scarce. |
 
 ### Sector Scorecard (1-Year Trend + Week)
 
 | Sector | Trend | 1Y Return | Week Return | Signal |
 |--------|-------|-----------|-------------|--------|
-| 🔥 Energy | Leading | +39.1% | +2.09% | Back over its long-term average by 16 cents; refiners and pipelines led, the oil producers barely moved |
-| 🔥 Semiconductors | Leading | +32.5% | **+10.21%** | Best week since May; all ten top holdings rose; Micron fell 6% Friday on its outlook |
-| 🔥 Technology | Leading | +16.8% | **+7.82%** | Best week since May; nine of the top ten rose, only Apple did not |
-| 🔥 Healthcare | Leading | +16.4% | -0.79% | Lagged the market by 4 points: a failed drug trial (Bristol -8%), Pfizer's weaker 2027 forecast |
-| 🔥 Consumer Staples | Leading | +15.5% | -0.16% | Sat out the rally; the food makers fell, PepsiCo rose on an activist investor |
-| 🟡 Real Estate | Middling | +12.8% | +1.68% | Data-center and cell-tower landlords up 5–7%; the steady rent-collectors fell |
-| 🟡 Materials | Middling | +9.4% | -1.81% | The week's worst; lowest close since March. Steel was the exception (Nucor +6%) |
-| 🟡 Industrials | Middling | +7.4% | +1.50% | Two stocks (GE Vernova, Caterpillar) did most of it; only 6 of 18 big names rose |
-| ❄️ Utilities | Lagging | +2.9% | +2.77% | Constellation +21% carried it; the plain regulated utilities fell as bond yields rose |
-| ❄️ Financials | Lagging | +1.3% | +1.10% | Big banks bounced off a six-month low; small banks hit a one-year low |
-| ❄️ Communication Services | Lagging | -1.3% | +2.71% | Google's parent bounced off a one-year low; the phone companies rose 4–5% |
-| ❄️ Consumer Discretionary | Lagging | -2.9% | +2.08% | Tesla (+12.7%) and Amazon were more than the whole gain; Nike, hotels and home-improvement fell |
+| 🔥 Energy | Leading | +39.9% | +3.38% | Every big name rose again; oil spiked Tuesday on tanker attacks, then gave it back, and the stocks kept their gains |
+| 🔥 Semiconductors | Leading | +23.2% | **-4.67%** | The week's loser by far: the export bill hit chip-tool makers hardest; only NVIDIA and Broadcom rose among its ten biggest |
+| 🔥 Healthcare | Leading | +16.5% | +1.93% | All 21 big names rose on drug deals and FDA approvals; small biotech fell |
+| 🔥 Technology | Leading | +14.5% | -0.42% | Split in two: Apple, Microsoft and security stocks up, chip stocks down |
+| 🔥 Consumer Staples | Leading | +13.9% | -0.15% | Up 0.9% counting Monday's dividend; Target fell 5% on no news, the food makers bounced |
+| 🟡 Real Estate | Middling | +11.7% | +1.96% | Two cents from a one-year high; senior-housing and cell-tower landlords led |
+| 🟡 Materials | Middling | +8.5% | +1.57% | All ten biggest names rose; steel kept running; still under its long-term average |
+| 🟡 Industrials | Middling | +7.7% | +2.22% | 16 of 18 big names rose, led by jet engines, defense, UPS and the railroads |
+| ❄️ Utilities | Lagging | +2.1% | +1.68% | All 23 names rose; Vistra +6.5% on the Amazon deal |
+| ❄️ Financials | Lagging | +0.7% | +2.17% | Visa and Mastercard led at two-year highs; the banks rose about 2%, small banks less |
+| ❄️ Communication Services | Lagging | -0.1% | **+3.54%** | The week's best: all 13 big names rose; Disney +5.5% on a record movie opening |
+| ❄️ Consumer Discretionary | Lagging | -2.9% | +1.14% | Amazon did most of it; GM and Ford rose 7%; Tesla flat |
 
-*1Y returns are the 52-week price changes in the repo's data feed (data/market_state.json, as of Dec 18). Week returns are macro/facts.json.*
+*Week returns are macro/facts.json (price only, Friday Dec 18 to Thursday Dec 24). Eleven of these funds paid a dividend Monday, so the research pages, which count it, show each about 0.2 to 1.0 points higher. 1Y returns are 52-week price changes from a fresh Yahoo pull (Dec 24, 2025 to Dec 24, 2026), because the data feed's own column is as of Dec 18.*
 
-> **Dad Translation:** Nine of twelve groups went up, but only the two tech groups beat the market. The "safe" groups (health care, groceries) went down in a week everything else went up, which is the opposite of what happened to them a week ago and no better.
+> **Dad Translation:** Almost every group went up, and for once it wasn't the tech stocks doing the lifting. The two tech groups were the only real losers, and the groups that had been lagging all year (phone and media companies, banks, power companies) had the best week.
 
 ### Market Breadth — The Grid's Own Tape
 
 | Metric | Value | Notes |
 |--------|-------|-------|
-| Sector ETFs UP on the week | **9** | SMH (+10.21%), XLK (+7.82%), XLU (+2.77%), XLC (+2.71%), XLE (+2.09%), XLY (+2.08%), XLRE (+1.68%), XLI (+1.50%), XLF (+1.10%). Was 1 a week ago |
-| Sector ETFs FLAT on the week | **0** | None within a tenth of a point (XLP's -0.16% is the closest) |
-| Sector ETFs DOWN on the week | **3** | XLB (-1.81%), XLV (-0.79%), XLP (-0.16%) |
-| Sectors above 50-day MA | **3** | XLC ($113.99 vs $107.41), XLRE ($44.30 vs $43.36), XLY ($117.67 vs $116.73, retaken Fri). Same count as last week; XLY replaced XLP |
-| Sectors below 50-day MA | **9** | XLK ($171.35), SMH ($487.74), XLF ($56.18), XLI ($166.44, 46 cents short), XLB ($51.10), XLE ($63.82), XLV ($181.40), XLU ($43.04, **7 cents short**), XLP ($89.59, lost Mon) |
-| Sectors above 200-day MA | **7** | XLC ($110.93, retaken Thu), XLF ($54.14, lost Mon, retaken Fri), XLE ($59.89, **retaken Fri by 16 cents**), XLV ($162.50), XLP ($84.64), XLRE ($43.19), XLY ($115.16). Up from 5 |
-| Sectors below 200-day MA | **5** | XLK ($172.93), SMH ($528.14), XLI ($171.89, fourteenth Friday under), XLB ($50.79), XLU ($43.72) |
-| Leadership concentration | **Nine green funds, most of them carried by two or three names** | SMH: all ten top holdings rose; **NVIDIA** ~1.9 pts, **AMD** ~1.2, **Broadcom** ~0.7 of the 10.2. XLK: **NVIDIA** 1.33, **AMD** 0.94, **Broadcom** 0.60 of the 7.82. XLY: **Tesla** ~2.4 and **Amazon** ~1.0, more than the fund's 2.1; 9 of 19 names rose. XLI: **GE Vernova** 0.76 and **Caterpillar** 0.38 of the 1.50; 6 of 18 rose. XLU: **Constellation** +21.1% at a 5.8% weight; the five that fell were the quiet regulated names. XLC: **Alphabet** ~1.0, **Meta** ~0.8, **AppLovin** ~0.6, with Take-Two taking ~0.5 back. XLRE: **Equinix** ~0.4, **Prologis** ~0.3, **American Tower** ~0.3 of the 1.68. XLF: **Berkshire** 0.37 of the 1.10; 13 of 17 rose. XLE was the broad one: 13 of 13 rose |
+| Sector ETFs UP on the week | **10** | XLE (+4.07%), XLC (+3.88%), XLRE (+2.96%), XLF (+2.57%), XLI (+2.55%), XLU (+2.51%), XLB (+2.41%), XLV (+2.34%), XLY (+1.37%), XLP (+0.86%), as each sector page counts it (with Monday's dividends). Was 9 a week ago. On price alone XLP was -0.15%, which would make it 9 |
+| Sector ETFs FLAT on the week | **0** | None within a tenth of a point on the pages' basis (XLK's -0.27% is the closest) |
+| Sector ETFs DOWN on the week | **2** | SMH (-4.67%), XLK (-0.27%) |
+| Sectors above 50-day MA | **7** | XLC ($118.03 vs $107.51), XLRE ($45.17 vs $43.20), XLY ($119.01 vs $116.96), XLI ($169.66 vs $165.88, retaken Mon), XLU ($43.69 vs $42.84, retaken Mon), XLF ($56.10 vs $56.03, **by 7 cents Thu**), XLV ($181.48 vs $181.35, **by 13 cents Thu**). Up from 3 |
+| Sectors below 50-day MA | **5** | XLP ($89.05, **4 cents short**), XLK ($168.83), XLB ($50.68), XLE ($63.03), SMH ($477.00) |
+| Sectors above 200-day MA | **8** | XLC ($110.59), XLF ($54.05), XLE ($59.62), XLV ($162.43), XLP ($83.90), XLRE ($42.83), XLY ($114.99), XLU ($43.33, **retaken Wed**). Up from 7 |
+| Sectors below 200-day MA | **4** | XLK ($173.23), SMH ($529.32), XLI ($171.32, fifteenth week under, 1.0% short), XLB ($50.38) |
+| Leadership concentration | **Ten green funds, and most were broad for a change** | XLE: 13 of 13 rose, oil producers leading (ConocoPhillips, Chevron, EOG +4–5%). XLC: 13 of 13; **Meta** and **Alphabet** about 0.7 points each of the 3.88, the three phone companies about 0.5, **Disney** about 0.3. XLRE: 13 of 13; **Welltower** about 0.6 of the 2.96. XLV: all 21 rose; **Lilly** 0.44 of the 2.34, no stock a fifth of it. XLU: all 18 large names rose; **Vistra** +6.5% the standout. XLI: 16 of 18; **GE Aerospace** 0.40 and **RTX** 0.24 of the 2.55. XLB: all top ten rose; **Linde** about 0.4 of the 2.41. The two narrow ones: XLF, where **Visa** and **Mastercard** were 0.72 of the 2.57; and XLY, where **Amazon** was about 0.8 of the 1.37 and Tesla added nothing. On the red side, XLK's top ten actually added about 0.6 points; the other 65 names lost more |
 
-> **Dad Translation:** More groups went up than down, but dig in and each winning group was mostly a couple of big stocks pulling the rest along. Only three of twelve groups are above their recent trend line, the same as last week, so the rally hasn't spread out yet.
+*Counted from the twelve sector pages' own tables, which use dividend-adjusted prices. Thursday was a half day, and three of these lines were crossed or missed by pennies.*
+
+> **Dad Translation:** Ten of twelve groups rose and seven are now above their recent trend line, up from three last week, so the rally finally spread out. The catch is that several of those crossed the line by a few cents on a half day of light holiday trading, so this coming week has to back it up.
 
 ### What to Watch This Week
 
 | Date | Event | What to Do |
 |------|-------|------------|
-| **Mon Dec 21** | Chicago Fed activity index · 3-month Treasury bill auction (last 4.28%) · the junk-bond spread readings missed since Dec 10 (last 279) | **🟢 Watch.** A bill rate over **4.30%** means a January hike is fully expected. A junk-bond gap wider than **279** would undo this week's calmer risk rating; over **300** is the next warning. |
-| **Tue Dec 22** | Consumer confidence 10:00 AM (expected 101.6) · 20-year Treasury auction 1:00 PM (last 5.459%) · Paychex before the open · **KB Home** after the close | **🟢 Watch.** Confidence under **95** would mean shoppers are joining housing on the weak side. An auction over **5.50%** pulls the 10-year through 5%. KB Home is the third homebuilder to report after two bad ones. |
-| **Wed Dec 23** | **November PCE inflation** 8:30 AM (core expected +0.2%, 3.3% for the year) · GDP final estimate (expected 4.3%) · durable goods · new home sales 10:00 AM (expected 0.66M) | **🔴 Critical.** This is the Fed's favorite inflation number. Core at **+0.3%** or **3.4%** likely pushes the 10-year back over **5.00%** and locks in a January hike. **+0.1%** or lower takes the pressure off. New home sales under **0.64M** makes the housing warning worse. |
-| **Thu Dec 24** | Jobless claims 8:30 AM (expected 190K) · **Stocks close early at 1:00 PM** | **🟢 Watch.** Claims over **215K** would mean layoffs are picking up. Don't trust a big move on half a day's trading. |
-| **Fri Dec 25** | **Christmas: markets closed** | Nothing to do. |
+| **Mon Dec 28** | Goods trade balance 8:30 AM (expected -$145.8B) · 2-year Treasury auction 11:30 AM (last 4.700%) · **5-year auction** 1:00 PM (last 4.719%) | **🟡 Watch.** A 5-year auction over **4.90%** means buyers are balking at these rates. A trade gap wider than **-$150B** means weaker growth this quarter. Banks' fund (XLF) needs a full-day close over **$56.03** to confirm last week's move. |
+| **Tue Dec 29** | Case-Shiller home prices 9:00 AM (expected +2.4% for the year) · FHFA home prices · **7-year auction** 1:00 PM (last 4.708%) | **🟡 Watch.** Home prices under **2.0%** would mean prices are joining sales in the housing slump (the last six housing reports all missed). A 7-year auction at **5.00%** or higher is a warning. |
+| **Wed Dec 30** | Chicago PMI 9:45 AM (expected 56.6) · **Fed meeting minutes 2:00 PM** | **🔴 Critical.** If the 10-year yield closes over **5.10%** afterward, the Fed is seen hiking in January and beyond. A close back under **5.00%** means the Fed has doubts, and that is what the macro desk is waiting for. Chicago PMI under **52** means factories are weakening too. |
+| **Thu Dec 31** | Jobless claims 8:30 AM (expected 185K) · full trading day | **🟢 Watch.** Claims over **215K** would mean layoffs are picking up. |
+| **Fri Jan 1** | **New Year's Day: markets closed** | Nothing to do. Next up: factory survey Mon Jan 4, jobs report Fri Jan 8, big banks Jan 14, UnitedHealth Jan 15. |
+| **Any day** | The President's decision on the chip export bill | If he signs and China restricts rare-earth exports, the chip fund's **$436** support is at risk, then **$413**. |
 
 ### The Bottom Line
 
-The regime is **a sharp bounce on narrow leadership, under a Fed that still wants to hike**: the S&P is back within 1.2% of its long-term average, but only the chip and tech groups beat the market, fewer than half of big stocks are above their recent trend, the dollar is at a one-year high, and junk bonds didn't join the rally. The rotation was out of the "safe" groups and into chips: health care, groceries and materials fell while everything tied to AI rose, including the power companies and data-center landlords. **The single most important thing this week is Wednesday's PCE inflation report**, landing two days before Christmas with the 10-year yield two-hundredths of a point under 5%: a hot number probably sends it over, and that is the line several of the desks have set for pulling back. The desks now own seven of twelve funds (up from five), but mostly in small pieces with wide stops, and none of the "safe" funds; the macro desk is holding the cash it raised last week and will start putting it back only if the S&P closes over **$735.89** with the 10-year under 5%. New cash still goes to Treasury bills paying about **4.29%**. The Council's own book had two of its five stocks (Roblox and Honeywell) hit their 5% stop-losses on Tuesday, right at the week's low, so it is provisionally about **-0.6%** for the week against **+2.8%** for the S&P (Cisco's +10% was the bright spot), and it starts Monday about half in cash.
+The regime is **a rally that broadened on thin holiday trading, with the bond market going the wrong way underneath it**: the S&P is back above its long-term average and more than half of big stocks are above their recent trend for the first time in weeks, but the 10-year yield sat above 5% all week, growth estimates were cut, and almost nobody is paying for protection. The rotation was out of chips and into nearly everything else, including the "safe" groups that usually fall when yields rise. **The single most important thing this week is Wednesday's Fed minutes, coming right after three big Treasury auctions**: if yields push higher from here, the groups that just rose on light volume are the most exposed, and if the 10-year closes the week back under 5%, the macro desk starts putting its cash back to work. The trading desks now own eight of twelve funds (up from seven) and three more are within pennies of their buy lines, but the macro desk is holding all of its cash and cut real estate to half size even at a one-year high, because its rule on the 10-year says so. New cash still goes to Treasury bills paying about **4.33%**. The Council's own book is provisionally about **+1.3%** for the week against **+1.2%** for the S&P since Monday's open: four of its five stocks rose 1.5% to 3.5%, and the fifth, chip maker NXP, hit its 5% stop-loss on Tuesday, so it starts Monday about 27% in cash.
 
 *[Full synthesis →](wiki/synthesis.md) · [Economic Calendar →](wiki/economic-calendar.md) · [Canary Watch →](wiki/canary-watch.md)*
 <!-- MARKET BRIEF END -->
