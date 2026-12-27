@@ -1,0 +1,48 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-25",
+  "slug": "confidence-falls-holiday-spending-rises",
+  "headline": "Shoppers Say One Thing and Do Another: consumer confidence fell 10 points to 92.2, the biggest drop since 2021. The same day Mastercard said holiday sales rose 5.7%, the best since 2022. Visa and Mastercard hit two-year highs; Target fell 5%",
+  "source": "README Market Brief 2026-12-26"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-27T10:39:12-05:00",
+ "links": [
+  {
+   "ticker": "FOUR",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "holiday sales rise 5.7%, the best since 2022",
+    "more card transactions run through merchant payment processors"
+   ],
+   "expected": 1,
+   "exposure_source": "Shift4 Payments 10-K FY2025, Item 1: integrated payment processing for merchants in retail, restaurants and hospitality"
+  },
+  {
+   "ticker": "OLLI",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "holiday sales rise 5.7%, the best since 2022",
+    "retailers end the season with leaner inventories",
+    "less excess merchandise is offered cheaply to closeout retailers"
+   ],
+   "expected": -1,
+   "exposure_source": "Ollie's Bargain Outlet 10-K FY2025 (fiscal year ended January 2026), Item 1: buys closeouts and excess inventory from manufacturers and retailers to resell"
+  },
+  {
+   "ticker": "PKG",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "holiday sales rise 5.7%, the best since 2022",
+    "more goods are shipped in parcels and restocked after the season",
+    "corrugated box and containerboard demand rises"
+   ],
+   "expected": 1,
+   "exposure_source": "Packaging Corporation of America 10-K FY2025, Item 1: manufactures containerboard and corrugated packaging"
+  }
+ ]
+}

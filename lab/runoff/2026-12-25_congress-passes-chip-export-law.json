@@ -1,0 +1,69 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-25",
+  "slug": "congress-passes-chip-export-law",
+  "headline": "Congress Clamps Down on Chips: the House passed a chip export-control bill 331-0 after a unanimous Senate vote. Chip-equipment makers fell 9%, AMD 6%; the chip fund fell 4.7%. S&P cut NVIDIA's credit rating. Not yet signed; China threatens to respond",
+  "source": "README Market Brief 2026-12-26"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-27T10:39:12-05:00",
+ "links": [
+  {
+   "ticker": "ACMR",
+   "type": "demand",
+   "degree": 1,
+   "chain": [
+    "Congress passes a law tightening chip-equipment sales and service to China"
+   ],
+   "expected": -1,
+   "exposure_source": "ACM Research 10-K FY2025, Item 1: wafer cleaning and other front-end equipment; most revenue comes from customers in mainland China"
+  },
+  {
+   "ticker": "UCTT",
+   "type": "supplier",
+   "degree": 2,
+   "chain": [
+    "Congress passes a law tightening chip-equipment sales and service to China",
+    "US chip-tool makers ship fewer tools to Chinese fabs and order fewer subsystems"
+   ],
+   "expected": -1,
+   "exposure_source": "Ultra Clean Holdings 10-K FY2025, Item 1: critical subsystems and parts for semiconductor capital equipment makers, with Lam Research and Applied Materials its largest customers"
+  },
+  {
+   "ticker": "ICHR",
+   "type": "supplier",
+   "degree": 2,
+   "chain": [
+    "Congress passes a law tightening chip-equipment sales and service to China",
+    "US chip-tool makers build fewer etch and deposition tools for China, cutting gas and fluid subsystem orders"
+   ],
+   "expected": -1,
+   "exposure_source": "Ichor Holdings 10-K FY2025, Item 1: fluid delivery subsystems for wafer fab equipment; Lam Research and Applied Materials are its largest customers"
+  },
+  {
+   "ticker": "MP",
+   "type": "substitute",
+   "degree": 3,
+   "chain": [
+    "Congress passes a law tightening chip sales to China",
+    "China answers with tighter export licensing of rare earths and critical minerals",
+    "US buyers pay more for and seek non-Chinese rare earth supply"
+   ],
+   "expected": 1,
+   "exposure_source": "MP Materials 10-K FY2025, Item 1: owns and operates the Mountain Pass rare earth mine and processing facility, producing NdPr and magnets in the US"
+  },
+  {
+   "ticker": "AXTI",
+   "type": "cost",
+   "degree": 3,
+   "chain": [
+    "Congress passes a law tightening chip sales to China",
+    "China answers with stricter export permits on gallium, germanium and related materials",
+    "a substrate maker producing in China and shipping abroad waits longer for export permits"
+   ],
+   "expected": -1,
+   "exposure_source": "AXT Inc 10-K FY2025, Item 1 and Item 1A: makes compound semiconductor substrates in China; exports of gallium- and indium-based products need Chinese export permits"
+  }
+ ]
+}

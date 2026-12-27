@@ -1,0 +1,58 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-25",
+  "slug": "new-home-sales-factory-orders-fall",
+  "headline": "Housing and Factories Weakened: new home sales fell 11% to 562,000, the sixth housing report in a row to miss. Factory orders fell 1.6%. One Fed estimate of this quarter's growth dropped to 0.8% from 1.5%",
+  "source": "README Market Brief 2026-12-26"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-27T10:39:12-05:00",
+ "links": [
+  {
+   "ticker": "IBP",
+   "type": "supplier",
+   "degree": 2,
+   "chain": [
+    "new home sales fall 11%, the sixth housing miss in a row",
+    "builders slow starts and install less insulation in fewer new homes"
+   ],
+   "expected": -1,
+   "exposure_source": "Installed Building Products 10-K FY2025, Item 1: installs insulation and other building products, mostly in new single-family homes"
+  },
+  {
+   "ticker": "AMH",
+   "type": "substitute",
+   "degree": 2,
+   "chain": [
+    "new home sales fall 11% as buyers cannot afford new homes",
+    "would-be buyers keep renting single-family homes longer"
+   ],
+   "expected": 1,
+   "exposure_source": "American Homes 4 Rent 10-K FY2025, Item 1: owns and leases single-family rental homes"
+  },
+  {
+   "ticker": "DXPE",
+   "type": "customer",
+   "degree": 2,
+   "chain": [
+    "factory orders fall 1.6% and quarterly growth estimates drop",
+    "manufacturers cut maintenance and equipment spending at their plants"
+   ],
+   "expected": -1,
+   "exposure_source": "DXP Enterprises 10-K FY2025, Item 1: distributes MRO products and services, pumps and supply-chain services to industrial customers"
+  },
+  {
+   "ticker": "HTLD",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "factory orders fall 1.6% and quarterly growth estimates drop",
+    "manufacturers make and ship fewer goods",
+    "truckload freight volumes and rates soften for carriers"
+   ],
+   "expected": -1,
+   "exposure_source": "Heartland Express 10-K FY2025, Item 1: short- and medium-haul truckload carrier for shippers"
+  }
+ ]
+}

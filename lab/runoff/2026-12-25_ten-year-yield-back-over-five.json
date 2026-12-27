@@ -1,0 +1,60 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-25",
+  "slug": "ten-year-yield-back-over-five",
+  "headline": "The 10-Year Is Back Over 5%: the 10-year yield closed above 5% all four days (5.03%). The Fed's favorite inflation gauge came in at 3.4%, a three-year high. A January rate hike is about 85% expected",
+  "source": "README Market Brief 2026-12-26"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-27T10:39:12-05:00",
+ "links": [
+  {
+   "ticker": "LDI",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "the 10-year Treasury yield holds above 5% with a January hike expected",
+    "mortgage rates rise and purchase and refinance loan volumes shrink"
+   ],
+   "expected": -1,
+   "exposure_source": "loanDepot 10-K FY2025, Item 1: originates, finances and services residential mortgage loans, purchase and refinance"
+  },
+  {
+   "ticker": "PAYC",
+   "type": "demand",
+   "degree": 2,
+   "chain": [
+    "the 10-year Treasury yield holds above 5% with a January hike expected",
+    "short and medium yields stay high, so payroll firms earn more on client funds they hold"
+   ],
+   "expected": 1,
+   "exposure_source": "Paycom Software 10-K FY2025, Item 1 and Item 7: payroll and HR software; earns interest on funds held for clients"
+  },
+  {
+   "ticker": "STC",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "the 10-year Treasury yield holds above 5% with a January hike expected",
+    "mortgage rates rise and fewer homes change hands or refinance",
+    "fewer closings mean fewer title insurance orders"
+   ],
+   "expected": -1,
+   "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services for home purchases and refinances"
+  },
+  {
+   "ticker": "LCII",
+   "type": "supplier",
+   "degree": 4,
+   "chain": [
+    "the 10-year Treasury yield holds above 5% with a January hike expected",
+    "retail loans for recreational vehicles get more expensive",
+    "dealers and RV makers cut orders and production",
+    "the main RV component supplier ships fewer chassis, slide-outs and furniture"
+   ],
+   "expected": -1,
+   "exposure_source": "LCI Industries 10-K FY2025, Item 1: supplies components to recreational vehicle and adjacent-industry manufacturers"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "trigger": {
+  "kind": "story",
+  "day": "2026-12-25",
+  "slug": "amazon-buys-nuclear-plant-power",
+  "headline": "Amazon Buys a Nuclear Plant's Power: Amazon signed a 20-year contract for all 1,872 megawatts from Vistra's Beaver Valley plant; Vistra rose 6.5%. The mid-Atlantic grid auction hit its price cap and still came up short",
+  "source": "README Market Brief 2026-12-26"
+ },
+ "model": "claude-opus-5-5",
+ "recorded_at": "2026-12-27T10:39:12-05:00",
+ "links": [
+  {
+   "ticker": "TLN",
+   "type": "competitor",
+   "degree": 2,
+   "chain": [
+    "Amazon contracts all of Beaver Valley's output for 20 years",
+    "other PJM nuclear owners gain a signed reference for selling output to data centers"
+   ],
+   "expected": 1,
+   "exposure_source": "Talen Energy 10-K FY2025, Item 1: owns the Susquehanna nuclear plant and other generation in the PJM market"
+  },
+  {
+   "ticker": "BE",
+   "type": "substitute",
+   "degree": 3,
+   "chain": [
+    "Amazon takes a whole nuclear plant's output and the PJM auction comes up short",
+    "the mid-Atlantic grid cannot promise new data centers enough power soon",
+    "data-center builders buy on-site power generation instead of waiting"
+   ],
+   "expected": 1,
+   "exposure_source": "Bloom Energy 10-K FY2025, Item 1: solid oxide fuel cell systems for on-site power, including for data centers"
+  },
+  {
+   "ticker": "GNRC",
+   "type": "demand",
+   "degree": 3,
+   "chain": [
+    "the PJM capacity auction hits its cap and still comes up short",
+    "grid operators warn of tighter reserves and outage risk",
+    "homes and businesses buy standby generators"
+   ],
+   "expected": 1,
+   "exposure_source": "Generac 10-K FY2025, Item 1: residential and commercial standby generators and energy technology"
+  },
+  {
+   "ticker": "MYRG",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Amazon's deal and a short capacity auction show demand outrunning the grid",
+    "utilities and grid operators order new transmission and interconnection work",
+    "transmission line contractors win more construction work"
+   ],
+   "expected": 1,
+   "exposure_source": "MYR Group 10-K FY2025, Item 1: electrical transmission and distribution construction for utilities"
+  },
+  {
+   "ticker": "BWXT",
+   "type": "supplier",
+   "degree": 3,
+   "chain": [
+    "Amazon pays for 20 years of a nuclear plant's full output",
+    "nuclear owners invest in license extensions, uprates and new reactors",
+    "makers of nuclear components and fuel get more commercial work"
+   ],
+   "expected": 1,
+   "exposure_source": "BWX Technologies 10-K FY2025, Item 1: nuclear components, fuel and services for commercial nuclear power"
+  }
+ ]
+}
