@@ -1,5 +1,5 @@
 week: '2026-12-21'
-status: open
+status: closed
 positions:
 - ticker: VICI
   weight: 0.209
@@ -13,11 +13,13 @@ positions:
   stop_loss: 22.3
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 24.09000015258789
+  exit_date: '2026-12-24'
+  exit_reason: last_available
+  pnl_pct: 2.64
+  entry_price_adjusted: 23.469999313354492
+  return_basis: total_return_same_snapshot
 - ticker: TDG
   weight: 0.19899999999999998
   sponsor: Marky
@@ -30,11 +32,13 @@ positions:
   stop_loss: 1215.51
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 1298.2900390625
+  exit_date: '2026-12-24'
+  exit_reason: last_available
+  pnl_pct: 1.47
+  entry_price_adjusted: 1279.47998046875
+  return_basis: total_return_same_snapshot
 - ticker: AMT
   weight: 0.188
   sponsor: Ophelia
@@ -47,11 +51,13 @@ positions:
   stop_loss: 187.48
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 204.2899932861328
+  exit_date: '2026-12-24'
+  exit_reason: last_available
+  pnl_pct: 3.52
+  entry_price_adjusted: 197.35000610351562
+  return_basis: total_return_same_snapshot
 - ticker: HON
   weight: 0.131
   sponsor: Cecil
@@ -64,11 +70,13 @@ positions:
   stop_loss: 215.69
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 234.47999572753906
+  exit_date: '2026-12-24'
+  exit_reason: last_available
+  pnl_pct: 3.18
+  entry_price_adjusted: 227.25999450683594
+  return_basis: total_return_same_snapshot
 - ticker: NXPI
   weight: 0.121
   sponsor: Marky
@@ -81,11 +89,14 @@ positions:
   stop_loss: 258.3
   target: null
   direction: long
-  status: open
-  exit_price: null
-  exit_date: null
-  exit_reason: null
-  pnl_pct: null
+  status: closed
+  exit_price: 258.3049942016601
+  exit_date: '2026-12-22'
+  exit_reason: stop_loss
+  pnl_pct: -5.0
+  entry_price_adjusted: 271.8999938964844
+  stop_fill: stop_level
+  return_basis: total_return_same_snapshot
 spy_entry: 731.3400268554688
 spy_entry_source: open
 vix_at_entry: 17.39
@@ -94,3 +105,13 @@ fed_stance: Tightening. The FOMC hiked 25bp to 4.00-4.25% on 2026-12-09, unanimo
   policy.fed_stance = "Hike", policy.fed_funds_range; wiki/economic-calendar.md).
 total_weight: 0.848
 cash_weight: 0.15200000000000002
+spy_entry_adjusted: 731.3400268554688
+spy_return_basis: total_return_same_snapshot
+stops_fired:
+- NXPI
+weighted_return: 1.32
+spy_return: 1.22
+alpha: 0.1
+spy_exit: 740.22998046875
+close_date: '2026-12-25'
+hit_rate: 0.8
