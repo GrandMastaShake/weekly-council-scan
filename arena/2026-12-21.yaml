@@ -1,12 +1,14 @@
 week: '2026-12-21'
 lock: 2026-12-21 08:50 ET
 entry_date: '2026-12-21'
-exit_date: '2026-12-25'
-status: open
+exit_date: '2026-12-24'
+status: closed
 benchmark:
   ticker: SPY
   entry_price: 731.34
   entry_price_source: open
+  exit_price: 740.23
+  return_pct: 1.22
 players:
 - player: GrandMastaShake
   valid: true
@@ -15,28 +17,36 @@ players:
   picks:
   - ticker: NTSK
     weight: 0.08
-    entry_price: 38.5
+    entry_price: 38.71
     entry_price_source: open
+    exit_price: 40.01
+    return_pct: 3.36
   - ticker: MRNA
     weight: 0.08
-    entry_price: 243.5
+    entry_price: 243.47
     entry_price_source: open
+    exit_price: 250.86
+    return_pct: 3.04
   - ticker: S
     weight: 0.08
     entry_price: 34.47
     entry_price_source: open
+    exit_price: 34.57
+    return_pct: 0.29
   - ticker: HNGE
     weight: 0.08
     entry_price: 131.5
     entry_price_source: open
+    exit_price: 131.26
+    return_pct: -0.18
   - ticker: GKOS
     weight: 0.08
-    entry_price: 269.54
-    entry_price_source: close_open_rejected
-    open_rejected:
-      open: 267.35
-      high: 270.19
-      low: 268.01
+    entry_price: 267.35
+    entry_price_source: open
+    exit_price: 279.22
+    return_pct: 4.44
+  weekly_return_pct: 0.88
+  alpha_vs_spy_pct: -0.34
 - player: Umassalum
   valid: true
   total_weight: 0.55
@@ -46,39 +56,61 @@ players:
     weight: 0.05
     entry_price: 10.23
     entry_price_source: open
+    exit_price: 9.96
+    return_pct: -2.64
   - ticker: BTAL
     weight: 0.05
-    entry_price: 12.935
+    entry_price: 12.94
     entry_price_source: open
+    exit_price: 13.15
+    return_pct: 1.62
   - ticker: EPV
     weight: 0.05
-    entry_price: 19.99
+    entry_price: 19.7288
     entry_price_source: open
+    exit_price: 18.64
+    return_pct: -5.52
   - ticker: GGLS
     weight: 0.05
     entry_price: 65.83
     entry_price_source: open
+    exit_price: 66.192
+    return_pct: 0.55
   - ticker: LQD
     weight: 0.05
     entry_price: 102.99
     entry_price_source: open
+    exit_price: 103.04
+    return_pct: 0.05
   - ticker: METD
     weight: 0.05
     entry_price: 12.5
     entry_price_source: open
+    exit_price: 12.271
+    return_pct: -1.83
   - ticker: NFLX
     weight: 0.05
     entry_price: 61.88
     entry_price_source: open
+    exit_price: 65.59
+    return_pct: 6.0
   - ticker: PSQ
     weight: 0.05
-    entry_price: 26.66
+    entry_price: 26.3156
     entry_price_source: open
+    exit_price: 26.3
+    return_pct: -0.06
   - ticker: SPCX
     weight: 0.05
-    entry_price: 154.9
+    entry_price: 154.92
     entry_price_source: open
+    exit_price: 155.15
+    return_pct: 0.15
   - ticker: VIXY
     weight: 0.1
     entry_price: 18.14
     entry_price_source: open
+    exit_price: 17.51
+    return_pct: -3.47
+  weekly_return_pct: -0.43
+  alpha_vs_spy_pct: -1.65

@@ -17,7 +17,7 @@ Her first name (AMT) is booked, so there are two rejections this week, both towe
 
 Also mirrored here (not Ophelia's, logged for the same counterfactual): **CPT** (Cecil #3, score 81, conf 72.3) -- outranked; **GE** (Marky #3, score 81, conf 66.1) -- outranked. Blocked by the re-entry rule (the engine's first run, Shadow B): **ALL** (Cecil #1, score 94, conf 86.4), **PGR** (Cecil #2, 90, 78.1), **BIIB** (Marky #2, 84, 81.4). No `[sanity] DROP` lines this week: no proposed name inside the earnings blackout.
 
-counterfactual: to be computed (Monday 2026-12-28, date-pinned Mon 2026-12-21 close -> Thu 2026-12-24 close, the week's last session; the CCI / SBAC basket, and CPT / GE each, vs the official booked week).
+counterfactual (computed 2026-12-28, date-pinned Mon 2026-12-21 close -> Thu 2026-12-24 close, four sessions): **CCI +2.15%** ($89.96 -> $91.89), **SBAC +2.19%** ($188.45 -> $192.57); equal-weighted basket **+2.17%** vs the official booked week **+1.36%** on the same hold-to-Thursday basis (Tracker-measured from validated Monday opens on the adjusted snapshot, four sessions, last close Thu Dec 24: +1.32% vs SPY +1.22%, alpha +0.10%, hit rate 80%; one CORE stop fired, at the level (NXPI -5.00% on Tuesday Dec 22: open $260.99, low $257.68, stop $258.30, `stop_fill: stop_level`); AMT +3.52%, HON +3.18% (entry restated to $227.26 on the adjusted snapshot), VICI +2.64%, TDG +1.47%) -- **delta +0.80pp**. Mirrored names: **CPT +4.12%**, delta +2.76pp; **GE +3.12%**, delta +1.76pp. Blocked names: ALL +2.51%, PGR +2.65%, BIIB +2.37%. SPY +1.20% on the same basis.
 
 ---
 

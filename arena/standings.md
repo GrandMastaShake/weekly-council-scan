@@ -6,14 +6,16 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 
 | Player | Weeks | Avg Weekly Return | Avg Alpha vs SPY | Head-to-Head vs Council | Best Week |
 |---|---|---|---|---|---|
-| GrandMastaShake | 19 | -0.15% | +0.37% | 9-10 | +3.40% (2026-09-21) |
-| Umassalum | 17 | -1.61% | -1.13% | 9-8 | +2.52% (2026-08-03) |
-| 🏛️ The Council | 20 | -0.65% | -0.30% | -- | +2.47% (2026-11-23) |
+| GrandMastaShake | 20 | -0.10% | +0.34% | 9-11 | +3.40% (2026-09-21) |
+| Umassalum | 18 | -1.55% | -1.16% | 9-9 | +2.52% (2026-08-03) |
+| 🏛️ The Council | 21 | -0.56% | -0.28% | -- | +2.47% (2026-11-23) |
 
 ## Weekly Results
 
 | Week | Player | Weekly Return | Alpha vs SPY | Council Return | Week Winner |
 |---|---|---|---|---|---|
+| 2026-12-21 | GrandMastaShake | +0.88% | -0.34% | +1.32% | 🏆 The Council |
+| 2026-12-21 | Umassalum | -0.43% | -1.65% | +1.32% | 🏆 The Council |
 | 2026-12-14 | GrandMastaShake | +2.75% | -0.39% | -0.31% | 🏆 GrandMastaShake |
 | 2026-12-14 | Umassalum | -2.25% | -5.39% | -0.31% | 🏆 GrandMastaShake |
 | 2026-12-07 | GrandMastaShake | -3.30% | -0.60% | -2.69% | 🏆 Umassalum |
@@ -50,6 +52,8 @@ All-time leaderboard. Players are scored on weekly weighted return and alpha vs 
 | 2026-08-10 | GrandMastaShake | +1.83% | +1.35% | 0.00% (cash -- ENGINE ABORT) | 🏆 GrandMastaShake |
 | 2026-08-03 | Umassalum | +2.52% | -0.66% | -1.03% | 🏆 Umassalum |
 | 2026-07-27 | GrandMastaShake | +0.61% | +0.33% | -1.52% | 🏆 GrandMastaShake |
+
+**Basis note (2026-12-21, closed 2026-12-28):** every book is on the same basis -- validated Monday 2026-12-21 opens -> Thursday 2026-12-24 close, four sessions (a half day Thursday, markets closed Friday Dec 25; `arena_ingest.py --close` took Thursday as the week's last bar; SPY $731.34 -> $740.23, +1.22%, the Tracker's window identical). **The Council +1.32%, alpha +0.10%, wins the week** (AMT +3.52%, HON +3.18%, VICI +2.64%, TDG +1.47%; NXPI -5.00%, stopped Tuesday at its level; 84.8% invested). **GrandMastaShake +0.88%, alpha -0.34%** (GKOS +4.44%, NTSK +3.36%, MRNA +3.04%, S +0.29%, HNGE -0.18%; 40% invested; his record against the Council goes to 9-11). **Umassalum -0.43%, alpha -1.65%** (NFLX +6.00%, BTAL +1.62%, GGLS +0.55%, SPCX +0.15%, LQD +0.05%, PSQ -0.06%, METD -1.83%, AAPD -2.64%, VIXY -3.47% at a 10% weight, EPV -5.52%; 55% invested; his record against the Council goes to 9-9). Every pick priced this week; both players' totals are the script's own (`weekly_return_pct`). GKOS was locked on Monday's close ($269.54, `close_open_rejected`), as the lock file records. All-time averages are recomputed from the weekly rows: the Council's 21-week average return is -0.56%; its average alpha is -0.28% over the 20 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 
 **Basis note (2026-12-14, closed 2026-12-21):** every book is on the same basis -- validated Monday 2026-12-14 opens -> Friday 2026-12-18 close, five sessions, on the adjusted snapshot (SPY $705.25 adjusted from its $707.55 open -> $727.39, +3.14%; the Tracker's SPY window is identical). **GrandMastaShake +2.75%, alpha -0.39%, wins the week** (NTSK +18.56%, S +8.48%, MRNA +4.10%, GKOS +3.65%, BIIB -0.43%; 40% invested; his record against the Council goes to 9-10). **The Council -0.31%, alpha -3.45%** (CSCO +9.99%, MSI +1.67%, VICI -0.78%; RBLX -5.47% on a gap open Tuesday and HON -5.00% on a gap open Wednesday, both stopped; 82.2% invested; second of three). **Umassalum -2.25%, alpha -5.39%** (SPCX +6.36%, META +3.62%, BITI +1.96%, NFXS +0.87%, GLD -1.34%, GGLS -4.55%, BTAL -5.07%, PSQ -5.47%, SCO -6.98%, VIXY -11.93%; 65% entered; his record against the Council goes to 9-8). **Correction (2026-12-21): his entry read NFSX, a transposition of NFXS (Direxion Daily NFLX Bear 1X). No bar exists for NFSX, so the close left the pick unpriced and this table first scored its 5% as cash, at -2.29% / alpha -5.43%. On the owner's word the pick is scored as NFXS on the same basis as the rest ($23.72 Monday open -> $23.93 Friday close, +0.87%), which makes the week -2.25% / alpha -5.39%. The order of the three books and the head-to-head records do not change.** Entry prices on the adjusted snapshot differ from the lock-time lines by cents (NTSK $33.40 -> $33.14, META $687.08 -> $687.56, BIIB $300.00 -> $300.02). All-time averages are recomputed from the weekly rows: the Council's 20-week average return is -0.65%; its average alpha is -0.30% over the 19 booked weeks (2026-09-14 on its restated -0.92, the 2026-08-10 abort week excluded).
 
