@@ -18,6 +18,22 @@
 
 ## Entries
 
+### Week of 2026-12-28 -- MEASUREMENT ONLY: the book the ended re-entry block would have made (Shadow K, block kept); the official book is the engine's own five under the owner's ruling of 2026-12-22; no code change at STEP 00
+
+**Trigger:** STEP 2 check 7 asks for one entry in a week when a booked pick sits on a sector line that fired. ALL sits on XLF $56.03 and HCA on XLV $181.30, the lines that fired on Dec 10. Both funds closed back over them on Thursday Dec 24, a half day (XLF $56.10, XLV $181.48), and wiki/synthesis.md Section 5 has Marky's desk flat both, waiting for a regular-session close. By the reading the reports of 2026-11-23 through 2026-12-21 used (the block ends when the fund closes back over the fired line with its desk back in), both blocks would still have stood this morning. That reading is the scorer's, kept here so the measurement stays on one definition. Under the ruling nothing is blocked and this entry changes nothing in the book. Vote weights Cecil 33.0% / Ophelia 36.5% / Marky 30.5%.
+
+**Code update, recorded here because the spec asks for it:** STEP 00 compared 22 pipeline files with GitHub main (sha f8d8b48) and changed none. The real scan ran once, at about 08:28 ET. The block-kept book is a rerun of the same code on a copy of the state directory with every Financials and Healthcare name passed over at ranking, run after the Arena pin (08:50 ET); nothing was written to the real state.
+
+**Booked (official):** RBLX 21.7% / ALL 20.2% / HCA 18.1% / CSCO 12.3% / VICI 12.3% / cash 15.4%.
+
+**Shadow K (block kept):** RBLX 21.7% / VICI 19.7% / AMZN 17.7% / CSCO 12.3% / HON 12.3% / cash 16.3%. Engine proposals in that run: Cecil VICI / HON / EOG, Marky AMZN / DPZ / TDG, Ophelia RBLX / CSCO / META (unchanged).
+
+**Overlap:** RBLX and CSCO (both books, same weights); VICI (both, 12.3% official against 19.7% shadow); ALL and HCA (official only); AMZN and HON (Shadow K only).
+
+**Resolution:** to be computed 2027-01-04 (date-pinned Mon 2026-12-28 close -> Thu 2026-12-31 close, the week's last session; per-pick, the shadow, the official book on the same basis; XLC vs $110.59, XLF vs $54.05, XLV vs $172.85, XLK vs $160.45, XLRE vs $42.83; XLF vs $56.03 and XLV vs $181.30 for the old block, and Monday's closes vs $55.31 and $180.30; the 10Y vs 5.00% and 5.10%; VIX vs 22; SPY vs $737.04). **Three questions, written before the answers are known:** (1) Do ALL and HCA beat AMZN, HON and the extra VICI weight, a third week of the block costing money, or does the first week after the ruling go the other way? (2) Do XLF and XLV hold over $56.03 and $181.30 on regular sessions, or does Monday void Thursday's half-day closes? (3) RBLX, booked again thirteen days after its stop: does the -5% stop fire again, and does the name finish above or below it?
+
+---
+
 ### Week of 2026-12-21 -- RE-ENTRY BLOCK on XLF and XLV, second week (neither fund closed back over its line); the book is the engine rerun without Financials and Healthcare; 39.7% on the XLRE line into Wednesday's PCE; a four-session week; no code change at STEP 00
 
 **Trigger:** the Dec 14 block ends when a fund closes back over its fired line with its desk back in. XLF's best close last week was $54.91 against $56.03 and XLV's was $178.40 against $181.30; both desks are flat. The engine's first run (ALL, TDG, AMT, BIIB, PGR) therefore holds three blocked names (ALL, PGR on XLF; BIIB on XLV). Vote weights Cecil 32.3% / Ophelia 36.5% / Marky 31.1%.
