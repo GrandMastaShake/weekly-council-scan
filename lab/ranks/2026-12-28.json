@@ -1,0 +1,193 @@
+{
+ "week": "2026-12-28",
+ "recorded_at": "2026-12-28T08:50:17-05:00",
+ "model": "claude-fable-5-2",
+ "desks": {
+  "Cecil": [
+   {
+    "rank": 1,
+    "ticker": "VICI",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "ALL",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "HIG",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "TRV",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "PGR",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 6,
+    "ticker": "TROW",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "EOG",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "PSX",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "KEY",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "HON",
+    "p": 48,
+    "engine": false
+   }
+  ],
+  "Marky": [
+   {
+    "rank": 1,
+    "ticker": "HCA",
+    "p": 53,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "AMZN",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "V",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "DPZ",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 5,
+    "ticker": "BSX",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 6,
+    "ticker": "TDG",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "ZTS",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "IQV",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "IRM",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "CPRT",
+    "p": 48,
+    "engine": false
+   }
+  ],
+  "Ophelia": [
+   {
+    "rank": 1,
+    "ticker": "META",
+    "p": 52,
+    "engine": true
+   },
+   {
+    "rank": 2,
+    "ticker": "CSCO",
+    "p": 51,
+    "engine": true
+   },
+   {
+    "rank": 3,
+    "ticker": "NFLX",
+    "p": 51,
+    "engine": false
+   },
+   {
+    "rank": 4,
+    "ticker": "RBLX",
+    "p": 50,
+    "engine": true
+   },
+   {
+    "rank": 5,
+    "ticker": "AAPL",
+    "p": 50,
+    "engine": false
+   },
+   {
+    "rank": 6,
+    "ticker": "INTU",
+    "p": 49,
+    "engine": false
+   },
+   {
+    "rank": 7,
+    "ticker": "AVGO",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 8,
+    "ticker": "ANET",
+    "p": 48,
+    "engine": false
+   },
+   {
+    "rank": 9,
+    "ticker": "HPE",
+    "p": 47,
+    "engine": false
+   },
+   {
+    "rank": 10,
+    "ticker": "TEL",
+    "p": 47,
+    "engine": false
+   }
+  ]
+ }
+}
