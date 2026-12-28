@@ -1,41 +1,41 @@
 {
- "generated": "2026-12-21T12:19:47.829414-05:00",
- "latest": "2026-12-21",
- "scored_weeks": 2,
+ "generated": "2026-12-28T12:21:17.619312-05:00",
+ "latest": "2026-12-28",
+ "scored_weeks": 3,
  "waiting": [
-  "2026-12-21"
+  "2026-12-28"
  ],
  "late": [],
  "reads": [
   {
    "flag": "jumped",
    "pool": "council",
-   "split_weeks": 2,
-   "mean": 0.048943495285030815,
-   "nw_t": null,
-   "on": 3,
-   "off": 7,
-   "status": "too early (2 of 40 scored weeks)"
+   "split_weeks": 3,
+   "mean": 0.01825489142804473,
+   "nw_t": 1.0324540940971991,
+   "on": 4,
+   "off": 11,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "under200",
    "pool": "all",
-   "split_weeks": 2,
-   "mean": 0.019107610542382525,
-   "nw_t": null,
-   "on": 7,
-   "off": 27,
-   "status": "too early (2 of 40 scored weeks)"
+   "split_weeks": 3,
+   "mean": 0.010470044446680848,
+   "nw_t": 0.4225389681427895,
+   "on": 13,
+   "off": 39,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "heavy",
    "pool": "all",
-   "split_weeks": 2,
-   "mean": -0.031173983923410812,
-   "nw_t": null,
-   "on": 3,
-   "off": 33,
-   "status": "too early (2 of 40 scored weeks)"
+   "split_weeks": 3,
+   "mean": -0.013439510205182775,
+   "nw_t": -1.472085481486971,
+   "on": 4,
+   "off": 51,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "reported",
@@ -44,60 +44,60 @@
    "mean": null,
    "nw_t": null,
    "on": 0,
-   "off": 36,
-   "status": "too early (2 of 40 scored weeks)"
+   "off": 55,
+   "status": "too early (3 of 40 scored weeks)"
   }
  ],
  "others": [
   {
    "flag": "jumped",
    "pool": "arena",
-   "split_weeks": 2,
-   "mean": -0.04964102549020951,
-   "nw_t": null,
-   "on": 7,
-   "off": 19,
-   "status": "too early (2 of 40 scored weeks)"
+   "split_weeks": 3,
+   "mean": -0.029325386348571958,
+   "nw_t": -3.0620971087428304,
+   "on": 11,
+   "off": 29,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "jumped",
    "pool": "all",
-   "split_weeks": 2,
-   "mean": -0.020534355291352505,
-   "nw_t": null,
-   "on": 10,
-   "off": 26,
-   "status": "too early (2 of 40 scored weeks)"
+   "split_weeks": 3,
+   "mean": -0.014386156675147666,
+   "nw_t": -3.875713137653178,
+   "on": 15,
+   "off": 40,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "under200",
    "pool": "council",
-   "split_weeks": 1,
-   "mean": -0.030638211837763663,
+   "split_weeks": 2,
+   "mean": -0.01030175120181269,
    "nw_t": null,
-   "on": 1,
-   "off": 9,
-   "status": "too early (2 of 40 scored weeks)"
+   "on": 2,
+   "off": 13,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "under200",
    "pool": "arena",
-   "split_weeks": 2,
-   "mean": 0.010773365828562809,
-   "nw_t": null,
-   "on": 6,
-   "off": 18,
-   "status": "too early (2 of 40 scored weeks)"
+   "split_weeks": 3,
+   "mean": 0.004625352847659092,
+   "nw_t": 0.18046702140366774,
+   "on": 11,
+   "off": 26,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "heavy",
    "pool": "council",
-   "split_weeks": 2,
-   "mean": -0.021485497847196097,
-   "nw_t": null,
-   "on": 3,
-   "off": 7,
-   "status": "too early (2 of 40 scored weeks)"
+   "split_weeks": 3,
+   "mean": -0.010978762086751304,
+   "nw_t": -1.710042421894444,
+   "on": 4,
+   "off": 11,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "heavy",
@@ -106,8 +106,8 @@
    "mean": null,
    "nw_t": null,
    "on": 0,
-   "off": 26,
-   "status": "too early (2 of 40 scored weeks)"
+   "off": 40,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "reported",
@@ -116,8 +116,8 @@
    "mean": null,
    "nw_t": null,
    "on": 0,
-   "off": 10,
-   "status": "too early (2 of 40 scored weeks)"
+   "off": 15,
+   "status": "too early (3 of 40 scored weeks)"
   },
   {
    "flag": "reported",
@@ -126,19 +126,19 @@
    "mean": null,
    "nw_t": null,
    "on": 0,
-   "off": 26,
-   "status": "too early (2 of 40 scored weeks)"
+   "off": 40,
+   "status": "too early (3 of 40 scored weeks)"
   }
  ],
  "exposure": {
-  "weeks": 2,
-  "up_weeks": 1,
-  "alpha_up": -0.02199628040181173,
+  "weeks": 3,
+  "up_weeks": 2,
+  "alpha_up": -0.008440734512476972,
   "down_weeks": 1,
   "alpha_down": -0.013379376874015789,
-  "mean_beta": 0.47507185293430654,
-  "beta_adjusted": -0.02347762004014036,
-  "beta_adjusted_t": null
+  "mean_beta": 0.4754351918071565,
+  "beta_adjusted": -0.011824268975863368,
+  "beta_adjusted_t": -1.5602964827475294
  },
  "weeks": [
   {
@@ -168,12 +168,12 @@
     "jumped/arena": {
      "on": 3,
      "off": 10,
-     "d": -0.02938259583834016
+     "d": -0.02938260695698646
     },
     "under200/arena": {
      "on": 3,
      "off": 9,
-     "d": 0.11266638483810038
+     "d": 0.11266638854431581
     },
     "heavy/arena": {
      "on": 0,
@@ -188,17 +188,17 @@
     "jumped/all": {
      "on": 4,
      "off": 14,
-     "d": -0.004547322703786974
+     "d": -0.004547331042771699
     },
     "under200/all": {
      "on": 3,
      "off": 14,
-     "d": 0.1141688663954489
+     "d": 0.11416886877801596
     },
     "heavy/all": {
      "on": 2,
      "off": 16,
-     "d": -0.02900348994784477
+     "d": -0.029003487863098587
     },
     "reported/all": {
      "on": 0,
@@ -244,12 +244,12 @@
     "jumped/arena": {
      "on": 4,
      "off": 9,
-     "d": -0.06989945514207886
+     "d": -0.06989945517772281
     },
     "under200/arena": {
      "on": 3,
      "off": 9,
-     "d": -0.09111965318097476
+     "d": -0.0911196532166187
     },
     "heavy/arena": {
      "on": 0,
@@ -264,17 +264,17 @@
     "jumped/all": {
      "on": 6,
      "off": 12,
-     "d": -0.03652138787891804
+     "d": -0.036521387905651
     },
     "under200/all": {
      "on": 4,
      "off": 13,
-     "d": -0.07595364531068385
+     "d": -0.07595364533536043
     },
     "heavy/all": {
      "on": 1,
      "off": 17,
-     "d": -0.033344477898976856
+     "d": -0.033344477917847185
     },
     "reported/all": {
      "on": 0,
@@ -292,6 +292,82 @@
    "council_beta": 0.7128850866024885,
    "council_invested": 0.822,
    "council_beta_adjusted": -0.012983127294137522
+  },
+  {
+   "W": "2026-12-21",
+   "spy": 0.012155704989244454,
+   "diff": {
+    "jumped/council": {
+     "on": 1,
+     "off": 4,
+     "d": -0.04312231628592744
+    },
+    "under200/council": {
+     "on": 1,
+     "off": 4,
+     "d": 0.010034709434138284
+    },
+    "heavy/council": {
+     "on": 1,
+     "off": 4,
+     "d": 0.010034709434138284
+    },
+    "reported/council": {
+     "on": 0,
+     "off": 5,
+     "d": null
+    },
+    "jumped/arena": {
+     "on": 4,
+     "off": 10,
+     "d": 0.011305903088993397
+    },
+    "under200/arena": {
+     "on": 5,
+     "off": 8,
+     "d": -0.007670676784719825
+    },
+    "heavy/arena": {
+     "on": 0,
+     "off": 14,
+     "d": null
+    },
+    "reported/arena": {
+     "on": 0,
+     "off": 14,
+     "d": null
+    },
+    "jumped/all": {
+     "on": 5,
+     "off": 14,
+     "d": -0.002089751077020297
+    },
+    "under200/all": {
+     "on": 6,
+     "off": 12,
+     "d": -0.0068050901026129864
+    },
+    "heavy/all": {
+     "on": 1,
+     "off": 18,
+     "d": 0.022029435165397442
+    },
+    "reported/all": {
+     "on": 0,
+     "off": 19,
+     "d": null
+    }
+   },
+   "positions": {
+    "council": 5,
+    "arena": 15,
+    "all": 20
+   },
+   "council_return": 0.01727051636610224,
+   "council_alpha": 0.005114811376857785,
+   "council_beta": 0.4761618695528565,
+   "council_invested": 0.848,
+   "council_beta_adjusted": 0.011482433152690614
   }
  ]
 }

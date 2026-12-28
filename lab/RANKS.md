@@ -4,22 +4,22 @@ Each desk's ranked ten with a probability of beating SPY, written before Monday'
 Friday's close (Pass 34 B). `lab/forward_ranks.py` regenerates this page each Monday; edits by hand are
 overwritten. Nothing reads the ranks but this scorer.
 
-Scored weeks: 4. Waiting on their close: 1. Late or edited after the open (not scored): 0.
+Scored weeks: 5. Waiting on their close: 1. Late or edited after the open (not scored): 0.
 
-## Model: claude-fable-5-2 (3 weeks)
+## Model: claude-fable-5-2 (4 weeks)
 
 | Desk | Weeks | Mean rank IC (t) | Brier | Brier skill | Mean p | Beat SPY | Ranks 1-5 | Ranks 6-10 | 1-5 minus 6-10 (t) | Engine names | Added names |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Cecil | 3 | -0.15 (-0.37) | 0.247 | +0.01 | 51% | 48% | -0.65% | -0.42% | -0.23% (-0.23) | -1.35% | -0.16% |
-| Marky | 3 | -0.12 (-3.66) | 0.246 | +0.02 | 52% | 62% | -0.06% | +0.33% | -0.39% (-0.39) | -0.41% | +0.33% |
-| Ophelia | 3 | +0.12 (+0.80) | 0.242 | +0.03 | 51% | 67% | +1.16% | +0.16% | +1.00% (+3.41) | +1.32% | +0.37% |
-| pooled | 3 | +0.01 (+0.04) | 0.245 | +0.02 | 51% | 59% | +0.21% | +0.03% | +0.18% (+0.33) | -0.15% | +0.22% |
+| Cecil | 4 | -0.05 (-0.17) | 0.247 | +0.01 | 51% | 59% | +0.02% | -0.09% | +0.11% (+0.14) | -0.38% | +0.14% |
+| Marky | 4 | -0.03 (-0.30) | 0.246 | +0.01 | 51% | 63% | +0.08% | -0.34% | +0.42% (+0.39) | -0.16% | -0.23% |
+| Ophelia | 4 | -0.10 (-0.40) | 0.246 | +0.02 | 51% | 75% | +1.16% | +0.86% | +0.30% (+0.41) | +1.44% | +0.83% |
+| pooled | 4 | -0.04 (-0.31) | 0.246 | +0.01 | 51% | 66% | +0.48% | +0.15% | +0.33% (+0.79) | +0.30% | +0.31% |
 
 Calibration, all desks:
 
 | p | Names | Mean p | Beat SPY |
 |---|---|---|---|
-| 45-54 | 87 | 51% | 59% |
+| 45-54 | 116 | 51% | 66% |
 | 55-64 | 1 | 55% | 100% |
 
 | Week | SPY | Cecil IC / skill / 1-5 minus 6-10 | Marky IC / skill / 1-5 minus 6-10 | Ophelia IC / skill / 1-5 minus 6-10 |
@@ -27,6 +27,7 @@ Calibration, all desks:
 | 2026-11-23 | +0.55% | +0.65 / +0.09 / +1.68% | -0.19 / +0.06 / -0.64% | -0.02 / +0.07 / +0.51% |
 | 2026-11-30 | -0.51% | -0.71 / -0.03 / -1.60% | -0.10 / -0.00 / -1.98% | -0.04 / +0.02 / +0.96% |
 | 2026-12-07 | -2.70% | -0.40 / -0.02 / -0.76% | -0.08 / -0.02 / +1.46% | +0.42 / +0.01 / +1.52% |
+| 2026-12-21 | +1.22% | +0.25 / +0.01 / +1.12% | +0.25 / +0.01 / +2.85% | -0.75 / -0.03 / -1.80% |
 
 ## Model: claude-sonnet-5-5 (1 weeks)
 

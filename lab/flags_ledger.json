@@ -720,6 +720,228 @@
    "empty_price_tickers": [
     "GKOS"
    ]
+  },
+  {
+   "W": "2026-12-28",
+   "logged_at": "2026-12-28T12:21:17.619312-05:00",
+   "late": false,
+   "council": [
+    {
+     "t": "RBLX",
+     "w": 0.217,
+     "beta": 1.4932685931383003,
+     "r5": 0.08575821160511121,
+     "vs200": 0.5375959250085927,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": true,
+     "reported": false
+    },
+    {
+     "t": "ALL",
+     "w": 0.20199999999999999,
+     "beta": 0.014682235132109698,
+     "r5": 0.04881528647608757,
+     "vs200": 0.1120477047485573,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": true,
+     "reported": false
+    },
+    {
+     "t": "HCA",
+     "w": 0.18100000000000002,
+     "beta": 0.20043693836075563,
+     "r5": 0.06568111989729641,
+     "vs200": 0.17688755908658815,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "CSCO",
+     "w": 0.12300000000000001,
+     "beta": 1.4770005906075911,
+     "r5": 0.06396737285378351,
+     "vs200": 0.25469110150875895,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "VICI",
+     "w": 0.12300000000000001,
+     "unpriced": true
+    }
+   ],
+   "arena": [
+    {
+     "t": "NTSK",
+     "w": 0.08,
+     "beta": 1.4650414928373223,
+     "r5": 0.11015530813417485,
+     "vs200": 1.450905972308901,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "S",
+     "w": 0.08,
+     "beta": 1.1513464563130362,
+     "r5": 0.07829064922075357,
+     "vs200": 0.711987867506144,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "GKOS",
+     "w": 0.08,
+     "beta": 0.7625119254779614,
+     "r5": 0.06491223577912342,
+     "vs200": 0.6655775443349106,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "MRNA",
+     "w": 0.08,
+     "beta": 1.8928732468873715,
+     "r5": 0.036397428000485954,
+     "vs200": 1.0508447763548787,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "TRGP",
+     "w": 0.08,
+     "beta": 0.4289750299577741,
+     "r5": 0.05887854541459925,
+     "vs200": 0.16001233918992708,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "AMZN",
+     "w": 0.05,
+     "beta": 1.0692292870475741,
+     "r5": 0.05697104882459736,
+     "vs200": 0.09295625709762967,
+     "reported_on": null,
+     "jumped": true,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "BTAL",
+     "w": 0.05,
+     "beta": -0.878348587349754,
+     "r5": 0.012317155522038714,
+     "vs200": 0.04873211941421052,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "GGLS",
+     "w": 0.05,
+     "beta": -1.1598539753142927,
+     "r5": -0.043744579955656504,
+     "vs200": 0.0852787069219807,
+     "reported_on": null,
+     "jumped": false,
+     "under200": false,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "LQD",
+     "w": 0.05,
+     "beta": -0.024360939910950685,
+     "r5": 0.0004952228221195565,
+     "vs200": -0.008636597487248765,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "NFLX",
+     "w": 0.05,
+     "beta": 0.5786245899269529,
+     "r5": 0.08449068839833118,
+     "vs200": -0.14784155309509106,
+     "reported_on": null,
+     "jumped": true,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "PSQ",
+     "w": 0.1,
+     "beta": -1.4207164711779396,
+     "r5": -0.020432372281866673,
+     "vs200": -0.001423731374018633,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "SPXU",
+     "w": 0.1,
+     "beta": -2.9675232089881183,
+     "r5": -0.09074786366190635,
+     "vs200": -0.06196883457570301,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    },
+    {
+     "t": "VIXY",
+     "w": 0.15,
+     "beta": -4.444757835724647,
+     "r5": -0.10020549575188553,
+     "vs200": -0.2126993180730926,
+     "reported_on": null,
+     "jumped": false,
+     "under200": true,
+     "heavy": false,
+     "reported": false
+    }
+   ],
+   "council_beta": null,
+   "empty_price_tickers": [
+    "VICI"
+   ]
   }
  ]
 }

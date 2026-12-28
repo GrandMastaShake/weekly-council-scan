@@ -23,10 +23,10 @@
      "exposure_source": "Talen Energy 10-K FY2025, Item 1: independent power producer whose fleet includes the Susquehanna nuclear plant; serves data center demand",
      "member": false,
      "bench": "IWM",
-     "runup": null,
+     "runup": -0.04991710866700272,
      "priced": false,
-     "signed_5": NaN,
-     "signed_20": NaN
+     "signed_5": 0.03653912528591452,
+     "signed_20": 0.08731214577115887
     },
     {
      "ticker": "LEU",
@@ -40,10 +40,7 @@
      "exposure_source": "Centrus Energy 10-K FY2025, Item 1: supplies low-enriched uranium to nuclear utilities",
      "member": false,
      "bench": "IWM",
-     "runup": null,
-     "priced": false,
-     "signed_5": NaN,
-     "signed_20": NaN
+     "no_data": true
     },
     {
      "ticker": "CENX",
@@ -57,10 +54,10 @@
      "exposure_source": "Century Aluminum 10-K FY2025, Item 1: its Kentucky smelters run on market-based power contracts",
      "member": false,
      "bench": "IWM",
-     "runup": null,
+     "runup": -0.020517339107533172,
      "priced": false,
-     "signed_5": NaN,
-     "signed_20": NaN
+     "signed_5": 0.08319854489708178,
+     "signed_20": 0.19779453534535452
     },
     {
      "ticker": "MIR",
@@ -75,10 +72,10 @@
      "exposure_source": "Mirion Technologies 10-K FY2025, Item 1: Nuclear & Safety solutions are in more than 98% of nuclear power plants globally",
      "member": false,
      "bench": "IWM",
-     "runup": null,
+     "runup": -0.03094345782926844,
      "priced": false,
-     "signed_5": NaN,
-     "signed_20": NaN
+     "signed_5": 0.02253734502368565,
+     "signed_20": 0.11795687170732261
     },
     {
      "ticker": "MSEX",
@@ -92,10 +89,10 @@
      "exposure_source": "Middlesex Water 10-K FY2025, Item 1: owns and operates regulated water utility and wastewater systems in New Jersey and Delaware",
      "member": false,
      "bench": "IWM",
-     "runup": null,
+     "runup": 0.022902438834510486,
      "priced": false,
-     "signed_5": NaN,
-     "signed_20": NaN
+     "signed_5": 0.026481736054573823,
+     "signed_20": 0.07669823026373324
     }
    ]
   },
@@ -503,7 +500,7 @@
      "runup": 0.09248231159097908,
      "priced": true,
      "signed_5": -0.0029028364480776503,
-     "signed_20": null
+     "signed_20": 0.02482154004983439
     },
     {
      "ticker": "TXRH",
@@ -520,7 +517,7 @@
      "runup": 0.032773668030346426,
      "priced": false,
      "signed_5": -0.017857757739601077,
-     "signed_20": null
+     "signed_20": -0.0008199257842231855
     },
     {
      "ticker": "ELAN",
@@ -538,7 +535,7 @@
      "runup": 0.0365776424515738,
      "priced": true,
      "signed_5": -0.032577086397968746,
-     "signed_20": null
+     "signed_20": 0.023755439719537863
     }
    ]
   },
@@ -572,7 +569,7 @@
      "runup": -0.008638358069756658,
      "priced": false,
      "signed_5": 0.04654357155510658,
-     "signed_20": null
+     "signed_20": 0.16625004656138198
     },
     {
      "ticker": "LEG",
@@ -603,7 +600,7 @@
      "runup": -0.008116648565374196,
      "priced": false,
      "signed_5": -0.02584095123647545,
-     "signed_20": null
+     "signed_20": 0.11397275509557814
     }
    ]
   },
@@ -634,7 +631,7 @@
      "runup": -0.018850058947660342,
      "priced": false,
      "signed_5": -0.007875967319949773,
-     "signed_20": null
+     "signed_20": -0.08949744568617335
     },
     {
      "ticker": "TW",
@@ -651,7 +648,7 @@
      "runup": 0.02580400284244344,
      "priced": false,
      "signed_5": -0.012253170756844733,
-     "signed_20": null
+     "signed_20": -0.011192416488310153
     },
     {
      "ticker": "FHI",
@@ -668,7 +665,7 @@
      "runup": 0.0068275004275286655,
      "priced": false,
      "signed_5": -0.0020964478861535962,
-     "signed_20": null
+     "signed_20": -0.01817293584782853
     },
     {
      "ticker": "EVR",
@@ -685,7 +682,7 @@
      "runup": -0.019214140322321605,
      "priced": false,
      "signed_5": 0.016966299885606162,
-     "signed_20": null
+     "signed_20": 0.055574500538753235
     },
     {
      "ticker": "CG",
@@ -703,7 +700,7 @@
      "runup": -0.015530518963103312,
      "priced": false,
      "signed_5": -0.044585692406213795,
-     "signed_20": null
+     "signed_20": 0.007250962809858041
     }
    ]
   },
@@ -818,7 +815,7 @@
      "runup": 0.008801776945871143,
      "priced": false,
      "signed_5": -0.053576908383932365,
-     "signed_20": null
+     "signed_20": -0.12192717344079962
     },
     {
      "ticker": "AGL",
@@ -835,7 +832,7 @@
      "runup": 0.0370699271082503,
      "priced": false,
      "signed_5": -0.0013095217677445703,
-     "signed_20": null
+     "signed_20": -0.15681978562752885
     },
     {
      "ticker": "EHTH",
@@ -853,7 +850,7 @@
      "runup": 0.058213530899437704,
      "priced": false,
      "signed_5": 0.08555950393168787,
-     "signed_20": null
+     "signed_20": 0.32419137396700903
     }
    ]
   },
@@ -971,7 +968,7 @@
      "runup": 0.03632282835389333,
      "priced": true,
      "signed_5": -0.020697990725977666,
-     "signed_20": null
+     "signed_20": 0.017538572013584552
     },
     {
      "ticker": "NWN",
@@ -988,7 +985,7 @@
      "runup": 0.0321345134158485,
      "priced": true,
      "signed_5": -0.025079401759629194,
-     "signed_20": null
+     "signed_20": -0.0784175908152337
     },
     {
      "ticker": "SLGN",
@@ -1006,7 +1003,7 @@
      "runup": 0.02353075941709637,
      "priced": false,
      "signed_5": 0.034746428199289525,
-     "signed_20": null
+     "signed_20": -0.05973695918348276
     },
     {
      "ticker": "MBUU",
@@ -1024,7 +1021,7 @@
      "runup": -0.006744385670452102,
      "priced": false,
      "signed_5": -0.00622896235764081,
-     "signed_20": null
+     "signed_20": -0.025789899475020528
     }
    ]
   },
@@ -2387,9 +2384,9 @@
      "exposure_source": "EchoStar 10-K FY2025, Item 1 and Note on spectrum sale: sold spectrum licenses to SpaceX for cash and SpaceX stock",
      "member": false,
      "bench": "IWM",
-     "runup": -0.017308661301480233,
+     "runup": -0.01730844668537601,
      "priced": false,
-     "signed_5": -0.07734675974143856,
+     "signed_5": -0.07734662317087326,
      "signed_20": null
     },
     {
@@ -2436,7 +2433,12 @@
   "2026-12-18_housing-starts-permits-fall",
   "2026-12-18_nike-low-brands-lose-shoppers",
   "2026-12-18_oil-war-premium-came-back",
-  "2026-12-18_oracle-funds-ai-buildout"
+  "2026-12-18_oracle-funds-ai-buildout",
+  "2026-12-25_amazon-buys-nuclear-plant-power",
+  "2026-12-25_confidence-falls-holiday-spending-rises",
+  "2026-12-25_congress-passes-chip-export-law",
+  "2026-12-25_new-home-sales-factory-orders-fall",
+  "2026-12-25_ten-year-yield-back-over-five"
  ],
  "late": []
 }

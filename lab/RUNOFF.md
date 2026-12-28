@@ -6,39 +6,39 @@ the numbers are the link's return over its benchmark (SPY for S&P 500 names, IWM
 open after the map was committed, signed by that expectation. `lab/forward_runoff.py` regenerates this page;
 edits by hand are overwritten.
 
-Maps scored: 33. Waiting on their window: 7. Not scored (invalid, uncommitted or edited after entry): 0.
+Maps scored: 33. Waiting on their window: 12. Not scored (invalid, uncommitted or edited after entry): 0.
 
 | Group | 5 sessions: mean (t) | links / triggers | 20 sessions: mean (t) | links / triggers |
 |---|---|---|---|---|
-| **Two or more steps out (decisive)** | -- (-1.56) | 60 / 20 | -- (--) | 13 / 3 |
-| One step (the obvious name) | -- (-1.45) | 8 / 8 | -- (--) | 2 / 2 |
-| Two steps | -- (-1.98) | 36 / 19 | -- (--) | 8 / 3 |
-| Three or four steps | -- (+0.01) | 24 / 14 | -- (--) | 5 / 3 |
-| Two or more steps, story triggers | -- (-1.03) | 45 / 12 | -- (--) | 13 / 3 |
-| Two or more steps, stock triggers | -1.39% (-1.14) | 15 / 8 | -- (--) | 0 / 0 |
-| Two or more steps, expected to outperform (buys) | -- (-0.23) | 32 / 13 | -- (--) | 10 / 3 |
-| Two or more steps, expected to underperform (avoids) | -- (-0.25) | 28 / 17 | -- (--) | 3 / 2 |
-| Two or more steps, outside the S&P 500 | -- (-1.06) | 57 / 20 | -- (--) | 11 / 3 |
+| **Two or more steps out (decisive)** | -0.95% (-1.19) | 59 / 20 | +4.28% (+1.69) | 26 / 8 |
+| One step (the obvious name) | -4.76% (-1.27) | 8 / 8 | +0.72% (+0.13) | 5 / 5 |
+| Two steps | -1.87% (-1.60) | 35 / 19 | +1.58% (+0.48) | 16 / 8 |
+| Three or four steps | +0.18% (+0.11) | 24 / 14 | +6.74% (+1.22) | 10 / 7 |
+| Two or more steps, story triggers | -0.65% (-0.60) | 44 / 12 | +3.62% (+1.15) | 23 / 6 |
+| Two or more steps, stock triggers | -1.39% (-1.14) | 15 / 8 | +6.27% (--) | 3 / 2 |
+| Two or more steps, expected to outperform (buys) | -0.20% (-0.12) | 31 / 13 | +0.64% (+0.27) | 16 / 6 |
+| Two or more steps, expected to underperform (avoids) | +0.24% (+0.21) | 28 / 17 | +8.26% (+2.53) | 10 / 7 |
+| Two or more steps, outside the S&P 500 | -0.64% (-0.75) | 56 / 20 | +4.85% (+1.75) | 24 / 8 |
 | Two or more steps, S&P 500 names | -8.61% (--) | 3 / 2 | +2.99% (--) | 2 / 1 |
-| Two or more steps, no run-up before entry | -- (+0.26) | 48 / 20 | -- (--) | 11 / 3 |
-| Two or more steps, already run 3% its way | -5.42% (-3.13) | 12 / 9 | +17.77% (--) | 2 / 1 |
+| Two or more steps, no run-up before entry | +0.41% (+0.54) | 47 / 20 | +3.39% (+1.37) | 21 / 8 |
+| Two or more steps, already run 3% its way | -5.42% (-3.13) | 12 / 9 | +5.70% (+0.91) | 5 / 3 |
 
 Means are over triggers (each trigger is the mean of its links); t is over triggers.
 
 | Trigger | Day | Entry | Sessions from the story | Links (steps) | Signed, 5 sessions | Signed, 20 sessions |
 |---|---|---|---|---|---|---|
-| defensives-staples-utilities-breakout | 2026-11-13 | 2026-11-17 | 2 | TLN (1), LEU (2), CENX (2), MIR (3), MSEX (2) | -- | -- |
+| defensives-staples-utilities-breakout | 2026-11-13 | 2026-11-17 | 2 | TLN (1), LEU (2), CENX (2), MIR (3), MSEX (2) | +4.22% | +11.99% |
 | hot-cpi-december-hike | 2026-11-13 | 2026-11-17 | 2 | LPLA (2), PCTY (2), CACC (2), GO (3), EZPW (3) | -- | -- |
 | iran-tension-tankers-hit | 2026-11-13 | 2026-11-17 | 2 | INSW (2), KTOS (2), VG (3), LXU (3) | -7.27% | -4.80% |
 | nvidia-ceo-huang-resigns | 2026-11-13 | 2026-11-17 | 2 | AMD (1), MRVL (2), TER (2), CRWV (2), SANM (3), APLD (3) | -0.78% | +6.19% |
 | ten-year-yield-crosses-five | 2026-11-13 | 2026-11-17 | 2 | ORC (2), BOH (2), STC (3), FND (3), FG (3) | -- | -- |
-| TSN up | 2026-11-16 | 2026-11-23 | 5 | PPC (1), TXRH (2), ELAN (3) | -1.78% | -- |
-| WSM down | 2026-11-19 | 2026-11-23 | 2 | ARHS (1), LEG (2), HOFT (2) | +1.04% | -- |
-| fear-came-back-vix-doubles | 2026-11-20 | 2026-11-23 | 1 | VIRT (2), TW (2), FHI (2), EVR (2), CG (3) | -1.00% | -- |
+| TSN up | 2026-11-16 | 2026-11-23 | 5 | PPC (1), TXRH (2), ELAN (3) | -1.78% | +1.59% |
+| WSM down | 2026-11-19 | 2026-11-23 | 2 | ARHS (1), LEG (2), HOFT (2) | +1.04% | +14.01% |
+| fear-came-back-vix-doubles | 2026-11-20 | 2026-11-23 | 1 | VIRT (2), TW (2), FHI (2), EVR (2), CG (3) | -1.00% | -1.12% |
 | fed-december-hike-factories-slow | 2026-11-20 | 2026-11-23 | 1 | SNEX (2), KMT (2), TBI (2), ARCB (3), FIVE (2) | -- | -- |
-| medicare-audits-hit-insurers | 2026-11-20 | 2026-11-23 | 1 | ALHC (1), AGL (2), EHTH (3) | +1.02% | -- |
+| medicare-audits-hit-insurers | 2026-11-20 | 2026-11-23 | 1 | ALHC (1), AGL (2), EHTH (3) | +1.02% | +1.51% |
 | nvidia-beat-then-probe-reports | 2026-11-20 | 2026-11-23 | 1 | FCN (2), SMCI (2), STRL (3), MOD (3), HPQ (3) | -- | -- |
-| plain-beat-fancy-staples-hold | 2026-11-20 | 2026-11-23 | 1 | SENEA (2), NWN (2), SLGN (3), MBUU (3) | -0.43% | -- |
+| plain-beat-fancy-staples-hold | 2026-11-20 | 2026-11-23 | 1 | SENEA (2), NWN (2), SLGN (3), MBUU (3) | -0.43% | -3.66% |
 | HPE up | 2026-11-23 | 2026-11-30 | 4 | SANM (2), AAOI (3) | -1.97% | -- |
 | ADI down | 2026-11-24 | 2026-11-30 | 3 | VSH (1), ACLS (3), COHU (3) | -3.98% | -- |
 | houthi-strikes-saudi-refineries | 2026-11-27 | 2026-11-30 | 1 | PBF (3), STNG (2), JBLU (3) | -0.08% | -- |

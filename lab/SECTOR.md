@@ -4,7 +4,7 @@ Which sectors the booked names sat in, scored against SPY after each week closes
 Lab only: no book changes, no desk reads this, and it is not advice. `lab/forward_sector.py` rewrites this page from
 the closed weeks in `portfolio/history/` and daily bars; there is no ledger, and edits by hand are overwritten.
 
-Last run: 2026-12-21 22:13. Scored weeks, from the week of 2026-12-28: **0**; held: 0.
+Last run: 2026-12-28 12:22. Scored weeks, from the week of 2026-12-28: **0**; held: 0.
 
 Nothing is read before 40 scored weeks. Until then the numbers below show direction, not proof.
 

@@ -4,7 +4,7 @@ The official book beside the same book with its idle money in SPY, scored after 
 Lab only: no book changes, no desk reads this, and it is not advice. `lab/forward_idle.py` rewrites this page from
 the closed weeks in `portfolio/history/` and SPY's daily bars; there is no ledger, and edits by hand are overwritten.
 
-Last run: 2026-12-21 22:13. Scored weeks, from the week of 2026-12-28: **0**.
+Last run: 2026-12-28 12:22. Scored weeks, from the week of 2026-12-28: **0**.
 
 Nothing is read before 40 scored weeks. Until then the numbers below show direction, not proof.
 
