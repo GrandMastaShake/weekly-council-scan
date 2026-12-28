@@ -3,7 +3,17 @@
 Five names picked each weekend with no data after the Saturday feed, kept beside the Council's five (lab Pass 67).
 Lab only: not the Council's picks and not advice. Never booked, never in the Arena.
 
-Scored weeks so far: **2**. Nothing is read before 40.
+Scored weeks so far: **3**. Nothing is read before 40.
+
+## Week of 2026-12-28
+
+- **GOOGL** (Marky): Closed over its 50-day for the first time since Oct 15, in XLC, a fund Marky's desk holds long (communication-services page, synthesis posture).
+- **NEE** (Ophelia): The largest weight in XLU, which rose all four sessions and closed back over its 50- and 200-day while PJM's capacity auction cleared at the cap again (utilities page).
+- **ALL** (Cecil): Cecil's first name in the first run, blocked only by the XLF line, and the synthesis has XLF one regular-session close from re-entry (Cecil journal, synthesis).
+- **DUK** (Cecil): A 3.4% yield at 18 times earnings, up 2.92% in a week when every name on the utilities page rose (utilities page).
+- **META** (Marky): Rose 3.4% to its highest close since Oct 14, moving with the other platforms in XLC, a fund Marky's desk holds long (communication-services page).
+
+Logged 2026-12-28T00:48:45-05:00.
 
 ## Week of 2026-12-21
 

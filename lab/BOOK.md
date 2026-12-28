@@ -5,20 +5,20 @@ Orders are written on Friday's close and filled at Monday's open; 0.10% a side i
 
 | Book | Weeks | Value (from 100) | Return | SPY over the same weeks | Largest drawdown | Names | Cash |
 |---|---|---|---|---|---|---|---|
-| cap of three | 5 | 100.00 | +0.0% | +5.4% | 0.0% | 0 | 100% |
-| cap of three, pause of eight weeks | 5 | 100.00 | +0.0% | +5.4% | 0.0% | 0 | 100% |
+| cap of three | 6 | 100.00 | +0.0% | +7.3% | 0.0% | 0 | 100% |
+| cap of three, pause of eight weeks | 6 | 100.00 | +0.0% | +7.3% | 0.0% | 0 | 100% |
 
 ## cap of three
 
 No holdings yet.
 
-Orders for the open of 2026-12-21 (decided on 2026-12-18): sell nothing; buy nothing (cold market).
+Orders for the open of 2026-12-28 (decided on 2026-12-25): sell nothing; buy NTSK, S, PANW, GKOS, MRNA, BIIB, TRGP, CPAY, VLO, CHTR.
 
 ## cap of three, pause of eight weeks
 
 No holdings yet.
 
-Orders for the open of 2026-12-21 (decided on 2026-12-18): sell nothing; buy nothing (cold market).
+Orders for the open of 2026-12-28 (decided on 2026-12-25): sell nothing; buy NTSK, S, PANW, GKOS, MRNA, BIIB, TRGP, CPAY, VLO, CHTR.
 
-Week ending 2026-12-18: 70 names on the screen; market cold; highest trend strength: NTSK, MRNA, S, HNGE, GKOS, PANW, KYMR, BIIB, CBOE, CPAY.
+Week ending 2026-12-25: 74 names on the screen; market not cold; highest trend strength: NTSK, S, PANW, GKOS, MRNA, BIIB, CSCO, CDW, TRGP, CPAY.
 

@@ -130,5 +130,38 @@
   ],
   "logged": "2026-12-20T22:38:42-05:00",
   "late": false
+ },
+ {
+  "friday": "2026-12-25",
+  "applies_to_week_of": "2026-12-28",
+  "names": [
+   {
+    "ticker": "GOOGL",
+    "desk": "Marky",
+    "reason": "Closed over its 50-day for the first time since Oct 15, in XLC, a fund Marky's desk holds long (communication-services page, synthesis posture)."
+   },
+   {
+    "ticker": "NEE",
+    "desk": "Ophelia",
+    "reason": "The largest weight in XLU, which rose all four sessions and closed back over its 50- and 200-day while PJM's capacity auction cleared at the cap again (utilities page)."
+   },
+   {
+    "ticker": "ALL",
+    "desk": "Cecil",
+    "reason": "Cecil's first name in the first run, blocked only by the XLF line, and the synthesis has XLF one regular-session close from re-entry (Cecil journal, synthesis)."
+   },
+   {
+    "ticker": "DUK",
+    "desk": "Cecil",
+    "reason": "A 3.4% yield at 18 times earnings, up 2.92% in a week when every name on the utilities page rose (utilities page)."
+   },
+   {
+    "ticker": "META",
+    "desk": "Marky",
+    "reason": "Rose 3.4% to its highest close since Oct 14, moving with the other platforms in XLC, a fund Marky's desk holds long (communication-services page)."
+   }
+  ],
+  "logged": "2026-12-28T00:48:45-05:00",
+  "late": false
  }
 ]

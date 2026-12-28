@@ -77,6 +77,21 @@
     "canary": "HIGH CAUTION",
     "posture": "Bills first at 4.29%."
    }
+  },
+  {
+   "friday": "2026-12-25",
+   "applies_to_week_of": "2026-12-28",
+   "flags_up": 3,
+   "call": "defensive",
+   "issue": 296,
+   "heading": "Flag status: 3 raised (was 3, different mix) - Council Review",
+   "carried": false,
+   "logged": "2026-12-28T00:48:00",
+   "late": false,
+   "context_not_scored": {
+    "canary": "HIGH CAUTION",
+    "posture": "Bills first at **4.33%**."
+   }
   }
  ]
 }

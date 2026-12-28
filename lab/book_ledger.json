@@ -8,11 +8,62 @@
    "cash": 100.0,
    "positions": {},
    "pending": {
-    "decided_on": "2026-12-18",
-    "enter_open_of": "2026-12-21",
+    "decided_on": "2026-12-25",
+    "enter_open_of": "2026-12-28",
     "sells": [],
-    "buys": [],
-    "no_buys_because": "cold market"
+    "buys": [
+     {
+      "ticker": "NTSK",
+      "sector": "Information Technology",
+      "high": 40.0099983215332
+     },
+     {
+      "ticker": "S",
+      "sector": "Information Technology",
+      "high": 34.56999969482422
+     },
+     {
+      "ticker": "PANW",
+      "sector": "Information Technology",
+      "high": 500.95001220703125
+     },
+     {
+      "ticker": "GKOS",
+      "sector": "Health Care",
+      "high": 279.2200012207031
+     },
+     {
+      "ticker": "MRNA",
+      "sector": "Health Care",
+      "high": 254.19000244140625
+     },
+     {
+      "ticker": "BIIB",
+      "sector": "Health Care",
+      "high": 304.42999267578125
+     },
+     {
+      "ticker": "TRGP",
+      "sector": "Energy",
+      "high": 316.5199890136719
+     },
+     {
+      "ticker": "CPAY",
+      "sector": "Financials",
+      "high": 471.489990234375
+     },
+     {
+      "ticker": "VLO",
+      "sector": "Energy",
+      "high": 443.0899353027344
+     },
+     {
+      "ticker": "CHTR",
+      "sector": "Communication Services",
+      "high": 239.08999633789062
+     }
+    ],
+    "no_buys_because": null
    },
    "losing_streak": 0,
    "paused_until": null,
@@ -52,6 +103,13 @@
      "cash": 100.0,
      "names": 0,
      "spy_close": 727.3900146484375
+    },
+    {
+     "friday": "2026-12-25",
+     "equity": 100.0,
+     "cash": 100.0,
+     "names": 0,
+     "spy_close": 740.22998046875
     }
    ]
   },
@@ -60,11 +118,62 @@
    "cash": 100.0,
    "positions": {},
    "pending": {
-    "decided_on": "2026-12-18",
-    "enter_open_of": "2026-12-21",
+    "decided_on": "2026-12-25",
+    "enter_open_of": "2026-12-28",
     "sells": [],
-    "buys": [],
-    "no_buys_because": "cold market"
+    "buys": [
+     {
+      "ticker": "NTSK",
+      "sector": "Information Technology",
+      "high": 40.0099983215332
+     },
+     {
+      "ticker": "S",
+      "sector": "Information Technology",
+      "high": 34.56999969482422
+     },
+     {
+      "ticker": "PANW",
+      "sector": "Information Technology",
+      "high": 500.95001220703125
+     },
+     {
+      "ticker": "GKOS",
+      "sector": "Health Care",
+      "high": 279.2200012207031
+     },
+     {
+      "ticker": "MRNA",
+      "sector": "Health Care",
+      "high": 254.19000244140625
+     },
+     {
+      "ticker": "BIIB",
+      "sector": "Health Care",
+      "high": 304.42999267578125
+     },
+     {
+      "ticker": "TRGP",
+      "sector": "Energy",
+      "high": 316.5199890136719
+     },
+     {
+      "ticker": "CPAY",
+      "sector": "Financials",
+      "high": 471.489990234375
+     },
+     {
+      "ticker": "VLO",
+      "sector": "Energy",
+      "high": 443.0899353027344
+     },
+     {
+      "ticker": "CHTR",
+      "sector": "Communication Services",
+      "high": 239.08999633789062
+     }
+    ],
+    "no_buys_because": null
    },
    "losing_streak": 0,
    "paused_until": null,
@@ -104,6 +213,13 @@
      "cash": 100.0,
      "names": 0,
      "spy_close": 727.3900146484375
+    },
+    {
+     "friday": "2026-12-25",
+     "equity": 100.0,
+     "cash": 100.0,
+     "names": 0,
+     "spy_close": 740.22998046875
     }
    ]
   }
@@ -191,6 +307,23 @@
     "KYMR",
     "BIIB",
     "CBOE",
+    "CPAY"
+   ]
+  },
+  {
+   "friday": "2026-12-25",
+   "cold": false,
+   "names_on_screen": 74,
+   "top_ten": [
+    "NTSK",
+    "S",
+    "PANW",
+    "GKOS",
+    "MRNA",
+    "BIIB",
+    "CSCO",
+    "CDW",
+    "TRGP",
     "CPAY"
    ]
   }
