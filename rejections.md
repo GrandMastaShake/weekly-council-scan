@@ -4,6 +4,22 @@
 
 ## Entries
 
+### Week of 2026-12-28
+
+Booked: RBLX 21.7% / ALL 20.2% / HCA 18.1% / CSCO 12.3% / VICI 12.3% (15.4% cash -- the pipeline's 15% cash floor on a Tightening stance with 3 regime flags raised or carried, the 10-year over 5.00% re-raised, Housing and NFP < 150K carried, and the Canary at HIGH CAUTION; the book came to 84.6% invested, inside the owner's 20% cash cap, so nothing was raised; the engine's own five, the XLF and XLV re-entry block having been ended by the owner's ruling of 2026-12-22; five fund lines, one per name; a four-session holiday week, last close Thu Dec 31). Ophelia's rejected candidates:
+
+| Ticker | Ophelia Score | Confidence | Reason for Exclusion |
+|---|---|---|---|
+| META | 84 | 69.3 | Her #3 -- outranked, not blocked: the consensus took RBLX and CSCO from her three and three names from the other two desks. $736.89, +3.43% on the week, 13.6% over its 50-day, RSI 68.6, 24.9x trailing / 21.4x forward, next print Jan 21 (Finviz cache; wiki/communication-services.md dates it Jan 27) |
+
+Her first and second names (RBLX, CSCO) are booked, so there is one rejection this week.
+
+Also mirrored here (not Ophelia's, logged for the same counterfactual): **PGR** (Cecil #3, score 84, conf 75.4) -- outranked; **AMZN** (Marky #2, score 86, conf 77.7) -- outranked; **BSX** (Marky #3, score 80, conf 65.1) -- outranked. No name was blocked this week and there were no `[sanity] DROP` lines: no proposed name inside the earnings blackout.
+
+counterfactual: to be computed (Monday 2027-01-04, date-pinned Mon 2026-12-28 close -> Thu 2026-12-31 close, the week's last session; META, and PGR / AMZN / BSX each, vs the official booked week).
+
+---
+
 ### Week of 2026-12-21
 
 Booked: VICI 20.9% / TDG 19.9% / AMT 18.8% / HON 13.1% / NXPI 12.1% (15.2% cash -- the pipeline's 15% cash floor on a Tightening stance with 3 regime flags raised or carried, Housing raised, VIX > 22 and NFP < 150K carried, and the Canary at HIGH CAUTION; the book came to 84.8% invested, inside the owner's 20% cash cap, so nothing was raised; the XLF and XLV re-entry block, in its second week, removed ALL, PGR and BIIB from the engine's first book; fund lines XLRE 39.7% / XLI 33.0% / SMH 12.1%; a four-session holiday week; see shadow-book.md). Ophelia's rejected candidates:
