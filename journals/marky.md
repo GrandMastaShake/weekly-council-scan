@@ -1271,3 +1271,50 @@ TDG was stopped out of this book on Nov 19 at the level. It is back at the top o
 - [ ] Cash rule -- 15.2% cash. The floor set it. With three flags lit I would hold more.
 
 -- **Marky**, The Technician
+
+
+## WEEK OF 2026-12-28
+
+### Tape Read
+| Factor | Level | Signal |
+|--------|-------|--------|
+| SPY | $740.23, **+1.77% W/W**, over its 200D ($737.04) and 50D ($738.61); RSI 56.8 | Over both on a half day. A full-session close back under both says Thursday was a holiday print |
+| VIX | **14.82**; four closes under 18 | Flag cleared. Put/call at its low for the fetch. Nobody is hedged |
+| XLK / SMH | $167.56 (-0.42%) / $448.65 (-4.67%) | A third each. SMH adds are off; a close under $436.10 puts it in play |
+| XLI | $169.66, +2.22% | Two thirds. Last third on a regular close over $171.32 |
+| XLF / XLV | $56.10 / $181.48 | **Flat both.** Both closed over their lines on the half day. I do not count it |
+| XLC | $118.03, +3.54% | Long full; a third off at $118.61 |
+
+### Last Week, Scored
+- **TDG** booked 19.9% -> **+1.47%**. **NXPI** booked 12.1% -> **-5.00%**, stopped Tuesday at $258.30. It traded to $257.68, closed that day at $265.04 and the week at $267.52.
+- My sleeve cost the book about 0.31 of a point on 32.0%.
+- **The levels I carried beside the funds:** TDG's $1,236.03 never broke on a close (lowest $1,275.79) and XLI's $155.81 never broke. NXPI's $258.73 never broke on a close and SMH's $413.06 never broke. **No disagreement between level and fund, so the count stays two of two.**
+- **What took NXPI out was none of my lines.** It was the stop, on an intraday low 62 cents through it, on the day the export bill hit chips. Held, the name was -1.61%.
+
+### Picks (Booked)
+1. **HCA** -- 84.4 -- **BOOKED 18.1%.** "Strong momentum breaking above the 12-week MA" -- above it all four sessions ($475.04), a level, not a crossing. $515.47, +5.14% on the week, 7.1% over its 50D, 17.3% over its 200D, 5.4% under its 52-week closing high, RSI 65.6. Volume 70% / 95% / 113% / 20% of the 20-day: Wednesday is the one day my rule can use. Trigger: an XLV close under $172.85, 4.8% away. **My own level: a close under $492.43, last week's lowest close.**
+2. **AMZN** -- 77.7 -- **not booked, outranked.** $274.21, 6.4% over its 50D, in a fund my desk is long.
+3. **BSX** -- 65.1 -- **not booked, outranked.** The engine's own words are a breakout with volume fading. Another XLV name.
+
+**Booked for Marky: 18.1%.** Vote weight 30.5%, down from 31.1%.
+
+### The Concession (owned)
+**The old scar repeats and I say so first.** HCA is an XLV name. My desk is flat XLV and is waiting for a second close over $181.35 in a regular session. A Monday close under $180.30 voids Thursday. My engine is long a name in a fund I will not own yet, which is the thing I have written down before and said I would report either way.
+
+The owner's ruling ended the block, and I do not argue the ruling. A note is still a note: if XLV closes under $180.30 today, my desk's read and my engine's pick are on opposite sides by the first close.
+
+I concede the label again. Above the 12-week average all week is not breaking above it.
+
+I concede the stop on NXPI cost money and I do not ask for it to be changed. Three stops in two weeks cut names that finished higher. Twelve others helped. I count; the owner rules.
+
+### Lesson Learned
+**The exit that fires is not always one of the lines I wrote down.** I carried a fund line and a closing level on NXPI and both held. The stop is an intraday line 5% under the open and it is the nearest of the three. From this week I write all three on every name, nearest first: for HCA the stop is about $489.70 from Thursday's close, then my $492.43 close level, then the fund's $172.85. The first two are inside last week's range.
+
+### Golden Rules Check
+- [x] DXY > 101 + 10Y > 4.5% -- DXY **106.06**, 10Y 5.028%. Both lit, fourteenth week. No commodity name of mine.
+- [ ] "Good news = sell" -- no: the week's good news was bought on thin volume. Chips sold on the bill, which was bad news.
+- [x] 3+ canaries/regime flags -- **3 raised or carried** (10Y over 5.00% re-raised, Housing, NFP); Canary HIGH CAUTION. Lit.
+- [ ] VIX < 16 + bad breadth -- half: VIX 14.82, breadth 52.3% over the 50-day on a half day. Not lit. One bad session lights it.
+- [ ] Cash rule -- 15.4% cash. The floor set it. With three flags lit I would hold more.
+
+-- **Marky**, The Technician

@@ -1050,3 +1050,49 @@ Third, **confidence.** 66.0 is honest this time: it follows my ranks and it is o
 **Cash Target: 30%. Council actual: 15.2%.** Bills at 4.29%. My calendar desk puts its first slice back on an SPY close over $735.89 with the 10-year under 5.00%; SPY closed at $727.39 and the book is 84.8% invested.
 
 -- **Ophelia**, Macro Oracle
+
+
+## Week of 2026-12-28 -- The Label Says Technology Rotation and Technology Fell
+
+### 1. Macro Narrative
+Four sessions, the last a half day. SPY rose 1.77% to $740.23, back over its 200-day; the VIX closed at 14.82, its lowest since Sep 22; and the 10-year closed over 5.00% every day, ending at 5.028%. That re-raises the flag every page of ours calls the gate. Housing and payrolls are carried, the VIX flag cleared, and the Canary stayed at HIGH CAUTION.
+
+**Credit has been read again.** HY-IG was 259 on Wednesday, down from a 288 peak on Dec 15 that nobody could see when I wrote last week. HY OAS is 355. Better, and still over 250.
+
+This is a second four-session week. The Treasury sells 2-year and 5-year notes today and 7-year notes tomorrow into a 10-year already over its line, the minutes land Wednesday at 2:00 PM, and the market is shut Friday. The synthesis names the risk: the bond market finishing what it started in a week when nobody is hedged.
+
+### 2. Last Week, Scored
+- **AMT** booked 18.8% -> **+3.52%**, the book's best name, at a 52-week closing high.
+- My sleeve added about 0.66 of a point on 18.8%.
+- **Section 6, scored, each line against the holding it named:** AMT and VICI, core PCE at +0.3% or 3.4% and the 10-year through 5.00% -- **half and yes**: core PCE was +0.2% on the month and 3.4% on the year, and the 10-year closed over 5.00% all week. Both names rose anyway. An XLRE close under $43.19 -- **no** (lowest $43.94). AMT's stop near $188 -- **no** (low $197.22). TDG and HON, XLI under $155.81 or under $162 on volume -- **no**. NXPI, an SMH close under $447.86 -- **yes, Tuesday ($443.85)**, the day its stop fired; the stop was nearer, as I wrote. The whole book, the credit prints -- read, and narrower.
+- **The rate line fired and the rate trade made money.** That is the second week running a line of mine fired and the names under it rose. Last week it was XLK.
+- My rule on real estate cut the desk to half size at the fund's 52-week high.
+
+### 3. My Proposals to the Council
+- **RBLX** -- macro score 89, confidence 85.9 -- **BOOKED 21.7%, the top weight.** $77.61, +8.02% on the week, 35.8% over its 50-day, RSI 73.2, four-week return +39.5%. No earnings, so no multiple. No page of ours covers it. It was stopped out of this book on Dec 15 at -5.47%. Trigger: an XLC close under $110.59, 6.3% away; its own level, a close under $75.43.
+- **CSCO** -- 85, conf 73.5 -- **BOOKED 12.3%.** $133.23, a two-year closing high, RSI 76.5, 23.7% over its 50-day; 35.4x trailing, 21.9x forward. The tech page carries it in a row with a mean target of $129.04, under the price. Trigger: an XLK close under $160.45, 4.2% away.
+- **META** -- 84, conf 69.3 -- **not booked, outranked.**
+
+**Booked for Ophelia: 34.0%.** Vote weight 36.5%, unchanged. The freeze rule is readable again (HY OAS 355, over 300) and had nothing to bind: there was no raise.
+
+### 4. The Concession (owned)
+First, **the label is wrong.** My engine calls all three names aligned with Technology sector rotation. XLK fell 0.42% and SMH fell 4.67%. Two of my three names are communication-services names. What the engine found is three large growth names that rose while chips fell. That may be a real thing. It is not a rotation into technology and I will not call it one.
+
+Second, **the confidence scar repeats in part.** 85.9 / 73.5 / 69.3 follow my ranks. But my highest confidence is on a name with no page, at an RSI of 73, two weeks after its stop fired, in the week the 10-year is over its line. I wrote last week that my best idea was a 66 and called that honest. An 85.9 on RBLX this week is not more honest. It is the same engine with a hotter input.
+
+Third, **both names are long-duration growth into three auctions and the minutes.** My own calendar desk puts its first slice on only with the 10-year back under 5.00%. It is not. The book is 84.6% invested and 34.0% of it is mine.
+
+### 5. Lesson Learned
+**A line that fires while the names under it rise has told me about the line.** XLK under $153.46 two weeks ago, the 10-year over 5.00% last week: both were on my list, both fired, both were wrong for the holding week. I keep them on the list because a week is short. I stop treating a fired macro line as a reason by itself. Each one now gets a second condition from the holding itself before I call it a thesis break.
+
+### 6. What Would Make Me Wrong
+- **RBLX (21.7%):** nearest first. The stop, about $73.73 from Thursday's close, inside last week's range (low $72.79). Then a close under $75.43. Then an XLC close under $110.59. A 10-year close over 5.10% with RBLX under its own level is the pair I would call a break.
+- **CSCO (12.3%):** the stop, about $126.57. Then an XLK close under $160.45 with CSCO under $130.62, last week's lowest close.
+- **ALL (20.2%) and HCA (18.1%):** a Monday close under $55.31 on XLF or under $180.30 on XLV voids Thursday on Marky's desks. HCA's stop sits inside last week's range.
+- **VICI (12.3%):** a 7-year auction at 5.00% or over, or a 10-year close over 5.10%, with VICI under $23.52.
+- **The whole book (84.6%):** HY-IG back over 288; a VIX close over 22.
+
+### 7. Cash
+**Cash Target: 30%. Council actual: 15.4%.** Bills at 4.33%. My first slice goes on with the 10-year under 5.00% and SPY over $737.04. One of the two is true.
+
+-- **Ophelia**, Macro Oracle

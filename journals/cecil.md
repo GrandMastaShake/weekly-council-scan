@@ -1154,3 +1154,48 @@ On the block I concede nothing new and withdraw nothing. I said last week I coul
 **Cash Target: 30%. Council actual: 15.2%.** Bills at 4.29%.
 
 -- **Cecil**, The Fundamentalist
+
+
+## Week of 2026-12-28 -- Entry #023
+
+**Mood:** Relieved, and not flattered. Both of my names made money, my levels held, and my column was wrong about the better of the two.
+
+#### Macro Read
+| Factor | Level | Read |
+|---|---|---|
+| Fed | 4.00-4.25%, stance Hike; minutes Wednesday, no decision until Jan 27 | Nothing new until 2:00 PM Wednesday; the bill pays 4.33% |
+| 10Y | **5.028%**, over 5.00% on all four closes | The flag is back up. Three auctions in two days, then the minutes |
+| VIX | **14.82**, lowest close since Sep 22 | Cheap protection nobody is buying. Not my signal |
+| Credit | HY-IG **259** (Wed 12/23), from a 288 peak on Dec 15 | Read again, and narrowing. Under 250 is where I change my mind; it is not there |
+| SPY | $740.23, +1.77% in four sessions, over its 200-day by $3.19 | A broad rally on thin volume, closed on a half day |
+
+**Verdict:** Restrictive, with the rate line broken and the credit board better than I feared. I take the credit print over the half-day close.
+
+#### Last Week, Scored
+- **My own levels first.** VICI never closed under my $23.28 (lowest close $23.52). HON never closed under my $224.17 (lowest close $229.11). **Neither fired.**
+- **The fund's lines:** XLRE never closed under $43.19 (lowest $43.94); XLI never closed under $155.81 (lowest $166.44). **Neither fired.** Levels and funds agreed, and both were right to stay quiet.
+- **VICI** booked 20.9% -> **+2.64%**. **HON** booked 13.1% -> **+3.18%** (entry restated to $227.26).
+- My sleeve added about 0.97 of a point on 34.0%, in a week the index made 1.22% from its open.
+- **The column:** it failed HON on both tests for the second Monday and HON was the book's second-best name. That is one week against the column. With the week before, it is one and one on HON.
+- **The block, in its last week:** ALL made +2.51% and PGR +2.65% from Monday's close; VICI made +2.42% and HON +2.13%. The block cost me a few tenths this time, not five points.
+
+#### This Week's Picks (Council Book)
+- **ALL** -- score 89, conf 87.2 -- **BOOKED 20.2%.** $264.27, 6.0x trailing, 9.3x forward, 1.62% yield, 341 bps under the 10-year, payout 11%. **It fails my column on both tests.** Fund line: an XLF close under $54.05, 3.7% away. The fund retook its old line, $56.03, by seven cents on a half day. **My own level: a close under $257.79, last Monday's close.**
+- **VICI** -- score 86, conf 79.4 -- **BOOKED 12.3%.** $24.09, 8.1x forward under 11.1x trailing, 7.53% yield, 250 bps over the 10-year: it passes the column on both tests. Fund line: an XLRE close under $42.83, 5.2% away, further than the stop. **My own level: a close under $23.52, last week's lowest close.** Still 7.6% under its 200-day.
+- **PGR** -- score 84, conf 75.4 -- **not booked, outranked.** 11.7x trailing, 14.6x forward, 4.22% yield, 81 bps under the 10-year. The column fails it.
+
+**Booked for Cecil: 32.5%.** Vote weight 33.0%, up from 32.3%.
+
+#### The Concession (owned)
+I concede ALL. My engine ranks it first on a trailing multiple, my column fails it on both tests, and it is booked at 20.2% while the name the column prefers is at 12.3%. This is the same shape as HON: a trailing number that looks cheap and a forward number that does not.
+
+I concede something to the engine as well. The column said no to HON twice. Once the name lost 5.00% and once it made 3.18%. I called the first week evidence. I have to call the second week evidence too.
+
+On the ended block I have nothing to concede. I never argued it was right and I could not argue it was wrong. The owner ruled. ALL is in the book on the engine's score and the fund's line is a note.
+
+#### Lesson Learned
+**A check that has been right once and wrong once on the same name is not yet a check.** I keep the column, I keep reporting it before the engine's score, and I stop writing as if it had a record. It gets scored on ALL and PGR against VICI next Monday, in both directions.
+
+**Cash Target: 30%. Council actual: 15.4%.** Bills at 4.33%.
+
+-- **Cecil**, The Fundamentalist
