@@ -71,6 +71,10 @@
 #
 # The --close flag additionally fetches Friday close for the same week and
 # computes weekly returns and alpha vs SPY (run it the following Monday).
+# When that Friday is an exchange holiday the week ends on the session before
+# it, by the calendar and not by a missing bar: a Friday bar that is merely
+# late must not score the week on Thursday. No SPY bar for the last session
+# refuses the close (exit 2) and leaves the lock file as it was.
 #
 # Requires: pip install yfinance pyyaml
 
@@ -92,6 +96,12 @@ try:
 except ImportError:
     print("ERROR: pyyaml not installed. Run: pip install pyyaml")
     sys.exit(1)
+
+_REPO_ROOT = str(Path(__file__).resolve().parent.parent)
+if _REPO_ROOT not in sys.path:
+    sys.path.insert(0, _REPO_ROOT)
+
+from scan_pipeline.snapshot_macro import is_business_day  # noqa: E402
 
 BENCHMARK = "SPY"
 PICK_RE = re.compile(r"^([A-Za-z.\-]{1,10})\s+(\d+(?:\.\d+)?)\s*%?\s*$")
@@ -161,6 +171,15 @@ def _number(row, field):
     except (KeyError, TypeError, ValueError):
         return None
     return value if math.isfinite(value) else None
+
+
+def last_session(monday):
+    """The week's last session: its Friday, or the business day before it
+    when the exchange is shut that Friday."""
+    day = monday + dt.timedelta(days=4)
+    while not is_business_day(day):
+        day -= dt.timedelta(days=1)
+    return day
 
 
 def fetch_bar(ticker, day):
@@ -266,7 +285,7 @@ def main():
     monday = dt.date.fromisoformat(args.week)
     if monday.weekday() != 0:
         print("WARN: %s is not a Monday" % args.week)
-    friday = monday + dt.timedelta(days=4)
+    last_day = last_session(monday)
 
     players = parse_entries(args.entries)
     if not players:
@@ -317,9 +336,16 @@ def main():
 
     close_bars = {}
     if args.close:
-        print("Fetching Friday close bars for %s..." % friday.isoformat())
+        print("Fetching close bars for %s..." % last_day.isoformat())
         for t in tickers:
-            close_bars[t] = fetch_bar(t, friday)
+            close_bars[t] = fetch_bar(t, last_day)
+        if close_bars[BENCHMARK] is None:
+            print("REFUSED: %s not written. No %s bar for %s, the week's last "
+                  "session, so there is nothing to score against. Run --close "
+                  "again later. The lock file is as it was."
+                  % (Path(args.outdir) / (args.week + ".yaml"), BENCHMARK,
+                     last_day.isoformat()))
+            sys.exit(2)
 
     spy_entry, spy_src = entry_price(entry_bars.get(BENCHMARK))
 
@@ -327,7 +353,7 @@ def main():
         "week": args.week,
         "lock": args.week + " 08:50 ET",
         "entry_date": monday.isoformat(),
-        "exit_date": friday.isoformat(),
+        "exit_date": last_day.isoformat(),
         "status": "closed" if args.close else "open",
         "benchmark": {
             "ticker": BENCHMARK,
