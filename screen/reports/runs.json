@@ -937,5 +937,19 @@
    "C": 9
   },
   "forced": false
+ },
+ {
+  "session": "2026-12-30",
+  "run_utc": "2026-12-29T22:16:01Z",
+  "run_et": "2026-12-29 17:16",
+  "closes_through": "2026-12-29",
+  "universe": 1654,
+  "screened": 1588,
+  "hits": {
+   "A": 4,
+   "B": 34,
+   "C": 6
+  },
+  "forced": false
  }
 ]
