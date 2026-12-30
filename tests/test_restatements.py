@@ -53,7 +53,8 @@ def _restatements():
 
 
 def test_there_is_a_restatement_to_check():
-    assert [p.name for p in _restatements()] == ["2026-09-14.yaml"]
+    assert [p.name for p in _restatements()] == [
+        "2026-09-14.yaml", "2026-12-14.yaml"]
 
 
 @pytest.mark.parametrize("path", _restatements(), ids=lambda p: p.name)
