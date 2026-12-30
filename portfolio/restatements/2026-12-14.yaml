@@ -1,0 +1,79 @@
+# Restatement of portfolio/history/2026-12-14.yaml: HON entry and stop.
+#
+# The history file stays as the tracker wrote it. calculate_metrics() reads
+# this file in its place for the fields below; nothing else is changed.
+#
+# NO FIGURE MOVES. Every pnl_pct, the weighted return, SPY, alpha and the
+# hit rate below equal the recorded ones. This file corrects what the record
+# says HON was bought at and stopped at, which the history file shows on two
+# bases at once.
+#
+# Recorded: entry_price 230.8746 and stop_loss 219.33, booked at --open on
+# Monday 2026-12-14 at about 09:52 ET (commit 85ad81c) from Yahoo's live
+# daily bar. 230.8746 was the first print of the day, not the opening
+# auction: it is still the Open of Yahoo's 09:30 five-minute bar, and it is
+# the High (230.87) of the settled daily bar. The open guard passed it
+# because at 09:52 the print was inside the bar's own low-high range.
+#
+# Restated: the settled Monday open, 228.11, which --close read on
+# 2026-12-21 (commit b5be19c, entry_price_adjusted) and scored the position
+# on. HON had no dividend or split in the week (last ex-date 2026-11-13);
+# Yahoo's adjusted and unadjusted bars for 12-14..12-18 are identical, so
+# 228.11 is a different open, not an adjustment. Stop = 228.11 x 0.95 =
+# 216.70 (216.7045 unrounded). Tuesday 12-15 low 217.27 stayed above it;
+# Wednesday 12-16 opened at 216.70, at or under it, and filled there
+# (gap_open): -5.00%.
+#
+# On the booked basis the stop (219.33) would have filled Tuesday 12-15 at
+# the level, also -5.00%. The week's result is the same on either basis;
+# only the exit day and price differ. The other four names' booked opens
+# match their settled bars (VICI and MSI differ by their dividends only).
+#
+# The entry and stop fields under HON are for the reader. apply_restatement()
+# reads week, reason, positions[].ticker, positions[].pnl_pct and the four
+# week figures, and ignores the rest.
+week: '2026-12-14'
+corrects: portfolio/history/2026-12-14.yaml
+reason: >-
+  HON was booked at 230.8746, Yahoo's first print on Monday 2026-12-14, not
+  the settled open of 228.11. The close scored it on 228.11 (stop 216.70,
+  filled at Wednesday 2026-12-16's open, -5.00%). Entry and stop restated to
+  that basis; no return figure changes.
+restated_on: '2026-12-30'
+basis: monday_open_to_friday_close_total_return
+positions:
+- ticker: RBLX
+  sponsor: Ophelia
+  pnl_pct: -5.47
+  recorded_pnl_pct: -5.47
+- ticker: VICI
+  sponsor: Cecil
+  pnl_pct: -0.78
+  recorded_pnl_pct: -0.78
+- ticker: MSI
+  sponsor: Marky
+  pnl_pct: 1.67
+  recorded_pnl_pct: 1.67
+- ticker: CSCO
+  sponsor: Ophelia
+  pnl_pct: 9.99
+  recorded_pnl_pct: 9.99
+- ticker: HON
+  sponsor: Cecil
+  pnl_pct: -5.0
+  recorded_pnl_pct: -5.0
+  entry_price: 228.11
+  recorded_entry_price: 230.8746
+  stop_loss: 216.7
+  recorded_stop_loss: 219.33
+  exit_price: 216.7
+  exit_date: '2026-12-16'
+  stop_fill: gap_open
+weighted_return: -0.31
+spy_return: 3.14
+alpha: -3.45
+hit_rate: 0.4
+recorded:
+  weighted_return: -0.31
+  spy_return: 3.14
+  alpha: -3.45
