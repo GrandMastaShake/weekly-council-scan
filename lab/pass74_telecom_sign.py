@@ -27,7 +27,7 @@ CACHE = LAB / "cache"
 OUT = LAB / "results" / "pass74_telecom_sign.json"
 SITE = "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/"
 FILES = {"industries": "12_Industry_Portfolios_daily_CSV.zip", "factors": "F-F_Research_Data_Factors_daily_CSV.zip"}
-LAST, HALF = "1986-12-26", "1958-01-01"
+LAST, HALF, SEEN = "1986-12-26", "1958-01-01", "1987-01-01"
 WEEKS, RUN, HORIZON = 40, 5, 13
 BANDS = (0.03, 0.08)                      # the S&P's distance under its average
 MIN_SHIFT, DRAWS, SEED = 26, 10000, 20261231
@@ -187,7 +187,8 @@ def yahoo():
     import yfinance as yf
     out = {}
     for t in ("^GSPC", "FSTCX"):
-        s = yf.Ticker(t).history(period="max", auto_adjust=True)["Close"]
+        s = yf.Ticker(t).history(start="1927-01-01", auto_adjust=True)       # "max" stops at 99 years
+        s = s["Close"]
         s.index = pd.DatetimeIndex([i.date() for i in s.index])
         out[t] = s[s > 0]
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -252,9 +253,8 @@ def main(argv):
     every = {k: study(spx, s, first=first) for k, s in sectors.items()}
     own_market = study(market, weekly((1 + ind.Telcm / 100).cumprod()).reindex(market.index, method="ffill"), first=first, resample=True)
     fund = weekly(bars["FSTCX"][:str(over_friday)]).reindex(spx.index)
-    since = fund.rolling(WEEKS).mean().first_valid_index()
-    seen = {"FSTCX": study(spx, fund, first=since, last=None, resample=True),
-            "French's telecom": study(spx, sectors["Telcm"], first=since, last=about_ind["last"], resample=True)}
+    seen = {"FSTCX": study(spx, fund, first=SEEN, last=None, resample=True),
+            "French's telecom": study(spx, sectors["Telcm"], first=SEEN, last=about_ind["last"], resample=True)}
 
     def show(name, r):
         extra = f" mid90 {r['resampled_5_95'][0]:+.1f}..{r['resampled_5_95'][1]:+.1f} halves {[(k, round(v['controlled_gap'], 1), v['on'], v['off']) for k, v in r['halves'].items()]}" if "halves" in r else ""
