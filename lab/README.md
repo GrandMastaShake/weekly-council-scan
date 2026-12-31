@@ -9850,3 +9850,84 @@ No forward line and no second pass follow. The trend book's rule stays
 as it is: no new buys while SPY is under its 40-week average.
 
     lab/results/pass74_telecom_sign.json
+
+## Pass 75 -- refuse a buy that is already past its sell line (registered 2026-12-31 before any run)
+
+**Where it comes from.** Two rules of the trend book measure the same
+distance with different rulers. The screen lets a stock be up to 4.7 of
+its own weekly swings under its 52-week high; the exit sells at 20%
+under. For a stock that swings more than about 4.7% a week, the screen
+allows what the exit forbids. On 2026-12-28 the forward book bought CHTR
+after a close 23% under its high: due for sale from the day it was
+bought. The owner was shown this on 2026-12-31 and asked for the test.
+Lab only.
+
+**The change.** One rule is added to Pass 61's "cap of three" book: a
+name whose weekly close is 20% or more under its highest weekly close of
+the last 52 weeks is not bought. The slot goes to the next name down the
+ranking that the sector cap allows. A buy the rule would refuse is
+called *late* below. Nothing else changes.
+
+**How it is measured.** One ten-name path owes a point and a half a year
+to its start date alone (Pass 62), so one path cannot judge a rule that
+touches a few buys. The unit is 200 *near-copies* of the book: the rank
+score (0 to 1) gets a small random nudge (normal, deviation 0.05),
+different for each copy, week and name, and the same with the rule and
+without it. The *gain* is the compound return a year with the rule minus
+that of the same copy without it, averaged over the copies. 1,604 weeks
+from 1996-02, the bars of Pass 53, 0.10% a side.
+
+Before anything is read, the book with no nudge has to come out as it
+did in Pass 61 (18.5% a year, -45.6%), or the run stops.
+
+**The lines.** The refusal *adds return* if all four hold:
+1. the gain is half a point a year or more;
+2. the middle 90% of 10,000 resamples of whole calendar years (of the
+   copies' average difference in growth) lies above zero;
+3. the gain is above zero in two of Pass 61's three periods or in all;
+4. it is above zero with the limit at 15% and at 25% as well.
+
+It *softens the falls* if all four hold: the median largest drawdown of
+the copies is 3 points or more shallower with it; shallower in each of
+the three periods; shallower at 15% and at 25% as well; and the gain is
+no worse than minus half a point.
+
+It *costs* if the gain is minus half a point or worse and the middle 90%
+lies below zero. Anything else: *no difference that can be seen*.
+
+**Shown, not judged.** The book itself with no nudge, with the rule and
+without. Its late buys: how many, how long they were held, what they
+made after costs, beside its other buys and SPY over the same weeks. The
+other way to end the clash, *room*: buy the late name and count its fall
+from the last close before the buy. And 200 books that pick at random
+from the same screen.
+
+**What was known when this was written.** The base book's figures in
+Passes 60 to 64, among them 14 buys a year and a median hold of 16
+weeks; and that in 2000-03 the book without the cap made 59 buys, with a
+median of six weeks to the sale. The late buys have not been counted,
+here or before. One trade of the forward book suggested the rule, not
+the thirty years.
+
+**Limits.** As Passes 59 to 64: survivors only, today's sector labels,
+and every rule of the book was shaped on these years. This asks what a
+contradiction in the rules costs, more than it looks for an edge.
+
+**Predictions.** (1) Late buys are 5% to 12% of the book's buys, and
+three in four of them are sold the week after. (2) The gain is between 0
+and half a point, so no difference that can be seen: about 70%. (3) Most
+of what gain there is comes from the first period, the one with 2000-02
+in it. (4) The copies' median drawdown is shallower by less than 3
+points. (5) Room does worse than refusing.
+
+**What a result would change.** The two forward books are frozen and
+stay as they are, whatever comes out. If the refusal adds return or
+softens the falls, a third book with it can be registered beside them.
+If no difference can be seen, the clash is on record as harmless, and
+whether the next book to be registered carries the refusal is the
+owner's call. If it costs, late buys stay. The count of ideas tried on
+this book since Pass 58 (twenty-three at Pass 64, before those of Pass
+65) goes up by two: the refusal and the room.
+
+    python lab/pass75_late_buys.py            # full run
+    python lab/pass75_late_buys.py selftest   # the pure functions only, no price file
