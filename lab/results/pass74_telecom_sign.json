@@ -1,0 +1,966 @@
+{
+ "pass": 74,
+ "run": "2026-12-31",
+ "sources": [
+  {
+   "file": "12_Industry_Portfolios_daily_CSV.zip",
+   "bytes": 1095361,
+   "sha256": "0c26ec29d943a559afe70205947e7053ab5d97687c808dea7da5fb0958c76d08",
+   "says": "This file was created using the 202610 CRSP database. It contains value- and equal-weighted returns for 12 industry portfolios. The portfolios are constructed at the end of June. Missing data are indicated by -99.99 or -999. Average Value Weighted Returns -- Daily",
+   "first": "1926-07-01",
+   "last": "2026-10-30",
+   "days": 26360
+  },
+  {
+   "file": "F-F_Research_Data_Factors_daily_CSV.zip",
+   "bytes": 178487,
+   "sha256": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+   "says": "This file was created by using the 202610 CRSP database. The Tbill return is the simple daily rate that, over the number of trading days compounds to 1-month TBill rate. The 1-month TBill rate data until 202405 are from Ibbotson Associates. Starting from 202406, the 1-month TBill rate is from ICE Bo",
+   "first": "1926-07-01",
+   "last": "2026-10-30",
+   "days": 26360
+  }
+ ],
+ "primary": {
+  "from": "1928-09-28",
+  "to": "1986-12-26",
+  "weeks": 3039,
+  "cold_weeks": 1134,
+  "on": 429,
+  "off": 705,
+  "funks": 53,
+  "funks_with_sign_on": 42,
+  "out_on_pct": 42.89044289044289,
+  "out_off_pct": 30.638297872340424,
+  "raw_gap": 12.252145018102468,
+  "controlled_gap": 1.318838168797566,
+  "bands": [
+   {
+    "on": 213,
+    "off": 106,
+    "out_on_pct": 49.76525821596244,
+    "out_off_pct": 52.83018867924528
+   },
+   {
+    "on": 184,
+    "off": 239,
+    "out_on_pct": 38.04347826086956,
+    "out_off_pct": 34.30962343096234
+   },
+   {
+    "on": 32,
+    "off": 360,
+    "out_on_pct": 25.0,
+    "out_off_pct": 21.666666666666668
+   }
+  ],
+  "shifts": 2988,
+  "shifts_that_reach_it_pct": 41.298527443105755,
+  "shifted_median": -0.5535821416474781,
+  "shifted_95th": 12.980119752743517,
+  "market_next_13_weeks_pct": {
+   "on": 0.6001463078293755,
+   "off": 0.6382481885371265
+  },
+  "resampled_5_95": [
+   -13.66084021623141,
+   16.650503401257588
+  ],
+  "resamples_without_a_gap": 0,
+  "halves": {
+   "to 1957": {
+    "controlled_gap": 5.4134317098365505,
+    "on": 171,
+    "off": 423,
+    "out_on_pct": 39.1812865497076,
+    "out_off_pct": 24.58628841607565
+   },
+   "from 1958": {
+    "controlled_gap": -3.724552100885408,
+    "on": 258,
+    "off": 282,
+    "out_on_pct": 45.348837209302324,
+    "out_off_pct": 39.71631205673759
+   }
+  },
+  "lines": {
+   "1 gap of ten points": false,
+   "2 fewer than 5% of shifts": false,
+   "3 middle 90% above zero": false,
+   "4 above zero in each half": false
+  },
+  "verdict": "does not hold",
+  "solid": false
+ },
+ "neighbors": {
+  "30 weeks": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1175,
+   "on": 420,
+   "off": 755,
+   "funks": 60,
+   "funks_with_sign_on": 51,
+   "out_on_pct": 48.095238095238095,
+   "out_off_pct": 37.48344370860927,
+   "raw_gap": 10.611794386628823,
+   "controlled_gap": 1.2459297277210433,
+   "bands": [
+    {
+     "on": 258,
+     "off": 166,
+     "out_on_pct": 51.16279069767442,
+     "out_off_pct": 51.80722891566265
+    },
+    {
+     "on": 141,
+     "off": 286,
+     "out_on_pct": 46.09929078014184,
+     "out_off_pct": 42.30769230769231
+    },
+    {
+     "on": 21,
+     "off": 303,
+     "out_on_pct": 23.80952380952381,
+     "out_off_pct": 25.082508250825082
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 40.39491298527443,
+   "shifted_median": -0.5264742435006413,
+   "shifted_95th": 13.322685659445474,
+   "market_next_13_weeks_pct": {
+    "on": 0.16648734811549212,
+    "off": 1.128991450660079
+   },
+   "meets_lines_1_and_2": false
+  },
+  "50 weeks": {
+   "from": "1928-12-07",
+   "to": "1986-12-26",
+   "weeks": 3029,
+   "cold_weeks": 1105,
+   "on": 415,
+   "off": 690,
+   "funks": 41,
+   "funks_with_sign_on": 33,
+   "out_on_pct": 35.18072289156626,
+   "out_off_pct": 28.405797101449277,
+   "raw_gap": 6.774925790116985,
+   "controlled_gap": -4.9920464035600105,
+   "bands": [
+    {
+     "on": 167,
+     "off": 87,
+     "out_on_pct": 41.31736526946108,
+     "out_off_pct": 55.172413793103445
+    },
+    {
+     "on": 199,
+     "off": 209,
+     "out_on_pct": 33.66834170854271,
+     "out_off_pct": 36.8421052631579
+    },
+    {
+     "on": 49,
+     "off": 394,
+     "out_on_pct": 20.408163265306122,
+     "out_off_pct": 18.02030456852792
+    }
+   ],
+   "shifts": 2978,
+   "shifts_that_reach_it_pct": 69.94627266621893,
+   "shifted_median": -0.10007745504190654,
+   "shifted_95th": 13.186179425569605,
+   "market_next_13_weeks_pct": {
+    "on": 0.7096126153286431,
+    "off": 0.6294129503904806
+   },
+   "meets_lines_1_and_2": false
+  },
+  "out within 8": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 429,
+   "off": 705,
+   "funks": 53,
+   "funks_with_sign_on": 42,
+   "out_on_pct": 31.7016317016317,
+   "out_off_pct": 19.858156028368796,
+   "raw_gap": 11.843475673262905,
+   "controlled_gap": 1.066145949073616,
+   "bands": [
+    {
+     "on": 213,
+     "off": 106,
+     "out_on_pct": 42.72300469483568,
+     "out_off_pct": 35.84905660377358
+    },
+    {
+     "on": 184,
+     "off": 239,
+     "out_on_pct": 22.82608695652174,
+     "out_off_pct": 24.686192468619247
+    },
+    {
+     "on": 32,
+     "off": 360,
+     "out_on_pct": 9.375,
+     "out_off_pct": 11.944444444444445
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 41.80053547523427,
+   "shifted_median": -0.3144874249147368,
+   "shifted_95th": 9.69478028161621,
+   "market_next_13_weeks_pct": {
+    "on": 0.6001463078293755,
+    "off": 0.6382481885371265
+   },
+   "meets_lines_1_and_2": false
+  },
+  "out within 26": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 429,
+   "off": 705,
+   "funks": 53,
+   "funks_with_sign_on": 42,
+   "out_on_pct": 59.90675990675991,
+   "out_off_pct": 55.319148936170215,
+   "raw_gap": 4.587610970589694,
+   "controlled_gap": -0.7814630760211593,
+   "bands": [
+    {
+     "on": 213,
+     "off": 106,
+     "out_on_pct": 59.624413145539904,
+     "out_off_pct": 72.64150943396227
+    },
+    {
+     "on": 184,
+     "off": 239,
+     "out_on_pct": 59.78260869565217,
+     "out_off_pct": 56.06694560669456
+    },
+    {
+     "on": 32,
+     "off": 360,
+     "out_on_pct": 62.5,
+     "out_off_pct": 49.72222222222222
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 50.0,
+   "shifted_median": -0.7835468341121682,
+   "shifted_95th": 17.429882162074193,
+   "market_next_13_weeks_pct": {
+    "on": 0.6001463078293755,
+    "off": 0.6382481885371265
+   },
+   "meets_lines_1_and_2": false
+  }
+ },
+ "all_industries": {
+  "NoDur": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 371,
+   "off": 763,
+   "funks": 53,
+   "funks_with_sign_on": 41,
+   "out_on_pct": 44.474393530997304,
+   "out_off_pct": 30.799475753604195,
+   "raw_gap": 13.674917777393109,
+   "controlled_gap": 2.377993287474749,
+   "bands": [
+    {
+     "on": 200,
+     "off": 119,
+     "out_on_pct": 48.5,
+     "out_off_pct": 54.621848739495796
+    },
+    {
+     "on": 153,
+     "off": 270,
+     "out_on_pct": 41.1764705882353,
+     "out_off_pct": 32.96296296296296
+    },
+    {
+     "on": 18,
+     "off": 374,
+     "out_on_pct": 27.77777777777778,
+     "out_off_pct": 21.657754010695186
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 38.42034805890228,
+   "shifted_median": -0.5302088072715136,
+   "shifted_95th": 13.395181584949174,
+   "market_next_13_weeks_pct": {
+    "on": 1.0078114170662587,
+    "off": 0.43712936205228603
+   }
+  },
+  "Durbl": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 221,
+   "off": 913,
+   "funks": 53,
+   "funks_with_sign_on": 38,
+   "out_on_pct": 44.79638009049774,
+   "out_off_pct": 32.968236582694416,
+   "raw_gap": 11.828143507803325,
+   "controlled_gap": -0.5364067103738756,
+   "bands": [
+    {
+     "on": 153,
+     "off": 166,
+     "out_on_pct": 43.13725490196079,
+     "out_off_pct": 57.83132530120482
+    },
+    {
+     "on": 51,
+     "off": 372,
+     "out_on_pct": 45.09803921568628,
+     "out_off_pct": 34.67741935483871
+    },
+    {
+     "on": 17,
+     "off": 375,
+     "out_on_pct": 58.8235294117647,
+     "out_off_pct": 20.266666666666666
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 52.911646586345384,
+   "shifted_median": 0.20558303417246587,
+   "shifted_95th": 13.517640332316502,
+   "market_next_13_weeks_pct": {
+    "on": -0.9701066278820104,
+    "off": 1.0096618879949621
+   }
+  },
+  "Manuf": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 178,
+   "off": 956,
+   "funks": 53,
+   "funks_with_sign_on": 33,
+   "out_on_pct": 38.20224719101123,
+   "out_off_pct": 34.72803347280335,
+   "raw_gap": 3.474213718207885,
+   "controlled_gap": -15.344905127754467,
+   "bands": [
+    {
+     "on": 143,
+     "off": 176,
+     "out_on_pct": 45.45454545454545,
+     "out_off_pct": 55.11363636363637
+    },
+    {
+     "on": 34,
+     "off": 389,
+     "out_on_pct": 8.823529411764707,
+     "out_off_pct": 38.303341902313626
+    },
+    {
+     "on": 1,
+     "off": 391,
+     "out_on_pct": 0.0,
+     "out_off_pct": 21.994884910485933
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 94.71218206157965,
+   "shifted_median": -0.19712200380736694,
+   "shifted_95th": 13.896127557740465,
+   "market_next_13_weeks_pct": {
+    "on": -1.7808336940287024,
+    "off": 1.071564996354169
+   }
+  },
+  "Enrgy": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 335,
+   "off": 799,
+   "funks": 53,
+   "funks_with_sign_on": 43,
+   "out_on_pct": 48.656716417910445,
+   "out_off_pct": 29.662077596996244,
+   "raw_gap": 18.9946388209142,
+   "controlled_gap": 10.110069786304713,
+   "bands": [
+    {
+     "on": 185,
+     "off": 134,
+     "out_on_pct": 51.891891891891895,
+     "out_off_pct": 49.25373134328358
+    },
+    {
+     "on": 120,
+     "off": 303,
+     "out_on_pct": 42.5,
+     "out_off_pct": 33.333333333333336
+    },
+    {
+     "on": 30,
+     "off": 362,
+     "out_on_pct": 53.333333333333336,
+     "out_off_pct": 19.337016574585636
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 13.821954484605087,
+   "shifted_median": -0.47034623536092995,
+   "shifted_95th": 13.952212415996145,
+   "market_next_13_weeks_pct": {
+    "on": 0.2676794849823839,
+    "off": 0.7731603398102349
+   }
+  },
+  "Chems": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 187,
+   "off": 947,
+   "funks": 53,
+   "funks_with_sign_on": 37,
+   "out_on_pct": 52.406417112299465,
+   "out_off_pct": 31.890179514255546,
+   "raw_gap": 20.51623759804392,
+   "controlled_gap": 9.72899333970087,
+   "bands": [
+    {
+     "on": 129,
+     "off": 190,
+     "out_on_pct": 54.263565891472865,
+     "out_off_pct": 48.421052631578945
+    },
+    {
+     "on": 52,
+     "off": 371,
+     "out_on_pct": 50.0,
+     "out_off_pct": 33.9622641509434
+    },
+    {
+     "on": 6,
+     "off": 386,
+     "out_on_pct": 33.333333333333336,
+     "out_off_pct": 21.761658031088082
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 12.51673360107095,
+   "shifted_median": -0.6471056515165363,
+   "shifted_95th": 13.235647752061515,
+   "market_next_13_weeks_pct": {
+    "on": 1.4907169658476689,
+    "off": 0.4526543467412482
+   }
+  },
+  "BusEq": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 280,
+   "off": 854,
+   "funks": 53,
+   "funks_with_sign_on": 33,
+   "out_on_pct": 41.42857142857143,
+   "out_off_pct": 33.25526932084309,
+   "raw_gap": 8.17330210772834,
+   "controlled_gap": -7.472543661275573,
+   "bands": [
+    {
+     "on": 182,
+     "off": 137,
+     "out_on_pct": 49.45054945054945,
+     "out_off_pct": 52.55474452554745
+    },
+    {
+     "on": 97,
+     "off": 326,
+     "out_on_pct": 25.77319587628866,
+     "out_off_pct": 38.95705521472393
+    },
+    {
+     "on": 1,
+     "off": 391,
+     "out_on_pct": 100.0,
+     "out_off_pct": 21.73913043478261
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 81.29183400267738,
+   "shifted_median": -0.5857928188404492,
+   "shifted_95th": 12.81404892874085,
+   "market_next_13_weeks_pct": {
+    "on": -0.7499728020429803,
+    "off": 1.0742624397535259
+   }
+  },
+  "Telcm": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 429,
+   "off": 705,
+   "funks": 53,
+   "funks_with_sign_on": 42,
+   "out_on_pct": 42.89044289044289,
+   "out_off_pct": 30.638297872340424,
+   "raw_gap": 12.252145018102468,
+   "controlled_gap": 1.318838168797566,
+   "bands": [
+    {
+     "on": 213,
+     "off": 106,
+     "out_on_pct": 49.76525821596244,
+     "out_off_pct": 52.83018867924528
+    },
+    {
+     "on": 184,
+     "off": 239,
+     "out_on_pct": 38.04347826086956,
+     "out_off_pct": 34.30962343096234
+    },
+    {
+     "on": 32,
+     "off": 360,
+     "out_on_pct": 25.0,
+     "out_off_pct": 21.666666666666668
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 41.298527443105755,
+   "shifted_median": -0.5535821416474781,
+   "shifted_95th": 12.980119752743517,
+   "market_next_13_weeks_pct": {
+    "on": 0.6001463078293755,
+    "off": 0.6382481885371265
+   }
+  },
+  "Utils": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 373,
+   "off": 761,
+   "funks": 53,
+   "funks_with_sign_on": 39,
+   "out_on_pct": 45.57640750670242,
+   "out_off_pct": 30.223390275952696,
+   "raw_gap": 15.353017230749721,
+   "controlled_gap": 6.181640570017915,
+   "bands": [
+    {
+     "on": 183,
+     "off": 136,
+     "out_on_pct": 47.540983606557376,
+     "out_off_pct": 55.14705882352941
+    },
+    {
+     "on": 163,
+     "off": 260,
+     "out_on_pct": 44.785276073619634,
+     "out_off_pct": 30.384615384615383
+    },
+    {
+     "on": 27,
+     "off": 365,
+     "out_on_pct": 37.03703703703704,
+     "out_off_pct": 20.82191780821918
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 24.096385542168676,
+   "shifted_median": -0.2002996756307462,
+   "shifted_95th": 14.172535731984626,
+   "market_next_13_weeks_pct": {
+    "on": 1.0531369752439057,
+    "off": 0.41341346545532104
+   }
+  },
+  "Shops": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 308,
+   "off": 826,
+   "funks": 53,
+   "funks_with_sign_on": 35,
+   "out_on_pct": 46.75324675324675,
+   "out_off_pct": 30.99273607748184,
+   "raw_gap": 15.760510675764909,
+   "controlled_gap": 5.993703327779522,
+   "bands": [
+    {
+     "on": 169,
+     "off": 150,
+     "out_on_pct": 53.84615384615385,
+     "out_off_pct": 47.333333333333336
+    },
+    {
+     "on": 119,
+     "off": 304,
+     "out_on_pct": 41.1764705882353,
+     "out_off_pct": 33.88157894736842
+    },
+    {
+     "on": 20,
+     "off": 372,
+     "out_on_pct": 20.0,
+     "out_off_pct": 22.043010752688172
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 24.263721552878177,
+   "shifted_median": -0.6249639301811931,
+   "shifted_95th": 12.665022786817236,
+   "market_next_13_weeks_pct": {
+    "on": -0.6200183769822069,
+    "off": 1.087643340300237
+   }
+  },
+  "Hlth": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 425,
+   "off": 709,
+   "funks": 53,
+   "funks_with_sign_on": 36,
+   "out_on_pct": 43.29411764705882,
+   "out_off_pct": 30.4654442877292,
+   "raw_gap": 12.82867335932962,
+   "controlled_gap": 5.510576417672058,
+   "bands": [
+    {
+     "on": 184,
+     "off": 135,
+     "out_on_pct": 55.97826086956522,
+     "out_off_pct": 43.7037037037037
+    },
+    {
+     "on": 177,
+     "off": 246,
+     "out_on_pct": 38.4180790960452,
+     "out_off_pct": 34.146341463414636
+    },
+    {
+     "on": 64,
+     "off": 328,
+     "out_on_pct": 20.3125,
+     "out_off_pct": 22.25609756097561
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 24.263721552878177,
+   "shifted_median": -0.9343491818157258,
+   "shifted_95th": 13.629961078998102,
+   "market_next_13_weeks_pct": {
+    "on": -0.619119393128027,
+    "off": 1.36890476876853
+   }
+  },
+  "Money": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 290,
+   "off": 844,
+   "funks": 53,
+   "funks_with_sign_on": 36,
+   "out_on_pct": 46.55172413793103,
+   "out_off_pct": 31.398104265402843,
+   "raw_gap": 15.15361987252819,
+   "controlled_gap": 3.020009818875405,
+   "bands": [
+    {
+     "on": 177,
+     "off": 142,
+     "out_on_pct": 45.76271186440678,
+     "out_off_pct": 57.04225352112676
+    },
+    {
+     "on": 110,
+     "off": 313,
+     "out_on_pct": 46.36363636363637,
+     "out_off_pct": 32.26837060702876
+    },
+    {
+     "on": 3,
+     "off": 389,
+     "out_on_pct": 100.0,
+     "out_off_pct": 21.336760925449873
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 33.835341365461844,
+   "shifted_median": -0.49618862567828703,
+   "shifted_95th": 13.072661690760896,
+   "market_next_13_weeks_pct": {
+    "on": 0.34128457622414193,
+    "off": 0.720918497479236
+   }
+  },
+  "Other": {
+   "from": "1928-09-28",
+   "to": "1986-12-26",
+   "weeks": 3039,
+   "cold_weeks": 1134,
+   "on": 187,
+   "off": 947,
+   "funks": 53,
+   "funks_with_sign_on": 35,
+   "out_on_pct": 28.87700534759358,
+   "out_off_pct": 36.536430834213306,
+   "raw_gap": -7.659425486619725,
+   "controlled_gap": -22.62137307942472,
+   "bands": [
+    {
+     "on": 118,
+     "off": 201,
+     "out_on_pct": 33.898305084745765,
+     "out_off_pct": 60.69651741293532
+    },
+    {
+     "on": 65,
+     "off": 358,
+     "out_on_pct": 18.46153846153846,
+     "out_off_pct": 39.10614525139665
+    },
+    {
+     "on": 4,
+     "off": 388,
+     "out_on_pct": 50.0,
+     "out_off_pct": 21.649484536082475
+    }
+   ],
+   "shifts": 2988,
+   "shifts_that_reach_it_pct": 99.7657295850067,
+   "shifted_median": 0.008873187266007224,
+   "shifted_95th": 12.643063569153693,
+   "market_next_13_weeks_pct": {
+    "on": -1.1936452130653477,
+    "off": 0.9827237527145684
+   }
+  }
+ },
+ "french_market": {
+  "from": "1928-09-28",
+  "to": "1986-12-26",
+  "weeks": 3039,
+  "cold_weeks": 946,
+  "on": 299,
+  "off": 647,
+  "funks": 51,
+  "funks_with_sign_on": 40,
+  "out_on_pct": 53.84615384615385,
+  "out_off_pct": 34.77588871715611,
+  "raw_gap": 19.07026512899774,
+  "controlled_gap": 4.257674638274359,
+  "bands": [
+   {
+    "on": 178,
+    "off": 117,
+    "out_on_pct": 65.1685393258427,
+    "out_off_pct": 52.99145299145299
+   },
+   {
+    "on": 102,
+    "off": 212,
+    "out_on_pct": 40.19607843137255,
+    "out_off_pct": 42.45283018867924
+   },
+   {
+    "on": 19,
+    "off": 318,
+    "out_on_pct": 21.05263157894737,
+    "out_off_pct": 22.955974842767297
+   }
+  ],
+  "shifts": 2988,
+  "shifts_that_reach_it_pct": 28.78179384203481,
+  "shifted_median": -0.05381862268698009,
+  "shifted_95th": 12.132720268614914,
+  "market_next_13_weeks_pct": {
+   "on": 2.4281294317094844,
+   "off": 1.7482131323273506
+  },
+  "resampled_5_95": [
+   -10.864582364480162,
+   20.32190144393772
+  ],
+  "resamples_without_a_gap": 0,
+  "halves": {
+   "to 1957": {
+    "controlled_gap": 5.753911337083633,
+    "on": 106,
+    "off": 396,
+    "out_on_pct": 52.83018867924528,
+    "out_off_pct": 30.05050505050505
+   },
+   "from 1958": {
+    "controlled_gap": 1.3066938262508903,
+    "on": 193,
+    "off": 251,
+    "out_on_pct": 54.40414507772021,
+    "out_off_pct": 42.23107569721115
+   }
+  }
+ },
+ "seen_1987_on": {
+  "FSTCX": {
+   "from": "1987-01-02",
+   "to": "2026-08-28",
+   "weeks": 2070,
+   "cold_weeks": 520,
+   "on": 131,
+   "off": 389,
+   "funks": 40,
+   "funks_with_sign_on": 26,
+   "out_on_pct": 82.44274809160305,
+   "out_off_pct": 30.334190231362467,
+   "raw_gap": 52.10855786024058,
+   "controlled_gap": 41.99589285416148,
+   "bands": [
+    {
+     "on": 72,
+     "off": 112,
+     "out_on_pct": 88.88888888888889,
+     "out_off_pct": 54.464285714285715
+    },
+    {
+     "on": 47,
+     "off": 135,
+     "out_on_pct": 76.59574468085107,
+     "out_off_pct": 28.88888888888889
+    },
+    {
+     "on": 12,
+     "off": 142,
+     "out_on_pct": 66.66666666666667,
+     "out_off_pct": 12.67605633802817
+    }
+   ],
+   "shifts": 2019,
+   "shifts_that_reach_it_pct": 0.0,
+   "shifted_median": -1.8906710209669,
+   "shifted_95th": 20.070512024009933,
+   "market_next_13_weeks_pct": {
+    "on": 6.512967362956795,
+    "off": 0.6347039845432764
+   },
+   "resampled_5_95": [
+    17.41534982891826,
+    56.64173276998808
+   ],
+   "resamples_without_a_gap": 0,
+   "halves": {
+    "to 1957": {
+     "controlled_gap": null,
+     "on": 0,
+     "off": 0,
+     "out_on_pct": null,
+     "out_off_pct": null
+    },
+    "from 1958": {
+     "controlled_gap": 41.99589285416148,
+     "on": 131,
+     "off": 389,
+     "out_on_pct": 82.44274809160305,
+     "out_off_pct": 30.334190231362467
+    }
+   }
+  },
+  "French's telecom": {
+   "from": "1987-01-02",
+   "to": "2026-08-28",
+   "weeks": 2070,
+   "cold_weeks": 520,
+   "on": 99,
+   "off": 421,
+   "funks": 40,
+   "funks_with_sign_on": 22,
+   "out_on_pct": 71.71717171717171,
+   "out_off_pct": 36.81710213776722,
+   "raw_gap": 34.90006957940449,
+   "controlled_gap": 21.852426160803564,
+   "bands": [
+    {
+     "on": 60,
+     "off": 124,
+     "out_on_pct": 83.33333333333333,
+     "out_off_pct": 60.483870967741936
+    },
+    {
+     "on": 31,
+     "off": 151,
+     "out_on_pct": 61.29032258064516,
+     "out_off_pct": 37.086092715231786
+    },
+    {
+     "on": 8,
+     "off": 146,
+     "out_on_pct": 25.0,
+     "out_off_pct": 16.438356164383563
+    }
+   ],
+   "shifts": 2019,
+   "shifts_that_reach_it_pct": 3.268945022288262,
+   "shifted_median": -1.6588087947354357,
+   "shifted_95th": 19.409639520216444,
+   "market_next_13_weeks_pct": {
+    "on": 5.882142414565691,
+    "off": 1.2298491104338982
+   },
+   "resampled_5_95": [
+    2.4471996449885203,
+    36.81908955843998
+   ],
+   "resamples_without_a_gap": 0,
+   "halves": {
+    "to 1957": {
+     "controlled_gap": null,
+     "on": 0,
+     "off": 0,
+     "out_on_pct": null,
+     "out_off_pct": null
+    },
+    "from 1958": {
+     "controlled_gap": 21.852426160803564,
+     "on": 99,
+     "off": 421,
+     "out_on_pct": 71.71717171717171,
+     "out_off_pct": 36.81710213776722
+    }
+   }
+  }
+ }
+}

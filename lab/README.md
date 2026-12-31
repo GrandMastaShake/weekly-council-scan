@@ -9778,3 +9778,75 @@ the 82% is closed as a product of the search and is not quoted again.
 
     python -I lab/pass74_telecom_sign.py            # full run
     python -I lab/pass74_telecom_sign.py selftest   # the pure functions only, no files
+
+## Pass 74 results -- the telecom sign does not hold: one point on 58 years it was not found on
+
+Run 2026-12-31 on the script committed before it (af04f17). Registered
+in 5166c35, before either file was downloaded. A first run (a263326)
+strayed from the registration twice: Yahoo's longest period is 99 years,
+so the S&P's first four weeks were missing, and the seen sample began in
+May 1986 instead of 1987. Both were mended and it was run again: the
+same 1,134 cold weeks, the same gaps and the same verdict; the shift
+shares moved by a point and a half at most. A separate script written
+from the registration reproduced every count, gap and shift share.
+
+| | 1928-1986, clean | 1987-2026, French's telecom (seen) | 1987-2026, FSTCX (seen) |
+|---|---|---|---|
+| Cold weeks, sign on / off | 429 / 705 | 99 / 421 | 131 / 389 |
+| Funks (with the sign on) | 53 (42) | 40 (22) | 40 (26) |
+| Out within 13 weeks, on / off | 42.9% / 30.6% | 71.7% / 36.8% | 82.4% / 30.3% |
+| Raw gap, points | +12.3 | +34.9 | +52.1 |
+| **Controlled gap, points** | **+1.3** | +21.9 | +42.0 |
+| Shifted histories that reach it | 41% | 3.3% | 0.0% |
+| Middle 90% of resampled funks | -13.7 to +16.7 | +2.4 to +36.8 | +17.4 to +56.6 |
+| S&P's next 13 weeks, on / off | +0.6% / +0.6% | +5.9% / +1.2% | +6.5% / +0.6% |
+
+**The lines.** All four are missed. (1) +1.3 points, ten needed. (2) 41%
+of the shifted histories reach it, under 5% needed. (3) The middle 90%
+of the resamples runs from -13.7 to +16.7. (4) +5.4 to 1957 and -3.7
+from 1958. The test is not thin: 429 weeks and 42 funks with the sign
+on. Verdict: **does not hold**.
+
+**Neighbors.** Averages of 30 weeks +1.2, of 50 weeks -5.0; out within 8
+weeks +1.1, within 26 weeks -0.8. None meets line 1 or line 2. With
+French's own market in place of the S&P: +4.3, reached by 29%.
+
+**All 12 industries, controlled gap 1928-1986.** Energy +10.1, chemicals
++9.7, utilities +6.2, shops +6.0, health +5.5, finance +3.0, nondurables
++2.4, telecom +1.3, durables -0.5, business equipment (where the
+computers are) -7.5, manufacturing -15.3, the rest -22.6. Telecom is
+eighth of twelve. The rarest gap, that of chemicals, is reached by one
+in eight of its own shifts, so there is no other sector here to go
+after.
+
+**Where the raw 12 points came from.** Half of the weeks with the sign
+on had the S&P within 3% of its line, against 15% of the weeks with it
+off. The distance alone, whatever telecom did (share out within 13
+weeks):
+
+| S&P under its average by | 1928-1986 | 1987-2026 |
+|---|---|---|
+| less than 3% | 51% of 319 weeks | 68% of 184 |
+| 3 to 8% | 36% of 423 | 41% of 182 |
+| more than 8% | 22% of 392 | 17% of 154 |
+
+The order is the same in both. This was the control, not a registered
+test, and part of it is arithmetic: a shorter way back is sooner walked.
+
+**Predictions.** (1) Raw gap of +10 to +35: right. (2) Controlled gap
+between 0 and +15: right, at the bottom of it. (3) Does not hold: right.
+(4) Utilities do at least as well: right, +6.2 against +1.3, and neither
+is worth using. (5) The first half has the smaller controlled gap:
+wrong, +5.4 there and -3.7 after. Four right, one wrong.
+
+**What it says.** The 82% was the luck of the best of 32 looks. On data
+it was not picked from, telecom adds nothing to knowing how far the S&P
+is under its line. By the registration the number is closed and not
+quoted again. Two limits, stated once: telecom before 1984 was one
+regulated company, so this pass cannot show that nothing began in 1987,
+only that the sign has no history behind it; and in the years it was
+found in, a broader telecom portfolio gives half of what the fund gave.
+No forward line and no second pass follow. The trend book's rule stays
+as it is: no new buys while SPY is under its 40-week average.
+
+    lab/results/pass74_telecom_sign.json
