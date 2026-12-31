@@ -9931,3 +9931,75 @@ this book since Pass 58 (twenty-three at Pass 64, before those of Pass
 
     python lab/pass75_late_buys.py            # full run
     python lab/pass75_late_buys.py selftest   # the pure functions only, no price file
+
+## Pass 75 results -- the clash is real and harmless: refusing late buys makes no difference that can be seen, and leans the wrong way
+
+Run 2026-12-31 on the script committed before it (895fb4d). Registered
+in 405b270. No setting or line was changed after the run. The book as it
+is came out as in Pass 61 in all four periods. A separate script, with
+its own channels, ranking and a book kept in shares and prices, gave the
+same screens name for name and the same figures for all 400 books; for
+the book itself it did so once exact ties in the rank score were broken
+the same way (below).
+
+| With the rule against without it | Gain a year | Copies ahead | Middle 90%, years resampled | 1996-2006 / 2006-16 / 2016-26 | Median largest drawdown |
+|---|---|---|---|---|---|
+| **refuse at 20%** | **-0.29** | 36% | -0.60 to +0.08 | -0.69 / +0.06 / -0.24 | -48.6% against -46.8% |
+| refuse at 15% | -0.34 | 36% | -0.82 to +0.22 | -0.38 / -0.45 / -0.21 | -48.1% |
+| refuse at 25% | -0.16 | 37% | -0.42 to +0.11 | -0.34 / +0.13 / -0.30 | -49.0% |
+| room | -0.13 | 44% | -0.50 to +0.29 | -0.25 / -0.79 / +0.70 | -47.6% |
+| 200 random books, refuse at 20% | +0.08 | 60% | -0.08 to +0.22 | -0.05 / +0.14 / +0.16 | -35.9% against -35.5% |
+
+The copies without the rule make a median 17.5% a year; with it, 17.4%.
+
+**Against the lines.** *Adds return:* no, all four missed. *Softens the
+falls:* no; the median largest drawdown is 1.8 points deeper with the
+rule, deeper in two periods of three, and deeper at 15% and 25% too.
+*Costs:* no; the loss is under half a point and the middle 90% reaches
+zero. Verdict: **no difference that can be seen**. A second set of 200
+copies with other nudges gives -0.40 at 20%, -0.44 at 15% and -0.22 at
+25%: the same verdict, and the same lean.
+
+**The late buys of the book itself.** 18 of its 415 finished buys, one
+in about twenty months, and in clusters: eight in 1999 and 2000, six
+from May to July 2009, three in 2021, one in October 2026.
+
+| | Late buys | Other buys |
+|---|---|---|
+| How many | 18 | 397 |
+| Sold the week after | 14 | 13 |
+| Median weeks held | 1 | 17 |
+| Average result after costs | -2.4% | +22.1% |
+| Sold at a profit | 22% | 44% |
+| Average against SPY, same weeks | -2.7% | +13.6% |
+
+Added up, the 18 cost about 0.14 points of the book a year. The names
+that take their places do not give it back.
+
+**One path would have misled.** The book itself makes 16.5% a year with
+the rule and 18.5% without, two points worse, all of it from the first
+ten years (14.1% against 20.0%). The copies say the rule's own part in
+that is about 0.3; the rest is which names it happened to hold. Smaller
+things move the one path too: exact ties in the rank score turn up
+somewhere on the screen in nearly every week and are broken by the last
+decimal, and breaking them by name instead gives 18.4% or 18.0%
+depending on the direction.
+
+**Scored against the predictions.** (1) Half: three in four sold the
+week after, yes (78%); 5% to 12% of the buys, no (4.3%, and 4.5% in the
+copies). (2) Half: the verdict, yes; the gain is on the other side of
+zero. (3) Missed: there is no gain, and the first period has the largest
+loss. (4) Missed: the drawdown is deeper. (5) Missed: room did no worse
+than refusing, and the two are too close to call. No clean hit in five:
+I expected a small help, and there is none.
+
+**What it means.** The two rules do contradict each other, and it costs
+next to nothing: now and then the book buys something it has to sell a
+week later. By the registration the forward books stay as they are and
+no third book follows. Whether the next book to be registered carries
+the refusal is the owner's call; this pass gives no reason to add it.
+For the lab, a small change to a rule of this book is better judged on
+near-copies than on the one path. Count of ideas tried on this book
+since Pass 58: two more.
+
+    lab/results/pass75_late_buys.json
