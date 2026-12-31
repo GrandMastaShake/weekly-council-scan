@@ -211,9 +211,9 @@ def fetch(tickers, today):
     if path.exists():
         with open(path, "rb") as fh:
             return pickle.load(fh)
-    o, c = {}, {}
-    for i in range(0, len(tickers), 100):
-        chunk = tickers[i:i + 100]
+    o, c, full = {}, {}, set()
+
+    def ask(chunk, i):
         df = None
         for attempt in range(3):
             try:
@@ -223,13 +223,14 @@ def fetch(tickers, today):
             except Exception as e:                                  # noqa: BLE001
                 print("retry", i, e)
                 time.sleep(5 + 5 * attempt)
-        if df is None:
-            continue
-        for t in chunk:
+        for t in chunk if df is not None else []:
             y = t.replace(".", "-")
             if y in df.columns.get_level_values(0):
                 o[t], c[t] = df[y]["Open"], df[y]["Close"]
-        print(f"  prices {min(i + 100, len(tickers))}/{len(tickers)}", flush=True)
+                if c[t].notna().any():
+                    full.add(t)
+        print(f"  prices {len(full)}/{len(tickers)}", flush=True)
+    lab.ask_until_full(tickers, full, ask)
     opens, close = pd.DataFrame(o), pd.DataFrame(c)
     keep = close["SPY"].notna()
     opens, close = opens[keep], close[keep]

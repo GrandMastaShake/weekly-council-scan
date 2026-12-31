@@ -228,6 +228,63 @@ def _next_report(dates, on_or_after):
 # --------------------------------------------------------------------------
 # data
 # --------------------------------------------------------------------------
+def _pull(tickers, adjusted, end, start):
+    import pandas as pd
+    import yfinance as yf
+    frames = []
+    for i in range(0, len(tickers), 60):
+        chunk = tickers[i:i + 60]
+        df = yf.download(chunk, start=start, end=end, auto_adjust=adjusted,
+                         progress=False, group_by="column", threads=True)
+        if getattr(df.columns, "nlevels", 1) == 1:
+            df.columns = pd.MultiIndex.from_product([df.columns, chunk])
+        frames.append(df)
+    data = pd.concat(frames, axis=1)
+    return data.loc[:, ~data.columns.duplicated()]
+
+
+def _days(data):
+    """{ticker: how many days have a price}"""
+    fields = data.columns.get_level_values(0)
+    return data["Close" if "Close" in fields else fields[0]].notna().sum().to_dict()
+
+
+def _ask_again(data, tickers, adjusted, end, start):
+    """Yahoo drops a name from a batch now and then (META, GOOGL and VICI in December 2026) and gives it when
+    asked again. Ask up to twice more for the empty names; the bars already there are not touched. A name that is
+    gone for good can still return a stray last close, so it counts as back with a week of closes (or as many as
+    the best name has, when the window is shorter)."""
+    import pandas as pd
+    for _ in range(2):
+        have = _days(data)
+        empty, most = [t for t in tickers if not have.get(t)], max(have.values(), default=0)
+        if not empty:
+            break
+        more = _pull(empty, adjusted, end, start)
+        got = _days(more)
+        back = [t for t in empty if got.get(t, 0) >= max(1, min(5, most))]
+        if not back:
+            break
+        print(f"  prices dropped by Yahoo, fetched again: {', '.join(back)}")
+        more = more.loc[:, more.columns.get_level_values(1).isin(back)]
+        data = pd.concat([data.loc[:, ~data.columns.get_level_values(1).isin(back)],
+                          more.reindex(data.index) if most else more], axis=1)
+    return data
+
+
+def ask_until_full(names, got, ask):
+    """For the scripts that fetch their own prices: call ask(chunk, i) for every hundred names, then again for the
+    names it did not put into `got`, up to three rounds, stopping when a round brings nothing new."""
+    todo = list(names)
+    for _ in range(3):
+        for i in range(0, len(todo), 100):
+            ask(todo[i:i + 100], i)
+        left = [t for t in todo if t not in got]
+        if not left or len(left) == len(todo):
+            break
+        todo = left
+
+
 def download(tickers, adjusted, end, start=DATA_START):
     """Daily bars for every ticker, cached on disk (lab/cache is gitignored)."""
     CACHE.mkdir(parents=True, exist_ok=True)
@@ -242,19 +299,12 @@ def download(tickers, adjusted, end, start=DATA_START):
         with open(old, "rb") as fh:
             data = pickle.load(fh)
         if set(tickers) <= set(data.columns.get_level_values(1)):
-            return data
-    import pandas as pd
-    import yfinance as yf
-    frames = []
-    for i in range(0, len(tickers), 60):
-        chunk = tickers[i:i + 60]
-        df = yf.download(chunk, start=start, end=end, auto_adjust=adjusted,
-                         progress=False, group_by="column", threads=True)
-        if getattr(df.columns, "nlevels", 1) == 1:
-            df.columns = pd.MultiIndex.from_product([df.columns, chunk])
-        frames.append(df)
-    data = pd.concat(frames, axis=1)
-    data = data.loc[:, ~data.columns.duplicated()]
+            full = _ask_again(data, tickers, adjusted, end, start)
+            if full is not data:                # a hole was filled: keep the whole file under the new name
+                with open(path, "wb") as fh:
+                    pickle.dump(full, fh)
+            return full
+    data = _ask_again(_pull(tickers, adjusted, end, start), tickers, adjusted, end, start)
     with open(path, "wb") as fh:
         pickle.dump(data, fh)
     return data

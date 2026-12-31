@@ -41,8 +41,8 @@ def weekly_bars(names):
         with open(path, "rb") as fh:
             return pickle.load(fh)
     out = {}
-    for i in range(0, len(names), 100):
-        chunk = names[i:i + 100]
+
+    def ask(chunk, i):
         df = None
         for attempt in range(3):
             try:
@@ -51,15 +51,14 @@ def weekly_bars(names):
                 break
             except Exception:                                       # noqa: BLE001
                 time.sleep(5 + 5 * attempt)
-        if df is None:
-            continue
-        for t in chunk:
+        for t in chunk if df is not None else []:
             y = t.replace(".", "-")
             if y in df.columns.get_level_values(0):
                 sub = df[y].dropna()
                 if len(sub) > 30:
                     out[t] = ([d.date().isoformat() for d in sub.index], sub["High"].to_numpy(float),
                               sub["Low"].to_numpy(float), sub["Close"].to_numpy(float))
+    lab.ask_until_full(names, out, ask)
     lab.CACHE.mkdir(parents=True, exist_ok=True)
     with open(path, "wb") as fh:
         pickle.dump(out, fh)

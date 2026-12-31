@@ -199,8 +199,8 @@ def weeks_since(after, today):
         names, frames = [r["ticker"] for r in uni] + ["SPY"], {}
         start = today - timedelta(days=4 * 366)
         start = (start - timedelta(days=start.weekday())).isoformat()      # a Monday, so Yahoo keys each bar on its Monday
-        for i in range(0, len(names), 100):
-            chunk = names[i:i + 100]
+
+        def ask(chunk, i):
             df = None
             for attempt in range(3):
                 try:
@@ -210,15 +210,14 @@ def weeks_since(after, today):
                 except Exception as e:                              # noqa: BLE001
                     print("retry", i, repr(e)[:80])
                     time.sleep(5 + 5 * attempt)
-            if df is None:
-                continue
-            for t in chunk:
+            for t in chunk if df is not None else []:
                 y = t.replace(".", "-")
                 if y in df.columns.get_level_values(0):
                     sub = df[y].dropna(how="all")
                     if len(sub) > 30:
                         frames[t] = sub[["Open", "High", "Low", "Close", "Volume"]].astype("float64")
             time.sleep(1.0)
+        lab.ask_until_full(names, frames, ask)
         lab.CACHE.mkdir(parents=True, exist_ok=True)
         for old in lab.CACHE.glob("weekly_book_*.pkl"):
             old.unlink()
