@@ -228,6 +228,8 @@ def score_map(d, first_commit):
             if x < len(dates) and np.isfinite(C[k][x]):
                 ex = (C[k][x] / O[k][e] - 1.0) - (C[b][x] / O[b][e] - 1.0)
                 row[f"signed_{h}"] = float(np.clip(ex, -CLIP, CLIP) * r["expected"])
+                row[f"raw_{h}"] = float(C[k][x] / O[k][e] - 1.0)          # its own return, over nothing
+                row[f"bench_{h}"] = float(C[b][x] / O[b][e] - 1.0)
             else:
                 row[f"signed_{h}"] = None
         res["links"].append(row)
@@ -245,6 +247,21 @@ def table(scored, pick, label):
                 n += len(vals)
         rows.append((h, n, len(per_trig), float(np.mean(per_trig)) if per_trig else None, tstat(per_trig)))
     return label, rows
+
+
+def fell(scored, expected, h):
+    """How often the links two or more steps out with this expected direction
+    lost money outright, beside the benchmark over the same days. A name can
+    trail its benchmark and still rise, so this is not the signed number."""
+    rows = [r for s in scored for r in s["links"]
+            if r["degree"] >= 2 and r["expected"] == expected and r.get(f"raw_{h}") is not None]
+    if not rows:
+        return None
+    raw, bench = [r[f"raw_{h}"] for r in rows], [r[f"bench_{h}"] for r in rows]
+    return {"links": len(rows), "names": len({r["ticker"] for r in rows}), "fell": sum(x < 0 for x in raw),
+            "fell_5": sum(x <= -0.05 for x in raw), "mean": float(np.mean(raw)), "median": float(np.median(raw)),
+            "bench_fell": sum(x < 0 for x in bench), "bench_mean": float(np.mean(bench)),
+            "trailed": sum(a < b for a, b in zip(raw, bench))}
 
 
 def page(scored, pending, late):
@@ -278,6 +295,23 @@ def page(scored, pending, late):
             cells = [f"{P(m)} ({F(t)}) | {n} / {k}" for _, n, k, m, t in rows]
             out.append(f"| {label} | " + " | ".join(cells) + " |")
         out += ["", "Means are over triggers (each trigger is the mean of its links); t is over triggers.", "",
+                "**Did they actually fall?** Links two or more steps out, each link counted once, on their own return and not",
+                "over a benchmark. Shown, not part of the registered reading. The benchmark columns are the same days.", "",
+                "| Expected to | Sessions | Links (names) | Fell | Fell 5% or more | Middle return | Mean return | Trailed the benchmark | Benchmark fell | Benchmark mean |",
+                "|---|---|---|---|---|---|---|---|---|---|"]
+        for label, sign in (("underperform (avoids)", -1), ("outperform (buys)", 1)):
+            for h in HORIZONS:
+                f = fell(scored, sign, h)
+                if f:
+                    n = f["links"]
+                    of = lambda x: f"{x} of {n} ({100 * x / n:.0f}%)"  # noqa: E731
+                    out.append(f"| {label} | {h} | {n} ({f['names']}) | {of(f['fell'])} | {of(f['fell_5'])} | {P(f['median'])} | {P(f['mean'])} | "
+                               f"{of(f['trailed'])} | {of(f['bench_fell'])} | {P(f['bench_mean'])} |")
+        gone = sorted({r["ticker"] for s in scored for r in s["links"] if r.get("no_data")})
+        if gone:
+            out += ["", f"No price found, so not counted anywhere on this page: {', '.join(gone)}. A company bought out can drop out",
+                    "this way, usually after a jump, which would count against an avoid."]
+        out += ["",
                 "| Trigger | Day | Entry | Sessions from the story | Links (steps) | Signed, 5 sessions | Signed, 20 sessions |", "|---|---|---|---|---|---|---|"]
         for s in scored:
             t = s["trigger"]

@@ -4144,6 +4144,30 @@ to read for months. "Keep running" is the likeliest state at 60 links.
     python lab/forward_runoff.py check lab/runoff/<file>.json
     python lab/forward_runoff.py
 
+**Correction, 2026-12-31: some maps had been scored without their prices.**
+`engine_lab.download` named its price file by the dates and the number of
+tickers, not by which tickers. Two maps with the same trigger day and the
+same number of names shared a file, so the second found none of its own
+names and dropped out. On the page of 2026-12-28, 13 of the 33 scored maps
+had no prices for any link. No wrong price was used: all 98 link scores
+that did exist come out the same after the fix. No map, rule or line was
+changed.
+
+Same day of prices (through 2026-12-30), links two or more steps out, 20
+sessions, before and after the fix:
+
+| | Before | After |
+|---|---|---|
+| All (decisive) | +3.60% (t +2.21), 38 links, 12 triggers | +1.33% (t +0.96), 67 links, 19 triggers |
+| Avoids | +8.69% (t +3.48), 14 links | +4.63% (t +2.03), 31 links |
+| Buys | +0.57% (t +0.37), 24 links | -1.73% (t -1.17), 36 links |
+
+The 60 links are there and the 20 triggers are not, so nothing is read yet.
+The page now also shows how often the names fell outright (owner's request),
+which is not part of the reading, and lists the names it cannot price. The
+price file's name now carries the tickers. Other scripts that use the same
+helper have not been checked for the same collision.
+
 ## Pass 35 -- the slow book: Cecil's engine picks held four weeks, a forward record (registered 2026-11-16 before its first cohort)
 
 The owner asked for this on 2026-11-16 (the number was held while Pass 36 ran
