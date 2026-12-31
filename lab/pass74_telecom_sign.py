@@ -216,9 +216,12 @@ def selftest():
     m, q = (pd.Series(100 * np.exp(np.cumsum(rng.normal(0, 0.02, 900))), index=ix) for _ in range(2))
     a = study(m, q, last="1945-12-28", resample=True)
     assert a["on"] + a["off"] == a["cold_weeks"] and abs(a["controlled_gap"]) < 40 and a["shifts"] == a["weeks"] - 51
-    late = q.copy()
-    late.iloc[int(ix.searchsorted(pd.Timestamp("1945-12-28"))) + 1:] *= 3              # nothing after a week may move its sign
-    assert study(m, late, last="1945-12-28", resample=True) == a
+    line, own = m.rolling(WEEKS).mean(), q.rolling(WEEKS).mean()
+    cut = [i for i in range(500, 800) if m.iloc[i] < line.iloc[i] and q.iloc[i] < own.iloc[i]][-1]   # a cold week with the sign off
+    late, end = q.copy(), str(ix[cut].date())
+    late.iloc[cut + 1:] *= 3
+    assert plain(study(m, q, last=end)) == plain(study(m, late, last=end))             # nothing after a week may move its sign,
+    assert plain(study(m, q.shift(-1), last=end)) != plain(study(m, late.shift(-1), last=end))       # and this check sees a one-week peek
     print("selftest ok")
 
 
