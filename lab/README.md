@@ -9490,3 +9490,76 @@ lifting it adds return, and it is funds, not names.
 **A correction to the note above.** Both forward scripts have been in
 the Monday forward task since 2026-12-21, after this page said neither
 was in a scheduled task.
+
+## Pass 73 -- the exposure dial: do three graded risk dials on SPY beat the same cash held steadily? (registered 2026-12-31 before any run)
+
+**Where it comes from.** The owner put a regime design from Gemini on
+the table on 2026-12-31 (six states, six sleeves, a volatility-targeted
+equity band in place of the 80% invested rule). Most of it has been
+tested here: volatility stops (Pass 32), inverse-volatility sizing
+(Passes 8 and 50), flags as a posture (Pass 70). What has not been
+tested is an exposure dial on the index itself. The owner approved this
+test the same day.
+
+**What was known when this was written.** Only the date ranges of the
+series were looked at. But 2008, 2020 and 2022 are known history, the
+ten-month rule is a published rule built on it, a 40-week version of it
+already runs in Passes 65 and 66, and Pass 70 showed that selling on
+VIX over 22 made the largest drawdown 14 points shallower than its
+mix's at 2.5 points a year. A pass here is in-sample evidence.
+
+**The clock.** A dial is read on the last close of a week and held from
+the first open of the next week to the first open of the week after.
+SPY, dividend-adjusted, from 1993; last week entered by 2026-07-17, so
+the Council's own weeks stay out. Cash earns the 13-week bill (^IRX,
+the last close before entry). Trading costs 0.10% of the amount moved.
+Exposure is never above 100%.
+
+**The three dials** (one setting each):
+
+1. *Volatility target:* 15% over the annualized deviation of the last
+   20 daily returns, at most 100%. Moved only when the new target is
+   5 points or more from what is held.
+2. *VIX curve:* VIX over three-month VIX. 100% at 0.90 or less, 50% at
+   1.00 or more, a straight line between, same 5-point rule. The
+   series starts 2006-07-17, so this window is shorter.
+3. *Ten-month trend:* 100% when the last completed month's close is
+   over the mean of the last ten month-end closes, otherwise 0%.
+
+**The nulls.** (a) A steady mix at the dial's own average exposure.
+(b) A steady mix at the exposure that gives the dial's weekly
+deviation (rule 7). Both earn the same bill rate; neither pays costs.
+(c) The dial's own exposure path slid around the calendar (every
+circular shift of at least 26 weeks), costs included: same cash, same
+trades, wrong dates.
+
+**The lines.** A dial *earns* if its mean weekly return beats mix (b)
+with a Newey-West t (4 lags) of 2.4 or more (three dials, so not 2.0)
+and is ahead in both halves. A dial *protects* if all four hold: its
+largest drawdown is at least 6 points shallower than mix (a)'s; its
+return is no more than 1.0 point a year under mix (a)'s; its drawdown
+is shallower than mix (b)'s in each half; and it is shallower than 95%
+of the shifted paths. Anything else: *does not hold*.
+
+**Neighbors.** Four for each dial, run once: volatility at 12% and 18%,
+and over 10 and 60 days; the VIX line moved to 0.85-0.95 and 0.95-1.05,
+and its floor to 25% and 75%; trend at 8, 9, 11 and 12 months. A dial
+that meets a line is *solid* only if three of its four neighbors meet
+the same line. That is 15 settings in all, and all are reported.
+
+**Shown, not judged.** Every dial on the common window from 2006; the
+three lines with cash at zero; 2008, 2020 and 2022 by themselves; and
+the dials on the Council's own closed weeks, which have been seen and
+decide nothing.
+
+**Predictions.** (1) No dial earns. (2) The volatility target protects.
+(3) The ten-month trend has the shallowest drawdown over the whole
+history and still fails, on the second half. (4) The VIX curve does not
+protect: its cuts come after the fall has started. (5) On the Council's
+weeks no dial changes the book's total by more than two points against
+the same average cash.
+
+**What a result would change.** Nothing by itself. A solid pass earns a
+forward line and a second registered pass on what the defensive money
+should hold (bills, Treasuries, gold). The 80% invested rule is the
+owner's.
