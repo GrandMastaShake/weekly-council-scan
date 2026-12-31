@@ -193,6 +193,9 @@ def page(scored, late, pending):
                 x = s["desks"].get(k, {})
                 cells.append("--" if "ic" not in x else f"{F(x['ic'])} / {F(x['skill'])} / {P(x['top5'] - x['bottom5'])}")
             out.append(f"| {s['week']} | {P(s['spy'])} | " + " | ".join(cells) + " |")
+        gone = [f"{t} ({s['week']})" for s in ws for t in sorted({t for k in DESKS for t in s["desks"].get(k, {}).get("missing", [])})]
+        if gone:
+            out += ["", "No price found, left out: " + ", ".join(gone) + "."]
         out.append("")
     if late:
         out += ["## Not scored", ""] + [f"- {w}: {why}" for w, why in late] + [""]

@@ -3975,6 +3975,12 @@ are chosen, not sampled: a rank IC inside a hand-picked ten says whether the
 desk can order its own shortlist, not whether the shortlist beats the
 universe; the dartboard in A is the check on that.
 
+**Correction, 2026-12-31.** Four of the first five scored weeks were scored
+one name short, because Yahoo returned no price for it that day: MA in the
+week of 2026-11-30, TRV in 2026-12-07, GOOGL in 2026-12-14 and META in
+2026-12-21. The page now scores all of them. Nothing is read before 40 weeks
+and no sign of the pooled row changes; the note under Pass 36 B has the rest.
+
     python lab/forward_dartboard.py
     python lab/forward_ranks.py
     python lab/forward_ranks.py check lab/ranks/2026-11-23.json
@@ -4165,8 +4171,38 @@ sessions, before and after the fix:
 The 60 links are there and the 20 triggers are not, so nothing is read yet.
 The page now also shows how often the names fell outright (owner's request),
 which is not part of the reading, and lists the names it cannot price. The
-price file's name now carries the tickers. Other scripts that use the same
-helper have not been checked for the same collision.
+price file's name now carries the tickers.
+
+**The other scripts, checked 2026-12-31 (the owner's request).** Sixty
+scripts can ask the shared helper for prices. Thirty-nine were run with
+downloads blocked and every request held against the file it was given; for
+the other 21 the list was rebuilt from the code. Only this page had been
+handed another list's file, so no other published number changes for that
+reason. One list (Pass 28's private records) could not be rebuilt; no other
+script uses its dates.
+
+**A second fault, found by that check.** Yahoo now and then returns nothing
+for one name of a batch, and the helper kept the file with the hole in it.
+Five of the six Monday runs since 2026-11-23 lost between one and four
+names this way, and two of the channel book's Sunday runs lost one each:
+
+| Record | Names lost | Effect |
+|---|---|---|
+| Desk ranks (Pass 34 B) | MA, TRV, GOOGL, META | one name in four of the five scored weeks; scored again, the pooled IC goes from -0.04 to -0.05 |
+| Four flags (Pass 68) | PAYC, META, GKOS, VICI | no flags on four of 77 logged positions; the ledger is append-only, so they stay out |
+| Dartboard (Pass 34 A) | BAC, ADP | one name of the random pool in two weeks; 2.3 points of percentile at most; rows left as logged |
+| Slow book (Pass 35) | ATO, AAPL | the picks are the same with the prices filled in |
+| Channel book (Pass 63) | one large company in each of the weeks ending 2026-12-11 and 2026-12-18 | the stock ranked 501st by size stood in for it, and HNGE reached the top ten that way; both weeks were cold, so nothing was bought |
+| This page | MIR, TLN, LEU, IWM | earlier versions only; the numbers above come from fresh files with no hole |
+
+Asked again, every one of those names came back. The helper now asks again
+for an empty name before it keeps a file, and fills the hole in an older
+file once without touching the bars already in it. The three scripts with a
+weekly fetch of their own (`forward_book.py`, `channel_universe.py`,
+`forward_marks.py`) do the same. The channel book's other four weeks redraw
+exactly from full prices, the week behind its first orders among them; its
+two short weeks stay as logged. The ranks page now names any pick it cannot
+price.
 
 ## Pass 35 -- the slow book: Cecil's engine picks held four weeks, a forward record (registered 2026-11-16 before its first cohort)
 
