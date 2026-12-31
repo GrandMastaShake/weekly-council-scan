@@ -56,6 +56,7 @@ from __future__ import annotations
 
 import argparse
 import bisect
+import hashlib
 import contextlib
 import io
 import json
@@ -230,10 +231,18 @@ def _next_report(dates, on_or_after):
 def download(tickers, adjusted, end, start=DATA_START):
     """Daily bars for every ticker, cached on disk (lab/cache is gitignored)."""
     CACHE.mkdir(parents=True, exist_ok=True)
-    path = CACHE / f"daily_{'adj' if adjusted else 'raw'}_{start}_{end}_{len(tickers)}.pkl"
+    old = CACHE / f"daily_{'adj' if adjusted else 'raw'}_{start}_{end}_{len(tickers)}.pkl"
+    # the names are in the key: by count alone, two lists of one length over the same dates shared a file
+    names = hashlib.sha256(" ".join(sorted(tickers)).encode()).hexdigest()[:12]
+    path = old.with_name(f"{old.stem}_{names}.pkl")
     if path.exists():
         with open(path, "rb") as fh:
             return pickle.load(fh)
+    if old.exists():                            # a file from before the fix still serves if it holds every name
+        with open(old, "rb") as fh:
+            data = pickle.load(fh)
+        if set(tickers) <= set(data.columns.get_level_values(1)):
+            return data
     import pandas as pd
     import yfinance as yf
     frames = []

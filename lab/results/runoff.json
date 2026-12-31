@@ -26,7 +26,11 @@
      "runup": -0.04991710866700272,
      "priced": false,
      "signed_5": 0.03653912528591452,
-     "signed_20": 0.08731214577115887
+     "raw_5": 0.013416629367404509,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.08731214577115887,
+     "raw_20": 0.034305572509765625,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "LEU",
@@ -40,7 +44,14 @@
      "exposure_source": "Centrus Energy 10-K FY2025, Item 1: supplies low-enriched uranium to nuclear utilities",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.04173669225513543,
+     "priced": false,
+     "signed_5": -0.08888655009580648,
+     "raw_5": -0.1120090460143165,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.23330689729438114,
+     "raw_20": -0.2863134705557744,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "CENX",
@@ -57,7 +68,11 @@
      "runup": -0.020517339107533172,
      "priced": false,
      "signed_5": 0.08319854489708178,
-     "signed_20": 0.19779453534535452
+     "raw_5": -0.1063210408155918,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.19779453534535452,
+     "raw_20": -0.25080110860674776,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "MIR",
@@ -75,7 +90,11 @@
      "runup": -0.03094345782926844,
      "priced": false,
      "signed_5": 0.02253734502368565,
-     "signed_20": 0.11795687170732261
+     "raw_5": -0.00058515089482436,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.11795687170732261,
+     "raw_20": 0.06495029844592937,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "MSEX",
@@ -92,7 +111,11 @@
      "runup": 0.022902438834510486,
      "priced": false,
      "signed_5": 0.026481736054573823,
-     "signed_20": 0.07669823026373324
+     "raw_5": 0.0033592401360638124,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.07669823026373324,
+     "raw_20": 0.023691657002339994,
+     "bench_20": -0.05300657326139324
     }
    ]
   },
@@ -120,7 +143,14 @@
      "exposure_source": "LPL Financial 10-K FY2025, Item 1A and Item 7: fees from banks in its client cash programs move with interest rates",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.01308105978675278,
+     "priced": false,
+     "signed_5": -0.02267057314832166,
+     "raw_5": -0.04579306906683167,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.1156518562984894,
+     "raw_20": -0.16865842955988264,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "PCTY",
@@ -134,7 +164,14 @@
      "exposure_source": "Paylocity 10-K FY2026 (June year), Item 1A and Item 7: interest income on funds held for clients",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.05071651755311013,
+     "priced": true,
+     "signed_5": -0.02056339629687831,
+     "raw_5": -0.04368589221538832,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.007582901180910651,
+     "raw_20": -0.06058947444230389,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "CACC",
@@ -148,7 +185,14 @@
      "exposure_source": "Credit Acceptance 10-K FY2025, Item 1A: revolving credit facility and warehouse facilities bear interest at variable rates",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.006918772987033139,
+     "priced": false,
+     "signed_5": -0.0008662551906195581,
+     "raw_5": -0.022256240727890453,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.04706491171180738,
+     "raw_20": -0.10007148497320062,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "GO",
@@ -163,7 +207,14 @@
      "exposure_source": "Grocery Outlet 10-K FY2025, Item 1: an extreme value retailer of name-brand consumables and fresh products",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.01604475693026408,
+     "priced": false,
+     "signed_5": -0.05744437116647605,
+     "raw_5": -0.08056686708498606,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.02958455437080576,
+     "raw_20": -0.082591127632199,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "EZPW",
@@ -178,7 +229,14 @@
      "exposure_source": "EZCORP 10-K FY2026 (September year), Item 1: revenue is primarily pawn service charges on pawn loans, plus merchandise sales",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.0182742039014423,
+     "priced": false,
+     "signed_5": -0.044705523160632255,
+     "raw_5": -0.06782801907914227,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.0667117216622174,
+     "raw_20": -0.11971829492361064,
+     "bench_20": -0.05300657326139324
     }
    ]
   },
@@ -209,7 +267,11 @@
      "runup": -0.004422896532484177,
      "priced": false,
      "signed_5": -0.012220316526179942,
-     "signed_20": -0.03784402724431413
+     "raw_5": -0.03534281244468995,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.03784402724431413,
+     "raw_20": -0.09085060050570737,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "KTOS",
@@ -226,7 +288,11 @@
      "runup": -0.06916795735505166,
      "priced": false,
      "signed_5": -0.07810737406418855,
-     "signed_20": 0.07760457441290003
+     "raw_5": -0.10122986998269856,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.07760457441290003,
+     "raw_20": 0.024598001151506788,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "VG",
@@ -244,7 +310,11 @@
      "runup": -0.03982474232427469,
      "priced": false,
      "signed_5": -0.03848882664820785,
-     "signed_20": -0.1421985358287977
+     "raw_5": -0.06161132256671786,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.1421985358287977,
+     "raw_20": -0.19520510909019095,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "LXU",
@@ -262,7 +332,11 @@
      "runup": -0.05222653670663391,
      "priced": false,
      "signed_5": -0.1619603161211456,
-     "signed_20": -0.0897189595251141
+     "raw_5": -0.1850828120396556,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.0897189595251141,
+     "raw_20": -0.14272553278650735,
+     "bench_20": -0.05300657326139324
     }
    ]
   },
@@ -292,7 +366,11 @@
      "runup": -0.11574668883380412,
      "priced": false,
      "signed_5": -0.09273919554455023,
-     "signed_20": -0.12062923024029815
+     "raw_5": -0.11454347461806547,
+     "bench_5": -0.02180427907351523,
+     "signed_20": -0.12062923024029815,
+     "raw_20": -0.18810042078170097,
+     "bench_20": -0.06747119054140283
     },
     {
      "ticker": "MRVL",
@@ -309,7 +387,11 @@
      "runup": -0.09340586123667716,
      "priced": false,
      "signed_5": -0.014547196066391765,
-     "signed_20": 0.060547133901833194
+     "raw_5": -0.036351475139907,
+     "bench_5": -0.02180427907351523,
+     "signed_20": 0.060547133901833194,
+     "raw_20": -0.006924056639569631,
+     "bench_20": -0.06747119054140283
     },
     {
      "ticker": "TER",
@@ -326,7 +408,11 @@
      "runup": -0.09808023603804716,
      "priced": false,
      "signed_5": 0.020173516896401567,
-     "signed_20": -0.0008144177993332224
+     "raw_5": -0.0016307621771136649,
+     "bench_5": -0.02180427907351523,
+     "signed_20": -0.0008144177993332224,
+     "raw_20": -0.06828560834073605,
+     "bench_20": -0.06747119054140283
     },
     {
      "ticker": "CRWV",
@@ -343,7 +429,11 @@
      "runup": -0.09897496221952551,
      "priced": true,
      "signed_5": 0.0044428745212093945,
-     "signed_20": 0.11721473367229096
+     "raw_5": -0.027565370439719405,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.11721473367229096,
+     "raw_20": -0.1702213069336842,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "SANM",
@@ -361,7 +451,11 @@
      "runup": -0.04505733211710494,
      "priced": false,
      "signed_5": 0.003624614492541478,
-     "signed_20": 0.07670990678269851
+     "raw_5": -0.019497881425968533,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.07670990678269851,
+     "raw_20": 0.02370333352130527,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "APLD",
@@ -379,7 +473,11 @@
      "runup": -0.12007014172293295,
      "priced": true,
      "signed_5": 0.03224321927496887,
-     "signed_20": 0.2381759418143854
+     "raw_5": -0.05536571519347888,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.2381759418143854,
+     "raw_20": -0.29118251507577864,
+     "bench_20": -0.05300657326139324
     }
    ]
   },
@@ -407,7 +505,14 @@
      "exposure_source": "Orchid Island Capital 10-K FY2025, Item 1: its primary business is leveraged investment in Agency RMBS",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.002622208119524627,
+     "priced": false,
+     "signed_5": -0.025305892371879746,
+     "raw_5": 0.0021833964533697348,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.1919230019298942,
+     "raw_20": 0.13891642866850096,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "BOH",
@@ -421,7 +526,14 @@
      "exposure_source": "Bank of Hawaii 10-K FY2025, Item 7 average balances: about $4.4 billion of taxable held-to-maturity securities yielding 1.77%",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.018601997078950494,
+     "priced": false,
+     "signed_5": 0.0035961829131109235,
+     "raw_5": -0.026718678831620934,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.12360640791314703,
+     "raw_20": -0.17661298117454027,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "STC",
@@ -436,7 +548,14 @@
      "exposure_source": "Stewart Information Services 10-K FY2025, Item 1 and Item 7: title revenues depend on home sales, mortgage interest rates and loan originations",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.09279476834908995,
+     "priced": false,
+     "signed_5": -0.06517751413907524,
+     "raw_5": 0.04205501822056523,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.07396716382341018,
+     "raw_20": 0.020960590562016934,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "FND",
@@ -451,7 +570,14 @@
      "exposure_source": "Floor & Decor 10-K FY2025, Item 1: names existing home sales as a driver of hard surface flooring demand",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.001340731992803268,
+     "priced": false,
+     "signed_5": -0.06438150501723638,
+     "raw_5": 0.041259009098726374,
+     "bench_5": -0.02312249591851001,
+     "signed_20": 0.019090393064533306,
+     "raw_20": -0.07209696632592655,
+     "bench_20": -0.05300657326139324
     },
     {
      "ticker": "FG",
@@ -466,7 +592,14 @@
      "exposure_source": "F&G Annuities & Life 10-K FY2025, Item 1: pension risk transfer solutions serving about 145,000 plan participants",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.0035325399129781943,
+     "priced": false,
+     "signed_5": -0.0013209835288203742,
+     "raw_5": -0.024443479447330385,
+     "bench_5": -0.02312249591851001,
+     "signed_20": -0.11504232152297633,
+     "raw_20": -0.16804889478436957,
+     "bench_20": -0.05300657326139324
     }
    ]
   },
@@ -500,7 +633,11 @@
      "runup": 0.09248231159097908,
      "priced": true,
      "signed_5": -0.0029028364480776503,
-     "signed_20": 0.02482154004983439
+     "raw_5": 0.02551386386329213,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.02482154004983439,
+     "raw_20": 0.03472719608186514,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "TXRH",
@@ -517,7 +654,11 @@
      "runup": 0.032773668030346426,
      "priced": false,
      "signed_5": -0.017857757739601077,
-     "signed_20": -0.0008199257842231855
+     "raw_5": 0.04627445805097086,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.0008199257842231855,
+     "raw_20": 0.010725581816253937,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "ELAN",
@@ -535,7 +676,11 @@
      "runup": 0.0365776424515738,
      "priced": true,
      "signed_5": -0.032577086397968746,
-     "signed_20": 0.023755439719537863
+     "raw_5": -0.004160386086598966,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.023755439719537863,
+     "raw_20": 0.033661095751568615,
+     "bench_20": 0.009905656032030752
     }
    ]
   },
@@ -569,7 +714,11 @@
      "runup": -0.008638358069756658,
      "priced": false,
      "signed_5": 0.04654357155510658,
-     "signed_20": 0.16625004656138198
+     "raw_5": -0.018126871243736797,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.16625004656138198,
+     "raw_20": -0.15634439052935123,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "LEG",
@@ -600,7 +749,11 @@
      "runup": -0.008116648565374196,
      "priced": false,
      "signed_5": -0.02584095123647545,
-     "signed_20": 0.11397275509557814
+     "raw_5": 0.05425765154784523,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.11397275509557814,
+     "raw_20": -0.10406709906354739,
+     "bench_20": 0.009905656032030752
     }
    ]
   },
@@ -631,7 +784,11 @@
      "runup": -0.018850058947660342,
      "priced": false,
      "signed_5": -0.007875967319949773,
-     "signed_20": -0.08949744568617335
+     "raw_5": 0.020540732991420008,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.08949744568617335,
+     "raw_20": -0.0795917896541426,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "TW",
@@ -648,7 +805,11 @@
      "runup": 0.02580400284244344,
      "priced": false,
      "signed_5": -0.012253170756844733,
-     "signed_20": -0.011192416488310153
+     "raw_5": 0.016163529554525047,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.011192416488310153,
+     "raw_20": -0.001286760456279401,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "FHI",
@@ -665,7 +826,11 @@
      "runup": 0.0068275004275286655,
      "priced": false,
      "signed_5": -0.0020964478861535962,
-     "signed_20": -0.01817293584782853
+     "raw_5": 0.026320252425216184,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.01817293584782853,
+     "raw_20": -0.008267279815797779,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "EVR",
@@ -682,7 +847,11 @@
      "runup": -0.019214140322321605,
      "priced": false,
      "signed_5": 0.016966299885606162,
-     "signed_20": 0.055574500538753235
+     "raw_5": 0.011450400425763618,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.055574500538753235,
+     "raw_20": -0.045668844506722484,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "CG",
@@ -700,7 +869,11 @@
      "runup": -0.015530518963103312,
      "priced": false,
      "signed_5": -0.044585692406213795,
-     "signed_20": 0.007250962809858041
+     "raw_5": 0.07300239271758358,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.007250962809858041,
+     "raw_20": 0.0026546932221727104,
+     "bench_20": 0.009905656032030752
     }
    ]
   },
@@ -728,7 +901,14 @@
      "exposure_source": "StoneX Group 10-K FY2025 (September year), Item 7: interest and fee income earned on client balances",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.04268108606347654,
+     "priced": false,
+     "signed_5": -0.05432083195413062,
+     "raw_5": -0.02590413164276084,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.06709989201394839,
+     "raw_20": -0.05719423598191764,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "KMT",
@@ -742,7 +922,14 @@
      "exposure_source": "Kennametal 10-K FY2026 (June year), Item 1: Metal Cutting segment sells tooling to general engineering and transportation customers",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.014344231716267752,
+     "priced": false,
+     "signed_5": -5.310885364417928e-05,
+     "raw_5": 0.02846980916501396,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.09507657966230276,
+     "raw_20": 0.10498223569433351,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "TBI",
@@ -756,7 +943,14 @@
      "exposure_source": "TrueBlue 10-K FY2025, Item 1: PeopleReady supplies on-demand industrial staffing to manufacturing and logistics clients",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.012928751981289066,
+     "priced": false,
+     "signed_5": -0.003583269171052006,
+     "raw_5": 0.031999969482421786,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.08431660348945358,
+     "raw_20": 0.09422225952148433,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "ARCB",
@@ -771,7 +965,14 @@
      "exposure_source": "ArcBest 10-K FY2025, Item 1: Asset-Based segment is less-than-truckload freight through ABF Freight",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.016596524148818736,
+     "priced": false,
+     "signed_5": -0.008367933936191063,
+     "raw_5": 0.03678463424756084,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.05172398888797303,
+     "raw_20": -0.041818332855942275,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "FIVE",
@@ -785,7 +986,14 @@
      "exposure_source": "Five Below 10-K FY2025 (January year), Item 1 and Item 1A: much of its merchandise is imported; most price points are $5 and below",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.005217194740160913,
+     "priced": false,
+     "signed_5": 0.07396159486886822,
+     "raw_5": -0.04554489455749844,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.20180389068507376,
+     "raw_20": -0.191898234653043,
+     "bench_20": 0.009905656032030752
     }
    ]
   },
@@ -815,7 +1023,11 @@
      "runup": 0.008801776945871143,
      "priced": false,
      "signed_5": -0.053576908383932365,
-     "signed_20": -0.12192717344079962
+     "raw_5": 0.08199360869530214,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.12192717344079962,
+     "raw_20": 0.13183282947283037,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "AGL",
@@ -832,7 +1044,11 @@
      "runup": 0.0370699271082503,
      "priced": false,
      "signed_5": -0.0013095217677445703,
-     "signed_20": -0.15681978562752885
+     "raw_5": 0.02972622207911435,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.15681978562752885,
+     "raw_20": 0.1667254416595596,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "EHTH",
@@ -850,7 +1066,11 @@
      "runup": 0.058213530899437704,
      "priced": false,
      "signed_5": 0.08555950393168787,
-     "signed_20": 0.32419137396700903
+     "raw_5": -0.057142803620318094,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.32419137396700903,
+     "raw_20": -0.3142857179349783,
+     "bench_20": 0.009905656032030752
     }
    ]
   },
@@ -878,7 +1098,14 @@
      "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Forensic and Litigation Consulting segment does forensic accounting and regulatory investigations",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.03921843700835137,
+     "priced": true,
+     "signed_5": 0.007579107209853664,
+     "raw_5": 0.035995807521223444,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.014736126706540897,
+     "raw_20": 0.02464178273857165,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "SMCI",
@@ -892,7 +1119,14 @@
      "exposure_source": "Super Micro Computer 10-K FY2026 (June year), Item 1: server and storage systems, including GPU-based AI platforms",
      "member": true,
      "bench": "SPY",
-     "no_data": true
+     "runup": -0.05545913988055806,
+     "priced": true,
+     "signed_5": 0.10664410125980495,
+     "raw_5": -0.09478491540651213,
+     "bench_5": 0.01185918585329282,
+     "signed_20": 0.006311689075450433,
+     "raw_20": 0.0068519338423758125,
+     "bench_20": 0.013163622917826245
     },
     {
      "ticker": "STRL",
@@ -907,7 +1141,14 @@
      "exposure_source": "Sterling Infrastructure 10-K FY2025, Item 1: E-Infrastructure Solutions segment does site development for data centers",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.06389720574446578,
+     "priced": true,
+     "signed_5": 0.04700870753647701,
+     "raw_5": -0.018592007225107232,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.06975455142417375,
+     "raw_20": 0.0796602074562045,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "MOD",
@@ -922,7 +1163,14 @@
      "exposure_source": "Modine Manufacturing 10-K FY2026 (March year), Item 1: Climate Solutions segment sells data center cooling products",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.04469701318482011,
+     "priced": true,
+     "signed_5": -0.01509959908699865,
+     "raw_5": 0.04351629939836843,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.5,
+     "raw_20": 0.8397841636039349,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "HPQ",
@@ -937,7 +1185,14 @@
      "exposure_source": "HP Inc 10-K FY2025 (October year), Item 1 and Item 1A: Personal Systems segment; component costs including memory affect margins",
      "member": true,
      "bench": "SPY",
-     "no_data": true
+     "runup": 0.041435594205256776,
+     "priced": true,
+     "signed_5": 0.050510865156715656,
+     "raw_5": 0.062370051010008476,
+     "bench_5": 0.01185918585329282,
+     "signed_20": 0.07492047923780443,
+     "raw_20": 0.08808410215563067,
+     "bench_20": 0.013163622917826245
     }
    ]
   },
@@ -968,7 +1223,11 @@
      "runup": 0.03632282835389333,
      "priced": true,
      "signed_5": -0.020697990725977666,
-     "signed_20": 0.017538572013584552
+     "raw_5": 0.007718709585392114,
+     "bench_5": 0.02841670031136978,
+     "signed_20": 0.017538572013584552,
+     "raw_20": 0.027444228045615304,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "NWN",
@@ -985,7 +1244,11 @@
      "runup": 0.0321345134158485,
      "priced": true,
      "signed_5": -0.025079401759629194,
-     "signed_20": -0.0784175908152337
+     "raw_5": 0.003337298551740586,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.0784175908152337,
+     "raw_20": -0.06851193478320294,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "SLGN",
@@ -1003,7 +1266,11 @@
      "runup": 0.02353075941709637,
      "priced": false,
      "signed_5": 0.034746428199289525,
-     "signed_20": -0.05973695918348276
+     "raw_5": 0.0631631285106593,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.05973695918348276,
+     "raw_20": -0.04983130315145201,
+     "bench_20": 0.009905656032030752
     },
     {
      "ticker": "MBUU",
@@ -1021,7 +1288,11 @@
      "runup": -0.006744385670452102,
      "priced": false,
      "signed_5": -0.00622896235764081,
-     "signed_20": -0.025789899475020528
+     "raw_5": 0.03464566266901059,
+     "bench_5": 0.02841670031136978,
+     "signed_20": -0.025789899475020528,
+     "raw_20": 0.03569555550705128,
+     "bench_20": 0.009905656032030752
     }
    ]
   },
@@ -1056,7 +1327,11 @@
      "runup": -0.027811353701010955,
      "priced": false,
      "signed_5": 0.03099610107336548,
-     "signed_20": null
+     "raw_5": 0.03489077271533603,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.2003014055836544,
+     "raw_20": 0.17687393316701683,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "AAOI",
@@ -1074,7 +1349,11 @@
      "runup": 0.17507869306978852,
      "priced": true,
      "signed_5": -0.0704820506636753,
-     "signed_20": null
+     "raw_5": -0.06658737902170475,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.2191408757559138,
+     "raw_20": -0.24256834817255135,
+     "bench_20": -0.023427472416637563
     }
    ]
   },
@@ -1108,7 +1387,11 @@
      "runup": -0.06415010797021747,
      "priced": true,
      "signed_5": -0.011775405132223637,
-     "signed_20": null
+     "raw_5": 0.015670076774194186,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.1004163564522621,
+     "raw_20": 0.07698888403562454,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "ACLS",
@@ -1126,7 +1409,11 @@
      "runup": -0.005417163669665159,
      "priced": false,
      "signed_5": 0.006726954757051207,
-     "signed_20": null
+     "raw_5": -0.0028322831150806582,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.062203190835049105,
+     "raw_20": -0.08563066325168667,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "COHU",
@@ -1144,7 +1431,11 @@
      "runup": -0.0974517138002089,
      "priced": true,
      "signed_5": -0.11442022527074225,
-     "signed_20": null
+     "raw_5": 0.1183148969127128,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.02468880535887774,
+     "raw_20": 0.0012613329422401787,
+     "bench_20": -0.023427472416637563
     }
    ]
   },
@@ -1176,7 +1467,11 @@
      "runup": 0.0017614235933798295,
      "priced": false,
      "signed_5": 0.055089716274576706,
-     "signed_20": null
+     "raw_5": 0.058984387916547254,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.07061499579380481,
+     "raw_20": 0.04718752337716725,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "STNG",
@@ -1193,7 +1488,11 @@
      "runup": -0.015662693344558942,
      "priced": false,
      "signed_5": -0.032288274656179894,
-     "signed_20": null
+     "raw_5": -0.028393603014209345,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.05119827743269345,
+     "raw_20": 0.02777080501605589,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "JBLU",
@@ -1211,7 +1510,11 @@
      "runup": -0.0077168850265518785,
      "priced": false,
      "signed_5": -0.025052732277693668,
-     "signed_20": null
+     "raw_5": 0.028947403919664216,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.10551990013216062,
+     "raw_20": -0.12894737254879818,
+     "bench_20": -0.023427472416637563
     }
    ]
   },
@@ -1239,7 +1542,14 @@
      "exposure_source": "Jefferies Financial Group 10-K FY2025, Item 1: investment banking including leveraged finance and debt underwriting",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.005864167581834945,
+     "priced": false,
+     "signed_5": -0.03854439368648799,
+     "raw_5": 0.042439065328458536,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.027329907719371938,
+     "raw_20": 0.003902435302734375,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "PJT",
@@ -1254,7 +1564,14 @@
      "exposure_source": "PJT Partners 10-K FY2025, Item 1: Restructuring and Special Situations advisory group",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.0026942481339127244,
+     "priced": false,
+     "signed_5": -0.019653022712591617,
+     "raw_5": -0.01575835107062107,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.09952819822669179,
+     "raw_20": -0.12295567064332935,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "FCN",
@@ -1269,7 +1586,14 @@
      "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Corporate Finance and Restructuring segment",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.018534354976249334,
+     "priced": false,
+     "signed_5": 0.008744970942358599,
+     "raw_5": 0.012639642584329147,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.007426692285423808,
+     "raw_20": -0.016000780131213754,
+     "bench_20": -0.023427472416637563
     }
    ]
   },
@@ -1300,7 +1624,11 @@
      "runup": 0.05384359467284083,
      "priced": true,
      "signed_5": -0.05866201720435282,
-     "signed_20": null
+     "raw_5": -0.054767345562382275,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.09027565880925137,
+     "raw_20": -0.11370313122588893,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "CRDO",
@@ -1318,7 +1646,11 @@
      "runup": 0.06386789820697292,
      "priced": true,
      "signed_5": -0.14810293137444497,
-     "signed_20": null
+     "raw_5": -0.14420825973247442,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.19535396618905554,
+     "raw_20": -0.2187814386056931,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "MOD",
@@ -1336,7 +1668,11 @@
      "runup": 0.014780253956930833,
      "priced": false,
      "signed_5": -0.006761830118259926,
-     "signed_20": null
+     "raw_5": -0.0028671584762893776,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.5,
+     "raw_20": 0.7744755244755244,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "ACMR",
@@ -1354,7 +1690,11 @@
      "runup": 0.05965542137452373,
      "priced": false,
      "signed_5": 0.09733838607860146,
-     "signed_20": null
+     "raw_5": -0.09344371443663091,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.1662915237371737,
+     "raw_20": -0.18971899615381127,
+     "bench_20": -0.023427472416637563
     }
    ]
   },
@@ -1382,7 +1722,14 @@
      "exposure_source": "YETI Holdings 10-K FY2025, Item 1: sells through wholesale partners, with Dick's Sporting Goods named as a major customer",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.005633990533243427,
+     "priced": false,
+     "signed_5": -0.028657544386440303,
+     "raw_5": -0.024762872744469755,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.11803720254120076,
+     "raw_20": -0.14146467495783832,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "AVT",
@@ -1396,7 +1743,14 @@
      "exposure_source": "Avnet 10-K FY2025, Item 1: distributes semiconductors and electronic components to industrial and automotive makers",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.01579825996426165,
+     "priced": false,
+     "signed_5": 0.0074440981411191265,
+     "raw_5": -0.003549426499148578,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.01353527853128933,
+     "raw_20": -0.009892193885348233,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "KLIC",
@@ -1411,7 +1765,14 @@
      "exposure_source": "Kulicke and Soffa 10-K FY2025, Item 1: semiconductor assembly equipment including ball and wedge bonders",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.013746889004567553,
+     "priced": false,
+     "signed_5": 0.03283817898551711,
+     "raw_5": -0.02894350734354656,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.06035948434771177,
+     "raw_20": -0.08378695676434933,
+     "bench_20": -0.023427472416637563
     }
    ]
   },
@@ -1439,7 +1800,14 @@
      "exposure_source": "Interactive Brokers 10-K FY2025, Item 7: net interest income on client cash and margin loans is a major share of revenue",
      "member": true,
      "bench": "SPY",
-     "no_data": true
+     "runup": 0.030482121912065674,
+     "priced": true,
+     "signed_5": -0.040296632311123126,
+     "raw_5": -0.04542074754323777,
+     "bench_5": -0.0051241152321146455,
+     "signed_20": 0.028313375205417435,
+     "raw_20": 0.04082720138315632,
+     "bench_20": 0.012513826177738885
     },
     {
      "ticker": "UPST",
@@ -1453,7 +1821,14 @@
      "exposure_source": "Upstart Holdings 10-K FY2025, Item 1: AI lending marketplace funded by bank, credit union and capital-market partners",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.00024107330120992643,
+     "priced": false,
+     "signed_5": 0.03630864517055166,
+     "raw_5": -0.03241397352858111,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": -0.038497208600534294,
+     "raw_20": 0.015069736183896731,
+     "bench_20": -0.023427472416637563
     },
     {
      "ticker": "LGIH",
@@ -1469,7 +1844,14 @@
      "exposure_source": "LGI Homes 10-K FY2025, Item 1: builds entry-level homes for first-time buyers",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.006112204547383149,
+     "priced": false,
+     "signed_5": 0.084370548686453,
+     "raw_5": -0.08047587704448245,
+     "bench_5": 0.0038946716419705485,
+     "signed_20": 0.18930868711477133,
+     "raw_20": -0.2127361595314089,
+     "bench_20": -0.023427472416637563
     }
    ]
   },
@@ -1503,6 +1885,8 @@
      "runup": 0.018815816708208755,
      "priced": false,
      "signed_5": -0.01745954347868739,
+     "raw_5": -0.024919492790482112,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1520,6 +1904,8 @@
      "runup": -0.04662309282179211,
      "priced": false,
      "signed_5": -0.11450169637141572,
+     "raw_5": -0.15688073264058522,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1537,6 +1923,8 @@
      "runup": -0.05200062293961527,
      "priced": false,
      "signed_5": 0.021011534495549156,
+     "raw_5": -0.021367501773620345,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     }
    ]
@@ -1571,6 +1959,8 @@
      "runup": -0.059267685649182944,
      "priced": true,
      "signed_5": -0.2857774147162614,
+     "raw_5": 0.2433983784470919,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1588,6 +1978,8 @@
      "runup": 0.022288817474993672,
      "priced": false,
      "signed_5": 0.02732942041077835,
+     "raw_5": -0.06970845667994785,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     }
    ]
@@ -1619,6 +2011,8 @@
      "runup": -0.04203709861974814,
      "priced": false,
      "signed_5": -0.02539416520560933,
+     "raw_5": -0.06777320147477883,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1636,6 +2030,8 @@
      "runup": -0.07343303834870918,
      "priced": false,
      "signed_5": 0.10864175909848772,
+     "raw_5": 0.06626272282931822,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1654,6 +2050,8 @@
      "runup": -0.1107933498191277,
      "priced": true,
      "signed_5": 0.00932727149247703,
+     "raw_5": -0.05170630776164653,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1672,6 +2070,8 @@
      "runup": 0.023105795887932823,
      "priced": false,
      "signed_5": 0.008816901112346787,
+     "raw_5": -0.033562135156822714,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     }
    ]
@@ -1703,6 +2103,8 @@
      "runup": -0.044759298227609046,
      "priced": false,
      "signed_5": -0.005852430614603721,
+     "raw_5": -0.04823146688377322,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1720,6 +2122,8 @@
      "runup": 0.0011158643145817715,
      "priced": false,
      "signed_5": -0.00972344098340483,
+     "raw_5": -0.05210247725257433,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     },
     {
@@ -1737,6 +2141,8 @@
      "runup": 0.023272053841654428,
      "priced": false,
      "signed_5": 0.009887231624610138,
+     "raw_5": -0.05226626789377964,
+     "bench_5": -0.0423790362691695,
      "signed_20": null
     }
    ]
@@ -1765,7 +2171,12 @@
      "exposure_source": "Kforce 10-K FY2025, Item 1: technology and finance temporary staffing and professional services",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.018064359564608834,
+     "priced": false,
+     "signed_5": 0.060507474226618174,
+     "raw_5": -0.10288651049578768,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "MSM",
@@ -1779,7 +2190,12 @@
      "exposure_source": "MSC Industrial Direct 10-K FY2025 (Aug FY), Item 1: distributor of metalworking and MRO supplies to manufacturers",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.02865010485206998,
+     "priced": false,
+     "signed_5": -0.0037786111107926956,
+     "raw_5": -0.0461576473799622,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "STC",
@@ -1794,7 +2210,12 @@
      "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.011707008006921926,
+     "priced": false,
+     "signed_5": -0.034127099168290154,
+     "raw_5": -0.008251937100879347,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     }
    ]
   },
@@ -1822,7 +2243,12 @@
      "exposure_source": "Workiva 10-K FY2025, Item 1: cloud platform for financial reporting, SOX and internal-controls compliance",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.024995751676241795,
+     "priced": false,
+     "signed_5": -0.058063869772637444,
+     "raw_5": -0.10044290604180695,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "DFIN",
@@ -1836,7 +2262,12 @@
      "exposure_source": "Donnelley Financial Solutions 10-K FY2025, Item 1: SEC filing software and services for public companies",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.002427388325813573,
+     "priced": false,
+     "signed_5": 0.00011674299837605151,
+     "raw_5": -0.04226229327079345,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "FCN",
@@ -1850,7 +2281,12 @@
      "exposure_source": "FTI Consulting 10-K FY2025, Item 1: Forensic and Litigation Consulting segment, accounting investigations",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.02118073400619247,
+     "priced": false,
+     "signed_5": 0.01799551107191477,
+     "raw_5": -0.02438352519725473,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "SMCI",
@@ -1864,7 +2300,12 @@
      "exposure_source": "Super Micro Computer 10-K FY2025, Item 1: AI server systems built on NVIDIA GPUs; Item 9A control disclosures",
      "member": true,
      "bench": "SPY",
-     "no_data": true
+     "runup": -0.03897489362201634,
+     "priced": true,
+     "signed_5": 0.058207284693107875,
+     "raw_5": -0.08520560474270844,
+     "bench_5": -0.026998320049600566,
+     "signed_20": null
     }
    ]
   },
@@ -1891,7 +2332,12 @@
      "exposure_source": "CoreWeave 10-K FY2025, Item 1 and risk factors: multi-year compute contracts with OpenAI, a major customer",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.11901082686367481,
+     "priced": true,
+     "signed_5": 0.07290540174585292,
+     "raw_5": -0.11528443801502242,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "APLD",
@@ -1906,7 +2352,12 @@
      "exposure_source": "Applied Digital 10-K FY2025 (May FY), Item 1: Polaris Forge HPC campus leased to CoreWeave",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.10060741717977617,
+     "priced": true,
+     "signed_5": 0.19200720004050398,
+     "raw_5": -0.23438623630967348,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "OWL",
@@ -1920,7 +2371,12 @@
      "exposure_source": "Blue Owl Capital 10-K FY2025, Item 1: real assets and digital infrastructure platform financing data center development",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.03734557054133536,
+     "priced": true,
+     "signed_5": 0.030386017534618004,
+     "raw_5": -0.0727650538037875,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     },
     {
      "ticker": "POWL",
@@ -1935,7 +2391,12 @@
      "exposure_source": "Powell Industries 10-K FY2025 (Sept FY), Item 1: custom electrical power distribution equipment, including for data centers",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.07468867926474665,
+     "priced": true,
+     "signed_5": 0.04390729237888569,
+     "raw_5": -0.08628632864805519,
+     "bench_5": -0.0423790362691695,
+     "signed_20": null
     }
    ]
   },
@@ -1970,6 +2431,8 @@
      "runup": -0.03002054219669681,
      "priced": true,
      "signed_5": -0.05016300599555357,
+     "raw_5": 0.06084794349757705,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     },
     {
@@ -1987,6 +2450,8 @@
      "runup": 0.02072261801947739,
      "priced": false,
      "signed_5": 0.022554362787298055,
+     "raw_5": -0.01186942528527457,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     }
    ]
@@ -2022,6 +2487,8 @@
      "runup": 0.07457278667308043,
      "priced": false,
      "signed_5": 0.06788717507361475,
+     "raw_5": -0.05720223757159126,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     },
     {
@@ -2039,6 +2506,8 @@
      "runup": 0.096369654853386,
      "priced": false,
      "signed_5": -0.061210449039313275,
+     "raw_5": 0.07189538654133676,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     },
     {
@@ -2057,6 +2526,8 @@
      "runup": 0.07609075591801451,
      "priced": false,
      "signed_5": 0.13263615985084665,
+     "raw_5": -0.12195122234882316,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     }
    ]
@@ -2088,6 +2559,8 @@
      "runup": -0.026780427267871998,
      "priced": false,
      "signed_5": -0.17497771041812182,
+     "raw_5": 0.2063698558173943,
+     "bench_5": 0.031392145399272486,
      "signed_20": null
     },
     {
@@ -2106,6 +2579,8 @@
      "runup": -0.008968162037968574,
      "priced": false,
      "signed_5": -0.03382003624291596,
+     "raw_5": 0.04450497374493945,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     },
     {
@@ -2124,6 +2599,8 @@
      "runup": 0.003331767217127468,
      "priced": false,
      "signed_5": 0.016405975046712373,
+     "raw_5": -0.0057210375446888895,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     },
     {
@@ -2142,6 +2619,8 @@
      "runup": 0.021884436415086195,
      "priced": false,
      "signed_5": 0.16630622613186907,
+     "raw_5": 0.17699116363389256,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     }
    ]
@@ -2184,7 +2663,12 @@
      "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.007283547273515878,
+     "priced": false,
+     "signed_5": 0.009482490204489435,
+     "raw_5": 0.0012024472975340483,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "ETD",
@@ -2199,7 +2683,12 @@
      "exposure_source": "Ethan Allen Interiors 10-K FY2025 (June FY), Item 1: designs, makes and retails home furnishings",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.0016362735256798544,
+     "priced": false,
+     "signed_5": 0.038520680140563646,
+     "raw_5": -0.027835742638540162,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "NNN",
@@ -2213,7 +2702,12 @@
      "exposure_source": "NNN REIT 10-K FY2025, Item 1: owns single-tenant net lease retail properties on long-term leases",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.006807422477583702,
+     "priced": false,
+     "signed_5": -0.03030237891957177,
+     "raw_5": -0.019617441417548287,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     }
    ]
   },
@@ -2241,7 +2735,12 @@
      "exposure_source": "LGI Homes 10-K FY2025, Item 1: builds entry-level homes for first-time buyers, most financed with mortgages",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.04073612144153971,
+     "priced": false,
+     "signed_5": 0.11357442397761808,
+     "raw_5": -0.1028894864755946,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "RKT",
@@ -2255,7 +2754,12 @@
      "exposure_source": "Rocket Companies 10-K FY2025, Item 1: mortgage origination and servicing is its main business",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.048388934765905556,
+     "priced": false,
+     "signed_5": 0.018954664743286997,
+     "raw_5": -0.008269727241263514,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "TREE",
@@ -2270,7 +2774,12 @@
      "exposure_source": "LendingTree 10-K FY2025, Item 1: online marketplace paid by lenders for consumer loan inquiries",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.016957734572060068,
+     "priced": false,
+     "signed_5": 0.03424319724368374,
+     "raw_5": -0.02355825974166026,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "EZPW",
@@ -2285,7 +2794,12 @@
      "exposure_source": "EZCORP 10-K FY2025 (Sept FY), Item 1: pawn loans and pre-owned goods stores in the US and Latin America",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.011501733176252027,
+     "priced": false,
+     "signed_5": -0.06512036152025036,
+     "raw_5": -0.054435424018226874,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     }
    ]
   },
@@ -2313,7 +2827,12 @@
      "exposure_source": "Frontier Group 10-K FY2025, Item 7: aircraft fuel is one of its largest operating expenses; ultra low-cost carrier",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.1424621844869488,
+     "priced": true,
+     "signed_5": -0.08836546392187916,
+     "raw_5": -0.07768052641985568,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "ARKO",
@@ -2327,7 +2846,12 @@
      "exposure_source": "ARKO Corp 10-K FY2025, Item 1: operates convenience stores and fuel stations, retail fuel is its largest revenue line",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": 0.06583178118696587,
+     "priced": true,
+     "signed_5": -0.028177701359269003,
+     "raw_5": -0.01749276385724552,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "INSW",
@@ -2341,7 +2865,12 @@
      "exposure_source": "International Seaways 10-K FY2025, Item 1: owns crude and product tankers, many trading in the spot market",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.07438447830195072,
+     "priced": true,
+     "signed_5": -0.07405193672700605,
+     "raw_5": 0.08473687422902954,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     },
     {
      "ticker": "SND",
@@ -2356,7 +2885,12 @@
      "exposure_source": "Smart Sand 10-K FY2025, Item 1: supplies frac sand to oil and gas well completions",
      "member": false,
      "bench": "IWM",
-     "no_data": true
+     "runup": -0.04894096325750219,
+     "priced": true,
+     "signed_5": -0.06642342092462528,
+     "raw_5": 0.07710835842664876,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
     }
    ]
   },
@@ -2384,9 +2918,11 @@
      "exposure_source": "EchoStar 10-K FY2025, Item 1 and Note on spectrum sale: sold spectrum licenses to SpaceX for cash and SpaceX stock",
      "member": false,
      "bench": "IWM",
-     "runup": -0.01730844668537601,
+     "runup": -0.017308410012062514,
      "priced": false,
-     "signed_5": -0.07734662317087326,
+     "signed_5": -0.077346593948868,
+     "raw_5": 0.08803153145089149,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     },
     {
@@ -2404,6 +2940,8 @@
      "runup": -0.011314395535216737,
      "priced": false,
      "signed_5": -0.02152310396634971,
+     "raw_5": 0.032208041468373194,
+     "bench_5": 0.010684937502023484,
      "signed_20": null
     },
     {
@@ -2421,19 +2959,685 @@
      "runup": -0.0432741135813115,
      "priced": true,
      "signed_5": -0.12111414407772791,
+     "raw_5": 0.1317990815797514,
+     "bench_5": 0.010684937502023484,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "JBL",
+    "day": "2026-12-16",
+    "direction": "up",
+    "move_vs_spy": 0.1989,
+    "volume_x": 4.01,
+    "sector": "Information Technology",
+    "sub_industry": "Electronic Manufacturing Services",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-21",
+   "lag": 3,
+   "links": [
+    {
+     "ticker": "FLEX",
+     "type": "competitor",
+     "degree": 1,
+     "chain": [
+      "Jabil jumps 20% after beating its quarter and raising its outlook on AI data-center demand"
+     ],
+     "expected": 1,
+     "exposure_source": "Flex 10-K FY2025, Item 1: contract manufacturer with cloud and data center infrastructure products",
+     "member": true,
+     "bench": "SPY",
+     "runup": 0.12938538499801244,
+     "priced": true,
+     "signed_5": -0.05998309587213424,
+     "raw_5": -0.050083473304633475,
+     "bench_5": 0.009899622567500765,
+     "signed_20": null
+    },
+    {
+     "ticker": "BELFB",
+     "type": "supplier",
+     "degree": 2,
+     "chain": [
+      "Jabil beats and raises on strong AI data-center hardware builds",
+      "more servers and racks built need power supplies, magnetics and connectors"
+     ],
+     "expected": 1,
+     "exposure_source": "Bel Fuse 10-K FY2025, Item 1: power solutions, connectivity and magnetic components for networking and data center markets",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.04064376497736166,
+     "priced": true,
+     "signed_5": -0.06003301509178427,
+     "raw_5": -0.061005123232653724,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "MOD",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Jabil beats and raises on strong AI data-center hardware builds",
+      "hyperscalers deploy more high-density GPU racks",
+      "high-density halls need more chillers and data-center cooling units"
+     ],
+     "expected": 1,
+     "exposure_source": "Modine Manufacturing 10-K FY2025, Item 1: Climate Solutions segment makes data center cooling products",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.044650420658372436,
+     "priced": false,
+     "signed_5": 0.00504776014435826,
+     "raw_5": 0.0040756520034888055,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "NVT",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Jabil beats and raises on strong AI data-center hardware builds",
+      "hyperscalers deploy more high-density GPU racks",
+      "those racks need enclosures, liquid-cooling manifolds and power distribution"
+     ],
+     "expected": 1,
+     "exposure_source": "nVent Electric 10-K FY2025, Item 1: enclosures, liquid cooling and electrical connection products for data centers",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.06401352980241737,
+     "priced": true,
+     "signed_5": -0.004942145459732927,
+     "raw_5": -0.005914253600602382,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "stock",
+    "ticker": "LEN",
+    "day": "2026-12-17",
+    "direction": "down",
+    "move_vs_spy": -0.0879,
+    "volume_x": 3.91,
+    "sector": "Consumer Discretionary",
+    "sub_industry": "Homebuilding",
+    "also_triggered": []
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-21",
+   "lag": 2,
+   "links": [
+    {
+     "ticker": "MRP",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "Lennar earns about half of what was expected and its stock falls",
+      "the country's second-largest builder slows the pace at which it takes down optioned homesites"
+     ],
+     "expected": -1,
+     "exposure_source": "Millrose Properties 10-K FY2025, Item 1: holds homesites under option contracts, with Lennar its main counterparty",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.05780784499871372,
+     "priced": true,
+     "signed_5": -0.042320426176552295,
+     "raw_5": 0.04134831803568284,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "FOR",
+     "type": "customer",
+     "degree": 3,
+     "chain": [
+      "Lennar earns about half of what was expected as it cuts prices to sell homes",
+      "large builders slow land and lot purchases to protect margins",
+      "a residential lot developer sells fewer finished lots to builders"
+     ],
+     "expected": -1,
+     "exposure_source": "Forestar Group 10-K FY2025, Item 1: develops residential lots and sells them to homebuilders",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.04070969559587456,
+     "priced": true,
+     "signed_5": -0.017509559743747016,
+     "raw_5": 0.016537451602877562,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "JELD",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Lennar's weak quarter shows builders selling fewer homes at lower margins",
+      "builders start fewer homes and push suppliers for lower prices",
+      "door and window makers ship less to new construction at thinner margins"
+     ],
+     "expected": -1,
+     "exposure_source": "JELD-WEN 10-K FY2025, Item 1: makes interior and exterior doors and windows for new construction and repair",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.007028891419585737,
+     "priced": false,
+     "signed_5": 0.11067829536234064,
+     "raw_5": -0.1116504035032101,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "LP",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Lennar's weak quarter shows builders selling fewer homes at lower margins",
+      "builders start fewer homes",
+      "demand for OSB sheathing and engineered siding for new homes falls"
+     ],
+     "expected": -1,
+     "exposure_source": "Louisiana-Pacific 10-K FY2025, Item 1: siding and oriented strand board used largely in new home construction",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-18",
+    "slug": "fed-not-done-yields-near-five",
+    "headline": "The Fed Isn't Done: wholesale inflation came in at +0.4% (double the forecast), import prices rose 0.8%, and two Fed officials called for more hikes. The 10-year yield rose to 4.98%; a January hike is about 85% expected",
+    "source": "README Market Brief 2026-12-19"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-21",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "RKT",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "hot wholesale inflation pushes the 10-year Treasury yield to 4.98%",
+      "mortgage rates, priced off the 10-year, move higher",
+      "refinance and purchase loan applications fall"
+     ],
+     "expected": -1,
+     "exposure_source": "Rocket Companies 10-K FY2025, Item 1: mortgage origination and servicing is its core business",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.019198983349947296,
+     "priced": false,
+     "signed_5": 0.0034864712014633925,
+     "raw_5": -0.004458579342332847,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "HZO",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "Fed officials call for more hikes and a January hike is about 85% expected",
+      "consumer loan rates for big discretionary purchases rise",
+      "boat buyers who finance their purchase pull back"
+     ],
+     "expected": -1,
+     "exposure_source": "MarineMax 10-K FY2025, Item 1: largest US recreational boat and yacht retailer; arranges customer financing",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "RUN",
+     "type": "cost",
+     "degree": 3,
+     "chain": [
+      "the 10-year yield climbs to 4.98% and more hikes are signalled",
+      "the cost of capital used to fund residential solar leases rises",
+      "a home-solar lessor's project economics and growth narrow"
+     ],
+     "expected": -1,
+     "exposure_source": "Sunrun 10-K FY2025, Item 1 and Item 1A: residential solar leases and power purchase agreements funded with tax equity and debt",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.04734054885910077,
+     "priced": false,
+     "signed_5": -0.014370361023469225,
+     "raw_5": 0.01339825288259977,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "LPLA",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "a January Fed hike becomes about 85% expected",
+      "short-term rates paid on bank sweep deposits rise",
+      "a broker-dealer earns more on client cash held in its sweep programs"
+     ],
+     "expected": 1,
+     "exposure_source": "LPL Financial 10-K FY2025, Item 1 and Item 7: client cash sweep programs are a major revenue source",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.011020969825266125,
+     "priced": false,
+     "signed_5": 0.015343389991231304,
+     "raw_5": 0.01437128185036185,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-18",
+    "slug": "housing-starts-permits-fall",
+    "headline": "Housing Is Cracking: new home starts and permits both fell to 1.191M, permits the lowest since April 2020. Lennar missed badly and fell 16%; homebuilders as a group fell 8%; Home Depot and Lowe's fell 4%",
+    "source": "README Market Brief 2026-12-19"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-21",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "IBP",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "building permits fall to the lowest since April 2020",
+      "fewer new single-family homes are framed and need insulation installed"
+     ],
+     "expected": -1,
+     "exposure_source": "Installed Building Products 10-K FY2025, Item 1: installs insulation and other products, mainly in new residential construction",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.001462244725487949,
+     "priced": false,
+     "signed_5": 0.05082337052571051,
+     "raw_5": -0.051795478666579964,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "PCH",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "building permits fall to the lowest since April 2020",
+      "fewer new homes are framed next year",
+      "softwood lumber demand and prices weaken for sawmill operators"
+     ],
+     "expected": -1,
+     "exposure_source": "PotlatchDeltic 10-K FY2025, Item 1: Wood Products segment manufactures and sells lumber",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "STC",
+     "type": "demand",
+     "degree": 3,
+     "chain": [
+      "starts and permits fall and Lennar misses on weak home sales",
+      "fewer new and existing home sales reach closing",
+      "fewer title insurance policies and escrow closings are written"
+     ],
+     "expected": -1,
+     "exposure_source": "Stewart Information Services 10-K FY2025, Item 1: title insurance and real estate transaction services",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.0009353067431114859,
+     "priced": false,
+     "signed_5": -0.028136409717633426,
+     "raw_5": 0.02716430157676397,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "AMH",
+     "type": "substitute",
+     "degree": 3,
+     "chain": [
+      "mortgage rates over 7% and permits at 2020 lows choke new home supply",
+      "households who cannot buy keep renting single-family homes",
+      "single-family rental occupancy and rents hold up"
+     ],
+     "expected": 1,
+     "exposure_source": "American Homes 4 Rent 10-K FY2025, Item 1: owns and leases single-family rental homes",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.012889959194618328,
+     "priced": false,
+     "signed_5": 0.04155794878104946,
+     "raw_5": 0.040585840640180004,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "CVCO",
+     "type": "substitute",
+     "degree": 2,
+     "chain": [
+      "site-built new homes fall and stay unaffordable at 7% mortgage rates",
+      "price-sensitive buyers shift toward cheaper factory-built homes"
+     ],
+     "expected": 1,
+     "exposure_source": "Cavco Industries 10-K FY2025, Item 1: designs and builds factory-built manufactured and modular homes",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.00489349670451511,
+     "priced": false,
+     "signed_5": 0.014953183321873786,
+     "raw_5": 0.013981075181004332,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-18",
+    "slug": "nike-low-brands-lose-shoppers",
+    "headline": "Nike at a 13-Year Low: sales fell 11%, China sales fell 29%, and the stock dropped 7%. General Mills, Campbell's and Hershey also fell 5-9%",
+    "source": "README Market Brief 2026-12-19"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-21",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "SCVL",
+     "type": "customer",
+     "degree": 2,
+     "chain": [
+      "Nike sales fall 11% and the brand is losing customers",
+      "a family footwear chain whose largest vendor is Nike sells fewer of its key products"
+     ],
+     "expected": -1,
+     "exposure_source": "Shoe Carnival 10-K FY2025, Item 1: family footwear retailer; Nike is its largest vendor",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    },
+    {
+     "ticker": "BURL",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Nike sales fall 11%, leaving brands and wholesalers with surplus stock",
+      "brands sell excess branded goods to off-price chains at deep discounts",
+      "off-price retailers buy branded apparel and footwear cheaper and widen margins"
+     ],
+     "expected": 1,
+     "exposure_source": "Burlington Stores 10-K FY2025, Item 1: off-price retailer of branded apparel, footwear and home goods",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.01628101360242784,
+     "priced": false,
+     "signed_5": -0.023550178027999524,
+     "raw_5": -0.02452228616886898,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "DECK",
+     "type": "competitor",
+     "degree": 2,
+     "chain": [
+      "Nike loses customers as its sales fall 11%",
+      "runners and sneaker buyers shift to challenger running brands such as HOKA"
+     ],
+     "expected": 1,
+     "exposure_source": "Deckers Brands 10-K FY2025, Item 1: owns HOKA performance running footwear and UGG",
+     "member": true,
+     "bench": "SPY",
+     "runup": 0.0024299486296293082,
+     "priced": false,
+     "signed_5": -0.028886194853588787,
+     "raw_5": -0.01898657228608802,
+     "bench_5": 0.009899622567500765,
+     "signed_20": null
+    },
+    {
+     "ticker": "THS",
+     "type": "substitute",
+     "degree": 3,
+     "chain": [
+      "General Mills, Campbell's and Hershey fall as famous brands lose shoppers",
+      "pickier shoppers trade down from branded packaged food to store brands",
+      "a private-label food maker gets more volume from grocers"
+     ],
+     "expected": 1,
+     "exposure_source": "TreeHouse Foods 10-K FY2025, Item 1: largest US maker of private-label packaged foods and beverages",
+     "member": false,
+     "bench": "IWM",
+     "no_data": true
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-18",
+    "slug": "oil-war-premium-came-back",
+    "headline": "Oil's War Premium Came Back: oil rose 5.2% to $81.25 on reports Iran stepped up attacks on ships near the Strait of Hormuz. Energy stocks rose 2.1%",
+    "source": "README Market Brief 2026-12-19"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-21",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "INSW",
+     "type": "demand",
+     "degree": 2,
+     "chain": [
+      "reports say Iran stepped up attacks on ships near the Strait of Hormuz",
+      "tankers reroute, wait or pay war-risk cover, so effective tanker supply tightens and day rates rise"
+     ],
+     "expected": 1,
+     "exposure_source": "International Seaways 10-K FY2025, Item 1: owns and operates crude and product tankers",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.04407468891131683,
+     "priced": true,
+     "signed_5": 0.07743420476197305,
+     "raw_5": 0.07646209662110359,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "JBLU",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "oil rises 5.2% to $81 on attacks near the Strait of Hormuz",
+      "jet fuel, a top expense for an airline, costs more"
+     ],
+     "expected": -1,
+     "exposure_source": "JetBlue Airways 10-K FY2025, Item 7: aircraft fuel is one of its largest operating expenses",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.007746840673855004,
+     "priced": false,
+     "signed_5": 0.03960763185019778,
+     "raw_5": -0.04057973999106723,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "ARKO",
+     "type": "cost",
+     "degree": 2,
+     "chain": [
+      "oil rises 5.2% to $81 on attacks near the Strait of Hormuz",
+      "wholesale gasoline rises faster than pump prices, squeezing retail fuel margins"
+     ],
+     "expected": -1,
+     "exposure_source": "ARKO Corp 10-K FY2025, Item 1: operates convenience stores and fuel stations; retail fuel is its largest revenue line",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.04599077960639564,
+     "priced": false,
+     "signed_5": -0.0068544553072015235,
+     "raw_5": 0.005882347166332069,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "LXU",
+     "type": "competitor",
+     "degree": 3,
+     "chain": [
+      "attacks on ships near the Strait of Hormuz threaten Gulf shipping lanes",
+      "Gulf ammonia and urea exports that pass the strait are at risk",
+      "global nitrogen fertilizer prices rise while US producers pay domestic gas prices"
+     ],
+     "expected": 1,
+     "exposure_source": "LSB Industries 10-K FY2025, Item 1: manufactures ammonia, UAN and ammonium nitrate from natural gas in US plants",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.019433312895535293,
+     "priced": false,
+     "signed_5": 0.03189996346395019,
+     "raw_5": 0.030927855323080733,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    }
+   ]
+  },
+  {
+   "trigger": {
+    "kind": "story",
+    "day": "2026-12-18",
+    "slug": "oracle-funds-ai-buildout",
+    "headline": "AI Got Its Funding Answer (Sort Of): Oracle's sales rose 38% and it said a $20B fundraise covers its AI build-out through 2030, even though it burned $24B in cash. Oracle +24%, NVIDIA +10.7%, GE Vernova +19%, Constellation Energy +21%",
+    "source": "README Market Brief 2026-12-19"
+   },
+   "model": "claude-opus-5-5",
+   "entry": "2026-12-21",
+   "lag": 1,
+   "links": [
+    {
+     "ticker": "POWL",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Oracle says a $20B raise funds its AI data-center build-out through 2030",
+      "planned AI data-center sites stay on schedule instead of being paused",
+      "custom switchgear and power-distribution equipment for those sites keeps being ordered"
+     ],
+     "expected": 1,
+     "exposure_source": "Powell Industries 10-K FY2025, Item 1: custom-engineered equipment for the distribution and control of electrical energy, including data center markets",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.00013438826240697033,
+     "priced": false,
+     "signed_5": -0.01577643781764204,
+     "raw_5": -0.016748545958511496,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "STRL",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Oracle says a $20B raise funds its AI data-center build-out through 2030",
+      "planned AI data-center sites stay on schedule instead of being paused",
+      "site preparation and underground work for large data-center campuses continues"
+     ],
+     "expected": 1,
+     "exposure_source": "Sterling Infrastructure 10-K FY2025, Item 1: E-Infrastructure Solutions segment does large site development for data centers",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.011564381370185228,
+     "priced": false,
+     "signed_5": -0.09231623593431326,
+     "raw_5": -0.09328834407518272,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "AAON",
+     "type": "supplier",
+     "degree": 3,
+     "chain": [
+      "Oracle says a $20B raise funds its AI data-center build-out through 2030",
+      "funded AI halls get built with dense GPU racks that run hot",
+      "operators buy liquid-cooling and data-center air-handling equipment"
+     ],
+     "expected": 1,
+     "exposure_source": "AAON 10-K FY2025, Item 1: BASX-branded data center cooling solutions, including liquid cooling",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.006112418548000154,
+     "priced": false,
+     "signed_5": -0.02856902022151786,
+     "raw_5": -0.029541128362387314,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "LEU",
+     "type": "demand",
+     "degree": 4,
+     "chain": [
+      "Oracle's answer revives the AI build-out and Constellation rises 21% on power demand",
+      "data-center owners sign long contracts for around-the-clock nuclear power",
+      "nuclear owners extend licenses and uprate reactors to sell more power",
+      "utilities need more enriched uranium fuel and enrichment services"
+     ],
+     "expected": 1,
+     "exposure_source": "Centrus Energy 10-K FY2025, Item 1: supplies low-enriched uranium and enrichment services to nuclear utilities",
+     "member": false,
+     "bench": "IWM",
+     "runup": 0.06815933781003314,
+     "priced": true,
+     "signed_5": -0.039392629790124034,
+     "raw_5": -0.04036473793099349,
+     "bench_5": -0.0009721081408694543,
+     "signed_20": null
+    },
+    {
+     "ticker": "CENX",
+     "type": "cost",
+     "degree": 3,
+     "chain": [
+      "Oracle's funded build-out keeps AI data centers bidding for power",
+      "large data-center power contracts tighten regional electricity supply and raise prices",
+      "an aluminum smelter, whose largest cost is electricity, pays more for power"
+     ],
+     "expected": -1,
+     "exposure_source": "Century Aluminum 10-K FY2025, Item 1 and Item 7: primary aluminum smelters; electric power is one of its largest cost components",
+     "member": false,
+     "bench": "IWM",
+     "runup": -0.007506130316208726,
+     "priced": false,
+     "signed_5": -0.028811751241538563,
+     "raw_5": 0.02783964310066911,
+     "bench_5": -0.0009721081408694543,
      "signed_20": null
     }
    ]
   }
  ],
  "pending": [
-  "2026-12-16_JBL",
-  "2026-12-17_LEN",
-  "2026-12-18_fed-not-done-yields-near-five",
-  "2026-12-18_housing-starts-permits-fall",
-  "2026-12-18_nike-low-brands-lose-shoppers",
-  "2026-12-18_oil-war-premium-came-back",
-  "2026-12-18_oracle-funds-ai-buildout",
   "2026-12-25_amazon-buys-nuclear-plant-power",
   "2026-12-25_confidence-falls-holiday-spending-rises",
   "2026-12-25_congress-passes-chip-export-law",
