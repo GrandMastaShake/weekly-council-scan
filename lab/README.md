@@ -9697,3 +9697,84 @@ in the live book changes. The 80% invested rule is the owner's; this
 pass gives no reason to trade it for a dial.
 
     lab/results/pass73_exposure_dial.json
+
+## Pass 74 -- the telecom sign: does telecom over its own 40-week line say a cold market is nearly over? (registered 2026-12-31 before any run)
+
+**Where it comes from.** On 2026-12-31 the owner asked how long a market
+funk usually lasts, whether it ends in a certain month, and whether
+certain sectors show signs first. The answer was a look at history, not
+a pass. One thing stood out. In weeks when the S&P 500 closed under its
+40-week average, it was out of its funk within 13 weeks 82% of the time
+when Fidelity's telecom fund (FSTCX) was over its own 40-week average,
+and 30% of the time when the fund was not (131 and 389 weeks, 1987 to
+2026). The owner approved a test the same day.
+
+**Why that number proves nothing yet.** It was the best of 32 looks: 16
+sector funds, two signs each. Sliding the calendar put the chance of a
+best look that good at about 2%. It held in 1987-2004 and in 2005-2026,
+and at equal distance of the S&P from its line, but all of that is the
+data it was found in. Technology and chips came next in the same look,
+and most of theirs was the S&P being close to its own line.
+
+**The clean data.** Kenneth French's 12 industry portfolios (daily,
+value-weighted, dividends included, Dartmouth), from July 1926. "Telcm"
+is telephone and television; for most of this window that is AT&T.
+Neither of the two files (industries, market factors) had been
+downloaded when this was written. The S&P 500 price index (Yahoo,
+^GSPC, from 1927-12-30) has been seen: how long its funks last, by month
+and by year-end, never against a sector. It is general knowledge that
+AT&T kept its dividend through the 1930s.
+
+**The clock.** Weekly closes. Weeks are read from the first with 40
+weekly closes of the S&P (1928) to 1986-12-26, so every outcome is known
+before the first week the sign was found on (August 1987).
+
+**The rule.**
+- *Cold week:* the S&P's weekly close is under the mean of its last 40.
+- *Sign on:* telecom's weekly close is over the mean of its own last 40.
+- *Out:* a run of five weekly closes over the S&P's average begins
+  within the next 13 weeks.
+- *Raw gap:* the share of cold weeks followed by "out" with the sign on,
+  minus the share with the sign off.
+- *Controlled gap, the primary number:* the same difference inside three
+  bands of the S&P's distance under its average (0 to 3%, 3 to 8%, more
+  than 8%), averaged with weights on x off / (on + off). A sign that
+  only repeats how close the S&P is to its line is worth nothing.
+- *A funk:* cold weeks with no run of five closes over the average
+  between them. Weeks of one funk are not separate evidence.
+
+**The lines.** The sign *holds* if all four are true:
+1. the controlled gap is +10 points or more;
+2. fewer than 5% of the shifted histories reach it (the on/off history
+   slid around the window, every circular shift of 26 weeks or more);
+3. the middle 90% of 10,000 resamples of whole funks lies above zero;
+4. the controlled gap is above zero in each half (to 1957, from 1958).
+Anything else: *does not hold*. With fewer than 100 cold weeks or 10
+funks with the sign on, the test is *too thin* and decides nothing.
+
+**Neighbors.** Both averages at 30 weeks and at 50; "out" within 8 weeks
+and within 26. The sign is *solid* if it holds and three of the four
+meet lines 1 and 2.
+
+**Shown, not judged.** The raw gap; the controlled gap of all 12
+industries; the S&P's next 13 weeks with the sign on and off; French's
+own market index in place of the S&P; and the same code on 1987 to 2026
+for French's telecom and for FSTCX, which has been seen.
+
+**Limits.** One country and, for most of the window, one company. A few
+dozen funks, some very long. Nothing here is a return after costs.
+
+**Predictions.** (1) The raw gap is positive and smaller than the 52
+points it was found at: +10 to +35. (2) The controlled gap is between 0
+and +15. (3) The sign does not hold: about 70%. (4) Utilities do at
+least as well as telecom: what helps is falling rates and dividends, not
+phones. About 55%. (5) The first half, with the 1930s in it, has the
+smaller controlled gap.
+
+**What a result would change.** Nothing by itself. If it is solid: a
+weekly forward line, and a second registered pass on letting the trend
+book buy again before SPY is back over its average. If it does not hold,
+the 82% is closed as a product of the search and is not quoted again.
+
+    python -I lab/pass74_telecom_sign.py            # full run
+    python -I lab/pass74_telecom_sign.py selftest   # the pure functions only, no files
