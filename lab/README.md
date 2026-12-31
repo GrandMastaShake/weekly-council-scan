@@ -9588,7 +9588,8 @@ weekly opens, so the worst day inside a week is not in them.
 | VIX curve | 0.95-1.05 | 0.85-0.95; floor 25%; floor 75% |
 | Ten-month trend | 12 months | 8, 9 and 11 months |
 
-Three of the 15 settings protect. None of the 15 earns: the best t is
+With the primary volatility target, four of the 15 settings protect.
+None of the 15 earns: the best t is
 +0.87, against 2.4 needed.
 
 **Why each stops where it does.**
