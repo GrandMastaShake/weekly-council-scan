@@ -9563,3 +9563,76 @@ the same average cash.
 forward line and a second registered pass on what the defensive money
 should hold (bills, Treasuries, gold). The 80% invested rule is the
 owner's.
+
+## Pass 73 results -- one dial protects at its registered setting and is not solid; none earns
+
+Run 2026-12-31 on the script committed before it (0f3042a). Registered
+in 273bf79. No setting or line was changed after the run. A separate
+script written from the registration reproduced every exposure, return
+and drawdown of the three dials and their same-cash mixes.
+
+| Dial | Weeks | Average in SPY | Return a year | Largest drawdown | Mix (a), same cash | Mix (b), same swings | Against (b), a week (t) | Shifted paths beaten | Verdict |
+|---|---|---|---|---|---|---|---|---|---|
+| Volatility target 15% | 1,741 | 88% | 9.13% | -43.2% | 9.89%, -50.0% | 8.99%, -44.5% | +0.003% (+0.19) | 97.2% | **protects, not solid** |
+| VIX curve (from 2006) | 1,043 | 87% | 8.88% | -38.7% | 10.31%, -49.8% | 9.10%, -43.6% | -0.004% (-0.25) | 99.0% | does not hold |
+| Ten-month trend | 1,707 | 78% | 9.22% | -25.6% | 9.18%, -45.6% | 8.87%, -43.6% | +0.006% (+0.20) | 99.8% | does not hold |
+
+SPY held over the first window: 10.77% a year, -55.2%. Drawdowns are on
+weekly opens, so the worst day inside a week is not in them.
+
+**Neighbors that meet the "protects" line** (three of four needed):
+
+| Dial | Meets it | Misses it |
+|---|---|---|
+| Volatility target | 12% target | 18% target; 10 days; 60 days |
+| VIX curve | 0.95-1.05 | 0.85-0.95; floor 25%; floor 75% |
+| Ten-month trend | 12 months | 8, 9 and 11 months |
+
+Three of the 15 settings protect. None of the 15 earns: the best t is
++0.87, against 2.4 needed.
+
+**Why each stops where it does.**
+
+- *Volatility target.* Against the mix with the same swings its largest
+  drawdown is 1.3 points shallower (-43.2% against -44.5%). Most of
+  what it does is hold less stock on average in rough times, which rule
+  7 says cash does too. It was late in 2020: -6.2% over the 26 weeks
+  from 2020-02-17, against +2.8% for its same-cash mix.
+- *VIX curve.* It cut the drawdown by 11 points and cost 1.43 points a
+  year against the same cash, over the 1.0 allowed. It moves the most
+  money of the three (4.1 times the account a year).
+- *Ten-month trend.* The best drawdown by far, and all of it is in the
+  first half: -15.1% there against -43.6% for its mix. In the second
+  half it fell further than its mix (-25.6% against -24.3%) and trailed
+  it by 0.070% a week. In 2022 it lost 20.7% against 13.9%.
+
+**The shifted paths** were beaten by all three primaries. The dates of
+the cuts did carry something about the size of falls, mostly 2008. They
+carried nothing that shows up as return.
+
+**The Council's 22 closed weeks (seen, decide nothing).** The book's
+weekly returns sum to -12.9 points. Dialled by the volatility target
+-11.7 against -11.2 for the same average cash; by the VIX curve -13.3
+against -11.0; the trend was fully invested all through, so -12.9. No
+dial's timing helped the Council in these weeks.
+
+**Other views.** With cash at zero the volatility target no longer
+protects: its drawdown is 5.8 points shallower than mix (a)'s, not 6.
+On the window from 2006 alone it does protect.
+
+**Predictions.** (1) No dial earns: right. (2) The volatility target
+protects: right, and it is not solid, which I did not say. (3) The trend
+has the shallowest drawdown and fails on the second half: right. (4) The
+VIX curve does not protect: right on the verdict, wrong on the reason;
+its cuts did make the fall shallower, and the price was too high. (5) No
+dial moves the Council's total by more than two points against the same
+cash: wrong, the VIX curve cost 2.2. Three clean, two in part or wrong.
+
+**What it says.** An exposure dial buys a shallower worst fall and does
+not add return, and which setting buys it depends on the setting. By
+the registration only a solid pass earns a forward line and a second
+pass on Treasuries and gold, so neither follows from this one. Nothing
+in the live book changes. The 80% invested rule is the owner's; this
+pass gives no reason to trade it for a dial.
+
+    lab/results/pass73_exposure_dial.json
