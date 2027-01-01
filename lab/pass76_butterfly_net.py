@@ -429,8 +429,11 @@ def main():
     result["lists"]["by_session"] = [{"day": d, **{k: round(100 * float(x[k][i]), 4) for k in ("net", "chance", "SPY", "IWM")}} for i, d in enumerate(x["days"])]
     show("THE LISTS", result["lists"])
 
-    old = sorted(set(caps) | {n for n in lab.EXTRA})
-    past = lab.download(sorted(n for n in old if n not in lab.EXTRA) + lab.EXTRA, False, "2026-09-19", "2023-08-01")
+    import pass14_screen_marky as p14
+    past = lab.download(p14.smid_list() + lab.EXTRA, False, "2026-09-19", "2023-08-01")     # Pass 14's file, fetched 2026-09-23
+    kept = int((past["Close"].iloc[-1] > 0).sum())
+    if kept < 2180:
+        print(f"NOTE: only {kept} names have a close on 2026-09-18. This is a later download: names that stopped trading since are missing")
     fund = lab.download(["IWM", "SPY"], False, "2026-09-19", "2023-08-01")
     past = pd.concat([past, fund.loc[:, fund.columns.get_level_values(1) == "IWM"].reindex(past.index)], axis=1)
     hist = Market(past, caps)
@@ -438,6 +441,7 @@ def main():
     pools = {s: hist.pool(s) for s in sessions}
     made = replay(hist, sessions, pools)
     result["replay"], _ = study(hist, made, pools)
+    result["replay"]["names_with_a_close_on_the_last_day"] = kept
     result["replay"]["a_night"] = {"names_median": float(np.median([len(v) for v in made.values()])), "pool_median": float(np.median([len(pools[s]) for s in made])),
                                    "sessions_with_no_list": len(sessions) - len(made)}
     again = replay(live, sorted(rows), {s: live.pool(s) for s in rows})
