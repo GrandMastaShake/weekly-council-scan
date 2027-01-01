@@ -10123,5 +10123,29 @@ told so plainly. Whatever comes out, **one more read is fixed now**: the
 lists of a full year, after the close of 2027-09-22, with this script and
 these lines. None in between.
 
+**Amended 2027-01-01, before any run.** A check of the reports' dates and
+of the price file showed two things that the text above has wrong.
+
+1. *The list of 2026-09-23 is out.* It was committed at 10:33 ET that
+   morning, an hour after the open it was to be bought at. That leaves 66
+   lists, 2,895 listings and 491 names over the 68 sessions from
+   2026-09-25 to 2026-12-31, and the first half ends 2026-11-11. A median
+   night still has 44 names. Every other report was committed the evening
+   before its session, ten hours or more ahead of the open. (On the one
+   for 2026-10-16 ten names carried a close that was a day or two old. It
+   stays.)
+2. *Five names have no prices to score.* Yahoo keeps only the last days
+   of a name that stopped trading, so 34 listings of ACHV, IRDM, LXFR,
+   PCRX and PSNL have no open. They are left out and counted. The
+   comparison has the same hole: 43 of its 2,194 names stopped trading
+   over the season, and 38 of those are gone from the file. Nothing is
+   filled in. A takeover often comes with a jump, so both sides may read a
+   little low: if the 34 had made 10% each, the net would gain about 0.12
+   points a week.
+
+What I saw while checking is how the prices printed on 2026-09-23 stood
+against the close before; no return after a list was made. The lines, the
+predictions and the rest stand.
+
     python lab/pass76_butterfly_net.py            # full run
     python lab/pass76_butterfly_net.py selftest   # the pure functions only, no price file
