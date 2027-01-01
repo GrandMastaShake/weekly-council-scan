@@ -11,7 +11,8 @@
    "B": 57,
    "C": 11
   },
-  "forced": false
+  "forced": false,
+  "note": "Checked 2027-01-01 (lab Pass 76): seeded at 10:33 ET, and 75 of its 77 prices lie inside the range of 2026-09-23 while only 6 are the close of 2026-09-22. An intraday list, not one made before the open; not to be scored."
  },
  {
   "session": "2026-09-24",
