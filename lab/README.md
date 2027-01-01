@@ -47,11 +47,11 @@ before anything changes in production.
   finder, 2026-09-23, named 2026-09-24; see `screen/README.md`). Its
   committed reports are a point-in-time record, each the list for the
   session it is dated, on closes through the session before;
-  `screen/reports/runs.json` says when each ran. The Room scores them once
-  there are enough days (entry at the session's open, the owner's exits
-  beside, against random names from the same screened universe); the
-  2026-09-24 report ran mid-session and is not scored. Nothing in the lab
-  reads them yet.
+  `screen/reports/runs.json` says when each ran. Pass 76 scored the first
+  66 lists (2027-01-01): no better than random names from the same
+  screened universe, and not ahead of SPY. One more read is fixed, after
+  the close of 2027-09-22. The reports of 2026-09-23 and 2026-09-24 ran
+  mid-session and are not scored.
 
 ## Faithfulness of the Engine Lab replay
 
@@ -10149,3 +10149,99 @@ predictions and the rest stand.
 
     python lab/pass76_butterfly_net.py            # full run
     python lab/pass76_butterfly_net.py selftest   # the pure functions only, no price file
+
+## Pass 76 results -- the Butterfly Net's lists did no better than random small caps, and did not beat SPY
+
+Run 2027-01-01 on the script committed before it (09f00c4). Registered in
+ebad270 and amended in a89bf4f, both before any run. It took two runs: in
+the first (075da80) the script asked for one name fewer than the saved
+price file of 2026-09-23 holds, so it fetched the replay's prices anew
+and missed 50 names that have stopped trading since. The second reads the
+file, as registered. The figures for the lists are the same in both; the
+replay's edge over chance went from -0.08 to -0.09.
+
+| Points a week | The lists, 68 sessions | The replay, 513 sessions |
+|---|---|---|
+| The net | -0.73 | +0.23 |
+| Chance (every name it could have caught) | -0.50 | +0.31 |
+| SPY | -0.44 | +0.30 |
+| **Edge over chance** | **-0.23** (t -0.49) | **-0.09** (t -0.45) |
+| ... in each half | -0.39 / -0.08 | -0.30 / +0.13 |
+| Random seasons that did as well | 82% | 76% |
+| **Edge over SPY, after costs** | **-0.49** (t -0.91) | **-0.27** (t -1.28) |
+| ... in each half | -0.31 / -0.68 | -0.59 / +0.04 |
+| Names that beat SPY over their five sessions | 48% (chance 50%) | 47% (chance 48%) |
+
+**Against the lines.** *Picks better than chance:* no, all four missed;
+with one name left out the edge runs from -0.34 to -0.19. *Picks worse:*
+no. *Beats SPY:* no. Verdict: **no difference that can be seen**, and the
+replay reads the same. On their own the lists could only have shown an
+edge of about 0.9 points a week. The replay is sharper, with a standard
+error of 0.19, and leaves room for an edge of 0.3 at the most. The 34
+listings without a price do not change the reading: had they made 40%
+each, the edge would be about +0.24, half a standard error.
+
+**Shown, not judged.**
+
+| Against chance, points a week | The lists | The replay |
+|---|---|---|
+| Tier A, clean setup and clean air | -1.59 (t -1.7) | -0.02 (t -0.1) |
+| Tier B, overhead in the way | +0.11 (t +0.2) | +0.00 (t +0.0) |
+| Tier C, almost there, under $50 | -1.28 (t -1.6) | -0.56 (t -2.6) |
+| Only the first night of each stay | -0.54 (t -1.0) | -0.28 (t -1.4) |
+| Held 10 sessions | +0.04 (t +0.1) | -0.06 (t -0.4) |
+| Held 20 sessions | +0.32 (t +1.0) | -0.07 (t -0.5) |
+
+| Exits against plain holding, points per 20 sessions | The lists | The replay |
+|---|---|---|
+| The exit the report prints | -1.57 | +0.11 (t +0.7) |
+| The owner's set (Pass 15) | -1.31 | +0.05 (t +0.1) |
+| The support stop (Pass 16) | -0.80 | +0.07 (t +0.5) |
+
+The lists have 47 finished 20-session holds, and they overlap so much
+that they are little more than three separate ones. Their exits get no t.
+
+- *The tiers do not sort.* A came in behind B both times, by 1.90 points
+  a week this season (t -2.2) and by 0.21 in the replay (t -0.6).
+- *C is the weakest tier of the replay*, below chance in both halves, and
+  it is behind this season too. It is one of a dozen figures shown here,
+  so it is a lead for a test of its own and not a finding.
+- *The Monday five* made -0.35% a week over 14 weeks against -0.86% for
+  SPY and -0.82% for chance, ahead of SPY in 7 of them (t 0.5). In the
+  replay they made -0.23% a week against +0.28% and +0.26%, ahead of SPY
+  in 47 weeks of 107 (t -1.4). This season's lead looks like luck.
+- *Small caps as a fund:* IWM made -0.58 points a week this season and
+  +0.26 in the replay. After costs the net is behind it by 0.35 and 0.24.
+- *Swings:* the net moves 0.91 (the lists) and 0.83 (the replay) for
+  every 1 of chance's. At the same swings its edge is -0.27 and -0.03.
+
+**Scored against the predictions.** Five of six. No difference in the
+lists (1), their edge inside half a point (2), not ahead of SPY (3), the
+replay within 0.15 points of zero (4) and A not ahead of B (5) all came
+in. (6) missed: in the replay the printed exit cost nothing. It did cost
+this season.
+
+**Checked.** A second script, written from the registration before any
+result was seen and sharing no scoring code, gives the same figures to
+the fourth decimal for both samples: the net, chance, SPY, the tiers, the
+longer holds, the printed exit and the Monday five. Its own random
+seasons give 83% and 76%. On 16 nights of the replay the screen's code,
+run on every name of the pool without a shortcut, finds the same 585
+names. On the nights of the real lists the replay finds 94% of the
+committed listings (2,675 of the 2,850 that are in the comparison), so it
+is the same screen.
+
+**What it means.** A name on the net did what a random small cap did, over
+five, ten and twenty sessions. That agrees with Pass 14, which read the
+screen's first five names weekly. So the net stays what its page says it
+is, a watchlist for someone who checks the chart and the news. Nothing is
+added to a pick for being on it, and tier A is no reason to prefer a
+name. What this pass cannot score is the owner's own choice from the
+list; that needs a note of the names he takes, made on the day.
+
+**The next read** is fixed for the close of 2027-09-22, and one thing has
+to be solved before it. Yahoo drops a name's history within a day or two
+of its last trade. That cost 5 of 491 names in 14 weeks; in a year it will
+be far more, unless the prices are saved as they come.
+
+    lab/results/pass76_butterfly_net.json

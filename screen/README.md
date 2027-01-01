@@ -59,14 +59,20 @@ names are excluded; biotech is flagged.
 
 ## The record
 
-Every committed report is a point-in-time record. The Testing Room (`lab/`)
-scores them once there are enough of them: entry at the session's open, the
-owner's exits beside (Passes 15 to 18), against random names from the same
-screened universe. Until then the reports are a watchlist, not a verdict.
-Chart-only reads: check catalysts and the daily chart before acting.
+Every committed report is a point-in-time record. The Testing Room (`lab/`,
+Pass 76) scored the first 66 on 2027-01-01, each name bought at the
+session's open and held five sessions. They did no better than random names
+from the same screened universe (-0.23 points a week, t -0.5) and did not
+beat SPY; tier A did no better than tier B, and the same screen replayed on
+the two years before reads the same. So the reports are a watchlist, not a
+verdict. Chart-only reads: check catalysts and the daily chart before
+acting. The next and last read is after the close of 2027-09-22.
 
-- **2026-09-23**: the owner's own run before the open, seeded into the
-  repo; closes through 2026-09-22.
+- **2026-09-23**: the owner's own run, seeded into the repo at 10:33 ET.
+  This page said "before the open" until 2027-01-01, and the prices say
+  otherwise: 75 of the 77 lie inside that day's range and only 6 are the
+  close of 2026-09-22. So it is an **intraday** list like the next one, and
+  not scored.
 - **2026-09-24**: GitHub started the morning schedule five hours late
   (17:00 UTC, 1 PM ET), so this report screened **intraday prices** and a
   part-day volume listing, while its page said "the prior close". It is kept
