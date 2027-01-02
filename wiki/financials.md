@@ -2,7 +2,7 @@
 
 > **Sector:** Financials | **ETF:** Financials Select Sector SPDR (XLF) | **Expense Ratio:** 0.08%
 >
-> *"XLF rose 2.57% to $56.10 in a four-session holiday week, up every day and up seven closes in a row since the Dec 15 low. Visa and Mastercard did the most: both closed Thursday at their highest closes on the two-year bars after their own data showed the best holiday sales since 2022. The Fed left the capital surcharges for JPMorgan and Bank of America flat through 2027. Thursday's close was seven cents over the 50-day, at the day's high, but on a half session. Sixteen of seventeen large names rose; Goldman was the exception. KRE gained 1.35% and lagged again. The ten-year closed over 5% all week."*
+> *"XLF fell 2.14% to $54.90 in the last four sessions of 2026, a little less than SPY's 2.27%. Sixteen of seventeen large names fell; Chubb was the exception. It was a rates week: the Fed minutes pointed to more hikes, and on Thursday the two-year rose 15bp to 4.98%, its highest of the year, and the ten-year 15bp to 5.21%. The curve steepened 4bp to +23bp and the banks fell anyway. KRE lost 2.7% and sits at the bottom of its range. The December 24 close over the 50-day did not repeat. After the week closed, on Friday evening, the U.S. and Israel launched new strikes on Iran; no price here reflects it."*
 
 ---
 
@@ -10,22 +10,22 @@
 
 | Metric | Current | Prior Week | Change |
 |---|---|---|---|
-| Price | **$56.10** (Thu Dec 24 close) | $54.70 (settled, dividend-adjusted; the page carried $54.91) | **+2.57%** over four sessions |
-| 52W Range | $47.15 – $59.81 | $47.15 – $59.81 (adjusted) | Record close $58.97 (Nov 4) is 5.1% above price |
-| AUM | ~$53.6B (yfinance totalAssets) | ~$53.6B | Unchanged for a sixth week (stale) |
-| YTD Return | **+4.1%** (adjusted daily bars) | +1.5% | +2.6 pts |
-| 1Y Return | +2.9% | +2.1% | 252-session daily-bar basis |
-| P/E Ratio | ~15.9 (Yahoo trailing) | ~15.6 | Yahoo figure |
+| Price | **$54.90** (Thu Dec 31 close) | $56.10 | **-2.14%** over four sessions |
+| 52W Range | $47.15 – $59.81 | $47.15 – $59.81 | Record close $58.97 (Nov 4) is 7.4% above price |
+| AUM | ~$53.6B (yfinance totalAssets) | ~$53.6B | Unchanged for a seventh week (stale) |
+| 2026 Full-Year Return | **+1.9%** (adjusted daily bars) | +4.1% YTD | SPY +7.3% on the same basis |
+| 1Y Return | +1.1% | +2.9% | 252-session daily-bar basis |
+| P/E Ratio | ~15.6 (Yahoo trailing) | ~15.9 | Yahoo figure |
 | Dividend Yield | ~1.45% | ~1.45% | Yahoo figure |
 | Beta | 0.57 (3Y) | 0.57 | Yahoo figure |
 | Total Holdings | 76 | 76 | Carried; not re-pulled |
-| Avg Daily Volume | ~24.0M this week (20D avg 38.1M) | ~55.8M | Holiday tape; Thursday's half day traded 12.0M |
+| Avg Daily Volume | ~19.4M this week (20D avg 36.3M) | ~24.0M | Holiday tape; Thursday was the busiest day at 26.0M |
 
-**Restatement:** XLF went ex-dividend Monday Dec 21 ($0.213). The adjusted bars lower earlier closes by about 0.4%: last week's $54.91 is now $54.70 and the Dec 15 low close $52.81 is now $52.61. Week path: Mon $54.95 (+0.5%), Tue $55.25 (+0.5%), Wed $55.52 (+0.5%), **Thu $56.10** (+1.0%; H $56.10 / L $55.66, closed at the high; half day). Week range $54.64 – $56.10. The market was closed Friday Dec 25. Pulled Fri Dec 25 about 21:50 ET; every last bar is dated Thu Dec 24.
+Week path: Mon $55.98 (-0.2%), Tue $55.97 (flat), Wed $55.43 (-1.0%), **Thu $54.90** (-1.0%; H $55.41 / L $54.70). Week range $54.70 – $56.09. The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:55 ET; every last bar is dated Thu Dec 31. The Dec 24 close matches last week's page.
 
-**Marky Tape Read:** My re-entry was a **full-session** close over the 50D in the top half of the day's range. Thursday closed **$56.10 against a $56.03 50D**, at the top of its range, which is the price half of the condition. It was a 1 p.m. close on 12.0M shares, a third of the 20D average, which is not the session half. **I stay flat one more day.** A regular-session close over the 50D on Monday or after, top half of the range, and I am back in the core. What I like: seven up closes in a row, each of the last four on a higher low, the 200D ($54.05) left 3.8% behind. What I discount: the week's volume averaged 24M against 56M the week before. RSI **55.4** from 45.9. The fund is 1.4% over its 20D ($55.31).
+**Marky Tape Read:** I asked for a regular-session close over the 50D and did not get one. Monday closed **$55.98 against a $56.05 50D**, Tuesday **$55.97 against $56.06**: seven and nine cents short, two days running, and then the fund gave up. So December 24 was a holiday print, and staying out was right. Thursday closed under the 20D ($55.06), lowest close since Dec 18, on the heaviest volume of the week. RSI **45.9** from 55.4. The fund is 2.1% under its 50D and 1.3% over its 200D ($54.19). **I stay flat.** The next question is whether the 200D holds, not when I buy.
 
-**Ophelia Macro Read:** The curve steepened 2bp, again from the long end: Treasury par Thursday **2Y 4.85% (+4bp), 10Y 5.04% (+6bp)**, so **2s10s +19bp from +17** and 10s–3M +58bp from +56. The ten-year closed over 5% at all four closes. For bank margins that is the right shape arriving slowly; for bank bond books and for borrowers a 5% ten-year and a 7.3% mortgage rate (MBA) are a cost. Core PCE was in line at 3.4% y/y; durable goods and consumer confidence missed (Finviz calendar). The helpful items were regulatory and seasonal: the Fed held the big-bank surcharges flat (WSJ, Investing.com), and Mastercard and Visa both reported strong holiday spending. HY OAS is not re-sourced. My condition for neutral was 2s10s over +25bp with KRE back over its 50D ($68.11). **Neither is met. Cautious, unchanged.**
+**Ophelia Macro Read:** The curve steepened again and it did not help. Treasury par Thursday: **2Y 4.98% (+13bp), 10Y 5.21% (+17bp)**, so **2s10s +23bp from +19** and 10s–3M +75bp from +58. My threshold for neutral was +25bp with KRE back over its 50D. The first is 2bp away. The second is $7.55 away ($59.86 against $67.41). That gap is the message: a curve that steepens because both ends are rising fast is a mark on bank bond books and a cost to borrowers before it is a margin. The Fed minutes showed almost all officials seeing more hikes as likely, traders price three by June (Reuters), and Wells Fargo warned two early hikes risk a slowdown (Proactive). HY OAS is not re-sourced; HYG fell 1.0%. **Cautious, unchanged.**
 
 ---
 
@@ -33,72 +33,70 @@
 
 | Rank | Ticker | Name | Weight | Price | Weekly Change | Mean Target | Implied | Signal |
 |---|---|---|---|---|---|---|---|---|
-| 1 | BRK.B | Berkshire Hathaway | **13.35%** | $587.84 | +2.0% | $564.67 | -3.9% | ⚡ |
-| 2 | JPM | JPMorgan Chase | 10.70% | $311.50 | +2.4% | $369.96 | +18.8% | 🔴 |
-| 3 | V | Visa | 9.12% | $447.41 | **+4.5%** | $462.66 | +3.4% | 🔥 |
-| 4 | MA | Mastercard | 6.70% | $685.49 | **+4.7%** | $734.78 | +7.2% | 🔥 |
-| 5 | BAC | Bank of America | 3.95% | $47.45 | +1.9% | $61.20 | +29.0% | 🔴 |
-| 6 | WFC | Wells Fargo | 3.07% | $79.84 | +1.8% | $96.96 | +21.4% | 🔴 |
-| 7 | GS | Goldman Sachs | 3.02% | $819.19 | -0.5% | $1,010.52 | +23.4% | 🔴 |
-| 8 | MS | Morgan Stanley | 2.57% | $168.66 | +0.3% | $208.91 | +23.9% | 🔴 |
-| 9 | C | Citigroup | 2.45% | $112.22 | +1.6% | $147.60 | +31.5% | 🔴 |
-| 10 | BLK | BlackRock | 2.09% | $1,142.03 | **+3.2%** | $1,372.78 | +20.2% | ⚠️ |
-| — | AXP | American Express | (out of top 10) | $306.66 | +1.5% | $364.29 | +18.8% | 🔴 |
-| — | USB | U.S. Bancorp | — | $53.56 | +2.2% | $68.14 | +27.2% | 🔴 |
-| — | PNC | PNC Financial | — | $203.00 | +2.0% | $258.10 | +27.1% | 🔴 |
-| — | SCHW | Charles Schwab | — | $95.54 | **+3.0%** | $116.09 | +21.5% | ⚠️ |
-| — | PGR | Progressive | — | $230.46 | +1.9% | $233.67 | +1.4% | ⚡ |
-| — | CB | Chubb | — | $362.98 | +2.4% | $378.04 | +4.1% | ⚠️ |
-| — | TRV | Travelers | — | $385.98 | +1.5% | $377.58 | -2.2% | ⚠️ |
+| 1 | BRK.B | Berkshire Hathaway | **13.35%** | $587.01 | -0.1% | $564.67 | -3.8% | ⚡ |
+| 2 | JPM | JPMorgan Chase | 10.70% | $305.29 | -2.0% | $369.21 | +20.9% | 🔴 |
+| 3 | V | Visa | 9.12% | $434.24 | **-2.9%** | $462.66 | +6.5% | ⚡ |
+| 4 | MA | Mastercard | 6.70% | $663.60 | **-3.2%** | $734.78 | +10.7% | ⚠️ |
+| 5 | BAC | Bank of America | 3.95% | $46.49 | -2.0% | $61.07 | +31.4% | 🔴 |
+| 6 | WFC | Wells Fargo | 3.07% | $78.06 | -2.2% | $96.96 | +24.2% | 🔴 |
+| 7 | GS | Goldman Sachs | 3.02% | $797.02 | -2.7% | $1,003.38 | +25.9% | 🔴 |
+| 8 | MS | Morgan Stanley | 2.57% | $163.47 | -3.1% | $208.91 | +27.8% | 🔴 |
+| 9 | C | Citigroup | 2.45% | $109.70 | -2.2% | $147.60 | +34.6% | 🔴 |
+| 10 | BLK | BlackRock | 2.09% | $1,104.59 | **-3.3%** | $1,372.78 | +24.3% | ⚠️ |
+| — | AXP | American Express | (out of top 10) | $298.79 | -2.6% | $364.50 | +22.0% | 🔴 |
+| — | USB | U.S. Bancorp | — | $51.65 | -2.6% | $67.86 | +31.4% | 🔴 |
+| — | PNC | PNC Financial | — | $199.65 | -1.7% | $256.76 | +28.6% | 🔴 |
+| — | SCHW | Charles Schwab | — | $92.25 | **-3.4%** | $116.09 | +25.8% | ⚠️ |
+| — | PGR | Progressive | — | $230.18 | -0.1% | $233.67 | +1.5% | ⚡ |
+| — | CB | Chubb | — | $363.74 | **+0.2%** | $378.04 | +3.9% | ⚠️ |
+| — | TRV | Travelers | — | $383.08 | -0.8% | $377.58 | -1.4% | ⚠️ |
 
-> 🔥 = strong momentum / record | ⚡ = neutral, over its 20D, 50D and 200D | ⚠️ = over one or two of its averages, not all | 🔴 = below its 50D and 200D. Prices = Thu Dec 24 close; weekly change vs the settled Dec 18 daily bar (every Dec 18 stock close matches last week's page). The 🔴 marks are applied strictly by the rule this week, so GS and MS move from ⚠️ to 🔴 without a change in their trend: both are over their 20D only. Targets = Yahoo mean (pulled Dec 25): V $458.29 → $462.66, JPM $371.83 → $369.96, GS $1,013.86 → $1,010.52, PNC $259.33 → $258.10; the rest within a dollar. **Weights:** Yahoo funds_data returned the same top ten for a sixth week; carried, no entries or exits.
+> 🔥 = strong momentum / record | ⚡ = neutral, over its 20D, 50D and 200D | ⚠️ = over one or two of its averages, not all | 🔴 = below its 50D and 200D. Prices = Thu Dec 31 close; weekly change vs the settled Dec 24 daily bar. USB went ex-dividend: its Dec 24 close is restated $53.56 → $53.01. Visa moves from 🔥 to ⚡ and Mastercard to ⚠️ (under its 20D by $2.45). Targets = Yahoo mean (pulled Jan 1): GS $1,010.52 → $1,003.38, PNC $258.10 → $256.76, JPM $369.96 → $369.21; the rest within a dollar. **Weights:** Yahoo funds_data returned the same top ten for a seventh week; carried, no entries or exits.
 
-**Concentration Risk:** Top 3 = 33.2%, top 10 = 57.0% (carried weights). By weight × move the top ten added about **1.48 of the 2.57 points**: V +0.41, MA +0.31, BRK.B +0.27, JPM +0.26, BAC +0.08, BLK +0.07; GS -0.01 was the only drag. **Nine of the top ten rose.** Across the seventeen large names sixteen rose.
+**Concentration Risk:** Top 3 = 33.2%, top 10 = 57.0% (carried weights). By weight × move the top ten cost about **1.15 of the 2.14 points**: V -0.27, JPM -0.21, MA -0.21. **All ten fell.** The two card networks, which led last week's gain, were two of the three largest drags.
 
-**Sector Lanes — payments led, dealers stalled:**
+**Sector Lanes — everything lower, insurers least:**
 
-- **Lane 1 — Money-center banks: a quiet second week of recovery.** **JPM +2.4%**, **BAC +1.9%**, **WFC +1.8%**, **C +1.6%**. The Fed held the capital surcharges for JPMorgan and Bank of America flat through 2027 ahead of a new rule (WSJ, Investing.com). BofA's CEO said the bank is spending $200M more than two quarters ago on defense against AI-related cyber threats (Stocktwits). All four are back over their 20Ds and all four remain **under their 200Ds** (JPM $324.28, BAC $53.58, WFC $81.72, C $125.86).
-- **Lane 2 — Superregionals followed.** USB +2.2%, PNC +2.0%; both still under all three averages.
-- **Lane 3 — Payments: the week's leaders.** **V +4.5%** and **MA +4.7%**, up all four sessions, each at its highest close on the two-year bars. Mastercard's data showed the strongest U.S. holiday sales since 2022 (Stocktwits); Visa reported early-period holiday sales up 5% (First for Money). IBD: Visa at new highs, Mastercard at a new buy point.
-- **Lane 4 — Dealers lagged.** **GS -0.5%**, the only decliner; MS +0.3%. Both fell on Tuesday's chip selloff. Morgan Stanley's Wilson said the bull market has resumed "in earnest" (Stocktwits).
-- **Lane 5 — Insurers, Schwab, BlackRock.** BRK.B +2.0% to $587.84, its highest close since Nov 16 and 3.9% over its mean target. CB +2.4% despite a Raymond James cut (Investing.com); PGR +1.9%, TRV +1.5%. **SCHW +3.0%** to its highest close since Oct 14; it said thinkorswim was fixed after a second disruption in a week (Stocktwits, Dec 21). **BLK +3.2%**, 83 cents under its 50D.
+- **Lane 1 — Money-center banks.** **WFC -2.2%**, **C -2.2%**, **BAC -2.0%**, **JPM -2.0%**. Three quiet days and then two of about 1% each. All four remain under their 50D and 200D. BofA and Wells are still over their 20Ds.
+- **Lane 2 — Superregionals.** USB -2.6%, PNC -1.7%; both under all three averages.
+- **Lane 3 — Payments gave it back.** **V -2.9%** and **MA -3.2%**, most of it Thursday (-2.0% and -1.9%). Both stay over their 50D and 200D. No company news was found; a 15bp rate day is hard on stocks at 25x and 29x forward.
+- **Lane 4 — Dealers.** **MS -3.1%**, **GS -2.7%**, each to its lowest close since Dec 16. Goldman's target came down again. Morgan Stanley's own economists forecast three Fed hikes in 2027 (Investing.com, InvestorsHub).
+- **Lane 5 — Insurers, Schwab, BlackRock.** **CB +0.2%**, the only riser; PGR -0.1%, TRV -0.8%. **BRK.B -0.1%**: IBD counted a nine-session rally on Tuesday, and it only broke on Thursday. **SCHW -3.4%**, the weakest of the seventeen; **BLK -3.3%**.
 
-**Cecil Fundamental Read:** **AXP, my one financial, rose 1.5% to $306.66; I hold it** at 15.2x forward. Two headlines I read against it: WSJ on the cost of the premium-card war for American Express, and a lawsuit by a former bodyguard against the CEO (WSJ; headlines only). Neither changes the numbers yet; the first is the one to test on Jan 29. It is **4.0% under its 200D ($319.54)**, my add line; no add. Multiples: C **8.5x**, USB 9.1x, BAC **9.2x**, WFC 10.0x, GS 11.0x, JPM 12.2x. The surcharge decision removes one way the big banks could have been made to hold more capital next year; it does not raise earnings. Visa at 26x and Mastercard at 30x at record closes are good businesses at full prices. Berkshire 3.9% over its mean target is not a buy.
+**Cecil Fundamental Read:** **AXP, my one financial, fell 2.6% to $298.79; I hold it** at 14.8x forward. It is **6.5% under its 200D ($319.66)**, my add line, and further from it than last week; no add. Multiples: C **8.4x**, USB 8.8x, BAC **9.0x**, PNC 9.4x, WFC 9.8x, GS 10.8x, JPM 11.9x. They are cheaper than last week and the reason is honest: nobody knows what a 5.21% ten-year did to the bond books until Jan 14. Insurers reinvest at higher yields and did not fall, which is what I would expect. Visa at 25x is closer to a price I would consider, not at it.
 
 ---
-
 ## SMALL/MID-CAP WATCH
 
-> *Sub-$5B financials names, carried forward. All four re-verified under $5B using yfinance market caps at the Dec 24 close. No promotions, no swaps.*
+> *Sub-$5B financials names, carried forward. All four re-verified under $5B using yfinance market caps at the Dec 31 close. No promotions, no swaps.*
 
 | Ticker | Name | Market Cap | Price | Weekly Change | Fresh Catalyst | Council Read |
 |---|---|---|---|---|---|---|
-| WAFD | WaFd, Inc. | **$1.78B** ✓ | $24.06 | +1.4% | No fresh headline in the Finviz feed; next report Jan 14 (Yahoo) | 🔴 Monday's $23.42 was the lowest close on the 52-week bars; three up days since. RSI 31.3 from 19.3. Under its 20D ($24.75), 25.7% under its 200D ($32.38). |
-| CUBI | Customers Bancorp | **$2.40B** ✓ | $71.92 | +1.5% | No new headline; the Dec 9 $50M buyback carried; next report Jan 21 (Yahoo) | 🔴 Still under its 20D ($73.10), 50D ($78.80) and 200D ($76.76). On notice, third week. |
-| HOPE | Hope Bancorp | **$1.37B** ✓ | $10.69 | +0.6% | No new headline; the October miss and guide cut carried | 🔴 Flat inside an 11-cent closing range all week; RSI 29.8. Under all three averages. |
-| BANR | Banner Corporation | **$2.23B** ✓ | $61.31 | +0.5% | No new headline; next report Jan 20 (Yahoo) | 🔴 Tuesday's $60.44 was a lower close than last week's; RSI 29.5. Under all three averages. |
+| WAFD | WaFd, Inc. | **$1.73B** ✓ | $23.34 | -3.0% | No fresh headline; the September merger with EverBank (WSJ, Sep 7) is the standing event; next report Jan 14 (Yahoo) | 🔴 Wednesday's $23.18 was the lowest close on the 52-week bars; +0.7% Thursday. RSI 27.6. 27.6% under its 200D ($32.24). |
+| CUBI | Customers Bancorp | **$2.35B** ✓ | $70.47 | -2.0% | No new headline; the Dec 9 $50M buyback carried; next report Jan 21 (Yahoo) | 🔴 Under its 20D ($71.24), 50D ($78.52) and 200D ($76.87). On notice, fourth week. |
+| HOPE | Hope Bancorp | **$1.34B** ✓ | $10.46 | -2.2% | No new headline; the October miss and guide cut carried | 🔴 RSI 26.8; 12 cents over its 52-week closing low of $10.34. Under all three averages. |
+| BANR | Banner Corporation | **$2.17B** ✓ | $59.60 | -2.8% | No new headline; next report Jan 20 (Yahoo) | 🔴 Down every day to its lowest close since Mar 31; RSI 24.0, the lowest on this list. |
 
-**Rotation Note:** All four stay sub-$5B ($1.37B–$2.40B). No swap: none had company news, and they are here to track the regional index. **KRE rose 1.35% to $61.54** (from an adjusted $60.72; the page carried $61.19) while XLF rose 2.6%: the regionals lagged by 1.2 points, less than last week's 3.3. KRE's RSI is **31.7** and it is **11.8% under its 200D ($69.75)** and 3.4% under its 20D ($63.72). All four names rose, none by as much as any of the four money-center banks.
+**Rotation Note:** All four stay sub-$5B ($1.34B–$2.35B). No swap: none had company news, and they are here to track the regional index. **KRE fell 2.73% to $59.86**, its lowest close since Dec 15 and eight cents over that day's closing low. It is **14.2% under its 200D ($69.73)** and 11.2% under its 50D, RSI **25.4**. The gap to XLF was 0.6 points this week, a smaller lag, but from a worse place. WSJ ran a piece on hometown banks struggling to find their next CEOs (Jan 1, headline).
 
 ---
 ## TECHNICAL LEVELS
 
-All levels are on the dividend-adjusted bars (ex-dividend Dec 21, $0.213); last week's figures were about 0.4% higher.
-
 | Level | Price | Significance |
 |---|---|---|
 | 52W High | $59.81 | Nov 4 intraday |
-| Record Close | $58.97 | Nov 4; 5.1% above price |
-| Current Price / Week High | $56.10 | Thursday close at the day's high (half day); highest close since Dec 8 |
-| 50-Day MA | $56.03 | Marky's re-entry line; Thursday closed 7 cents over it on a half session |
-| 20-Day MA | $55.31 | Price 1.4% over it |
-| Week Low | $54.64 | Monday intraday |
-| 200-Day MA | $54.05 | Price 3.8% over it |
-| Dec 15 Close | $52.61 | Lowest close since June; the low of this move |
+| Record Close | $58.97 | Nov 4; 7.4% above price |
+| Week High | $56.09 | Monday and Tuesday intraday; both closes finished under the 50D |
+| 50-Day MA | $56.06 | Marky's re-entry line; 2.1% above price |
+| 20-Day MA | $55.06 | Lost on Thursday |
+| Current Price | $54.90 | Thursday close, lowest since Dec 18 |
+| Week Low | $54.70 | Thursday intraday |
+| 200-Day MA | $54.19 | Price 1.3% over it; the line to watch now |
+| Dec 15 Close | $52.61 | Lowest close since June; the low of the last move |
 | 52W Low | $47.15 | Intraday |
-| RSI (14) | 55.4 | From 45.9. V 66.6, MA 65.2 and BRK.B 64.2 the highest; MS 47.2 and C 47.7 the lowest of the top ten |
+| RSI (14) | 45.9 | From 55.4. BRK.B 60.9 the highest of the top ten; MS 39.3 the lowest |
 
-**Marky Setup Assessment:** **Flat, one session from re-entry.** Price did what I asked: a close over the 50D at the top of the day's range. The session did not: a half day on a third of normal volume. **Re-entry: a regular-session close over the 50D ($56.03) in the top half of the day's range.** If Monday gives it, the core goes back on with a stop on a close under the 200D ($54.05). If Monday closes back under the 20D ($55.31) instead, Thursday was a holiday print and I keep waiting.
+**Marky Setup Assessment:** **Flat, and no longer one session from re-entry.** The fund tested the 50D from below on Monday and Tuesday and failed it both times. The re-entry rule stays: a regular-session close over the 50D ($56.06) in the top half of the day's range. If instead the fund closes under the 200D ($54.19), the December rally is finished and the Dec 15 close at $52.61 is the next level. Either way I have nothing on and nothing to defend.
 
 ---
 
@@ -106,24 +104,23 @@ All levels are on the dividend-adjusted bars (ex-dividend Dec 21, $0.213); last 
 
 | Factor | Level | Implication for XLF |
 |---|---|---|
-| Fed Funds Rate | **4.00–4.25%** (unchanged since the Dec 9 hike) | One speaker: Cook, Thursday (Finviz calendar). Fed minutes due next week (Reuters week-ahead). Next FOMC Jan 27 (carried, not re-confirmed). FedWatch odds not re-sourced |
-| 2Y Treasury | **4.85%** Thu (Treasury par), from 4.81% | 4.86% Monday and Wednesday |
-| 10Y Treasury | **5.04%** Thu (par), from 4.98% | Over 5% at all four closes; the standing 10Y issue applies |
-| **2Y–10Y Spread** | **+19bp** (Thu par); +17bp last Friday; 10s–3M **+58bp** (+56) | A second week of mild bear steepening: 5bp in two weeks |
-| Auctions | 20Y 5.440% (5.459% prior); 5Y TIPS 2.712% (2.367% prior); 52-week bill 4.515% (4.365% prior) | Bill and real yields rising (Finviz calendar) |
-| Credit | HY OAS **not re-sourced** | HYG +0.4%, LQD -0.2%. Bloomberg headline: deep-junk spreads at recession levels "seen as a false alarm". Oaktree's private credit fund avoided redemption limits a third quarter (Benzinga, headline) |
-| Labor / Growth | Claims **181K** vs 190K; Q3 GDP final 4.3%; durable goods -1.6% vs -0.6%; Conference Board confidence **92.2** vs 101.6 | Jobs firm, orders and confidence weak (Finviz calendar) |
-| Inflation | Nov core PCE +0.2% m/m, **3.4% y/y**; headline 3.8% y/y | In line; the core yearly rate is a three-year high (InvestorsHub) |
-| Consumer | Mastercard: strongest U.S. holiday sales since 2022 (Stocktwits); Visa: early holiday sales +5% (First for Money); personal spending +0.4% vs +0.3%; Redbook +11.6% y/y | Card volumes into the January reports look firm, against a confidence index that fell ten points |
-| Housing / Mortgages | MBA 30Y 7.30%; applications -6%; new home sales **562K** vs 652K (-11.1% m/m); final November permits 1.214M | Mortgage origination stays depressed (Finviz calendar) |
-| Regulatory / Legal | Fed held JPMorgan's and BofA's capital surcharges flat through 2027 ahead of a new rule (WSJ, Investing.com) | Capital relief at the margin for the two largest banks |
-| Operations | Schwab says thinkorswim fixed after a second disruption in a week (Stocktwits) | The stock closed at its highest since Oct 14 |
-| Oil → Growth Signal | WTI **$80.93 (Thu Dec 24 bar, CL=F)** vs $81.25 on the Dec 18 bar | About flat; MarketWatch: diesel under $5 a gallon for the first time since July |
-| DXY | **106.06 (Thu Dec 24 bar, DX-Y.NYB)**, from 106.29 | Over the 101 line (standing issue) |
-| Basel III | Re-proposal **not re-sourced** | The surcharge story refers to a coming rule; its text was not read |
-| VIX | **14.82** (17.39 last week) | Lowest close since Sep 22 |
+| Fed Funds Rate | **4.00–4.25%** (unchanged since the Dec 9 hike) | Minutes Wed Dec 30: almost all officials see more hikes as likely (TheStreet, Stocktwits). Next FOMC **Jan 26–27**. Reuters: traders price three hikes by June |
+| 2Y Treasury | **4.98%** Thu (Treasury par), from 4.85% | The highest reading in the 2026 Treasury file; +15bp on Thursday alone |
+| 10Y Treasury | **5.21%** Thu (par), from 5.04% | Highest since Oct 13; the standing 10Y issue applies |
+| **2Y–10Y Spread** | **+23bp** (Thu par); +19bp last week; 10s–3M **+75bp** (+58) | Bear steepening: +6bp since Dec 18, with both ends rising |
+| Auctions | 2Y 4.864% (4.700% prior), 5Y 4.888% (4.719%), 7Y 4.985% (4.708%) | All cleared before Thursday's jump (Finviz calendar) |
+| Bank Reserves | **$2.954T** (Dec 31) from $3.006T; balance sheet $6.751T | A year-end dip, back under $3T (Finviz calendar) |
+| Credit | HY OAS **not re-sourced** | HYG -1.0%, LQD -1.4%, TLT -2.4% |
+| Labor / Growth | Claims 188K vs 185K; Chicago PMI 53.9 vs 56.6; Dallas Fed -1.9 from 6.8; goods deficit $162.7B vs $146.0B | Jobs firm, activity softer (Finviz calendar) |
+| Consumer | Redbook +12.1% y/y from +11.6% | Holiday spending held into the last week |
+| Housing / Mortgages | 30Y mortgage **7.25%** from 7.21% (weekly survey, Finviz calendar); FHFA house prices -0.6% m/m vs -0.1% | Set before most of Thursday's move; next week's rate should be higher |
+| Next Data | ISM Jan 5 and 7; **payrolls Jan 8** (70K expected); 10Y auction Jan 12 | Finviz calendar |
+| Oil → Growth Signal | WTI **$80.87 (Thu Dec 31 bar, CL=F)** vs $80.93 | Flat on the week, +5.9% Thursday; MarketWatch reported a further jump offshore Friday night |
+| DXY | **107.44 (Thu Dec 31 bar, DX-Y.NYB)**, from 106.06 | Highest close since February 2025 (standing issue) |
+| Regulatory / Basel III | Re-proposal and the coming surcharge rule **not re-sourced** | The Dec 21 decision to hold surcharges flat is carried |
+| VIX | **17.69** (14.82 last week) | Highest close since Dec 17 |
 
-**Ophelia Verdict:** **Cautious, unchanged.** Two weeks of steepening add up to 5bp. The big banks got a capital decision in their favor and the card networks got a good holiday. Against that: the ten-year over 5% four days running, new home sales down 11%, confidence at 92, and the regionals still within 3% of their lows with RSIs near 30. Neutral on 2s10s over +25bp with KRE back over its 50D ($68.11); constructive still needs +30bp and HY under 3.40%.
+**Ophelia Verdict:** **Cautious, unchanged.** I said neutral at +25bp with KRE over its 50D. We are at +23bp with KRE 11% under it. If the spread crosses next week I will not change my mind on that alone, because the two tests were meant to agree. What would change it: the ten-year settling, KRE back over its 20D ($62.10), and big-bank guidance on Jan 14 that shows the margin and not only the mark. Constructive still needs +30bp and HY under 3.40%.
 
 ---
 
@@ -131,89 +128,88 @@ All levels are on the dividend-adjusted bars (ex-dividend Dec 21, $0.213); last 
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### This Week's Story: Seven Up Closes, Led by the Card Networks
+### This Week's Story: The Curve Steepened and the Banks Fell
 
-XLF rose **2.57% to $56.10** over four sessions, against SPY +1.8% and XLK -0.3%. It beat the market after lagging it two weeks running.
+XLF fell **2.14% to $54.90** over four sessions, against SPY -2.3% and XLK -2.7%.
 
-**Catalyst 1 — The surcharge decision (Mon Dec 21, reported after the close):** The Fed left the capital surcharges for JPMorgan and Bank of America unchanged through 2027 ahead of a new rule (WSJ; Investing.com). XLF had risen 0.5% on its ex-dividend day; Schwab said its trading platform was fixed after a second disruption.
+**Catalyst 1 — A quiet start (Mon Dec 28 – Tue Dec 29):** Stocks slipped after a U.S. strike on Cuba. XLF lost 0.2% in two days and closed within nine cents of its 50D both times. Berkshire extended what IBD called a nine-session rally. Two-, five- and seven-year note sales all cleared at higher yields than the month before.
 
-**Catalyst 2 — Holiday spending (Tue Dec 22):** Mastercard's data showed the strongest U.S. holiday sales since 2022 and Visa put early-period sales up 5% (Stocktwits; First for Money). The chip selloff took the S&P down 0.4% on the bars and Goldman down 1.1%; XLF rose 0.5% anyway, with Visa +1.4% and Mastercard +1.7%.
+**Catalyst 2 — The Fed minutes (Wed Dec 30):** Almost all officials saw further hikes as likely. XLF -1.0%; PNC, AXP, MS, SCHW and BLK each lost 1.4% to 1.5%, KRE 1.8%.
 
-**Catalyst 3 — PCE and the truce (Wed Dec 23):** Core PCE matched forecasts at 3.4% y/y; durable goods and new home sales missed. Treasury extended the U.S.–China trade truce six months near the close (InvestorsHub) and the Dow closed over 50,000. XLF +0.5%.
+**Catalyst 3 — The rate shock (Thu Dec 31):** A copper-tariff announcement and reports of possible new strikes on Iran lifted oil and copper. The two-year and ten-year each rose 15bp. XLF -1.0% again. This time the high-multiple names led: Visa -2.0%, Mastercard -1.9%, BlackRock -1.5%. The large banks fell less than that.
 
-**Catalyst 4 — Christmas Eve (Thu Dec 24):** A half day. XLF +1.0% to close at its high, seven cents over the 50D. Visa and Mastercard closed at two-year highs; MarketWatch credited Visa among the Dow's leaders. The 10Y par yield finished at 5.04%.
-
-**The Bottom Line:** Last week the big banks rallied and the regionals made lows. This week nearly everything rose, and the leadership moved to the two card networks, which are 15.8% of the fund and have nothing to do with the yield curve. That flatters the fund's recovery as a read on banking. The banks themselves are up 1.6% to 2.4%, still under their 200-day averages, with a 5% ten-year and Jan 14 ahead. KRE is 2.9% over its Dec 15 closing low.
+**The Bottom Line:** The sector ends 2026 up 1.9%, five points behind the market, and the last week showed why. Higher long rates are supposed to help lenders. They do when growth is pulling them up. This week inflation fear did, short rates rose almost as much, and every bank fell. Insurers, who simply reinvest at higher yields, were flat. The January reports begin in two weeks, and the first number to look for is the one on unrealized bond losses.
 
 ---
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
 
-Dates are Yahoo Finance calendar dates pulled Dec 25, not company-confirmed; EPS is the Yahoo consensus mean.
+Dates are Yahoo Finance calendar dates pulled Jan 1, not company-confirmed; EPS is the Yahoo consensus mean.
 
 | Company | Ticker | Date | EPS Est. | What to Watch |
 |---|---|---|---|---|
-| **JPMorgan / Citi / Wells / Morgan Stanley / BlackRock** | JPM / C / WFC / MS / BLK | **Jan 14** | $5.81 / $2.23 / $1.82 / $2.80 / $15.28 | NII guidance on a curve 5bp steeper than two weeks ago; reserve builds |
-| **Bank of America / PNC / U.S. Bancorp** | BAC / PNC / USB | Jan 15 | $1.11 / $5.09 / $1.41 | BAC's "clean quarter", Cecil's condition; the cost of BofA's cyber spending |
-| **Goldman Sachs** | GS | Jan 19 | $15.26 | The estimate fell 45 cents in a week; the only large name down |
-| **Travelers / Schwab / Customers** | TRV / SCHW / CUBI | Jan 21 / Jan 21 / Jan 21 | $9.96 / $1.70 / $2.28 | Schwab: any cost from two thinkorswim disruptions |
-| **Visa / Progressive / Mastercard / AmEx / Chubb** | V / PGR / MA / AXP / CB | Jan 26 / Jan 27 / Jan 28 / Jan 29 / Feb 2 | $3.63 / $4.01 / $5.11 / $4.28 / $7.32 | Whether holiday volumes match the networks' own data; AmEx rewards costs |
+| **JPMorgan / Citi / Wells / Morgan Stanley / BlackRock** | JPM / C / WFC / MS / BLK | **Jan 14** | $5.81 / $2.23 / $1.82 / $2.80 / $15.28 | NII guidance; unrealized bond losses at a 5.21% ten-year; reserve builds |
+| **Bank of America / PNC / U.S. Bancorp** | BAC / PNC / USB | Jan 15 | $1.10 / $5.09 / $1.41 | BAC's "clean quarter", Cecil's condition |
+| **Goldman Sachs** | GS | Jan 19 | $15.26 | Target cut again this week; the estimate held |
+| **Travelers / Schwab / Customers** | TRV / SCHW / CUBI | Jan 21 / Jan 21 / Jan 21 | $9.95 / $1.70 / $2.28 | Schwab: cash sorting if short rates rise again |
+| **Visa / Progressive / Mastercard / AmEx / Chubb** | V / PGR / MA / AXP / CB | Jan 26 / Jan 27 / Jan 28 / Jan 29 / Feb 2 | $3.63 / $4.01 / $5.11 / $4.28 / $7.32 | Holiday volumes; AmEx rewards costs |
 | **Berkshire Hathaway** | BRK.B | Mar 1 (Yahoo) | $5.44 | The first annual letter without Buffett |
 
-> **Changes against last week's page:** no dates moved. Estimates trimmed at the dealers and Citi: **GS $15.71 → $15.26**, MS $2.86 → $2.80, C $2.26 → $2.23, WFC $1.83 → $1.82, SCHW $1.71 → $1.70; PGR $4.00 → $4.01 and CB $7.31 → $7.32 rose a cent. Small-cap dates unchanged: WAFD Jan 14, BANR Jan 20, CUBI Jan 21, HOPE Jan 26.
+> **Changes against last week's page:** no dates moved. Estimates: BAC $1.11 → $1.10, TRV $9.96 → $9.95; the rest unchanged. Small-cap dates unchanged: WAFD Jan 14, BANR Jan 20, CUBI Jan 21, HOPE Jan 26.
 
 | Macro / Regulatory Catalyst | Date | What to Watch |
 |---|---|---|
-| **Fed minutes** | Next week (Reuters week-ahead; exact date not re-sourced) | How close the committee is to a second hike |
-| **FOMC** | Jan 27 (carried; not confirmed on the Fed calendar) | Core PCE at 3.4% y/y against a 4.00–4.25% funds rate |
-| **December CPI / jobs** | Early-to-mid January (dates not re-sourced) | Whether the hiking case holds |
-| **Year-end funding** | Next week | Reserve balances not re-sourced this week |
+| **ISM manufacturing / services** | Jan 5 / Jan 7 (Finviz calendar) | Prices paid, after the copper move |
+| **December payrolls** | Jan 8 (70K expected) | A strong number moves the next hike closer |
+| **10-year auction** | Jan 12 (prior 4.977%) | The first ten-year sale at these yields |
+| **FOMC** | Jan 26–27 | Whether the minutes' "almost all" becomes a January hike |
 
-**Marky's Binary Event Read:** I am flat and one regular session from re-entry. The test is Monday's close against $56.03. After that nothing is scheduled for the sector until Jan 14.
+**Marky's Binary Event Read:** I am flat. The tests are the 200D ($54.19) on the way down and the 50D ($56.06) on the way up. Payrolls on Jan 8 is the event that could decide it before the banks report.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- A regular-session close over the **50D ($56.03)** in the top half of the range; then the $57–59 band and the $58.97 record close
-- The long end keeps rising faster than the 2-year: 2s10s over +25bp
-- KRE turns back over its 20D ($63.72); the regionals stop lagging
-- January card volumes confirm the holiday data and the banks hold NII guidance
+- The 200D ($54.19) holds and the fund closes a regular session over the **50D ($56.06)**
+- The ten-year settles under 5.10% with the curve still steeper than +20bp: the margin without the mark
+- KRE turns back over its 20D ($62.10)
+- Big banks hold NII guidance on Jan 14–15
 
 ### 🔴 Bear Case
-- Monday closes back under the 20D ($55.31): Thursday was a holiday print; the 200D ($54.05) is next
-- The ten-year holds over 5% into January supply and marks down bank bond books
-- KRE breaks its $59.42 52-week intraday low; WAFD's Monday closing low gives way
-- Estimate cuts spread from Goldman and Morgan Stanley to the lenders before Jan 14
+- A close under the **200D ($54.19)**; then the $52.61 close of Dec 15
+- KRE breaks its $59.42 52-week intraday low, which Thursday touched
+- Oil and copper push the market toward a January hike; the two-year passes 5%
+- The Iran strikes widen credit spreads from a level this page has not been able to source for weeks
 
 ### ⚠️ The Wild Card
-**The card networks are carrying a bank fund.** Visa and Mastercard supplied 0.72 of the week's 2.57 points and are at record closes on a holiday-spending story, while the Conference Board's confidence index fell ten points. If January shows the spending was pulled forward or put on credit that later sours, the two names that led the recovery lead the way back, and the lenders behind them are still under their 200-day averages.
+**The good kind of steepening and the bad kind look the same in the spread.** At +23bp the curve is close to the level where this page would turn neutral. It got there with the two-year at its high for the year and every bank lower. If the Iran news sends money into short Treasuries and the long end stays up on oil, the spread will pass +25bp on Monday for a reason no bank shareholder should welcome.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Cautious. Five basis points of steepening in two weeks and a surcharge decision help the big banks. A ten-year over 5% all week and KRE near its low do not. Neutral on +25bp with KRE over its 50D."*
+**Ophelia:** *"Cautious. Twenty-three basis points and KRE 11% under its 50D: my two tests disagree, so I wait. A curve that steepens on inflation fear is not the one I was asking for."*
 
-**Marky:** *"Flat, one session from re-entry. Thursday closed over the 50D at the high, but on a half day at a third of normal volume. A regular-session close over $56.03 in the top half of the range and the core goes back on, stop under the 200D."*
+**Marky:** *"Flat. Two closes within nine cents of the 50D and both failed, so Christmas Eve was a holiday print. Over $56.06 in a regular session and I am back. Under $54.19 and the December rally is over."*
 
-**Cecil:** *"AXP up 1.5%; I hold it, no add under $319.54, and I want to see the rewards cost on Jan 29. The banks are still cheap and still under their 200-days. Visa and Mastercard at records are full prices. I wait for January's numbers."*
+**Cecil:** *"AXP down 2.6%; I hold, no add under $319.66. The banks got cheaper for a reason I can name, and January 14 will put a number on it. I wait for the number."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Dec 25, ~21:50 ET; market closed for Christmas): XLF, KRE, seventeen large names, small caps (WAFD, CUBI, HOPE, BANR) daily bars through the Thu Dec 24 close (every last bar dated Dec 24; no repair pull needed); weekly changes vs settled Dec 18 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a sixth week); Yahoo earnings dates. CSVs in the workspace folder 2026-12-25-grid-a: bars/*.csv, data.json
-- U.S. Treasury daily par yield curve (fetched Dec 25; latest row Dec 24): treasury_par_2026.csv
-- Finviz economic calendar Dec 21–25 (PCE, personal income and spending, durable goods, GDP final, claims, Conference Board confidence, new home sales, permits, MBA, Redbook, auctions, Fed speaker)
-- Headlines read via the Finviz news feed (Dec 21–25), articles not read: WSJ (Fed leaves JPMorgan and BofA capital requirements unchanged ahead of new rule; premium-card war and American Express; bodyguard suit against the AmEx CEO), Investing.com (Fed holds surcharges flat through 2027; large-cap bank valuations and NII outlook; Raymond James cuts Chubb; P&C outlook), Stocktwits (Mastercard holiday sales strongest since 2022; BofA CEO on cyber spending; Schwab thinkorswim fixed; Morgan Stanley's Wilson), First for Money (Visa holiday sales +5%), IBD (Visa new highs; Mastercard buy point; large value leading), MarketWatch (Visa among Dow leaders; diesel under $5), Bloomberg (deep-junk spreads), Benzinga (Oaktree private credit), InvestorsHub (Dow over 50,000, truce extension, core PCE), Reuters (week ahead)
-- Not re-sourced this week: HY/IG OAS; FedWatch odds; Basel III status and the text of the coming surcharge rule; NIM and deposit-beta data; Fed H.4.1 reserve balances; fund holdings count; catalysts for WAFD, CUBI, HOPE, BANR (no fresh headlines)
-- **Corrections to last week's page:** XLF's Dec 18 close restated $54.91 → $54.70 and KRE's $61.19 → $60.72 (Dec 21 dividends, adjusted bars); carried levels lowered about 0.4%. GS and MS signal marks changed from ⚠️ to 🔴 to follow the legend's rule (both under their 50D and 200D last week as well)
-- **Trigger check:** XLF +2.57% (under 5%); no major bank reported; 2s10s moved 2bp to +19bp (not an inversion or a sharp steepening); the regulatory item (surcharges held flat) is relief, not a shock. **No issue opened.** The 10Y over 5% is covered by the standing issue. Flag for the Synthesis desk: the fund's recovery was led by the card networks, not the lenders
-- Repo cross-checks: prior revision of this page (Dec 18); open issues
+- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:55 ET; market closed for New Year's Day): XLF, KRE, seventeen large names, small caps (WAFD, CUBI, HOPE, BANR) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a seventh week); Yahoo earnings dates. CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
+- U.S. Treasury daily par yield curve (fetched Jan 1; latest row Dec 31): treasury_par_2026.csv
+- Finviz economic calendar Dec 28 – Jan 15 (auctions, reserves, mortgage rate, house prices, claims, PMIs, next week's releases)
+- Via web search, summaries read, articles not opened: TheStreet, Stocktwits (Fed minutes; FOMC dates); NDAQ.com, Washington Times, Post-Gazette (Thursday's close, oil, yields); BBN Times, Anadolu (Monday; the Cuba strike)
+- Headlines read via the Finviz news feed (Dec 27 – Jan 1), articles not read: Reuters (three hikes by June), Investing.com and InvestorsHub (Morgan Stanley's three 2027 hikes), Proactive (Wells Fargo on early hikes), IBD (Berkshire's nine-session rally), WSJ (hometown bank CEOs; new strikes on Iran; WaFd–EverBank, Sep 7), MarketWatch (oil jumps offshore Friday night)
+- Not re-sourced this week: HY/IG OAS; FedWatch odds; Basel III status; NIM and deposit-beta data; CRE; fund holdings count; the status of the WaFd–EverBank merger; catalysts for WAFD, CUBI, HOPE, BANR (no fresh headlines)
+- **Corrections to last week's page:** USB's Dec 24 close restated $53.56 → $53.01 (dividend adjustment). The FOMC date, carried as Jan 27, is a two-day meeting on Jan 26–27
+- **Trigger check:** XLF -2.14% (under 5%); no major bank reported; 2s10s +4bp to +23bp (not an inversion or a sharp steepening). **Geopolitical catalyst: new U.S.–Israel strikes on Iran Friday evening, landing on a 15bp one-day rise in both the 2Y and 10Y → trigger issue opened.** The 10Y level itself is covered by the standing issue
+- Repo cross-checks: prior revision of this page (Dec 25); open issues
 
 ---
 
-*Last updated by Saturday Research Crew: **2026-12-25** (Friday-night run; covering the holiday week ended Thu Dec 24, 2026; markets closed Fri Dec 25)*
+*Last updated by Saturday Research Crew: **2027-01-01** (Friday-night run; covering the holiday week ended Thu Dec 31, 2026; markets closed Fri Jan 1)*
 *Next update: Every Saturday 10:00 AM ET*
 *Data sources: Yahoo Finance, Federal Reserve, U.S. Treasury / FRED, company IR, Bloomberg, Dow Jones Newswires, market data feeds*
