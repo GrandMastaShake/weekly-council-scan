@@ -2,7 +2,7 @@
 
 > **Sector:** Consumer Discretionary | **ETF:** Consumer Discretionary Select Sector SPDR (XLY) | **Expense Ratio:** 0.08%
 >
-> *"Four sessions, four higher closes: XLY finished the short week at $119.01, up 1.4%, its best close since Dec 4. Amazon did most of it, and Detroit did the rest, GM and Ford both up more than 7%. I'm still long from last Friday and the stop hasn't been near. The odd part is the survey: the Conference Board's confidence number fell ten points on Tuesday and the stocks went up anyway."* — Marky
+> *"Four sessions, four lower closes. XLY gave back $2.18 to finish 2026 at $116.83, and my long is now 57 cents under water. Last week the survey was bad and the spending was good; this week the ten-year went to 5.20% and the housing names paid for it. Home Depot lost its 200-day. I'm still in, because the stop is a close under $115.12 and we didn't get one. Nobody has priced the Iran strikes yet."* — Marky
 
 ---
 
@@ -10,21 +10,21 @@
 
 | Metric | Current | 1W Ago | Change |
 |---|---|---|---|
-| Price | $119.01 (Thu Dec 24) | $117.40 (dividend-adjusted; page $117.67) | **+1.37%** |
-| 52W Range | $104.97 – $123.46 (closing basis, dividend-adjusted) | $105.22 – $123.75 | Restated for the Dec 21 dividend |
+| Price | $116.83 (Thu Dec 31) | $119.01 | **-1.83%** |
+| 52W Range | $104.97 – $123.46 (closing basis, dividend-adjusted) | Same | — |
 | AUM | ~$23.1B (yfinance totalAssets) | ~$23.1B | yfinance |
-| YTD Return | **~+0.2%** (price basis) | -0.9% | ~9 pts behind SPY (~+9.4%) |
-| P/E Ratio | ~24.9 (yfinance trailing) | ~24.6 | yfinance |
-| Dividend Yield | ~0.78% | ~0.78% | yfinance; $0.272 ex Dec 21 |
+| 2026 Full-Year Return | **-2.2%** (price basis) | -0.3% | 8 pts behind SPY (+6.1%) |
+| P/E Ratio | ~24.4 (yfinance trailing) | ~24.9 | yfinance |
+| Dividend Yield | ~0.78% | ~0.78% | yfinance |
 | Beta | ~0.97 (yfinance beta3Year) | ~0.97 | yfinance |
 | Total Holdings | 47 (carried; not re-sourced) | — | — |
-| Avg Daily Volume | Thursday 2.8M (half day); 20D avg 7.1M | Friday 11.5M | yfinance |
+| Avg Daily Volume | Thursday 4.9M; 20D avg 6.4M | Thursday 2.8M (half day) | yfinance |
 
-**A four-session week.** The market closed early Thu Dec 24 and was shut Fri Dec 25, so the week is Mon–Thu against the settled Fri Dec 18 bars. Week path: Mon $117.54, Tue $118.08, Wed $118.39, **Thu $119.01** (highest close since Dec 4). Intraday range **$117.37–$119.29**. Every last bar is dated Thu Dec 24 and looked settled when pulled Friday night, so no repair pull. **Restatement:** XLY paid $0.272 ex Dec 21, so the adjusted Dec 18 close is **$117.40** (page $117.67); the bar is used and the page's levels are restated to it.
+**A four-session week.** The market was shut Fri Jan 1 for New Year's Day, so the week is Mon Dec 28 – Thu Dec 31 against the settled Thu Dec 24 bars. Week path: Mon $118.51, Tue $118.42, Wed $117.68, **Thu $116.83** (lowest close since Dec 17). Intraday range **$115.84–$118.81**. Every last bar is dated Thu Dec 31; no repair pull was needed. The Dec 24 close matches last week's page.
 
-**Marky Tape Read:** **Long from last Friday ($117.67 on the page, $117.40 adjusted); +$1.61.** Four closes, each higher, all over the 20D ($117.44), 50D ($116.96) and 200D ($114.99). RSI **57.0**, from 52.4. Stop stays a close under the 200D, four dollars away. Thursday's volume was a half-day 2.8M, so I don't read much into the last leg.
+**Marky Tape Read:** **Long from $117.40; -$0.57.** Four closes, each lower, the mirror of last week. Wednesday held the 20D and 50D; Thursday lost both (20D $116.91, by eight cents; 50D $117.30). The 200D is **$115.12** and Thursday's low came within 72 cents of it. RSI **48.5**, from 57.0. The stop has not fired.
 
-**Ophelia Macro Read:** **SPY +1.77% to $740.23**, back over its 50D ($736.45) and 200D ($732.85), highest close since Nov 13. **VIX 14.82**, lowest close since Sep 22. **The Conference Board index fell 10.2 points to 92.2** (Dec 22), the biggest drop since August 2021 and below every estimate in Bloomberg's survey; expectations 73.8. **November PCE (Dec 23): headline 3.8% y/y (3.9%), core 3.4%, the highest since 2023**; spending +0.4%, real +0.3%. **Mastercard SpendingPulse (Dec 22): holiday sales +5.7%**, the strongest since 2022, not inflation-adjusted. **The 10Y closed 5.03%** (4.98%), over 5% at all four closes; 30Y 5.43%. **WTI $80.93** (Thu Dec 24 bar, CL=F; not checked against the settlement) against $81.25 settled Dec 18.
+**Ophelia Macro Read:** **SPY -2.27% to $723.41**, back under its 50D ($733.79) and 200D ($734.29). **VIX 17.69**, from 14.82. **The 10Y closed 5.20%** (^TNX; 5.03% a week ago), nearly all of it Thursday; 30Y 5.58%. **Fed minutes (Dec 30)** showed almost all officials see more hikes as likely needed (TheStreet, Stocktwits), and Reuters reports traders price three by June. **The 30-year mortgage is 7.25%** (weekly survey, Dec 31), set before most of Thursday's move. **House prices fell:** FHFA -0.6% m/m in October, Case-Shiller -0.4%. **WTI $80.87** (Thu Dec 31 bar, CL=F), flat on the week but +5.9% Thursday. **After the close:** the U.S. and Israel launched new strikes on Iran Friday evening (WSJ, Bloomberg); no price on this page reflects it.
 
 ---
 
@@ -32,44 +32,46 @@
 
 | Rank | Ticker | Name | Weight | Price | Wk Change | Mean Target | Implied | Fwd P/E | Yield | Signal |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 1 | AMZN | Amazon | 22.0% | $274.21 | **+3.72%** | $327.20 | +19.3% | 25.1 | — | 🔥 |
-| 2 | TSLA | Tesla | 18.7% | $393.52 | +0.05% | $407.37 | +3.5% | 182.2 | — | ⚡ |
-| 3 | HD | Home Depot | 5.7% | $332.40 | +0.06% | $375.66 | +13.0% | 21.2 | 2.8% | ⚠️ |
-| 4 | MCD | McDonald's | 4.6% | $287.03 | +1.57% | $298.70 | +4.1% | 21.1 | 2.7% | 🔥 |
-| 5 | TJX | TJX Companies | 3.9% | $139.58 | -0.31% | $165.15 | +18.3% | 24.5 | 1.4% | ⚡ |
-| 6 | LOW | Lowe's | 3.3% | $219.40 | +0.55% | $249.76 | +13.8% | 17.4 | 2.3% | ⚠️ |
-| 7 | SBUX | Starbucks | 3.1% | $106.66 | +1.70% | $111.48 | +4.5% | 28.6 | 2.4% | ⚡ |
-| 8 | BKNG | Booking Holdings | 2.8% | $153.00 | -0.14% | $213.43 | +39.5% | 12.5 | 1.1% | ⚡ |
-| 9 | MAR | Marriott | 2.3% | $403.45 | +0.12% | $428.19 | +6.1% | 29.8 | 0.7% | ⚠️ |
-| 10 | HLT | Hilton | 2.1% | $357.28 | +1.91% | $379.70 | +6.3% | 34.2 | 0.2% | ⚡ |
-| — | ROST | Ross Stores | (outside top 10) | $193.74 | -2.78% | $264.00 | +36.3% | 21.5 | 0.9% | ⚠️ |
-| — | DASH | DoorDash | (outside top 10) | $177.34 | +3.30% | $246.84 | +39.2% | 23.3 | — | ⚡ |
-| — | GM | General Motors | (outside top 10) | $91.67 | **+7.72%** | $103.33 | +12.7% | 6.2 | 0.8% | 🔥 |
-| — | NKE | Nike | (outside top 10) | $33.29 | +4.85% | $35.41 | +6.4% | 26.0 | 4.9% | 🔴 |
-| — | F | Ford Motor | (outside top 10) | $12.75 | **+7.50%** | $15.02 | +17.8% | 6.8 | 4.7% | ⚡ |
-| — | LULU | Lululemon | (outside top 10) | $96.18 | **+6.09%** | $95.00 | -1.2% | 12.8 | — | ⚠️ |
-| — | CMCSA | Comcast | (not in XLY; tracked) | $27.36 | +2.78% | $29.45 | +7.6% | 7.7 | 4.8% | 🔥 |
-| — | DIS | Walt Disney | (not in XLY; tracked) | $136.27 | **+5.54%** | $139.90 | +2.7% | 15.8 | 1.5% | 🔥 |
-| — | DG | Dollar General | (not in XLY; tracked) | $139.51 | -1.20% | $148.07 | +6.1% | 16.6 | 1.7% | ⚡ |
+| 1 | AMZN | Amazon | 22.0% | $270.02 | -1.53% | $327.20 | +21.2% | 24.7 | — | ⚡ |
+| 2 | TSLA | Tesla | 18.7% | $389.99 | -0.90% | $407.37 | +4.5% | 180.5 | — | ⚡ |
+| 3 | HD | Home Depot | 5.7% | $319.86 | -3.77% | $375.66 | +17.4% | 20.4 | 2.9% | 🔴 |
+| 4 | MCD | McDonald's | 4.6% | $288.55 | +0.53% | $298.70 | +3.5% | 21.2 | 2.7% | 🔥 |
+| 5 | TJX | TJX Companies | 3.9% | $138.42 | -0.83% | $165.15 | +19.3% | 24.3 | 1.4% | ⚡ |
+| 6 | LOW | Lowe's | 3.3% | $212.71 | -3.05% | $250.03 | +17.5% | 16.9 | 2.4% | 🔴 |
+| 7 | SBUX | Starbucks | 3.1% | $105.71 | -0.89% | $111.48 | +5.5% | 28.4 | 2.4% | ⚡ |
+| 8 | BKNG | Booking Holdings | 2.8% | $145.33 | **-5.01%** | $212.57 | +46.3% | 11.9 | 1.2% | 🔴 |
+| 9 | MAR | Marriott | 2.3% | $399.81 | -0.90% | $428.19 | +7.1% | 29.5 | 0.7% | ⚠️ |
+| 10 | HLT | Hilton | 2.1% | $350.32 | -1.95% | $379.70 | +8.4% | 33.5 | 0.2% | ⚠️ |
+| — | ROST | Ross Stores | (outside top 10) | $195.49 | +0.90% | $264.00 | +35.0% | 21.7 | 0.9% | ⚠️ |
+| — | DASH | DoorDash | (outside top 10) | $173.28 | -2.29% | $246.59 | +42.3% | 22.7 | — | ⚡ |
+| — | GM | General Motors | (outside top 10) | $90.31 | -1.48% | $103.33 | +14.4% | 6.1 | 0.8% | 🔥 |
+| — | NKE | Nike | (outside top 10) | $32.44 | -2.55% | $35.41 | +9.1% | 25.3 | 5.1% | 🔴 |
+| — | F | Ford Motor | (outside top 10) | $12.39 | -2.82% | $15.02 | +21.2% | 6.6 | 4.8% | ⚡ |
+| — | LULU | Lululemon | (outside top 10) | $98.66 | +2.58% | $95.00 | -3.7% | 13.1 | — | ⚠️ |
+| — | CMCSA | Comcast | (not in XLY; tracked) | $27.28 | -0.29% | $29.45 | +8.0% | 7.7 | 4.8% | 🔥 |
+| — | DIS | Walt Disney | (not in XLY; tracked) | $133.12 | -2.31% | $140.26 | +5.4% | 15.5 | 1.5% | 🔥 |
+| — | DG | Dollar General | (not in XLY; tracked) | $140.80 | +0.92% | $148.07 | +5.2% | 16.7 | 1.7% | ⚡ |
 
-All prices are Thu Dec 24 closes (daily bars, auto-adjusted, pulled Fri Dec 25 ~10:40 PM ET); weekly changes are against the settled Fri Dec 18 daily-bar closes, which match last week's page for every stock on this table. Targets, forward P/E and yields are from the same pull.
+All prices are Thu Dec 31 closes (daily bars, auto-adjusted, pulled Fri Jan 1 after 10:30 PM ET); weekly changes are against the settled Thu Dec 24 closes, all of which match last week's page. Targets, forward P/E and yields are from the same pull.
 
 > 🔥 = New high / strong momentum | ⚡ = Neutral / stable | ⚠️ = Pullback / caution | 🔴 = Breakdown / value trap
-> **Weights (Yahoo funds_data, pulled Dec 25): AMZN 22.0%, TSLA 18.7%, HD 5.7%, MCD 4.6%, TJX 3.9%, LOW 3.3%, SBUX 3.1%, BKNG 2.8%, MAR 2.3%, HLT 2.1%** — unchanged in Yahoo's feed for a third week. AMZN + TSLA = **40.6%**. CMCSA and DIS are communication-services names and DG is a staples name; they stay on this page as consumer reads.
+> **Weights (Yahoo funds_data, pulled Jan 1)** are unchanged in Yahoo's feed for a fourth week, so treat them as stale. AMZN + TSLA = **40.6%**. CMCSA and DIS are communication-services names and DG is a staples name; they stay on this page as consumer reads.
 
-**Fifteen of the 19 names rose, four fell (TJX, Booking, Ross, Dollar General); eight of the top ten rose.** By rough weighting Amazon added about **0.8 points** of the fund's 1.4; Tesla added nothing.
+**Fifteen of the 19 names fell, four rose (McDonald's, Ross, Lululemon, Dollar General); nine of the top ten fell.** Last week the count was fifteen up and four down. By rough weighting Amazon cost about 0.34 points of the fund's 1.83, **Home Depot and Lowe's about 0.31 together**, Tesla 0.17 and Booking 0.14.
 
-**Amazon +3.7%** to $274.21, its highest close since Aug 10. A federal judge blocked New York City's delivery-worker law on Dec 22 (Reuters, NY Post), the law CEO Jassy called untenable last week; Citi and William Blair put it on their 2027 lists (Investing.com, Dec 23).
+**Home Depot -3.8%, Lowe's -3.1%.** Home Depot closed at $319.86, its lowest since Oct 28 and under its 200D ($323.88), RSI 32.8. MarketWatch twice named it among the biggest drags on the Dow Thursday. Lowe's ($212.71) lost its 200D ($215.30) the same day. Mortgage rates, falling house prices and a 5.20% ten-year all point one way for them; no company news was found.
 
-**GM +7.7%, Ford +7.5%.** GM closed at $91.67, 56 cents under its Nov 4 closing high; most of the move came Monday ($91.43). IBD (Dec 23) lists GM among large-value names near breakouts. **No dated cause was found for either**, and Ford rose Thursday despite a WSJ report on recalled SUVs (Dec 24). No corporate action on either.
+**Booking -5.0%**, the worst of the 19, lower every day to $145.33, 82 cents over its Nov 20 closing low. **No dated cause found.** Marriott (-0.9%) and Hilton (-2.0%) held up until Thursday.
 
-**Disney +5.5%** to $136.27, a 52-week closing high and the highest close on our 400-day bars; Stocktwits (Dec 23) calls it a four-year high after three target increases, Goldman among them on parks and Avengers.
+**Amazon -1.5%** to $270.02, still over all three averages. Stocktwits (Dec 29–30) has Tom Lee making it his top Magnificent Seven pick for 2027, and notes that AI spending has pushed its debt past the telecom carriers. IBD lists it near a buy point.
 
-**Tesla flat** at $393.52 on a week when it delivered its first Cybercab to a private buyer in Austin (Investing.com, NY Post, Dec 23).
+**Tesla -0.9%.** Fourth-quarter deliveries are due; Stocktwits (Dec 29) puts the forecast at about +15% from a year ago. MarketWatch (Dec 30) writes that SpaceX merger talks are off and the stock has to stand on its own.
 
-**Nike +4.9%, Lululemon +6.1%**, both bounces. Lululemon's Monday close ($89.94) was a 52-week closing low; Stocktwits (Dec 22) reports Michael Burry added to it. Reuters, citing Bloomberg, reported Nike weighed ending its LeBron James deal (Dec 22); Stocktwits says the stock is headed for its worst year on record.
+**GM -1.5%, Ford -2.8%**, small givebacks after last week's 7%. **One correction:** last week this page said GM's jump had no dated cause. It did: Stocktwits (Dec 21) tied it to **GM joining the Nasdaq-100**.
 
-**Cecil Fundamental Read:** Amazon at 25x forward with 19% to the target is the fair one of the two giants; Tesla at 182x is still 3.5% from its target and did nothing in an up week. GM at 6.2x was the cheap one and it just ran 8%, so I don't chase it. Booking at 12.5x and 40% under the target stays my name. Lululemon is now through its mean target after one bounce; that tells you about the target.
+**Nike -2.6%** ended 2026 as the worst stock in the Dow (Investing.com, Jan 1). **Lululemon +2.6%**, a second week up, and now 3.7% over its mean target.
+
+**Cecil Fundamental Read:** Booking is my name and it just had the worst week on the table. It is 11.9x forward and 46% under the target, and it is less than a dollar from its low with no explanation. I hold the view and I don't add until it stops falling. Home Depot at 20.4x isn't cheap enough for a housing market where prices are going down. Amazon at 24.7x is still the fair one. Tesla at 181x is still not.
 
 ---
 
@@ -79,13 +81,13 @@ All prices are Thu Dec 24 closes (daily bars, auto-adjusted, pulled Fri Dec 25 ~
 
 | Ticker | Name | Market Cap | Price | Weekly Change | Catalyst | Council Read |
 |---|---|---|---|---|---|---|
-| AEO | American Eagle | **$3.20B** ✅ | $19.06 | -3.4% | No dated item this week (the feed returned an unrelated mining company) | Under the 20D ($20.14) and 50D ($20.16); over the 200D ($17.70) |
-| SHAK | Shake Shack | **$2.80B** ✅ | $65.42 | **-5.0%** | No dated item found | Under all three averages (20D $70.55); Tuesday's $65.12 was the week's low close |
-| BJRI | BJ's Restaurants | **$1.46B** ✅ | $66.80 | +2.6% | No dated headline found | Highest close since Aug 26; over all three averages; about +70% YTD |
-| EYE | National Vision | **$1.46B** ✅ | $18.76 | +1.4% | No dated item this week (last: the Dec 15 strategy release) | Over the 20D ($18.28) and 50D, under the 200D ($19.58) |
-| RVLV | Revolve Group | **$1.35B** ✅ | $19.02 | **-7.1%** | Named in an Investing.com holiday-retail small-cap screen (Dec 23) | Worst of the five; lowest close since Nov 20; back under all three averages |
+| AEO | American Eagle | **$3.20B** ✅ | $19.06 | 0.0% | No dated item this week (last: the Dec 2 report) | Best of the five by standing still. Under the 20D ($19.60) and 50D ($20.26); over the 200D ($17.74) |
+| SHAK | Shake Shack | **$2.72B** ✅ | $63.54 | -2.9% | No dated item this week (last: the Indonesia launch, Dec 17) | Under all three averages (20D $67.57); RSI 37.7 |
+| BJRI | BJ's Restaurants | **$1.46B** ✅ | $66.56 | -0.4% | No dated headline found | Wednesday's $68.20 was the week's high close; over all three averages; +69% in 2026 |
+| EYE | National Vision | **$1.41B** ✅ | $18.05 | -3.8% | No dated item this week (last: the Dec 15 strategy release) | Worst of the five; under the 20D ($18.52) and 200D ($19.41), 12 cents over the 50D |
+| RVLV | Revolve Group | **$1.34B** ✅ | $18.87 | -0.8% | No dated item this week (last: the Dec 23 holiday-retail screen) | Under all three averages (20D $19.76); Monday's $18.69 was the low close |
 
-**Council Note:** All five re-verified below $5B at the Dec 24 close; no rotations. Two rose, three fell, in a week the large caps rose. One Finviz news pull covered all five and returned one relevant dated item.
+**Council Note:** All five re-verified below $5B at the Dec 31 close; no rotations. Four fell, one was unchanged. The news pull returned nothing dated this week for any of them.
 
 ---
 
@@ -94,20 +96,21 @@ All prices are Thu Dec 24 closes (daily bars, auto-adjusted, pulled Fri Dec 25 ~
 | Level | Price | Significance |
 |---|---|---|
 | 52W High | $123.46 | Resistance (closing basis, Jan 12; dividend-adjusted) |
-| Week High | $119.29 | Thursday intraday |
-| Current Price | $119.01 | Thursday close; +1.37% W/W; highest close since Dec 4 |
-| 20-Day MA | $117.44 | Held all four closes |
-| Long entry | $117.40 | Fri Dec 18 close, dividend-adjusted ($117.67 on last week's page) |
-| Week Low | $117.37 | Monday intraday |
-| 50-Day MA | $116.96 | — |
-| 200-Day MA | $114.99 | Stop: a close under it |
-| Dec 16 low close | $113.07 | Adjusted ($113.33 on last week's page) |
+| Dec 24 close | $119.01 | The high close of the bounce |
+| Week High | $118.81 | Monday intraday |
+| Long entry | $117.40 | Fri Dec 18 close, dividend-adjusted |
+| 50-Day MA | $117.30 | Lost Thursday |
+| 20-Day MA | $116.91 | Lost Thursday, by eight cents |
+| Current Price | $116.83 | Thursday close; -1.83% W/W; lowest close since Dec 17 |
+| Week Low | $115.84 | Thursday intraday |
+| **200-Day MA** | **$115.12** | **Stop: a close under it** |
+| Dec 16 low close | $113.07 | Next support if the stop goes |
 | Structural Support | $104.97 | 52W low (closing basis, Mar 30) |
-| RSI(14) | 57.0 | From 52.4 |
+| RSI(14) | 48.5 | From 57.0 |
 
-**Marky Setup Assessment:** **Long, +$1.61 on adjusted bars; stop a close under the 200D ($114.99).** Next line is the Dec 4 close, then the 52W high at $123.46, 3.7% up. VIX 14.82 is well under the 20 I want, so full size. Holiday volume, so I want next week's full sessions to confirm.
+**Marky Setup Assessment:** **Long, -$0.57; stop a close under the 200D ($115.12), $1.71 away.** I asked for full sessions to confirm last week's holiday bounce and they refused it. No adds under the 50D ($117.30). If Monday opens lower on Iran, I wait for the close; the rule is the close.
 
-**The relative strength story:** XLY **+1.37% vs SPY +1.77%**, a little behind. Among the Grid B funds it trailed XLRE (+2.96%) and XLB (+2.41%) and beat XLP (+0.86%). YTD on price: **XLY about +0.2% vs SPY about +9.4%**.
+**The relative strength story:** XLY **-1.83% vs SPY -2.27%**, less bad than the market. Among the Grid B funds: XLP -1.27%, XLB -1.63%, XLY -1.83%, XLRE -3.25%. Full year on price: **XLY -2.2% vs SPY +6.1%**.
 
 ---
 
@@ -115,20 +118,22 @@ All prices are Thu Dec 24 closes (daily bars, auto-adjusted, pulled Fri Dec 25 ~
 
 | Factor | Level | Implication for XLY |
 |---|---|---|
-| **Conference Board Confidence (Dec)** | **92.2, down 10.2 points** from a revised 102.4; present situation 119.9, expectations 73.8 | Released Dec 22 (Conference Board release via PR Newswire; stockanalysis.com; InvestmentNews). Biggest drop since August 2021, under every Bloomberg-survey estimate; big-ticket and vacation plans weakened. **This is the week's trigger** |
-| **PCE (Nov)** | Headline **3.8% y/y** (Oct revised to 3.9%); **core 3.4%, highest since 2023**; spending +0.4%, real +0.3%; income +0.3% | Released Dec 23 (stockanalysis.com, Fox Business). Spending held up; inflation didn't cool |
-| **Holiday sales** | **+5.7% y/y** Nov 1 through the Sunday before the release; e-commerce +13.7%, in-store +2.9%, apparel +3%, restaurants +6% | Mastercard SpendingPulse, Dec 22. Not inflation-adjusted; Visa's inflation-adjusted count was +1.7% |
-| **Fed** | 4.00–4.25% after the Dec 9 hike | Next meeting Jan 27. No Fed speaker sourced this week |
-| **10Y Treasury** | **5.03%** (4.98%); 30Y 5.43%; 3M bill 4.33% | Over 5% at all four closes (Mon 5.01, Tue 5.01, Wed 5.03, Thu 5.03) |
-| **30Y Mortgage (Freddie Mac)** | 7.15% (Dec 17; carried) | The Dec 24 survey was not found |
-| **UMich Sentiment (Dec final)** | 56.4 (carried, Dec 18) | A 10-month high; it now disagrees with the Conference Board |
-| **Retail sales (Nov)** | Flat m/m; ex-gas +0.5% (carried, Dec 16) | December report due Jan 15 |
-| **WTI Crude** | **$80.93** (Thu Dec 24 bar, CL=F) vs **$81.25 settled** Dec 18 (CLF27) | Tuesday's bar was $84.34; not checked against the settlement |
-| **DXY** | **106.06** (Thu Dec 24 bar, DX-Y.NYB) vs 106.29 | Under the Dec 16 closing high (106.62) |
-| **VIX** | **14.82**, from 17.39 | Lowest close since Sep 22 |
-| SPY (context) | $740.23, +1.77% | Back over the 50D and 200D |
+| **10Y Treasury** | **5.20%** (^TNX; 5.03%); 30Y 5.58%; 3M bill 4.31% | 14bp of the move came Thursday; highest close since Oct 13. Standing issue applies |
+| **Fed** | 4.00–4.25%; minutes Dec 30: almost all officials see more hikes as likely | Next meeting Jan 26–27. Traders price three hikes by June (Reuters) |
+| **30Y Mortgage** | **7.25%** (Dec 31 survey, Finviz calendar), from **7.21%** (Freddie Mac, Dec 24) and 7.15% | Two weeks up; HD and LOW both lost their 200D |
+| **House prices (Oct)** | FHFA **-0.6% m/m** vs -0.1% expected, +1.5% y/y; Case-Shiller -0.4% m/m, +2.4% y/y | Released Dec 29 (Finviz calendar). Soft, not a collapse |
+| **Redbook retail sales** | +12.1% y/y, from +11.6% | Week to Dec 27 (Finviz calendar). Spending held through Christmas |
+| **Jobless claims** | 188K vs 185K expected | The job market isn't the problem yet |
+| **Auto sales** | December pace forecast 16.2M (Cox, J.D. Power); 2026 about 16.1M, **the first annual fall since 2022** (Cox, Dec 16) | The December actual is due Jan 4 |
+| **Conference Board Confidence (Dec)** | 92.2 (carried, Dec 22) | Next reading Jan 26 |
+| **UMich Sentiment** | 56.4 (Dec final, carried); January preliminary due Jan 8, 55 expected | — |
+| **WTI Crude** | **$80.87** (Thu Dec 31 bar, CL=F) vs $80.93 | +5.9% Thursday; MarketWatch reported a further jump offshore Friday night, no level carried |
+| **DXY** | **107.44** (Thu Dec 31 bar, DX-Y.NYB) vs 106.06 | Highest since March 2025 (Bloomberg) |
+| **VIX** | **17.69**, from 14.82 | Highest close since Dec 17 |
+| SPY (context) | $723.41, -2.27% | Under its 50D and 200D |
+| Credit-card delinquencies | Not re-sourced | — |
 
-**Ophelia Verdict:** Two surveys now disagree. Michigan's final was a 10-month high; the Conference Board, surveyed Dec 1–16 through the worst of the December selloff, had its biggest drop in five years. The hard data sides with the consumer for now: spending +0.4% in November and holiday sales the best since 2022. But core PCE at 3.4% and a 10Y over 5% are the reasons people gave for feeling worse. **Neutral on the index; cautious on housing and apparel.** I'd need the January confidence print to rebound before I'd call December a one-off.
+**Ophelia Verdict:** **Neutral on the index, cautious on housing and apparel, unchanged, and the housing half got stronger.** Mortgage rates have risen two weeks running, house prices fell in October, and the Dec 31 survey doesn't yet include Thursday's jump. Spending is still fine: Redbook sped up and claims are low. What I don't like is oil. Gasoline is the tax this sector feels first, and the strikes came after the last trade. If crude opens well up on Monday I'd go to cautious on the whole fund.
 
 ---
 
@@ -136,86 +141,89 @@ All prices are Thu Dec 24 closes (daily bars, auto-adjusted, pulled Fri Dec 25 ~
 
 > *This section is rewritten weekly by the Saturday Research Crew. It captures the story beneath the headlines.*
 
-### This Week's Story: Confidence Fell, Spending Didn't
+### This Week's Story: The Bounce Came Back
 
-XLY closed the four-session week at **$119.01, +1.37%**, up every day and at its best close since Dec 4.
+XLY finished 2026 at **$116.83, -1.83%** over four sessions, down every day, and ended the year 2.2% lower while SPY gained 6.1%.
 
-**Catalyst 1: the confidence drop.** The Conference Board index fell 10.2 points to 92.2 on Tuesday, the largest one-month fall since August 2021 and below every forecast. The survey closed Dec 16, the day the fund made its low. Commentators cited equity losses, the Fed's rate signals and inflation.
+**Catalyst 1: rates hit housing.** The ten-year went from 5.03% to 5.20%, most of it on Thursday. Home Depot and Lowe's fell 3.8% and 3.1%, lost their 200-day averages, and together cost the fund about 0.3 points. The mortgage survey rose to 7.25%, and October house prices fell.
 
-**Catalyst 2: the spending data said otherwise.** Mastercard put holiday sales at +5.7%, the strongest since 2022, the same day. Wednesday's PCE report showed November spending +0.4%, with core inflation at 3.4%, its highest since 2023. InvestorsHub's Wednesday market headline was that spending offset hot inflation.
+**Catalyst 2: the Fed minutes.** Wednesday's minutes pointed to more hikes. XLY lost 0.6% that day and 0.7% the next.
 
-**Catalyst 3: Amazon and the autos carried the fund.** Amazon +3.7% to a four-month high was about 0.8 of the fund's 1.4 points; a judge blocked the New York delivery law it had fought. GM and Ford rose more than 7% each without a dated cause. Tesla did nothing.
+**Catalyst 3: Booking broke lower.** Down 5% in four straight losses, without a dated cause, to within a dollar of its November closing low.
 
-**Catalyst 4: last week's losers bounced.** Nike +4.9% and Lululemon +6.1% off 52-week lows; Home Depot and Lowe's stopped falling. Rates were no help: the 10Y closed over 5% all four days.
+**Catalyst 4: the two giants were quiet.** Amazon -1.5% and Tesla -0.9% both beat the fund. That is why XLY lost less than SPY.
 
-**The Bottom Line:** **Trigger: a consumer confidence shock.** The Conference Board index fell 10.2 points to 92.2, its biggest drop since August 2021; issue opened. XLY +1.37% (under ±5%); no retailer reported; no housing or auto sales collapse found.
+**What didn't happen:** no consumer crack. Weekly retail sales sped up and jobless claims stayed under 190K. The week's loss was about the price of money.
+
+**The Bottom Line:** **No trigger.** XLY -1.83% (under ±5%); no major retailer reported; no new confidence print; house prices softened but nothing that qualifies as a housing or auto sales collapse. The new Iran strikes came after the close and are covered by issues #310 and #311.
 
 ---
 
 ## EARNINGS CALENDAR — THE CATALYSTS AHEAD
 
-Company dates are Yahoo Finance calendar dates pulled Dec 25, not company-confirmed; EPS is the Yahoo consensus mean.
+Company dates are Yahoo Finance calendar dates pulled Jan 1, not company-confirmed; EPS is the Yahoo consensus mean. Data dates are from the Finviz calendar.
 
 | Company | Ticker | Date | Quarter | EPS Est. | Key Metric to Watch |
 |---|---|---|---|---|---|
+| **Tesla Q4 deliveries** | TSLA | Early January | Q4 | — | About +15% y/y forecast |
+| **December vehicle sales** | — | Jan 4, 2027 | — | — | 16.2M pace forecast |
+| **Payrolls / UMich (Jan prelim)** | — | Jan 8, 2027 | — | — | 70K and 55 expected |
+| **Existing home sales / CPI** | — | Jan 12 / Jan 13, 2027 | — | — | 3.49M prior |
 | **December retail sales** | — | Jan 15, 2027 | — | — | Whether the holiday count shows up in Census data |
-| **Tesla / GM / Starbucks** | TSLA / GM / SBUX | Jan 27, 2027 | Q4 | $0.50 / $2.49 / $0.75 | GM after an 8% week |
-| **FOMC** | — | Jan 27, 2027 | — | — | Core PCE at 3.4% going in |
-| **Comcast** | CMCSA | Jan 28, 2027 | Q4 | $0.61 | Broadband and the NBCU separation |
-| **Disney** | DIS | Feb 1, 2027 | Q1 FY27 | $2.08 | Parks, at a 52-week high |
-| **Amazon** | AMZN | Feb 4, 2027 | Q4 | $2.49 | Holiday quarter |
-| **Marriott / Hilton / Ford** | MAR / HLT / F | Feb 9 / Feb 10 / Feb 10, 2027 | Q4 | $3.21 / $2.39 / $0.34 | RevPAR guide; Ford's recall costs |
+| **Conference Board / FOMC** | — | Jan 26 / Jan 26–27, 2027 | — | — | 92.2 prior |
+| **Tesla / GM / Starbucks** | TSLA / GM / SBUX | Jan 27, 2027 | Q4 | $0.50 / $2.49 / $0.75 | — |
+| **Comcast / Disney** | CMCSA / DIS | Jan 28 / Feb 1, 2027 | Q4 / Q1 FY27 | $0.61 / $2.08 | — |
+| **Amazon** | AMZN | Feb 4, 2027 | Q4 | $2.49 | Holiday quarter; capex |
+| **Marriott / Hilton / Ford** | MAR / HLT / F | Feb 9 / Feb 10 / Feb 10, 2027 | Q4 | $3.21 / $2.39 / $0.34 | RevPAR guide |
 | **McDonald's** | MCD | Feb 11, 2027 | Q4 | $3.18 | — |
-| **Home Depot** | HD | Feb 23, 2027 | Q4 | $2.77 | Housing turnover at 7%+ mortgages |
+| **Home Depot / Lowe's** | HD / LOW | Feb 23 / Feb 24, 2027 | Q4 | $2.77 / $1.73 | Housing turnover at 7.25% mortgages |
 
-The next Conference Board reading is due Jan 26 (last Tuesday of the month, per the Board's schedule).
-
-**Marky's Binary Event Read:** Nothing on this page reports before Jan 27. Next week is another holiday week with thin volume; the first real test is January's first full sessions.
+**Marky's Binary Event Read:** Monday's open after Iran, Tesla's delivery count, then payrolls on Friday. No tracked company reports before Jan 27.
 
 ---
 
 ## RISK SCENARIOS
 
 ### 🟢 Bull Case
-- **A close over the Dec 4 close**, then the 52W high ($123.46)
+- **A close back over the 50D ($117.30)**, then the Dec 24 close ($119.01)
+- **Tesla deliveries** meet the forecast
+- **The ten-year settles** back near 5%
 - **Holiday sales hold up** in the Jan 15 Census report
-- **Amazon breaks its August high** ($284.02 closing basis)
-- **VIX stays under 20**
 
 ### 🔴 Bear Case
-- **A close under the 200D ($114.99)** stops Marky
-- **Confidence stays near 92** in January and spending follows it down
-- **Core PCE at 3.4%** brings a third hike on Jan 27; the 10Y is already over 5%
-- **The auto move reverses**: GM and Ford rose 7%+ on no sourced news
+- **A close under the 200D ($115.12)** stops Marky; $113.07 is next
+- **Oil jumps** on the Iran strikes and gasoline follows
+- **Mortgage rates pass 7.25%** once Thursday's move is in the survey
+- **Booking closes under $144.51**, a new 52-week closing low
 
 ### ⚠️ The Wild Card
-**Survey against spending.** A ten-point confidence drop and the best holiday sales since 2022 were published on the same day. One of them is wrong about January.
+**The strikes are in none of these prices.** The tape closed Thursday and the war restarted Friday night. Every level on this page is from before it.
 
 ---
 
 ## COUNCIL READ — What This Means for Monday
 
-**Ophelia:** *"Confidence fell ten points and spending didn't. Neutral on the index, cautious on housing and apparel with the 10Y at 5.03%."*
+**Ophelia:** *"Neutral on the index, cautious on housing and apparel. Mortgages are 7.25% and that's before Thursday. If oil opens well up, I go to cautious on all of it."*
 
-**Marky:** *"Long, up $1.61, four higher closes on holiday volume. Out on a close under $114.99."*
+**Marky:** *"Long, down 57 cents. Out on a close under $115.12. Nothing added under $117.30."*
 
-**Cecil:** *"Amazon's the fair one, Tesla isn't. I don't chase GM after 8%. Booking is still my name."*
+**Cecil:** *"Booking stays my name and I don't add while it's making lows. Home Depot isn't cheap yet. Amazon's fair."*
 
 ---
 
 ## SOURCES & REFERENCES
 
-- yfinance 1.6.0 (pulled Fri Dec 25, 2026, ~10:40 PM ET): daily bars through the Thu Dec 24 close for XLY and all tracked names (auto_adjust=True); weekly changes vs the settled Fri Dec 18 daily-bar close; 20D/50D/200D by day, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, yields, market caps, AUM, beta; XLY top-10 weights via funds_data; XLY dividend ($0.272 ex Dec 21); earnings-calendar dates and consensus EPS; bars for SPY, ^VIX, ^TNX, ^TYX, ^IRX, DX-Y.NYB, CL=F
-- data/market_state.json (as of Dec 18): WTI settled $81.25 (CLF27)
-- Conference Board Consumer Confidence, December 2026 (Dec 22): Conference Board release via PR Newswire/Morningstar; stockanalysis.com; InvestmentNews; Kalkine
-- PCE, November 2026 (Dec 23): stockanalysis.com, Fox Business, TheStreet Pro
-- Mastercard SpendingPulse holiday release (Dec 22) and ADN coverage
-- Finviz news headlines (pulled Dec 25): Reuters and NY Post (NYC delivery law blocked, Dec 22); Investing.com (Citi and William Blair 2027 lists; Tesla Cybercab delivery; holiday-retail screen, Dec 23); IBD (GM, Dec 23); WSJ (Ford recall, Dec 24); Stocktwits (Disney targets, Dec 23; Burry and Lululemon, Dec 22; Nike's year, Dec 23); Reuters/Bloomberg (Nike and LeBron James, Dec 22); MarketWatch/InvestorsHub (Dec 23 market close)
-- **Corrections to last week's page:** the November Conference Board index, carried at 103.3, was revised to 102.4; XLY's Dec 18 close and the levels built on it are restated for the Dec 21 dividend
-- Not re-sourced this week: causes for the GM, Ford, DASH and ROST moves; the Dec 24 Freddie Mac survey; any Fed speaker; small-cap catalysts for AEO, SHAK, BJRI and EYE; holdings count; the WTI and DXY settlements for Dec 24
+- yfinance 1.6.0 (pulled Fri Jan 1, 2027, after 10:30 PM ET): daily bars through the Thu Dec 31 close for XLY and all tracked names (auto_adjust=True; full-year returns on unadjusted closes); weekly changes vs the settled Thu Dec 24 close; 20D/50D/200D by day, Wilder RSI(14), 52-week closing highs and lows; mean targets, forward P/E, yields, market caps, AUM, beta; XLY top-10 weights via funds_data; earnings-calendar dates and consensus EPS; bars for SPY, ^VIX, ^TNX, ^TYX, ^IRX, DX-Y.NYB, CL=F
+- Finviz economic calendar (Dec 28 – Jan 15): mortgage rate, house prices, Redbook, claims, release dates
+- Freddie Mac PMMS Dec 24 (7.21%) via GlobeNewswire
+- Cox Automotive December forecast (Dec 16); J.D. Power–GlobalData December forecast
+- Headlines via the Finviz news feed (Dec 21 – Jan 1), articles not read: MarketWatch (Home Depot and the Dow, Dec 31; Tesla after the SpaceX talks, Dec 30; oil offshore, Jan 1), Stocktwits (GM and the Nasdaq-100, Dec 21; Tesla deliveries, Tom Lee, Dec 29; Amazon's debt, Dec 30), Investing.com (Nike, Jan 1), IBD (Amazon, Dec 29 – Jan 1), Reuters (three hikes by June, Dec 31), Bloomberg (dollar, Dec 31), WSJ and Bloomberg (Iran strikes, Jan 1)
+- Fed minutes: TheStreet and Stocktwits, via this week's Grid A pages
+- **Corrections to last week's page:** GM's Dec 21 jump had a dated cause (Nasdaq-100 inclusion); the Dec 24 Freddie Mac survey, listed as not found, was 7.21%; the year-to-date figures labelled price basis (XLY +0.2%, SPY +9.4%) were too high, and unadjusted closes give **-0.3%** and **+8.6%** at Dec 24; the FOMC is a two-day meeting, Jan 26–27
+- Not re-sourced this week: causes for the Booking, DoorDash and Ford moves; credit-card delinquencies; travel demand data; small-cap catalysts; holdings count; exchange settlements for WTI and DXY
 
 ---
 
-*Last updated by Saturday Research Crew: 2026-12-25 (data as of Thu 2026-12-24 close, a four-session week; market closed Fri Dec 25; Grid B Friday-night run)*
+*Last updated by Saturday Research Crew: 2027-01-01 (data as of Thu 2026-12-31 close, a four-session week; market closed Fri Jan 1; Grid B Friday-night run)*
 *Next update: Every Saturday*
-*Data sources: yfinance (Yahoo-sourced), Conference Board, Bureau of Economic Analysis (via news coverage), Mastercard SpendingPulse, Census Bureau, Federal Reserve, Freddie Mac, University of Michigan, Council desk logs*
+*Data sources: yfinance (Yahoo-sourced), Finviz calendar and news feed, Freddie Mac, Cox Automotive, J.D. Power, Conference Board, Federal Reserve, Council desk logs*
