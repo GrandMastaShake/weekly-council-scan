@@ -20,7 +20,7 @@
 | Beta | 0.39 (3Y) | 0.39 | Yahoo figure |
 | Avg Daily Volume | ~6.3M this week (20D avg 9.7M) | ~7.1M | Holiday tape |
 
-Week path: Mon $181.35 (-0.1%), Tue $181.71 (+0.2%), Wed $180.70 (-0.6%; week high $182.99), **Thu $179.66** (-0.6%; week low $178.94). The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:55 ET; every last bar is dated Thu Dec 31. The Dec 24 close matches last week's page.
+Week path: Mon $181.35 (-0.1%), Tue $181.71 (+0.2%), Wed $180.70 (-0.6%; week high $182.99), **Thu $179.66** (-0.6%; week low $178.94). The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:48 ET; every last bar is dated Thu Dec 31. The Dec 24 close matches last week's page.
 
 **Marky Tape Read:** My rule was two closes over the 50D, the second in a regular session. Monday missed by ten cents ($181.35 against $181.45). **Tuesday closed $181.71 against a $181.57 50D. That is the second close, so half went on at $181.71.** It was a thin margin and it did not last: Wednesday and Thursday closed back under. I am down **1.1%** on the half. The fund is 1.1% under its 50D ($181.69) and 20 basis points under its 20D ($180.01). RSI **48.4** from 54.1. The stop is unchanged, a close under **$172.85**. I will say plainly that a rule which triggers by fourteen cents in a holiday week is a weak trigger; I followed it because it was the rule.
 
@@ -207,7 +207,7 @@ XLV fell **1.00% to $179.66** over four sessions while SPY fell 2.3% and XBI 3.3
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:55 ET; SGRY, SLS and XENE about 22:05 ET; market closed for New Year's Day): XLV, XBI, 21 large names, small caps (SGRY, RXRX, BEAM, VERA, NBTX; RCUS, ALVO, SLS, XENE for reference) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a fifth week); Yahoo earnings dates. CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
+- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:48 ET; SGRY, SLS and XENE about 21:49 ET; market closed for New Year's Day): XLV, XBI, 21 large names, small caps (SGRY, RXRX, BEAM, VERA, NBTX; RCUS, ALVO, SLS, XENE for reference) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a fifth week); Yahoo earnings dates. CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
 - U.S. Treasury daily par yield curve (latest row Dec 31); Finviz economic calendar Dec 28 – Jan 15
 - Headlines read via the Finviz news feed (Dec 28 – Jan 1), articles not read: Investing.com and Stocktwits (Abbott's Cologuard Plus rate), Reuters, WSJ and Investing.com (J&J talc settlement), WSJ and IBD (UnitedHealth's bid), Proactive (Reckitt formula settlement; BofA's pharma picks), NY Post (Zepbound discounts), Stocktwits (FDA decision watch), Seeking Alpha (Cogent's extension), WSJ and Bloomberg (new strikes on Iran)
 - Via web search, summaries read: Surgery Partners filings on sec.gov, Stock Analysis, Becker's (the $28 bid, HealthSpan terms, Jan 25 vote); Stocktwits, Kalkine, MarketBeat (Cologuard Plus $745 from $592); AJMC, Duane Morris, Skadden, DCAT (GLOBE dates and scope; coverage dated October, no later ruling found); TheStreet (Fed minutes)
