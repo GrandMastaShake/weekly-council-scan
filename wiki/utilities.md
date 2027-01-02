@@ -217,7 +217,7 @@ Company dates are Yahoo Finance calendar dates pulled Jan 1; not company-confirm
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Jan 1, 2027, ~23:20 ET): XLU, 18 large caps, 5 small caps, daily bars through the Thu Dec 31 close (auto-adjusted; no Friday bar, market closed); weekly changes vs Thu Dec 24 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLU top-10 via funds_data; Yahoo calendar dates; ^TNX, ^TYX, ^FVX, ^IRX, ^VIX, SPY; NGG27 and DX-Y.NYB are Thu Dec 31 bars
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Jan 1, 2027, ~23:12 ET): XLU, 18 large caps, 5 small caps, daily bars through the Thu Dec 31 close (auto-adjusted; no Friday bar, market closed); weekly changes vs Thu Dec 24 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLU top-10 via funds_data; Yahoo calendar dates; ^TNX, ^TYX, ^FVX, ^IRX, ^VIX, SPY; NGG27 and DX-Y.NYB are Thu Dec 31 bars
 - Xcel Energy Form 8-K (event Dec 30, filed Dec 31, 2026); Reuters and Stocktwits headlines (Dec 31, 2026)
 - Avista Form 8-K (Dec 16, 2026): Washington commission order of Dec 15
 - Edison International Form 8-K (Dec 10, 2026): CEO succession. Daily Journal (Nov 3, 2026, two reports, via search): Eaton trial moved to Mar 8, 2027
