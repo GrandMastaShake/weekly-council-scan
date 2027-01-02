@@ -1,77 +1,90 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-25",
   "commodities": {
     "GOLD": {
-      "contract": "GCZ26",
+      "contract": null,
+      "contract_reason": "the file for 2026-12-25 carries no GOLD, and commodity_settlements.json has no entry for it",
       "d13w": null,
-      "d13w_reason": "no GOLD settlement on the nearest-expiry contract for 2026-09-18: The file holds the December contract. The nearest-expiry contract was September, which expired on 2026-09-28.",
-      "d1w": -1.7,
-      "d4w": 4.2,
-      "d52w": -16.1,
-      "pctile_2y": 42,
-      "px": 3659.1
+      "d13w_reason": "the file for 2026-12-25 carries no GOLD, and commodity_settlements.json has no entry for it",
+      "d1w": null,
+      "d1w_reason": "the file for 2026-12-25 carries no GOLD, and commodity_settlements.json has no entry for it",
+      "d4w": null,
+      "d4w_reason": "the file for 2026-12-25 carries no GOLD, and commodity_settlements.json has no entry for it",
+      "d52w": null,
+      "d52w_reason": "the file for 2026-12-25 carries no GOLD, and commodity_settlements.json has no entry for it",
+      "pctile_2y": null,
+      "pctile_2y_reason": "the file for 2026-12-25 carries no GOLD, and commodity_settlements.json has no entry for it",
+      "px": null,
+      "px_reason": "the file for 2026-12-25 carries no GOLD, and commodity_settlements.json has no entry for it"
     },
     "SILVER": {
-      "contract": "SIZ26",
-      "d13w": -35.8,
-      "d1w": -1.3,
-      "d4w": 4.2,
-      "d52w": -36.1,
-      "pctile_2y": 38,
-      "px": 42.75
+      "contract": null,
+      "contract_reason": "the file for 2026-12-25 carries no SILVER, and commodity_settlements.json has no entry for it",
+      "d13w": null,
+      "d13w_reason": "the file for 2026-12-25 carries no SILVER, and commodity_settlements.json has no entry for it",
+      "d1w": null,
+      "d1w_reason": "the file for 2026-12-25 carries no SILVER, and commodity_settlements.json has no entry for it",
+      "d4w": null,
+      "d4w_reason": "the file for 2026-12-25 carries no SILVER, and commodity_settlements.json has no entry for it",
+      "d52w": null,
+      "d52w_reason": "the file for 2026-12-25 carries no SILVER, and commodity_settlements.json has no entry for it",
+      "pctile_2y": null,
+      "pctile_2y_reason": "the file for 2026-12-25 carries no SILVER, and commodity_settlements.json has no entry for it",
+      "px": null,
+      "px_reason": "the file for 2026-12-25 carries no SILVER, and commodity_settlements.json has no entry for it"
     },
     "WTI": {
-      "contract": "CLF27",
-      "d13w": -19.0,
-      "d1w": 5.2,
-      "d4w": -3.3,
-      "d52w": 43.4,
-      "pctile_2y": 65,
-      "px": 81.25
+      "contract": "CLG27",
+      "d13w": -12.4,
+      "d1w": 0.3,
+      "d4w": -2.6,
+      "d52w": 42.6,
+      "pctile_2y": 64,
+      "px": 80.93
     }
   },
   "fx": {
     "DXY": {
-      "d13w": 6.1,
-      "d1w": 0.7,
-      "d4w": 2.4,
-      "d52w": 7.8,
+      "d13w": 5.0,
+      "d1w": -0.2,
+      "d4w": 2.0,
+      "d52w": 8.2,
       "pctile_2y": 89,
-      "px": 106.29
+      "px": 106.06
     }
   },
   "index": {
     "DIA": {
-      "d13w": -4.0,
-      "d1w": 1.0,
-      "d4w": 3.0,
-      "d52w": 3.7,
-      "pctile_2y": 71,
-      "px": 495.34
+      "d13w": -2.5,
+      "d1w": 1.9,
+      "d4w": -0.6,
+      "d52w": 4.4,
+      "pctile_2y": 72,
+      "px": 504.53
     },
     "IWM": {
-      "d13w": -6.1,
-      "d1w": 1.4,
-      "d4w": 4.0,
-      "d52w": 6.8,
+      "d13w": -4.9,
+      "d1w": 0.5,
+      "d4w": -2.1,
+      "d52w": 7.1,
       "pctile_2y": 67,
-      "px": 266.81
+      "px": 268.07
     },
     "QQQ": {
-      "d13w": -6.0,
-      "d1w": 5.8,
-      "d4w": 11.4,
-      "d52w": 10.3,
-      "pctile_2y": 73,
-      "px": 677.9
+      "d13w": -8.6,
+      "d1w": 0.4,
+      "d4w": 4.6,
+      "d52w": 9.4,
+      "pctile_2y": 74,
+      "px": 680.84
     },
     "SPY": {
-      "d13w": -4.5,
-      "d1w": 3.1,
-      "d4w": 5.4,
-      "d52w": 7.4,
-      "pctile_2y": 70,
-      "px": 727.39
+      "d13w": -4.0,
+      "d1w": 1.8,
+      "d4w": 1.6,
+      "d52w": 7.8,
+      "pctile_2y": 79,
+      "px": 740.23
     }
   },
   "macro": null,
@@ -81,159 +94,159 @@
     "fed_funds_range_as_of": "2026-12-09",
     "fed_stance": "Hike",
     "fed_stance_as_of": "2026-12-09",
-    "next_macro_gate": "Holiday week, one critical day: Chicago Fed index Mon Dec 21; Conference Board confidence (cons. 101.6), Richmond Fed and 20-year auction Tue Dec 22; November PCE (core cons. +0.2% m/m, 3.3% y/y), Q3 GDP third estimate (cons. 4.3%), durable goods and new home sales Wed Dec 23; jobless claims Thu Dec 24 (stocks close 1:00 PM ET); markets closed Fri Dec 25. No CPI/NFP/FOMC Dec 21-25",
-    "next_macro_gate_as_of": "2026-12-19"
+    "next_macro_gate": "Year-end week, one critical day: advance goods trade balance (cons. -$145.8B), 2-year and 5-year note auctions Mon Dec 28; Case-Shiller, FHFA and 7-year note auction Tue Dec 29; FOMC minutes (Dec 8-9 meeting) 2:00 PM ET and Chicago PMI (cons. 56.6) Wed Dec 30; jobless claims (cons. 185K) Thu Dec 31; markets closed Fri Jan 1. No CPI/NFP/FOMC decision Dec 28-Jan 1; ISM Manufacturing Mon Jan 4, December payrolls expected Fri Jan 8",
+    "next_macro_gate_as_of": "2026-12-26"
   },
   "rates": {
     "US10Y": {
-      "d1w_bps": 10,
-      "lvl": 4.98,
-      "pctile_2y": 91
+      "d1w_bps": 5,
+      "lvl": 5.03,
+      "pctile_2y": 94
     },
     "US2Y": {
-      "d1w_bps": 7,
-      "lvl": 4.81,
-      "pctile_2y": 96
+      "d1w_bps": 4,
+      "lvl": 4.85,
+      "pctile_2y": 98
     },
-    "curve_2s10s_bps": 17
+    "curve_2s10s_bps": 18
   },
-  "regime": "risk-mixed / curve-positive / policy-hike",
+  "regime": "risk-on / curve-positive / policy-hike",
   "schema": "market-state/v1",
   "sectors": {
     "SMH": {
-      "corr_prev": 0.987,
-      "corr_spy_4w": 0.95,
-      "d13w": -17.9,
-      "d1w": 10.2,
-      "d4w": 17.6,
-      "d52w": 32.5,
-      "pctile_2y": 71,
-      "px": 470.61
+      "corr_prev": 0.95,
+      "corr_spy_4w": 0.595,
+      "d13w": -26.1,
+      "d1w": -4.7,
+      "d4w": 1.9,
+      "d52w": 22.6,
+      "pctile_2y": 68,
+      "px": 448.48
     },
     "XLB": {
-      "corr_prev": 0.969,
-      "corr_spy_4w": 0.827,
-      "d13w": -2.1,
-      "d1w": -1.8,
-      "d4w": 1.3,
-      "d52w": 9.4,
-      "pctile_2y": 60,
-      "px": 48.96
+      "corr_prev": 0.827,
+      "corr_spy_4w": 0.616,
+      "d13w": -0.1,
+      "d1w": 1.6,
+      "d4w": -4.6,
+      "d52w": 8.7,
+      "pctile_2y": 62,
+      "px": 49.73
     },
     "XLC": {
-      "corr_prev": 0.921,
-      "corr_spy_4w": 0.689,
-      "d13w": 2.9,
-      "d1w": 2.7,
-      "d4w": 14.0,
-      "d52w": -1.3,
-      "pctile_2y": 74,
-      "px": 113.99
+      "corr_prev": 0.689,
+      "corr_spy_4w": 0.196,
+      "d13w": 4.5,
+      "d1w": 3.5,
+      "d4w": 9.8,
+      "d52w": 0.6,
+      "pctile_2y": 97,
+      "px": 118.03
     },
     "XLE": {
-      "corr_prev": 0.849,
-      "corr_spy_4w": 0.79,
-      "d13w": -6.6,
-      "d1w": 2.1,
-      "d4w": -0.8,
-      "d52w": 39.1,
-      "pctile_2y": 82,
-      "px": 60.05
+      "corr_prev": 0.79,
+      "corr_spy_4w": 0.878,
+      "d13w": 0.1,
+      "d1w": 3.4,
+      "d4w": 0.7,
+      "d52w": 42.4,
+      "pctile_2y": 87,
+      "px": 62.08
     },
     "XLF": {
       "corr_prev": 0.988,
-      "corr_spy_4w": 0.988,
-      "d13w": -1.7,
-      "d1w": 1.1,
-      "d4w": 0.6,
-      "d52w": 1.3,
-      "pctile_2y": 79,
-      "px": 54.91
+      "corr_spy_4w": 0.928,
+      "d13w": 2.3,
+      "d1w": 2.2,
+      "d4w": -1.9,
+      "d52w": 1.7,
+      "pctile_2y": 86,
+      "px": 56.1
     },
     "XLI": {
-      "corr_prev": 0.959,
-      "corr_spy_4w": 0.867,
-      "d13w": -2.2,
-      "d1w": 1.5,
-      "d4w": 6.1,
-      "d52w": 7.4,
-      "pctile_2y": 63,
-      "px": 165.98
+      "corr_prev": 0.867,
+      "corr_spy_4w": 0.767,
+      "d13w": -0.5,
+      "d1w": 2.2,
+      "d4w": 2.5,
+      "d52w": 8.5,
+      "pctile_2y": 69,
+      "px": 169.66
     },
     "XLK": {
-      "corr_prev": 0.994,
-      "corr_spy_4w": 0.953,
-      "d13w": -11.2,
-      "d1w": 7.8,
-      "d4w": 12.9,
-      "d52w": 16.8,
-      "pctile_2y": 73,
-      "px": 168.27
+      "corr_prev": 0.953,
+      "corr_spy_4w": 0.821,
+      "d13w": -14.6,
+      "d1w": -0.4,
+      "d4w": 4.6,
+      "d52w": 14.6,
+      "pctile_2y": 72,
+      "px": 167.56
     },
     "XLP": {
-      "corr_prev": 0.808,
-      "corr_spy_4w": 0.933,
-      "d13w": 7.7,
-      "d1w": -0.2,
-      "d4w": -1.5,
-      "d52w": 15.5,
-      "pctile_2y": 92,
-      "px": 89.14
+      "corr_prev": 0.933,
+      "corr_spy_4w": 0.867,
+      "d13w": 8.5,
+      "d1w": -0.1,
+      "d4w": -4.0,
+      "d52w": 15.2,
+      "pctile_2y": 91,
+      "px": 89.01
     },
     "XLRE": {
-      "corr_prev": 0.996,
-      "corr_spy_4w": 0.988,
-      "d13w": 4.2,
-      "d1w": 1.7,
-      "d4w": 4.3,
-      "d52w": 12.8,
-      "pctile_2y": 86,
-      "px": 44.3
+      "corr_prev": 0.988,
+      "corr_spy_4w": 0.959,
+      "d13w": 8.7,
+      "d1w": 2.0,
+      "d4w": 2.3,
+      "d52w": 13.2,
+      "pctile_2y": 95,
+      "px": 45.17
     },
     "XLU": {
-      "corr_prev": 0.728,
-      "corr_spy_4w": 0.846,
-      "d13w": 4.5,
-      "d1w": 2.8,
-      "d4w": 0.7,
-      "d52w": 2.9,
-      "pctile_2y": 59,
-      "px": 42.97
+      "corr_prev": 0.846,
+      "corr_spy_4w": 0.927,
+      "d13w": 10.6,
+      "d1w": 1.7,
+      "d4w": -0.1,
+      "d52w": 3.5,
+      "pctile_2y": 67,
+      "px": 43.69
     },
     "XLV": {
-      "corr_prev": 0.989,
-      "corr_spy_4w": 0.846,
-      "d13w": 5.7,
-      "d1w": -0.8,
-      "d4w": 0.5,
-      "d52w": 16.4,
-      "pctile_2y": 92,
-      "px": 178.04
+      "corr_prev": 0.846,
+      "corr_spy_4w": 0.646,
+      "d13w": 6.3,
+      "d1w": 1.9,
+      "d4w": -1.5,
+      "d52w": 17.3,
+      "pctile_2y": 94,
+      "px": 181.48
     },
     "XLY": {
-      "corr_prev": 0.974,
-      "corr_spy_4w": 0.984,
-      "d13w": 6.0,
-      "d1w": 2.1,
-      "d4w": 4.6,
-      "d52w": -2.9,
-      "pctile_2y": 73,
-      "px": 117.67
+      "corr_prev": 0.984,
+      "corr_spy_4w": 0.986,
+      "d13w": 7.6,
+      "d1w": 1.1,
+      "d4w": -0.8,
+      "d52w": -2.1,
+      "pctile_2y": 82,
+      "px": 119.01
     }
   },
   "upcoming": [
     {
       "binary": null,
-      "event": "Holiday week, one critical day: Chicago Fed index Mon Dec 21; Conference Board confidence (cons. 101.6), Richmond Fed and 20-year auction Tue Dec 22; November PCE (core cons. +0.2% m/m, 3.3% y/y), Q3 GDP third estimate (cons. 4.3%), durable goods and new home sales Wed Dec 23; jobless claims Thu Dec 24 (stocks close 1:00 PM ET); markets closed Fri Dec 25. No CPI/NFP/FOMC Dec 21-25",
-      "when": "2026-12-19"
+      "event": "Year-end week, one critical day: advance goods trade balance (cons. -$145.8B), 2-year and 5-year note auctions Mon Dec 28; Case-Shiller, FHFA and 7-year note auction Tue Dec 29; FOMC minutes (Dec 8-9 meeting) 2:00 PM ET and Chicago PMI (cons. 56.6) Wed Dec 30; jobless claims (cons. 185K) Thu Dec 31; markets closed Fri Jan 1. No CPI/NFP/FOMC decision Dec 28-Jan 1; ISM Manufacturing Mon Jan 4, December payrolls expected Fri Jan 8",
+      "when": "2026-12-26"
     }
   ],
   "vol": {
     "VIX": {
-      "d1w": -25.2,
-      "lvl": 17.39,
-      "pctile_2y": 50
+      "d1w": -14.8,
+      "lvl": 14.82,
+      "pctile_2y": 10
     }
   },
-  "weekly_files_read": 124
+  "weekly_files_read": 125
 }
