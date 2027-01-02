@@ -198,7 +198,7 @@ Company dates are Yahoo Finance calendar dates pulled Jan 1 (not company-confirm
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Jan 1, 2027, ~23:20 ET): XLE, thirteen large caps (incl. BKR, TRGP), five small caps and PBF, daily bars through the Thu Dec 31 close (auto-adjusted; no Friday bar, market closed); weekly changes vs Thu Dec 24 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLE top-10 via funds_data; Yahoo calendar dates. Futures: daily bars by contract month through Dec 31 (CLG27, CLH27, BZG27, BZH27, NGG27, HOG27, RBG27); DX-Y.NYB likewise
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Jan 1, 2027, ~23:12 ET): XLE, thirteen large caps (incl. BKR, TRGP), five small caps and PBF, daily bars through the Thu Dec 31 close (auto-adjusted; no Friday bar, market closed); weekly changes vs Thu Dec 24 closes; 20D/50D/200D MAs, Wilder RSI(14); yields, forward P/E, mean targets, market caps; XLE top-10 via funds_data; Yahoo calendar dates. Futures: daily bars by contract month through Dec 31 (CLG27, CLH27, BZG27, BZH27, NGG27, HOG27, RBG27); DX-Y.NYB likewise
 - CNBC (Dec 31, 2026): WTI $80.87 and March Brent $90.33 settlements, annual gains, the New York Times report, December ship attacks, export volumes
 - AP via PBS NewsHour (Jan 1, 2027, updated 9:43 PM ET): the strikes, the Hormuz island, Iranian missiles, Saudi and Kuwaiti defenses. WSJ, Bloomberg and MarketWatch headlines (Jan 1, 2027)
 - EIA weekly report for the week ending Dec 25 (released Dec 30), via BOE Report, Rigzone and others; Finviz economic calendar: products, refinery runs, rigs, gas storage
