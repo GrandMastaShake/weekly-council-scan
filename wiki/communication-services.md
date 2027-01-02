@@ -213,7 +213,7 @@ Company dates are Yahoo Finance calendar dates pulled Jan 1 (not company-confirm
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance 1.6.0 (pulled Fri Jan 1, 2027, ~23:20 ET): XLC, thirteen large caps (incl. SKYD, APP, CHTR) and five small caps, daily bars through the Thu 12/31 close (auto-adjusted; no Friday bar, market closed); weekly changes vs Thu 12/24 closes; 20D/50D/200D MAs, Wilder RSI(14); forward P/E, yields, mean targets, market caps; XLC top-10 via funds_data; Yahoo calendar dates; ^TNX, ^VIX, SPY, DX-Y.NYB. WBD and EA ignored
+- Yahoo Finance / yfinance 1.6.0 (pulled Fri Jan 1, 2027, ~23:12 ET): XLC, thirteen large caps (incl. SKYD, APP, CHTR) and five small caps, daily bars through the Thu 12/31 close (auto-adjusted; no Friday bar, market closed); weekly changes vs Thu 12/24 closes; 20D/50D/200D MAs, Wilder RSI(14); forward P/E, yields, mean targets, market caps; XLC top-10 via funds_data; Yahoo calendar dates; ^TNX, ^VIX, SPY, DX-Y.NYB. WBD and EA ignored
 - Cogent Communications Form 8-K (event Dec 23, filed Dec 28, 2026): directors, Finance Committee, advisers. AI Stock Wire (Dec 2026, via search, single secondary source): notes due June 2027, going-concern warning
 - Reuters via GV Wire and MLex (Dec 30, 2026): California AB 1709 ruling. Reuters and MediaPost headlines (Dec 30, 2026): Snap settlement. WSJ headline (Dec 29, 2026): AI company heads to testify. Investor's Business Daily headline (Dec 30, 2026): Meta
 - Deadline, TheWrap, Screen Daily (Dec 27–28, 2026): "Avengers: Doomsday" second weekend. Reuters (Dec 23, 2026, via secondary coverage): Disney and DAZN
