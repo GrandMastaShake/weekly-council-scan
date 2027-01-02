@@ -21,7 +21,7 @@
 | Total Holdings | 78 | 78 | Carried |
 | Avg Daily Volume | ~4.8M this week (20D avg 7.7M) | ~5.4M | Holiday tape; Thursday was the busiest day at 6.5M |
 
-Week path: Mon $169.66 (flat), Tue $169.13 (-0.3%), Wed $167.89 (-0.7%), **Thu $165.39** (-1.5%; H $167.37 / L $164.50). Week range $164.50 – $169.88. The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:55 ET; every last bar is dated Thu Dec 31. The Dec 24 close matches last week's page.
+Week path: Mon $169.66 (flat), Tue $169.13 (-0.3%), Wed $167.89 (-0.7%), **Thu $165.39** (-1.5%; H $167.37 / L $164.50). Week range $164.50 – $169.88. The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:48 ET; every last bar is dated Thu Dec 31. The Dec 24 close matches last week's page.
 
 **Marky Tape Read:** I said a close back under the 50D takes the second third off. Thursday closed **$165.39 against a $165.98 50D. It is off at $165.39**, from $166.44, a loss of 0.6% on that piece. I am back to the starter from $161.94, which is **+2.1%**. The fund never closed within a dollar of the 200D ($171.40) this week, so the last third was never in question. It is now 3.5% under that line, and under its 20D ($165.96) too. RSI **48.3** from 58.0. This is the second time since November that the second third has gone on and come straight off. Both times the 50D let me in and did not hold. Stop on the starter: a close under **$155.30**.
 
@@ -108,7 +108,7 @@ Week path: Mon $169.66 (flat), Tue $169.13 (-0.3%), Wed $167.89 (-0.7%), **Thu $
 | 2Y / Fed | 2Y par **4.98%**; fed funds 4.00–4.25%; minutes: almost all officials see more hikes as likely; next FOMC Jan 26–27 | ▲ | 🔴 |
 | **Copper** | **$5.98 (Thu Dec 31 bar, HG=F)** from $5.45; +10.1% Thursday | ▲ | 🔴 Trump announced tariffs on refined copper imports (Reuters). Not a roll: the March contract itself rose 9.4% on the week. Rate and start date not sourced |
 | WTI | **$80.87 (Thu Dec 31 bar, CL=F)** vs $80.93; **+5.9% Thursday** | ▲ | 🟡 MarketWatch reported a further jump offshore Friday night after the Iran strikes; no level carried |
-| Natural gas | **$2.69 (Thu Dec 31 bar, NG=F)**; the page's prior read of the continuous symbol was $3.44 | ▼ | The continuous symbol shows -22%, but part of that is the roll: **the February contract itself fell 14%**, from $3.13 |
+| Natural gas | **$2.69 (Thu Dec 31 bar, NG=F)**; the continuous symbol read $3.44 on Dec 24 | ▼ | The continuous symbol shows -22%, but part of that is the roll: **the February contract itself fell 14%**, from $3.13 |
 | DXY | **107.44 (Thu Dec 31 bar, DX-Y.NYB)**, from 106.06 | ▲ | 🔴 Highest close since February 2025 (standing issue); a cost to exporters |
 | Credit | HY OAS **not re-sourced** | — | HYG -1.0% |
 | Defense | U.S. strike on Cuba before Monday; $100M F-35 software award to Lockheed (Stocktwits); **new U.S.–Israel strikes on Iran Friday evening** (WSJ, Bloomberg); no cancellations found | ▲ | 🟢 For the lane, not for the sector |
@@ -190,12 +190,12 @@ Dates are Yahoo Finance calendar dates pulled Jan 1, not company-confirmed; EPS 
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:55 ET; market closed for New Year's Day): XLI, eighteen large names, small caps (AZZ, PRIM, TRN, BLBD, MATV) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a fifth week); Yahoo earnings dates; continuous and single-month futures (HG, NG, CL, BZ). CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
+- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:48 ET; market closed for New Year's Day): XLI, eighteen large names, small caps (AZZ, PRIM, TRN, BLBD, MATV) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a fifth week); Yahoo earnings dates; continuous and single-month futures (HG, NG, CL, BZ). CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
 - U.S. Treasury daily par yield curve (latest row Dec 31); Finviz economic calendar Dec 28 – Jan 15 (Chicago PMI, Dallas Fed, goods trade, ISM dates and forecasts)
 - Headlines read via the Finviz news feed (Dec 28 – Jan 1), articles not read: Reuters (refined copper tariffs), Bloomberg (surging copper and oil; China growth 4.6%; Uber and Lyft's year; strikes on Iran), WSJ (strikes on Iran), MarketWatch (GE and Honeywell on Thursday; defense stocks Monday; oil offshore Friday night), IBD (Cuba lift for defense; contracts for Lockheed and GE), Investing.com (defense slips on Cuba talks; Jefferies on GEV), Stocktwits (F-35 software award; GEV downgrade; Baird; Uber), Earnings Whispers (AZZ preview), Proactive, NY Post
 - Via web search, summaries read: TheStreet (Fed minutes), NDAQ.com and Washington Times (Thursday's close). A search for the copper tariff's terms returned only coverage from before the announcement
 - Not re-sourced this week (carried or omitted): the copper tariff's rate, scope and start date; a company cause for GE's -5.2%; the firm behind GEV's downgrade; freight volumes; HY OAS; defense budget; catalysts for PRIM, TRN, BLBD, MATV (no fresh headlines)
-- **Corrections to last week's page:** GE, DE, ITW and PRIM Dec 24 closes restated by dividend adjustment; UNP's Yahoo date moved to Jan 28. Last week's natural gas figure was on the January contract; compare this week's with February's $3.13, not $3.44
+- **Corrections to last week's page:** GE, DE, ITW and PRIM Dec 24 closes restated by dividend adjustment; UNP's Yahoo date moved to Jan 28. The $3.44 natural gas figure on last week's tech page was the continuous symbol before the roll; compare this week's with February's $3.13
 - **Trigger check:** XLI -2.52% (under 5%); no major industrial earnings; no ISM print (the Chicago and Dallas misses are regional and are noted); no defense contract cancellation found. **No issue opened.** The Iran strikes are covered by this run's tech and financials issues. Flag for the Synthesis desk: copper, oil, the dollar and the ten-year all rose on Thursday, and the sector's 16-of-18 count reversed in one week
 - Repo cross-checks: prior revision of this page (Dec 25); open issues (#310, #311)
 
