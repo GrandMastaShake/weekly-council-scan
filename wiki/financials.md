@@ -21,7 +21,7 @@
 | Total Holdings | 76 | 76 | Carried; not re-pulled |
 | Avg Daily Volume | ~19.4M this week (20D avg 36.3M) | ~24.0M | Holiday tape; Thursday was the busiest day at 26.0M |
 
-Week path: Mon $55.98 (-0.2%), Tue $55.97 (flat), Wed $55.43 (-1.0%), **Thu $54.90** (-1.0%; H $55.41 / L $54.70). Week range $54.70 – $56.09. The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:55 ET; every last bar is dated Thu Dec 31. The Dec 24 close matches last week's page.
+Week path: Mon $55.98 (-0.2%), Tue $55.97 (flat), Wed $55.43 (-1.0%), **Thu $54.90** (-1.0%; H $55.41 / L $54.70). Week range $54.70 – $56.09. The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:48 ET; every last bar is dated Thu Dec 31. The Dec 24 close matches last week's page.
 
 **Marky Tape Read:** I asked for a regular-session close over the 50D and did not get one. Monday closed **$55.98 against a $56.05 50D**, Tuesday **$55.97 against $56.06**: seven and nine cents short, two days running, and then the fund gave up. So December 24 was a holiday print, and staying out was right. Thursday closed under the 20D ($55.06), lowest close since Dec 18, on the heaviest volume of the week. RSI **45.9** from 55.4. The fund is 2.1% under its 50D and 1.3% over its 200D ($54.19). **I stay flat.** The next question is whether the 200D holds, not when I buy.
 
@@ -198,7 +198,7 @@ Dates are Yahoo Finance calendar dates pulled Jan 1, not company-confirmed; EPS 
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:55 ET; market closed for New Year's Day): XLF, KRE, seventeen large names, small caps (WAFD, CUBI, HOPE, BANR) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a seventh week); Yahoo earnings dates. CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
+- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:48 ET; market closed for New Year's Day): XLF, KRE, seventeen large names, small caps (WAFD, CUBI, HOPE, BANR) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, forward P/E, caps; funds_data top-10 weights (unchanged for a seventh week); Yahoo earnings dates. CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
 - U.S. Treasury daily par yield curve (fetched Jan 1; latest row Dec 31): treasury_par_2026.csv
 - Finviz economic calendar Dec 28 – Jan 15 (auctions, reserves, mortgage rate, house prices, claims, PMIs, next week's releases)
 - Via web search, summaries read, articles not opened: TheStreet, Stocktwits (Fed minutes; FOMC dates); NDAQ.com, Washington Times, Post-Gazette (Thursday's close, oil, yields); BBN Times, Anadolu (Monday; the Cuba strike)
