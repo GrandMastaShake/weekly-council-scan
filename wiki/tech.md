@@ -21,7 +21,7 @@
 | Total Holdings | 75 | 75 | Carried; not re-pulled |
 | Avg Daily Volume | ~7.6M this week (20D avg 11.0M) | ~7.8M | Holiday tape; the busiest day was Wednesday (9.9M) |
 
-Week path: Mon $167.34 (-0.1%), Tue $166.30 (-0.6%), Wed $165.25 (-0.6%), **Thu $162.99** (-1.4%; week low $161.72, lowest close since Dec 16). Week range $161.72 – $167.71. The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:55 ET; every last bar is dated Thu Dec 31, so no repair pull was needed. The Dec 24 close matches last week's page.
+Week path: Mon $167.34 (-0.1%), Tue $166.30 (-0.6%), Wed $165.25 (-0.6%), **Thu $162.99** (-1.4%; week low $161.72, lowest close since Dec 16). Week range $161.72 – $167.71. The market was closed Friday Jan 1 for New Year's Day. Pulled Fri Jan 1 about 21:48 ET; every last bar is dated Thu Dec 31, so no repair pull was needed. The Dec 24 close matches last week's page.
 
 **Marky Tape Read:** Four down days in a row. My third is from $165.23, so at $162.99 it is **1.4% under water**. The fund lost its entry line on Thursday but not the line that matters: the week's low was $161.72 and the breakout re-entry line is $160.45. It is still a hair over its 20D ($161.90). It is now **2.5% under its 50D ($167.21)** and **6.2% under its 200D ($173.79)**, further from my add than last week. RSI **48.2** from 54.1. Volume was light all week, so I do not read this as forced selling, but nobody showed up to buy either. Stop unchanged: a close under $147.86. Monday opens on the Iran news; I change nothing before I see a close.
 
@@ -183,7 +183,7 @@ XLK closed **$162.99, -2.73%**, down all four sessions. SMH -3.9%, QQQ -2.7%, SP
 
 ## SOURCES & REFERENCES
 
-- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:55 ET; market closed for New Year's Day): XLK, SMH, QQQ, top ten, AMAT, LRCX, ORCL, small caps (ONDS, AI, KD, DGII, AEHR; SOUN and BBAI for reference) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, rec means, forward P/E, caps; funds_data top-10 weights (unchanged for a fifth week); Yahoo earnings dates; rates, dollar, commodity and index symbols. CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
+- Yahoo Finance / yfinance (pulled Fri Jan 1, ~21:48 ET; market closed for New Year's Day): XLK, SMH, QQQ, top ten, AMAT, LRCX, ORCL, small caps (ONDS, AI, KD, DGII, AEHR; SOUN and BBAI for reference) daily bars through the Thu Dec 31 close (every last bar dated Dec 31; no repair pull needed); weekly changes vs settled Dec 24 closes; mean targets, rec means, forward P/E, caps; funds_data top-10 weights (unchanged for a fifth week); Yahoo earnings dates; rates, dollar, commodity and index symbols. CSVs in the workspace folder 2027-01-01-grid-a: bars/*.csv, data.json
 - U.S. Treasury daily par yield curve (fetched Jan 1; latest row Dec 31): treasury_par_2026.csv
 - Finviz economic calendar Dec 28 – Jan 15 (goods trade, Dallas Fed, Chicago PMI, claims, auctions, next week's releases)
 - Via web search, summaries read, articles not opened: SCMP, SiliconANGLE, TechTimes, Android Headlines, TechnoSports (the export bill, Trump's reversal, China's reported rare-earth option, citing Reuters); TheStreet, Stocktwits (Fed minutes); NDAQ.com, Washington Times, Post-Gazette (Thursday's close, oil, yields); BBN Times, Anadolu (Monday's close, the Cuba strike)
